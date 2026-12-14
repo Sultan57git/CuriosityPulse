@@ -9,6 +9,22 @@ export interface Item {
   qid?: string;
   /** Sport topic (athlete, team, competition, season). */
   sport?: boolean;
+  /** A photo whose licence is already known (e.g. NASA APOD without copyright, The Met CC0). */
+  photo?: Photo;
+  /** A Wikimedia Commons file ("File:…"); its licence is checked before use. */
+  commonsFile?: string;
+}
+
+/** A photo we may post: free licence checked, credit line ready. */
+export interface Photo {
+  /** Direct image URL (at most about 2048 px wide). */
+  url: string;
+  /** Credit line shown under the post, e.g. "Photo: Jane Doe via Wikimedia Commons, CC BY-SA 4.0". */
+  credit: string;
+  /** Page that shows the licence. */
+  page?: string;
+  width?: number;
+  height?: number;
 }
 
 export type SourceStatus = 'ok' | 'stale' | 'unavailable' | 'no-data';
@@ -45,4 +61,6 @@ export interface Draft {
   link: string;
   /** Wikidata IDs or titles shown, for the 7-day no-repeat rule. */
   topics: string[];
+  /** Items shown in the post (used to find a photo). */
+  items?: Item[];
 }

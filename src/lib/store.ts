@@ -28,6 +28,7 @@ export const paths = {
   takedowns: join(DATA_DIR, 'takedowns.json'),
   wikidataCache: join(DATA_DIR, 'cache', 'wikidata.json'),
   snapshot: (date: string) => join(DATA_DIR, 'snapshots', `${date}.json`),
+  plan: (date: string) => join(DATA_DIR, 'plans', `${date}.json`),
 };
 
 export function isoDate(d: Date): string {

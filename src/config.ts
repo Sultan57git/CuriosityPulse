@@ -55,3 +55,8 @@ export function envFlag(name: string, defaultValue: boolean): boolean {
 // 🟠 sources (Open Library, iNaturalist, WHO, Stack Overflow, xkcd) are allowed only while we earn no money.
 // Owner enabled them (2026-12-14). Switch this off before ads, sponsorship or Facebook payouts.
 export const NONCOMMERCIAL_SOURCES_ENABLED = envFlag('NONCOMMERCIAL_SOURCES_ENABLED', true);
+
+export function envNumber(name: string, defaultValue: number): number {
+  const v = Number(process.env[name]);
+  return Number.isFinite(v) && v > 0 ? v : defaultValue;
+}

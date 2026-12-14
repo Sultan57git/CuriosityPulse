@@ -5,7 +5,11 @@ import { buildDrafts, countryPhrase } from '../src/drafts.ts';
 import { about, escapeHtml } from '../src/lib/format.ts';
 import { onFailure } from '../src/lib/heal.ts';
 import type { SourceResult } from '../src/lib/types.ts';
-import { pickNext, type SocialLog } from '../src/post-facebook.ts';
+import { SLOTS, dhakaToUtc, nextTimes, hhmm } from '../src/schedule.ts';
+import { choose, issueBody, rank, type Plan } from '../src/plan.ts';
+import { picked, validate } from '../src/approve.ts';
+import { freeLicence } from '../src/lib/photos.ts';
+import { wrap } from '../src/reel.ts';
 import { isGoodMatch, parseTrendsRss } from '../src/sources/google-trends.ts';
 import { looksLikeArticle } from '../src/sources/wikipedia.ts';
 import { parseArxiv } from '../src/sources/worldwide.ts';
@@ -86,7 +90,8 @@ test('one post per topic per day, US first, credits and link included', () => {
   const reading = drafts[0];
   assert.match(reading.title, /the United States/);
   assert.match(reading.text, /Data: Wikimedia \(CC0\)/);
-  assert.match(reading.text, /\/c\/us\//);
+  assert.match(reading.text, /Read more: https:\/\/en\.wikipedia\.org\/wiki\/T0/);
+  assert.doesNotMatch(reading.text, /workers\.dev/);
   assert.match(reading.text, /5\. Topic 5/);
   assert.doesNotMatch(reading.text, /Topic 6|Athlete/);
   assert.match(drafts[1].text, /1\. Athlete 1/);
@@ -101,20 +106,48 @@ test('falls back to the next country when the US list is missing, and skips rece
   assert.equal(buildDrafts(latest, '2026-12-14', recent).length, 0); // only 4 fresh items left: below 5
 });
 
-test('social: off by default, gap of 1 h, no repeat within 7 days, daily cap', () => {
-  const drafts = buildDrafts({ generatedAt: '', sources: { 'wikipedia-country:US': src({ key: 'wikipedia-country:US' }) } }, '2026-12-14');
-  const empty: SocialLog = { posts: [] };
-  assert.equal(pickNext(drafts, empty, NOW)?.id, '2026-12-14:reading');
+test('times: each slot moves 1-10 minutes a day and stays in its Dhaka window', () => {
+  let prev = [240, 899, 1140, 1290];
+  for (let day = 0; day < 200; day++) {
+    const next = nextTimes(prev);
+    next.forEach((t, i) => {
+      const [lo, hi] = SLOTS[i];
+      assert.ok(t >= lo && t <= hi, `slot ${i} at ${t}`);
+      const moved = Math.abs(t - prev[i]);
+      assert.ok(moved >= 1 && moved <= 10, `slot ${i} moved ${moved}`);
+    });
+    prev = next;
+  }
+  assert.equal(dhakaToUtc('2026-12-15', 4 * 60 + 7).toISOString(), '2026-12-14T22:07:00.000Z');
+  assert.equal(hhmm(1261), '21:01');
+});
 
-  const justPosted: SocialLog = { posts: [{ draftId: 'x:tech', postId: '1', at: new Date(NOW.getTime() - 1_800_000).toISOString(), topics: [], text: '', link: '' }] };
-  assert.equal(pickNext(drafts, justPosted, NOW), null);
+test('plan: 8 candidates, photo posts guaranteed when available; approval needs 4 with 2 photos', () => {
+  const d = (type: string) => ({ id: `x:${type}`, date: '', type, title: type, text: type, link: 'l', topics: [type] });
+  const drafts = ['reading', 'searching', 'sport', 'space', 'health', 'research', 'tech', 'earth', 'history', 'learn', 'books'].map(d);
+  const photo = new Set(['x:learn', 'x:books', 'x:history', 'x:reading']);
+  const has = (x: { id: string }) => photo.has(x.id);
+  const chosen = choose(rank(drafts, has, new Set(['reading'])), has, 4);
+  assert.equal(chosen.length, 8);
+  assert.ok(chosen.filter(has).length >= 4);
+  const plan: Plan = { date: '2026-12-15', createdAt: '', postsPerDay: 4, minPhotoPosts: 2, times: ['04:07', '14:33', '19:12', '21:48'],
+    candidates: chosen.map((c, i) => ({ id: 'ABCDEFGH'[i], draftId: c.id, type: c.type, title: c.title, text: c.text, link: 'l', topics: [], photo: has(c) ? { url: 'u', credit: 'c' } : undefined })) };
+  const body = issueBody(plan);
+  assert.match(body, /<!-- plan:2026-12-15 -->/);
+  assert.match(body, /Please approve before \*\*03:37 Dhaka/);
+  const withPhoto = plan.candidates.filter((c) => c.photo).map((c) => c.id);
+  const without = plan.candidates.filter((c) => !c.photo).map((c) => c.id);
+  const tick = (ids: string[]) => ids.reduce((b, id) => b.replace(`- [ ] **${id}**`, `- [x] **${id}**`), body);
+  assert.deepEqual(picked(tick(['A', 'C'])), ['A', 'C']);
+  assert.match(validate(plan, picked(tick(without.slice(0, 4)))) ?? '', /at least 2 posts with/);
+  assert.match(validate(plan, picked(tick([...withPhoto.slice(0, 2), ...without.slice(0, 1)]))) ?? '', /exactly 4/);
+  assert.equal(validate(plan, picked(tick([...withPhoto.slice(0, 2), ...without.slice(0, 2)]))), null);
+});
 
-  const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
-  assert.equal(pickNext(drafts, sameTopic, NOW), null);
-
-  const full: SocialLog = { posts: Array.from({ length: 19 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
-  assert.equal(pickNext(drafts, full, new Date('2026-12-14T22:00:00Z')), null);
-  assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
+test('photos: only free licences; reel captions wrapped without emoji', () => {
+  for (const ok of ['CC BY-SA 4.0', 'CC BY 2.0', 'Public domain', 'CC0']) assert.ok(freeLicence(ok), ok);
+  for (const no of ['CC BY-NC 2.0', 'CC BY-ND 4.0', 'Fair use', '', 'All rights reserved']) assert.ok(!freeLicence(no), no);
+  assert.equal(wrap('🚀 Tech & AI: what is rising today', 12, 2), 'Tech & AI:\nwhat is…');
 });
 
 test('Google Trends RSS is parsed and matched strictly', () => {

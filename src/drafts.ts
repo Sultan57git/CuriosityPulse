@@ -29,10 +29,13 @@ function list(items: Item[]): string {
     .join('\n');
 }
 
-function draft(date: string, type: string, title: string, items: Item[], link: string, credit: string, tags: string[]): Draft {
+// The website stays private (owner decision 2026-12-14: no public website for at least two years),
+// so posts link to the original source of the first item, never to our site.
+function draft(date: string, type: string, title: string, items: Item[], _siteLink: string, credit: string, tags: string[]): Draft {
   const shown = items.slice(0, POST_ITEMS);
-  const text = `${title}\n\n${list(shown)}\n\nFull list: ${link}\n\n${credit}\n${['#CuriosityPulse', ...tags].join(' ')}`;
-  return { id: `${date}:${type}`, date, type, title, text, link, topics: shown.map(topicKey) };
+  const link = shown[0]?.url ?? '';
+  const text = `${title}\n\n${list(shown)}\n\nRead more: ${link}\n\n${credit}\n${['#CuriosityPulse', ...tags].join(' ')}`;
+  return { id: `${date}:${type}`, date, type, title, text, link, topics: shown.map(topicKey), items: shown };
 }
 
 /** First list in FOCUS order that has at least `min` usable items. */
@@ -170,9 +173,9 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
 
   // 8. Earth & nature: strongest quake, storms/volcanoes/fires, image from space, wildlife.
   topic('earth', '🌍 Earth & nature this week', [
+    ['earth:image', first('earth:image')],
     ['earth:quakes', first('earth:quakes')],
     ['earth:events', first('earth:events', 2)],
-    ['earth:image', first('earth:image')],
     ['earth:species', first('earth:species')],
   ], 'earth', ['#Earth', '#Nature']);
 
@@ -183,11 +186,11 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   // 10. Learn: featured article, picture of the day, artwork, researchers explain, NSF news.
   topic('learn', '🎓 Learn something today', [
     ['learn:word', first('learn:word')],
+    ['learn:art', first('learn:art')],
     ['learn:featured', first('learn:featured')],
     ['learn:puzzle', first('learn:puzzle')],
     ['learn:conversation', first('learn:conversation')],
     ['learn:textbook', first('learn:textbook')],
-    ['learn:art', first('learn:art')],
     ['learn:picture', first('learn:picture')],
     ['learn:xkcd', first('learn:xkcd')],
     ['learn:nsf', first('learn:nsf')],

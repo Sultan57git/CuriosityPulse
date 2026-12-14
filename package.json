@@ -12,12 +12,14 @@
     "collect": "node src/collect.ts",
     "drafts": "node src/drafts.ts",
     "build": "node src/build.ts",
-    "post": "node src/post-facebook.ts",
     "daily": "node src/collect.ts && node src/drafts.ts && node src/build.ts",
     "preview": "node src/preview.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --test \"test/**/*.test.ts\"",
-    "check-ids": "node src/check-ids.ts"
+    "check-ids": "node src/check-ids.ts",
+    "plan": "node src/plan.ts",
+    "approve": "node src/approve.ts",
+    "reel": "node src/reel.ts"
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1",

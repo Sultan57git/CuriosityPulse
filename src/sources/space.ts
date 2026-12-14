@@ -74,7 +74,7 @@ export async function apod(now = new Date()): Promise<SourceResult> {
   const b = base('space:apod', 'NASA', 'NASA Astronomy Picture of the Day', 'Data: NASA', 'https://apod.nasa.gov/', 'https://apod.nasa.gov/apod/astropix.html', now);
   try {
     const r = z
-      .object({ title: z.string(), date: z.string(), copyright: z.string().optional() })
+      .object({ title: z.string(), date: z.string(), copyright: z.string().optional(), media_type: z.string().optional(), url: z.string().optional(), hdurl: z.string().optional() })
       .parse(await getJson(`https://api.nasa.gov/planetary/apod?api_key=${process.env.NASA_API_KEY || 'DEMO_KEY'}`, { retries: 1 }));
     const [y, m, d] = r.date.split('-');
     return {
@@ -84,6 +84,10 @@ export async function apod(now = new Date()): Promise<SourceResult> {
         title: r.title.trim(),
         url: `https://apod.nasa.gov/apod/ap${y.slice(2)}${m}${d}.html`,
         detail: r.copyright ? `Image © ${r.copyright.replace(/\s+/g, ' ').trim()}` : 'NASA Astronomy Picture of the Day',
+        // Only images without a third-party copyright may be posted (NASA media are public domain).
+        photo: !r.copyright && r.media_type === 'image' && (r.url || r.hdurl)
+          ? { url: (r.url || r.hdurl)!, credit: 'Image: NASA, Astronomy Picture of the Day', page: `https://apod.nasa.gov/apod/ap${y.slice(2)}${m}${d}.html` }
+          : undefined,
       }],
     };
   } catch {

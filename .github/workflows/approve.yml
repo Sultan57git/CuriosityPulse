@@ -1,0 +1,58 @@
+name: Approve posts
+
+# Runs when the repository owner closes a "daily-posts" issue. Checks the ticks, then schedules the
+# posts on Facebook at the planned Dhaka times (Facebook publishes them itself), or, while
+# auto-posting is off, comments the exact texts and times to schedule by hand. Invalid picks
+# reopen the issue with an explanation.
+on:
+  issues:
+    types: [closed]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  approve:
+    if: contains(github.event.issue.labels.*.name, 'daily-posts') && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check and schedule
+        id: approve
+        run: |
+          set +e
+          node src/approve.ts out/comment.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          SOCIAL_POSTING_ENABLED: ${{ vars.SOCIAL_POSTING_ENABLED }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      - name: Report on the issue
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body-file out/comment.md
+          if [ "${{ steps.approve.outputs.code }}" = "2" ]; then gh issue reopen ${{ github.event.issue.number }}; fi
+      - name: Save the approval
+        run: |
+          git config user.name "curiositypulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "data: approved posts (issue #${{ github.event.issue.number }})"
+          git pull --rebase
+          git push

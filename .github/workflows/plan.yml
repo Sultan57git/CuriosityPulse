@@ -1,0 +1,102 @@
+name: Daily post plan
+
+# Owner decision 2026-12-14: every evening the admin gets up to 8 candidate posts for the next
+# day (ready by 21:00 Dhaka at the latest) and picks 4; nothing is posted without approval.
+# 12:00 UTC = 18:00 Dhaka (main run), 13:30 UTC = 19:30 Dhaka (backup if the first run was late
+# or failed; it does nothing when the issue already exists). 17:00 and 20:30 UTC (23:00 and 02:30
+# Dhaka) only remind the admin if tomorrow's posts are not approved yet.
+on:
+  schedule:
+    - cron: '0 12 * * *'
+    - cron: '30 13 * * *'
+    - cron: '0 17 * * *'
+    - cron: '30 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+
+jobs:
+  plan:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 12 * * *' || github.event.schedule == '30 13 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Tomorrow in Dhaka
+        id: day
+        run: |
+          echo "date=$(TZ=Asia/Dhaka date -d tomorrow +%F)" >> "$GITHUB_OUTPUT"
+          echo "weekday=$(TZ=Asia/Dhaka date -d tomorrow +%u)" >> "$GITHUB_OUTPUT"
+      - name: Skip if the issue already exists
+        id: exists
+        run: |
+          n=$(gh issue list --label daily-posts --state all --search "Posts for ${{ steps.day.outputs.date }} in:title" --json number --jq length 2>/dev/null || echo 0)
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+      - name: Refresh drafts (7-day no-repeat uses approved posts)
+        if: steps.exists.outputs.count == '0'
+        run: npm run drafts
+      - name: Build tomorrow's plan
+        if: steps.exists.outputs.count == '0'
+        run: node src/plan.ts ${{ steps.day.outputs.date }} out/issue.md
+      - name: Install ffmpeg for the weekly reel
+        if: steps.exists.outputs.count == '0' && steps.day.outputs.weekday == '5'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: Weekly reel (Friday's plan)
+        if: steps.exists.outputs.count == '0' && steps.day.outputs.weekday == '5'
+        continue-on-error: true
+        run: node src/reel.ts ${{ steps.day.outputs.date }} out/issue.md
+        env:
+          REEL_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      - name: Upload reel
+        if: steps.exists.outputs.count == '0' && steps.day.outputs.weekday == '5'
+        uses: actions/upload-artifact@v7
+        with:
+          name: reel
+          path: |
+            out/reel-*.mp4
+            out/reel-*.txt
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Open the approval issue
+        if: steps.exists.outputs.count == '0'
+        run: |
+          gh label create daily-posts --color d9480f --description "Tomorrow's posts for approval" --force
+          gh issue create --title "Posts for ${{ steps.day.outputs.date }} (Dhaka): pick 4" --body-file out/issue.md --label daily-posts --assignee "${{ github.repository_owner }}"
+      - name: Commit the plan
+        if: steps.exists.outputs.count == '0'
+        run: |
+          git config user.name "curiositypulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "data: post plan for ${{ steps.day.outputs.date }}"
+          git pull --rebase
+          git push
+
+  remind:
+    if: github.event.schedule == '0 17 * * *' || github.event.schedule == '30 20 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Remind the admin if tomorrow's posts are not approved
+        run: |
+          # At 02:30 Dhaka "tomorrow's" posts are already today's.
+          if [ "$(TZ=Asia/Dhaka date +%H)" -lt 12 ]; then d=$(TZ=Asia/Dhaka date +%F); else d=$(TZ=Asia/Dhaka date -d tomorrow +%F); fi
+          for n in $(gh issue list --label daily-posts --state open --search "Posts for $d in:title" --json number --jq '.[].number'); do
+            gh issue comment "$n" --body "⏰ Reminder: please pick and approve the posts for $d (tick the boxes, then close this issue). The first post is due before 05:00 Dhaka."
+          done

@@ -25,6 +25,7 @@ function layout(title: string, body: string, path: string, description = 'What t
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>${h(title === SITE_NAME ? title : `${title} · ${SITE_NAME}`)}</title>
 <meta name="description" content="${h(description)}">
 <meta property="og:title" content="${h(title)}">
@@ -269,6 +270,7 @@ h1{font-size:2rem;line-height:1.2;margin:32px 0 8px}h2{margin:36px 0 12px;font-s
 
 const headers = `/*
   X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, nofollow
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
@@ -294,9 +296,9 @@ async function main() {
   await w('privacy/index.html', privacy);
   await w('styles.css', css);
   await w('_headers', headers);
-  await w('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-  const urls = ['/', '/worldwide/', '/posts/', '/sources/', '/methodology/', '/about/', '/privacy/', ...COUNTRIES.map((c) => `/c/${c.iso2.toLowerCase()}/`)];
-  await w('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${SITE_URL}${u}</loc></url>`).join('')}</urlset>\n`);
+  // Owner decision 2026-12-14: no public website for at least two years. The site only holds the
+  // data and the admin's drafts, so search engines are asked not to index it and no sitemap is made.
+  await w('robots.txt', 'User-agent: *\nDisallow: /\n');
   // Public JSON for anyone who wants the data (CC0 lists and credited lists as shown).
   await cp(paths.latest, join(DIST_DIR, 'data', 'latest.json')).catch(() => undefined);
   console.log(`site built in ${DIST_DIR}/`);

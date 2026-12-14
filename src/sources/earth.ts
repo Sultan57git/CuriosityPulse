@@ -60,10 +60,27 @@ export async function naturalEvents(now = new Date()): Promise<SourceResult> {
 
 // ---------- NASA Earth Observatory: image of the day ----------
 
+/** Main 2048-px image of each Earth Observatory story (NASA images are public domain). */
+export function earthImages(xml: string): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const block of xml.split('<item>').slice(1)) {
+    const link = block.match(/<link>([^<]+)<\/link>/)?.[1]?.trim();
+    const src = block.match(/src="(https:\/\/assets\.science\.nasa\.gov\/[^"]+?\.(?:jpe?g|png)\?w=2048[^"]*)"/i)?.[1];
+    if (link && src) out.set(link, src.replace(/&amp;/g, '&').replace(/&#038;/g, '&'));
+  }
+  return out;
+}
+
 export async function earthImage(now = new Date()): Promise<SourceResult> {
+  const xml = await getText('https://earthobservatory.nasa.gov/feeds/image-of-the-day.rss');
+  const images = earthImages(xml);
   return {
     ...base('earth:image', 'NASA Earth Observatory', 'Earth from space: image of the day', 'Data: NASA Earth Observatory', 'https://science.nasa.gov/earth/earth-observatory/', 'https://science.nasa.gov/earth/earth-observatory/', now),
-    items: parseFeed(await getText('https://earthobservatory.nasa.gov/feeds/image-of-the-day.rss')).map((i) => ({ ...i, title: `Earth from space: ${i.title}` })),
+    items: parseFeed(xml).map((i) => ({
+      ...i,
+      title: `Earth from space: ${i.title}`,
+      photo: images.has(i.url) ? { url: images.get(i.url)!, credit: 'Image: NASA Earth Observatory', page: i.url } : undefined,
+    })),
   };
 }
 

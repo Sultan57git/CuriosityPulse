@@ -44,7 +44,7 @@ export async function pictureOfTheDay(now = new Date()): Promise<SourceResult> {
   const img = f.image;
   const text = img?.description?.text ? clean(img.description.text) : '';
   const items: Item[] = img?.file_page && text && !adultOrGambling(text)
-    ? [{ title: `Picture of the day: ${text.length > 140 ? text.slice(0, 137).replace(/\s+\S*$/, '') + '…' : text}`, url: img.file_page, detail: 'Wikimedia Commons' }]
+    ? [{ title: `Picture of the day: ${text.length > 140 ? text.slice(0, 137).replace(/\s+\S*$/, '') + '…' : text}`, url: img.file_page, detail: 'Wikimedia Commons', commonsFile: img.title }]
     : [];
   return { ...base('learn:picture', 'Wikimedia Commons', 'Picture of the day', 'Data: Wikimedia Commons', 'https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day', 'https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day', now), dataDate: isoDate(now), items };
 }
@@ -83,10 +83,11 @@ export async function metArtwork(now = new Date()): Promise<SourceResult> {
     const { objectIDs } = z.object({ objectIDs: z.array(z.number()).nullable() }).parse(await getJson(`${searchUrl}&limit=1&offset=${(day * 7 + k * 101) % total}`));
     const id = objectIDs?.[0];
     if (!id) continue;
-    const o = z.object({ title: z.string(), artistDisplayName: z.string().optional(), objectDate: z.string().optional(), objectURL: z.string() })
+    const o = z.object({ title: z.string(), artistDisplayName: z.string().optional(), objectDate: z.string().optional(), objectURL: z.string(), primaryImageSmall: z.string().optional(), isPublicDomain: z.boolean().optional() })
       .parse(await getJson(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${id}`));
     if (!o.title || adultOrGambling(o.title)) continue;
-    ids.push({ title: `Art of the day: ${clean(o.title)}${o.artistDisplayName ? `, by ${o.artistDisplayName}` : ''}`, url: o.objectURL, detail: [o.objectDate, 'The Met, public domain'].filter(Boolean).join(' · ') });
+    ids.push({ title: `Art of the day: ${clean(o.title)}${o.artistDisplayName ? `, by ${o.artistDisplayName}` : ''}`, url: o.objectURL, detail: [o.objectDate, 'The Met, public domain'].filter(Boolean).join(' · '),
+      photo: o.isPublicDomain && o.primaryImageSmall ? { url: o.primaryImageSmall, credit: 'Image: The Metropolitan Museum of Art, public domain (CC0)', page: o.objectURL } : undefined });
   }
   return { ...base('learn:art', 'The Met', 'Artwork of the day (public domain)', 'Data: The Metropolitan Museum of Art (Open Access, CC0)', 'https://metmuseum.github.io/', 'https://www.metmuseum.org/art/collection', now), items: ids };
 }
