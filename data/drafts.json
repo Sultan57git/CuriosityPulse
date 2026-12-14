@@ -5,15 +5,57 @@
       "id": "2026-12-14:reading",
       "date": "2026-12-14",
       "type": "reading",
-      "title": "📖 What the United States is reading on Wikipedia (12 Dec 2026)",
-      "text": "📖 What the United States is reading on Wikipedia (12 Dec 2026)\n\n1. Wrestlepalooza (2026) (about 77,000 views)\n2. Microdata (HTML) (about 53,000 views)\n3. JSON-LD (about 49,000 views)\n4. RDFa (about 48,000 views)\n5. Gadi Eisenkot (about 40,000 views)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/us/\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Wikipedia #Trending",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/us/",
+      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
+      "text": "📖 What Canada is reading on Wikipedia (13 Dec 2026)\n\n1. Karen Velez (about 7,900 views)\n2. Sheila Martin (about 6,100 views)\n3. Jean Chrétien (about 5,500 views)\n4. Gadi Eisenkot (about 4,700 views)\n5. NXT TLC: Tables, Ladders & Chairs (2026) (about 4,400 views)\n\nRead more: https://en.wikipedia.org/wiki/Karen_Velez\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Wikipedia #Trending",
+      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
       "topics": [
-        "Q141426863",
-        "Q3312185",
-        "Q6108942",
-        "Q507673",
-        "Q796885"
+        "Q3938546",
+        "Q3481745",
+        "Q128543",
+        "Q796885",
+        "Q141962469"
+      ],
+      "items": [
+        {
+          "title": "Karen Velez",
+          "url": "https://en.wikipedia.org/wiki/Karen_Velez",
+          "detail": "about 7,900 views",
+          "value": 7900,
+          "qid": "Q3938546",
+          "sport": false
+        },
+        {
+          "title": "Sheila Martin",
+          "url": "https://en.wikipedia.org/wiki/Sheila_Martin",
+          "detail": "about 6,100 views",
+          "value": 6100,
+          "qid": "Q3481745",
+          "sport": false
+        },
+        {
+          "title": "Jean Chrétien",
+          "url": "https://en.wikipedia.org/wiki/Jean_Chr%C3%A9tien",
+          "detail": "about 5,500 views",
+          "value": 5500,
+          "qid": "Q128543",
+          "sport": false
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 4,700 views",
+          "value": 4700,
+          "qid": "Q796885",
+          "sport": false
+        },
+        {
+          "title": "NXT TLC: Tables, Ladders & Chairs (2026)",
+          "url": "https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)",
+          "detail": "about 4,400 views",
+          "value": 4400,
+          "qid": "Q141962469",
+          "sport": false
+        }
       ]
     },
     {
@@ -21,14 +63,43 @@
       "date": "2026-12-14",
       "type": "searching",
       "title": "🔎 What the United States is searching today",
-      "text": "🔎 What the United States is searching today\n\n1. Telemundo (500+ searches)\n2. Waymo (1000+ searches)\n3. Kevin Zeitler (500+ searches)\n4. Greg Rousseau (500+ searches)\n5. Terrel Bernard (500+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/us/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Trending",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/us/",
+      "text": "🔎 What the United States is searching today\n\n1. Coleman Owen (200+ searches)\n2. Darius Acuff Jr. (500+ searches)\n3. Downdetector (1000+ searches)\n4. Robert Eggers (500+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Trending",
+      "link": "https://trends.google.com/trending?geo=US",
       "topics": [
-        "Q136538",
-        "Q15330",
-        "Q3195833",
-        "Q77631993",
-        "Q111769506"
+        "Q136032715",
+        "Q130749172",
+        "Q67176535",
+        "Q20826736"
+      ],
+      "items": [
+        {
+          "title": "Coleman Owen",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "200+ searches",
+          "qid": "Q136032715",
+          "sport": true
+        },
+        {
+          "title": "Darius Acuff Jr.",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q130749172",
+          "sport": true
+        },
+        {
+          "title": "Downdetector",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "1000+ searches",
+          "qid": "Q67176535",
+          "sport": false
+        },
+        {
+          "title": "Robert Eggers",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q20826736",
+          "sport": false
+        }
       ]
     },
     {
@@ -36,14 +107,56 @@
       "date": "2026-12-14",
       "type": "sport",
       "title": "⚽ What sports fans are following today",
-      "text": "⚽ What sports fans are following today\n\n1. Tyson Fury (about 140,000 views)\n2. Deontay Wilder (about 76,000 views)\n3. Martin Bakole (about 57,000 views)\n4. Army–Navy Game (about 54,000 views)\n5. Jake Dickert (about 40,000 views)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/us/\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Sports #Trending",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/us/",
+      "text": "⚽ What sports fans are following today\n\n1. UFC 335 (about 79,000 views)\n2. Diego Lopes (fighter) (about 73,000 views)\n3. Jeremiah Smith (American football) (about 71,000 views)\n4. Alex Pereira (about 36,000 views)\n5. Charles Oliveira (about 34,000 views)\n\nRead more: https://en.wikipedia.org/wiki/UFC_335\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Sports #Trending",
+      "link": "https://en.wikipedia.org/wiki/UFC_335",
       "topics": [
-        "Q1000592",
-        "Q933423",
-        "Q78170415",
-        "Q1439106",
-        "Q108932686"
+        "Q141219932",
+        "Q124217612",
+        "Q122850316",
+        "Q15987809",
+        "Q5081361"
+      ],
+      "items": [
+        {
+          "title": "UFC 335",
+          "url": "https://en.wikipedia.org/wiki/UFC_335",
+          "detail": "about 79,000 views",
+          "value": 79400,
+          "qid": "Q141219932",
+          "sport": true
+        },
+        {
+          "title": "Diego Lopes (fighter)",
+          "url": "https://en.wikipedia.org/wiki/Diego_Lopes_(fighter)",
+          "detail": "about 73,000 views",
+          "value": 72500,
+          "qid": "Q124217612",
+          "sport": true
+        },
+        {
+          "title": "Jeremiah Smith (American football)",
+          "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)",
+          "detail": "about 71,000 views",
+          "value": 70500,
+          "qid": "Q122850316",
+          "sport": true
+        },
+        {
+          "title": "Alex Pereira",
+          "url": "https://en.wikipedia.org/wiki/Alex_Pereira",
+          "detail": "about 36,000 views",
+          "value": 35800,
+          "qid": "Q15987809",
+          "sport": true
+        },
+        {
+          "title": "Charles Oliveira",
+          "url": "https://en.wikipedia.org/wiki/Charles_Oliveira",
+          "detail": "about 34,000 views",
+          "value": 34200,
+          "qid": "Q5081361",
+          "sport": true
+        }
       ]
     },
     {
@@ -51,14 +164,44 @@
       "date": "2026-12-14",
       "type": "research",
       "title": "🔬 New in science today",
-      "text": "🔬 New in science today\n\n1. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (136 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (718 citations already)\n3. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n4. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (submitted 2026-12-10)\n5. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models (submitted 2026-12-10)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#research\n\nData: Hugging Face Papers · OpenAlex (CC0) · U.S. Food and Drug Administration · arXiv metadata (CC0), not endorsed by arXiv\n#CuriosityPulse #Science #Research",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#research",
+      "text": "🔬 New in science today\n\n1. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (138 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (718 citations already)\n3. VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning (340 citations already)\n4. SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images (submitted 2026-12-11)\n5. True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models (submitted 2026-12-11)\n\nRead more: https://arxiv.org/abs/2612.17181\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#CuriosityPulse #Science #Research",
+      "link": "https://arxiv.org/abs/2612.17181",
       "topics": [
         "3d coding: foundations, representations, methods, benchmarks, and applications",
         "difference-in-differences with a continuous treatment",
-        "new medicine approved by the fda: velexbru (tirabrutinib)",
-        "mi-mmsearch: multi-image vision centric benchmark for multimodal agentic search",
-        "on-policy self distillation as automatisation: when and why thinking collapses in reasoning models"
+        "videochat-r1: enhancing spatio-temporal perception via reinforcement fine-tuning",
+        "schetch: benchmarking vlms for verifiable pcb schematic reconstruction from images",
+        "true friends: cross-lingual alignment for similar words in subword, character-based and pixel models"
+      ],
+      "items": [
+        {
+          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "url": "https://arxiv.org/abs/2612.17181",
+          "detail": "138 upvotes on Hugging Face Papers",
+          "value": 138
+        },
+        {
+          "title": "Difference-in-Differences with a Continuous Treatment",
+          "url": "https://doi.org/10.1257/aer.20240137",
+          "detail": "718 citations already",
+          "value": 718
+        },
+        {
+          "title": "VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning",
+          "url": "https://doi.org/10.1007/s11432-025-5209-1",
+          "detail": "340 citations already",
+          "value": 340
+        },
+        {
+          "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+          "url": "https://arxiv.org/abs/2612.19037",
+          "detail": "submitted 2026-12-11"
+        },
+        {
+          "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+          "url": "https://arxiv.org/abs/2612.19027",
+          "detail": "submitted 2026-12-11"
+        }
       ]
     },
     {
@@ -66,14 +209,45 @@
       "date": "2026-12-14",
       "type": "tech",
       "title": "🚀 Tech & AI: what is rising today",
-      "text": "🚀 Tech & AI: what is rising today\n\n1. Qwen/Qwen4-35B-A3B (9,307 likes)\n2. tiann/iDroid (11,617 stars)\n3. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n4. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (343 points)\n5. langchain (+7% downloads this week)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#building\n\nData: Hugging Face · GitHub · CISA Known Exploited Vulnerabilities (CC0) · Hacker News · npm\n#CuriosityPulse #Tech #AI",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#building",
+      "text": "🚀 Tech & AI: what is rising today\n\n1. Qwen/Qwen4-35B-A3B (9,353 likes)\n2. tiann/iDroid (11,837 stars)\n3. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n4. Young viewers are losing interest in AI-made content (227 points)\n5. langchain (+7% downloads this week)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · GitHub · CISA Known Exploited Vulnerabilities (CC0) · Hacker News · npm\n#CuriosityPulse #Tech #AI",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
         "qwen/qwen4-35b-a3b",
         "tiann/idroid",
         "security alert: vite flaw under active attack (cve-2026-140097)",
-        "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravity linux release",
+        "young viewers are losing interest in ai-made content",
         "langchain"
+      ],
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "detail": "9,353 likes · 290,818 downloads",
+          "value": 9353
+        },
+        {
+          "title": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "detail": "11,837 stars · Open an app. You're in iOS.",
+          "value": 11837
+        },
+        {
+          "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "detail": "added 11 Dec 2026"
+        },
+        {
+          "title": "Young viewers are losing interest in AI-made content",
+          "url": "https://news.ycombinator.com/item?id=50883914",
+          "detail": "227 points",
+          "value": 227
+        },
+        {
+          "title": "langchain",
+          "url": "https://www.npmjs.com/package/langchain",
+          "detail": "+7% downloads this week",
+          "value": 0.06503144307715569
+        }
       ]
     },
     {
@@ -81,14 +255,557 @@
       "date": "2026-12-14",
       "type": "space",
       "title": "🛰️ Space today",
-      "text": "🛰️ Space today\n\n1. Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Electron: BlackSky Gen-3 6 (14 Dec 2026 12:00 UTC)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#space\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC)\n#CuriosityPulse #Space #Astronomy",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#space",
+      "text": "🛰️ Space today\n\n1. Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Hera’s asteroids glimpsed in alignment (published 2026-12-11)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
       "topics": [
         "geminid meteors over magic telescopes",
         "asteroid 2026 xt4 passes earth",
         "long march 12: satnet leo group tbd?",
         "new planet toi-7550 b",
-        "electron: blacksky gen-3 6"
+        "hera’s asteroids glimpsed in alignment"
+      ],
+      "items": [
+        {
+          "title": "Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+          "detail": "NASA Astronomy Picture of the Day"
+        },
+        {
+          "title": "Asteroid 2026 XT4 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XT4",
+          "detail": "0.6 times the Moon's distance · 2026-Dec-14",
+          "value": 0.5894757967660816
+        },
+        {
+          "title": "Long March 12: SatNet LEO Group TBD?",
+          "url": "https://spacelaunchnow.app/launch/long-march-12-satnet-leo-group-tbd/",
+          "detail": "14 Dec 2026 07:25 UTC · Go"
+        },
+        {
+          "title": "New planet TOI-7550 b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550%20b",
+          "detail": "Transit · Transiting Exoplanet Survey Satellite (TESS)"
+        },
+        {
+          "title": "Hera’s asteroids glimpsed in alignment",
+          "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+          "detail": "published 2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:health",
+      "date": "2026-12-14",
+      "type": "health",
+      "title": "🩺 Health watch",
+      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (WHO, 4 Dec 2026)\n3. Medicine in short supply in the US: Alglucosidase Alfa Injection (Endocrinology/Metabolism)\n4. Serious US food recall: Organic Fine Date Powder (Organic Date Powder positive for Salmonella)\n5. Serious US food recall: Lipofit Extreme Fat Burner 2.0 (Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#CuriosityPulse #Health #PublicHealth",
+      "link": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
+      "topics": [
+        "new medicine approved by the fda: velexbru (tirabrutinib)",
+        "outbreak update: ebola disease caused by bundibugyo virus- democratic republic of the congo",
+        "medicine in short supply in the us: alglucosidase alfa injection",
+        "serious us food recall: organic fine date powder",
+        "serious us food recall: lipofit extreme fat burner 2.0"
+      ],
+      "items": [
+        {
+          "title": "New medicine approved by the FDA: Velexbru (tirabrutinib)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
+          "detail": "approved 3 Dec 2026"
+        },
+        {
+          "title": "Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "detail": "WHO, 4 Dec 2026"
+        },
+        {
+          "title": "Medicine in short supply in the US: Alglucosidase Alfa Injection",
+          "url": "https://dps.fda.gov/drugshortages/search?term=Alglucosidase",
+          "detail": "Endocrinology/Metabolism · listed 8 Dec 2026"
+        },
+        {
+          "title": "Serious US food recall: Organic Fine Date Powder",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts#H-0232-2027",
+          "detail": "Organic Date Powder positive for Salmonella · NATURAL FOOD INGREDIENTS INC · 2 Dec 2026"
+        },
+        {
+          "title": "Serious US food recall: Lipofit Extreme Fat Burner 2.0",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts#H-0228-2027",
+          "detail": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets… · Ana Salazar Modela Tu Cuerpo · 2 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:earth",
+      "date": "2026-12-14",
+      "type": "earth",
+      "title": "🌍 Earth & nature this week",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Twin Cyclones, Opposite Spin (published 2026-12-11)\n2. Earthquake M5.9 - western Indian-Antarctic Ridge (9 Dec 2026)\n3. Tropical Cyclone Bertrand (Severe Storms)\n4. Tropical Cyclone Kaani (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,766 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#CuriosityPulse #Earth #Nature",
+      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "topics": [
+        "earth from space: twin cyclones, opposite spin",
+        "earthquake m5.9 - western indian-antarctic ridge",
+        "tropical cyclone bertrand",
+        "tropical cyclone kaani",
+        "mallard (anas platyrhynchos)"
+      ],
+      "items": [
+        {
+          "title": "Earth from space: Twin Cyclones, Opposite Spin",
+          "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+          "detail": "published 2026-12-11",
+          "photo": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&h=1600&fit=clip",
+            "credit": "Image: NASA Earth Observatory",
+            "page": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+          }
+        },
+        {
+          "title": "Earthquake M5.9 - western Indian-Antarctic Ridge",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+          "detail": "9 Dec 2026",
+          "value": 5.9
+        },
+        {
+          "title": "Tropical Cyclone Bertrand",
+          "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+          "detail": "Severe Storms · 13 Dec 2026"
+        },
+        {
+          "title": "Tropical Cyclone Kaani",
+          "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+          "detail": "Severe Storms · 11 Dec 2026"
+        },
+        {
+          "title": "Mallard (Anas platyrhynchos)",
+          "url": "https://www.inaturalist.org/taxa/6930",
+          "detail": "1,766 sightings this week",
+          "value": 1766
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:history",
+      "date": "2026-12-14",
+      "type": "history",
+      "title": "📜 On this day, 14 Dec",
+      "text": "📜 On this day, 14 Dec\n\n1. 1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.\n2. 1960: Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in…\n3. 1948: American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.\n4. 1925: Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.\n5. 1918: Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.\n\nRead more: https://en.wikipedia.org/wiki/Extravehicular_activity\n\nData: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay",
+      "link": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+      "topics": [
+        "1972: upon completing the third extra-vehicular activity of apollo 17, american astronaut gene cernan became the last person to date to walk on the moon.",
+        "1960: australian cricketer ian meckiff was run out on the last day of the first test match between australia and the west indies, resulting in the first tied test in…",
+        "1948: american physicists thomas t. goldsmith jr. and estle ray mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+        "1925: wozzeck (poster pictured) by composer alban berg, described as the first atonal opera, premiered at the berlin state opera.",
+        "1918: giacomo puccini's comic opera gianni schicchi premiered at the metropolitan opera in new york city."
+      ],
+      "items": [
+        {
+          "title": "1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
+          "url": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+          "value": 1972
+        },
+        {
+          "title": "1960: Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in…",
+          "url": "https://en.wikipedia.org/wiki/Ian_Meckiff",
+          "value": 1960
+        },
+        {
+          "title": "1948: American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+          "url": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
+          "value": 1948
+        },
+        {
+          "title": "1925: Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
+          "url": "https://en.wikipedia.org/wiki/Wozzeck",
+          "value": 1925
+        },
+        {
+          "title": "1918: Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
+          "url": "https://en.wikipedia.org/wiki/Giacomo_Puccini",
+          "value": 1918
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:learn",
+      "date": "2026-12-14",
+      "type": "learn",
+      "title": "🎓 Learn something today",
+      "text": "🎓 Learn something today\n\n1. Word of the day: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals. (Wiktionary)\n2. Art of the day: Goblet (ca. 1475–1500 (modern foot))\n3. Today's featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n4. Chess puzzle of the day (rating 1851): endgame, advanced pawn (free on Lichess)\n5. Why your holiday memories keep changing – and how misremembering together can be a gift (published 2026-12-11)\n\nRead more: https://en.wiktionary.org/wiki/bestiary\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · Lichess (CC0) · The Conversation (CC BY-ND)\n#CuriosityPulse #Learning #Knowledge",
+      "link": "https://en.wiktionary.org/wiki/bestiary",
+      "topics": [
+        "word of the day: bestiary, a medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
+        "art of the day: goblet",
+        "today's featured wikipedia article: rugrats: search for reptar",
+        "chess puzzle of the day (rating 1851): endgame, advanced pawn",
+        "why your holiday memories keep changing – and how misremembering together can be a gift"
+      ],
+      "items": [
+        {
+          "title": "Word of the day: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
+          "url": "https://en.wiktionary.org/wiki/bestiary",
+          "detail": "Wiktionary"
+        },
+        {
+          "title": "Art of the day: Goblet",
+          "url": "https://www.metmuseum.org/art/collection/search/193614",
+          "detail": "ca. 1475–1500 (modern foot) · The Met, public domain",
+          "photo": {
+            "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP238557.jpg",
+            "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
+            "page": "https://www.metmuseum.org/art/collection/search/193614"
+          }
+        },
+        {
+          "title": "Today's featured Wikipedia article: Rugrats: Search for Reptar",
+          "url": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar",
+          "detail": "1998 video game"
+        },
+        {
+          "title": "Chess puzzle of the day (rating 1851): endgame, advanced pawn",
+          "url": "https://lichess.org/training/KzuXs",
+          "detail": "free on Lichess"
+        },
+        {
+          "title": "Why your holiday memories keep changing – and how misremembering together can be a gift",
+          "url": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119",
+          "detail": "published 2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:dev",
+      "date": "2026-12-14",
+      "type": "dev",
+      "title": "💻 For developers today",
+      "text": "💻 For developers today\n\n1. Docker Engine 29.10.2 released (2026-12-10)\n2. Laravel 12.77.0 released (2026-12-10)\n3. And now we are Rust (61 points)\n4. Multiple Return Values, Without Boxing (15 points)\n5. Vectorizing floating point reductions that filter out NaNs (8 votes)\n\nRead more: https://docs.docker.com/engine/release-notes/29/#29102\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#CuriosityPulse #Programming #Developers",
+      "link": "https://docs.docker.com/engine/release-notes/29/#29102",
+      "topics": [
+        "docker engine 29.10.2 released",
+        "laravel 12.77.0 released",
+        "and now we are rust",
+        "multiple return values, without boxing",
+        "vectorizing floating point reductions that filter out nans"
+      ],
+      "items": [
+        {
+          "title": "Docker Engine 29.10.2 released",
+          "url": "https://docs.docker.com/engine/release-notes/29/#29102",
+          "detail": "2026-12-10"
+        },
+        {
+          "title": "Laravel 12.77.0 released",
+          "url": "https://laravel.com/framework/docs/12.x/releases",
+          "detail": "2026-12-10 · 2 release lines updated"
+        },
+        {
+          "title": "And now we are Rust",
+          "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
+          "detail": "61 points · release, rust",
+          "value": 61
+        },
+        {
+          "title": "Multiple Return Values, Without Boxing",
+          "url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing",
+          "detail": "15 points · javascript, performance",
+          "value": 15
+        },
+        {
+          "title": "Vectorizing floating point reductions that filter out NaNs",
+          "url": "https://stackoverflow.com/questions/80021096/vectorizing-floating-point-reductions-that-filter-out-nans",
+          "detail": "8 votes · c++, floating-point, openmp",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:climate",
+      "date": "2026-12-14",
+      "type": "climate",
+      "title": "🌡️ Climate & weather",
+      "text": "🌡️ Climate & weather\n\n1. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n2. 34.1% of the lower 48 US states is in drought (37.8% a week before) (US Drought Monitor, 8 Dec 2026)\n3. Volcano Pelorus Reef (Tonga): new eruptive activity (Smithsonian / USGS weekly report)\n4. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n5. Storm Warning: 26 active in the US (National Weather Service)\n\nRead more: https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies/\n\nData: NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA) · NOAA National Weather Service\n#CuriosityPulse #Climate #Weather",
+      "link": "https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies/",
+      "topics": [
+        "global temperature in november 2026: +1.63 °c above the 20th-century average",
+        "34.1% of the lower 48 us states is in drought (37.8% a week before)",
+        "volcano pelorus reef (tonga): new eruptive activity",
+        "major disaster declared in new jersey: severe storms",
+        "storm warning: 26 active in the us"
+      ],
+      "items": [
+        {
+          "title": "Global temperature in November 2026: +1.63 °C above the 20th-century average",
+          "url": "https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies/",
+          "detail": "warmest November since 1850",
+          "value": 1.63
+        },
+        {
+          "title": "34.1% of the lower 48 US states is in drought (37.8% a week before)",
+          "url": "https://droughtmonitor.unl.edu/",
+          "detail": "US Drought Monitor, 8 Dec 2026",
+          "value": 34.06
+        },
+        {
+          "title": "Volcano Pelorus Reef (Tonga): new eruptive activity",
+          "url": "https://volcano.si.edu/reports_weekly.cfm#vn_243018",
+          "detail": "Smithsonian / USGS weekly report"
+        },
+        {
+          "title": "Major disaster declared in New Jersey: Severe storms",
+          "url": "https://www.fema.gov/disaster/4967",
+          "detail": "Coastal Storm · 2 Dec 2026"
+        },
+        {
+          "title": "Storm Warning: 26 active in the US",
+          "url": "https://alerts.weather.gov/#Storm%20Warning",
+          "detail": "National Weather Service",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:safety",
+      "date": "2026-12-14",
+      "type": "safety",
+      "title": "🛡️ Safety recalls in the US",
+      "text": "🛡️ Safety recalls in the US\n\n1. Oitnlaughter recalls Video Game LED Finger Lights Toys (risk of serious injury or death from battery ingestion)\n2. OLLIEGE recalls Halloween LED Finger Lights Toys (risk of serious injury or death from battery ingestion)\n3. Trek Bicycle recalls Marlin Bicycles (risk of serious injury from fall hazard)\n4. Magnicore Laboratories recalls Magnecron Fidget Magnetic Jewelry (risk of serious injury or death from magnet ingestion)\n5. Serious US food recall: Once Upon A Farm Tractor Wheels Strawberry (Potential choking hazard due to product formulation.)\n\nRead more: https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys\n\nData: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.\n#CuriosityPulse #Safety #Recall",
+      "link": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "topics": [
+        "oitnlaughter recalls video game led finger lights toys",
+        "olliege recalls halloween led finger lights toys",
+        "trek bicycle recalls marlin bicycles",
+        "magnicore laboratories recalls magnecron fidget magnetic jewelry",
+        "serious us food recall: once upon a farm tractor wheels strawberry"
+      ],
+      "items": [
+        {
+          "title": "Oitnlaughter recalls Video Game LED Finger Lights Toys",
+          "url": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "detail": "risk of serious injury or death from battery ingestion · about 947 units · 10 Dec 2026"
+        },
+        {
+          "title": "OLLIEGE recalls Halloween LED Finger Lights Toys",
+          "url": "https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+          "detail": "risk of serious injury or death from battery ingestion · about 170 units · 10 Dec 2026"
+        },
+        {
+          "title": "Trek Bicycle recalls Marlin Bicycles",
+          "url": "https://cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+          "detail": "risk of serious injury from fall hazard · about 8,730 units · 10 Dec 2026"
+        },
+        {
+          "title": "Magnicore Laboratories recalls Magnecron Fidget Magnetic Jewelry",
+          "url": "https://cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+          "detail": "risk of serious injury or death from magnet ingestion · about 200 units · 10 Dec 2026"
+        },
+        {
+          "title": "Serious US food recall: Once Upon A Farm Tractor Wheels Strawberry",
+          "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts#H-0250-2027",
+          "detail": "Potential choking hazard due to product formulation. · ONCE UPON A FARM PBC · 2 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:economy",
+      "date": "2026-12-14",
+      "type": "economy",
+      "title": "📊 The US economy in numbers",
+      "text": "📊 The US economy in numbers\n\n1. US prices rose 3.7% over the past year (November 2026) (Consumer Price Index, all items)\n2. US unemployment rate: 4.0% in November 2026 (4.1% the month before) (seasonally adjusted)\n3. US employers cut 6,000 jobs in November 2026 (nonfarm payrolls, seasonally adjusted)\n4. US national debt: $40.81 trillion (as of 10 Dec 2026)\n\nRead more: https://www.bls.gov/cpi/\n\nData: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.\n#CuriosityPulse #Economy #Data",
+      "link": "https://www.bls.gov/cpi/",
+      "topics": [
+        "us prices rose 3.7% over the past year (november 2026)",
+        "us unemployment rate: 4.0% in november 2026 (4.1% the month before)",
+        "us employers cut 6,000 jobs in november 2026",
+        "us national debt: $40.81 trillion"
+      ],
+      "items": [
+        {
+          "title": "US prices rose 3.7% over the past year (November 2026)",
+          "url": "https://www.bls.gov/cpi/",
+          "detail": "Consumer Price Index, all items",
+          "value": 3.6770105083888227
+        },
+        {
+          "title": "US unemployment rate: 4.0% in November 2026 (4.1% the month before)",
+          "url": "https://www.bls.gov/cps/",
+          "detail": "seasonally adjusted",
+          "value": 4
+        },
+        {
+          "title": "US employers cut 6,000 jobs in November 2026",
+          "url": "https://www.bls.gov/ces/",
+          "detail": "nonfarm payrolls, seasonally adjusted",
+          "value": -6000
+        },
+        {
+          "title": "US national debt: $40.81 trillion",
+          "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
+          "detail": "as of 10 Dec 2026",
+          "value": 40806765587446.26
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:travel",
+      "date": "2026-12-14",
+      "type": "travel",
+      "title": "✈️ Travel safety updates",
+      "text": "✈️ Travel safety updates\n\n1. US travel advisory: Oman - Level 3: Reconsider Travel (updated 11 Dec 2026)\n2. US travel advisory: Barbados - Level 2: Exercise Increased Caution (updated 11 Dec 2026)\n3. US travel advisory: Antigua and Barbuda - Level 1: Exercise Normal Precautions (updated 2 Dec 2026)\n4. Travel health notice: Level 2 - Chikungunya in Cuba (CDC, 10 Dec 2026)\n5. Travel health notice: Level 1 - Rocky Mountain Spotted Fever in Mexico (CDC, 10 Dec 2026)\n\nRead more: https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html\n\nData: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.\n#CuriosityPulse #Travel #TravelSafety",
+      "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+      "topics": [
+        "us travel advisory: oman - level 3: reconsider travel",
+        "us travel advisory: barbados - level 2: exercise increased caution",
+        "us travel advisory: antigua and barbuda - level 1: exercise normal precautions",
+        "travel health notice: level 2 - chikungunya in cuba",
+        "travel health notice: level 1 - rocky mountain spotted fever in mexico"
+      ],
+      "items": [
+        {
+          "title": "US travel advisory: Oman - Level 3: Reconsider Travel",
+          "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
+          "detail": "updated 11 Dec 2026"
+        },
+        {
+          "title": "US travel advisory: Barbados - Level 2: Exercise Increased Caution",
+          "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
+          "detail": "updated 11 Dec 2026"
+        },
+        {
+          "title": "US travel advisory: Antigua and Barbuda - Level 1: Exercise Normal Precautions",
+          "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html",
+          "detail": "updated 2 Dec 2026"
+        },
+        {
+          "title": "Travel health notice: Level 2 - Chikungunya in Cuba",
+          "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba",
+          "detail": "CDC, 10 Dec 2026"
+        },
+        {
+          "title": "Travel health notice: Level 1 - Rocky Mountain Spotted Fever in Mexico",
+          "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico",
+          "detail": "CDC, 10 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:community",
+      "date": "2026-12-14",
+      "type": "community",
+      "title": "🤝 Ways to help science and open source",
+      "text": "🤝 Ways to help science and open source\n\n1. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n2. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n3. Help science online: Galaxy Zoo: What the Shell? (Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter!)\n4. google/esmeralda: chore(mcp): remove the register_mcp.py local-exec; the native Agent Registry resource… (good first issue)\n5. apache/fineract-backoffice-ui: Fix the \"chore(api): sync the Fineract OpenAPI spec- #906\" compilation error (good first issue)\n\nRead more: https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch\n\nData: Zooniverse · GitHub\n#CuriosityPulse #CitizenScience #OpenSource",
+      "link": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
+      "topics": [
+        "help science online: wet or dry? oklahoma stream watch",
+        "help science online: the lessons of stories",
+        "help science online: galaxy zoo: what the shell?",
+        "google/esmeralda: chore(mcp): remove the register_mcp.py local-exec; the native agent registry resource…",
+        "apache/fineract-backoffice-ui: fix the \"chore(api): sync the fineract openapi spec- #906\" compilation error"
+      ],
+      "items": [
+        {
+          "title": "Help science online: Wet or dry? Oklahoma Stream Watch",
+          "url": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
+          "detail": "Help us study the drying patterns of streams across beautiful southeastern Oklahoma! · launched 8 Dec 2026"
+        },
+        {
+          "title": "Help science online: The Lessons of Stories",
+          "url": "https://www.zooniverse.org/projects/akpiper11/the-lessons-of-stories",
+          "detail": "Help us study the moral choices of characters in books, movies, and beyond · launched 3 Nov 2026"
+        },
+        {
+          "title": "Help science online: Galaxy Zoo: What the Shell?",
+          "url": "https://www.zooniverse.org/projects/tdonlon/galaxy-zoo-what-the-shell",
+          "detail": "Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter! · launched 27 Oct 2026"
+        },
+        {
+          "title": "google/esmeralda: chore(mcp): remove the register_mcp.py local-exec; the native Agent Registry resource…",
+          "url": "https://github.com/google/esmeralda/issues/360",
+          "detail": "good first issue · opened 13 Dec 2026"
+        },
+        {
+          "title": "apache/fineract-backoffice-ui: Fix the \"chore(api): sync the Fineract OpenAPI spec- #906\" compilation error",
+          "url": "https://github.com/apache/fineract-backoffice-ui/issues/930",
+          "detail": "good first issue · opened 11 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:civic",
+      "date": "2026-12-14",
+      "type": "civic",
+      "title": "🏛️ New US federal rules",
+      "text": "🏛️ New US federal rules\n\n1. New federal rule (Consumer Financial Protection Bureau): Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (published 14 Dec 2026)\n2. New federal rule (Defense Department): TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently… (published 11 Dec 2026)\n3. New federal rule (Health and Human Services Department): Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date (published 11 Dec 2026)\n4. New federal rule (Health and Human Services Department): Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small… (published 10 Dec 2026)\n\nRead more: https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x\n\nData: Federal Register (federalregister.gov)\n#CuriosityPulse #USGov #FederalRegister",
+      "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+      "topics": [
+        "new federal rule (consumer financial protection bureau): streamlining mortgage servicing for borrowers experiencing payment difficulties; regulation x",
+        "new federal rule (defense department): tricare; removal of temporary regulation change resulting from coronavirus disease 2019 (covid-19); permanently…",
+        "new federal rule (health and human services department): use of salt substitutes to reduce the sodium content in standardized foods; confirmation of effective date",
+        "new federal rule (health and human services department): work participation rate calculation changes: recalibration of the caseload reduction credit and prohibition of small…"
+      ],
+      "items": [
+        {
+          "title": "New federal rule (Consumer Financial Protection Bureau): Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+          "detail": "published 14 Dec 2026"
+        },
+        {
+          "title": "New federal rule (Defense Department): TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently…",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+          "detail": "published 11 Dec 2026"
+        },
+        {
+          "title": "New federal rule (Health and Human Services Department): Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+          "detail": "published 11 Dec 2026"
+        },
+        {
+          "title": "New federal rule (Health and Human Services Department): Work Participation Rate Calculation Changes: Recalibration of the Caseload Reduction Credit and Prohibition of Small…",
+          "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
+          "detail": "published 10 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14:eu",
+      "date": "2026-12-14",
+      "type": "eu",
+      "title": "🇪🇺 Europe today",
+      "text": "🇪🇺 Europe today\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated (published 2026-12-11)\n3. EU safety alert: Rainwater harvesting systems (KSB Hya-Rain), fire risk (Safety Gate, 11 Dec 2026)\n4. EU food alert: Chlorpyriphos in precooked bulgur and quinoa mixture (reported by Switzerland)\n5. Euro-area prices rose 3.7% over the past year (November 2026, flash estimate) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#CuriosityPulse #EU #Europe",
+      "link": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
+      "topics": [
+        "new medicine authorised in the eu: gevalka (ensartinib)",
+        "eu’s ability to respond to health threats increase as three new eu reference laboratories for public health are designated",
+        "eu safety alert: rainwater harvesting systems (ksb hya-rain), fire risk",
+        "eu food alert: chlorpyriphos in precooked bulgur and quinoa mixture",
+        "euro-area prices rose 3.7% over the past year (november 2026, flash estimate)"
+      ],
+      "items": [
+        {
+          "title": "New medicine authorised in the EU: Gevalka (ensartinib)",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
+          "detail": "for Carcinoma · authorised 16 Nov 2026"
+        },
+        {
+          "title": "EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated",
+          "url": "https://www.ecdc.europa.eu/en/news-events/eus-ability-respond-health-threats-increase-three-new-eu-reference-laboratories-public",
+          "detail": "published 2026-12-11"
+        },
+        {
+          "title": "EU safety alert: Rainwater harvesting systems (KSB Hya-Rain), fire risk",
+          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120013",
+          "detail": "Safety Gate, 11 Dec 2026"
+        },
+        {
+          "title": "EU food alert: Chlorpyriphos in precooked bulgur and quinoa mixture",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892718",
+          "detail": "reported by Switzerland · 11 Dec 2026"
+        },
+        {
+          "title": "Euro-area prices rose 3.7% over the past year (November 2026, flash estimate)",
+          "url": "https://ec.europa.eu/eurostat/web/hicp",
+          "detail": "4.0% the month before",
+          "value": 3.7
+        }
       ]
     }
   ]
