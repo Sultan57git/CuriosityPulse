@@ -74,6 +74,7 @@ export function metaDescription(html: string): string | null {
 
 /** The source's own short explanation of an item, or null. Network errors give null. */
 export async function explain(item: Item): Promise<Explanation | null> {
+  if (item.summary && item.summary.length >= 20) return { text: firstSentences(item.summary), from: '' };
   try {
     const w = item.url.match(WIKI);
     if (w) return await wikiSummary(decodeURIComponent(w[1]));
@@ -94,6 +95,7 @@ export async function explain(item: Item): Promise<Explanation | null> {
 }
 
 const TYPE_EMOJI: Record<string, string> = {
+  ai: '🤖', github: '⭐', launches: '🚀', hn: '🔥', security: '🔐', packages: '📦', news: '📰', tv: '📺',
   reading: '👀', searching: '🔎', sport: '⚽', research: '🔬', tech: '🚀', space: '🛰️', health: '🩺', earth: '🌍',
   history: '📜', learn: '🎓', books: '📚', dev: '💻', climate: '🌡️', safety: '🛡️', economy: '📊', travel: '✈️',
   community: '🤝', civic: '🏛️', eu: '🇪🇺',
@@ -123,6 +125,7 @@ export function hook(d: Draft, lead: Item): string {
     case 'reading': return `👀 Why is ${where(d.title)} reading about ${name}?`;
     case 'searching': return `🔎 ${where(d.title).replace(/^the /, 'The ')} is searching for "${name}". Here is why.`;
     case 'sport': return `⚽ ${name} is one of the most-followed sports stories right now.`;
+    case 'news': return `📰 ${lead.title}`;
     case 'history': return `📜 On this day, ${lead.title.match(/^(\d{3,4}):/)?.[1] ?? ''}: ${short(lead.title.replace(/^\d{3,4}: /, ''), 200)}`.replace(', :', ':');
     default: return `${TYPE_EMOJI[d.type] ?? '✨'} ${factLine(lead)}`;
   }
@@ -139,12 +142,13 @@ function dataLine(d: Draft, lead: Item): string {
 
 /** Build the story post text. `lead` is the item the story is about; `ex` its explanation (or null). */
 export function storyText(d: Draft, lead: Item, ex: Explanation | null, alsoItems?: Item[]): string {
-  const others = (alsoItems ?? (d.items ?? []).filter((i) => i !== lead)).slice(0, 2);
+  // "Also" lines are titles only: leave out anything political, adult or gambling there too.
+  const others = (alsoItems ?? (d.items ?? []).filter((i) => i !== lead)).filter((i) => !UNSAFE(i.title)).slice(0, 2);
   const headline = hook(d, lead);
   const story = ex?.text && !headline.includes(ex.text.slice(0, 40)) ? ex.text : '';
-  const fact = TREND.has(d.type) || d.type === 'history' || headline.includes(factLine(lead)) ? '' : factLine(lead);
+  const fact = TREND.has(d.type) || d.type === 'history' || d.type === 'news' || headline.includes(factLine(lead)) ? '' : factLine(lead);
   const also = others.length ? `Also ${TREND.has(d.type) ? 'trending' : 'worth knowing'}:\n${others.map((o) => `• ${short(factLine(o).replace(/\.$/, ''), 110)}`).join('\n')}` : '';
-  const credit = [d.credit ?? '', ex ? `Summary: ${ex.from}` : ''].filter(Boolean).join('\n');
+  const credit = [d.credit ?? '', ex?.from ? `Summary: ${ex.from}` : ''].filter(Boolean).join('\n');
   const link = ex?.url && /trends\.google/.test(lead.url) ? ex.url : lead.url;
   return [headline, story, fact, dataLine(d, lead), also, `🔗 Read more: ${link}`, `${credit}\n${['#CuriosityPulse', ...(d.tags ?? [])].join(' ')}`]
     .filter(Boolean)

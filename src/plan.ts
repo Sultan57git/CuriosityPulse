@@ -19,10 +19,15 @@ export const POSTS_PER_DAY = envNumber('POSTS_PER_DAY', 4); // first month: 4 a 
 export const MIN_PHOTO_POSTS = envNumber('MIN_PHOTO_POSTS', 2);
 const LETTERS = 'ABCDEFGH';
 
-/** How widely a topic interests people (higher first). Reviewed by the owner over time. */
+/**
+ * How much a topic fits the page (higher first; 0 = never offered). Owner decision 2026-12-14: the most
+ * trending tech page. Tech first, then what everyone is talking about, then big events now and then.
+ * Based on two independent research reviews (Meta originality rules, Pew, Reuters, Google Year in Search).
+ */
 export const TOPIC_WEIGHT: Record<string, number> = {
-  reading: 10, searching: 9, sport: 9, space: 9, health: 8, research: 7, tech: 7, earth: 8, history: 4,
-  climate: 7, eu: 6, safety: 7, learn: 6, books: 5, economy: 5, travel: 5, community: 4, civic: 3, dev: 3,
+  ai: 10, launches: 10, github: 9, hn: 9, security: 8, news: 8, reading: 7, searching: 7, packages: 6, dev: 6,
+  tv: 6, research: 5, space: 5, sport: 5, health: 3, earth: 3, climate: 3, history: 2,
+  learn: 0, books: 0, community: 0, civic: 0, safety: 0, economy: 0, travel: 0, eu: 0,
 };
 
 export interface Candidate {
@@ -49,8 +54,8 @@ export interface Plan {
 
 /** Rank drafts: topic weight, +2 with a photo, +3 when a real story was found, -4 if the same topic went out yesterday. */
 export function rank(drafts: Draft[], hasPhoto: (d: Draft) => boolean, yesterdayTypes: Set<string>, told: (d: Draft) => boolean = () => false): Draft[] {
-  const score = (d: Draft) => (TOPIC_WEIGHT[d.type] ?? 4) + (hasPhoto(d) ? 2 : 0) + (told(d) ? 3 : 0) - (yesterdayTypes.has(d.type) ? 4 : 0);
-  return [...drafts].sort((a, b) => score(b) - score(a));
+  const score = (d: Draft) => (TOPIC_WEIGHT[d.type] ?? 3) + (hasPhoto(d) ? 2 : 0) + (told(d) ? 3 : 0) - (yesterdayTypes.has(d.type) ? 4 : 0);
+  return drafts.filter((d) => TOPIC_WEIGHT[d.type] !== 0).sort((a, b) => score(b) - score(a));
 }
 
 /** Pick up to 8, making sure at least `minPhotos` candidates have a photo when possible. */
@@ -113,7 +118,7 @@ async function main() {
     // Each post tells one story (src/story.ts): the photo's item when there is a photo.
     const photos = new Map<string, { photo: Photo; title: string }>();
     const stories = new Map<string, { text: string; told: boolean }>();
-    const pool = rank(drafts, () => false, yesterday).slice(0, 14);
+    const pool = rank(drafts, () => false, yesterday).slice(0, 20); // every topic on the page, so photo posts are found
     for (const d of pool) {
       const hit = await photoFor(d.items ?? []);
       if (hit) photos.set(d.id, { photo: hit.photo, title: hit.item.title });

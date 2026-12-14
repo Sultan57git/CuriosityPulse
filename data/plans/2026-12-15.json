@@ -1,17 +1,103 @@
 {
   "date": "2026-12-15",
-  "createdAt": "2026-12-14T06:16:40.323Z",
+  "createdAt": "2026-12-14T10:01:41.628Z",
   "postsPerDay": 4,
   "minPhotoPosts": 2,
   "times": [
-    "04:22",
-    "14:03",
-    "19:39",
-    "21:35"
+    "04:15",
+    "14:55",
+    "19:53",
+    "21:53"
   ],
   "candidates": [
     {
       "id": "A",
+      "draftId": "2026-12-14:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 Google Antigravity v2.39.0 (Product Hunt).\n\nGoogle Antigravity v2.39.0: Fork conversations and bring your own Gemini API key.\n\nAlso worth knowing:\n• Jason AI GTM Harness (Product Hunt)\n• Doc2Doodle (Product Hunt)\n\n🔗 Read more: https://www.producthunt.com/products/google-antigravity\n\nData: Product Hunt · Hacker News\n#CuriosityPulse #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/google-antigravity",
+      "topics": [
+        "google antigravity v2.39.0",
+        "jason ai gtm harness",
+        "doc2doodle",
+        "no slop ui",
+        "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
+      ]
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-14:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ tiann/iDroid (12,213 stars).\n\niDroid: Open an app. You're in iOS.\n\nAlso worth knowing:\n• RitOnchain/awesome-claude-trading (4,542 stars)\n• 51bodila/quant-trading-math (3,844 stars)\n\n🔗 Read more: https://github.com/tiann/iDroid\n\nData: GitHub\n#CuriosityPulse #Tech #GitHub #OpenSource",
+      "link": "https://github.com/tiann/iDroid",
+      "topics": [
+        "tiann/idroid",
+        "ritonchain/awesome-claude-trading",
+        "51bodila/quant-trading-math",
+        "anshpay/simbox",
+        "misakago/banana-live2d-studio"
+      ]
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-14:news",
+      "type": "news",
+      "title": "📰 In the news",
+      "text": "📰 Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.\n\nThe World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026. The match took place from 24 November to 12 December 2026 in Cologny, Geneva, Switzerland.\n\nAlso worth knowing:\n• Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards. (Wikipedia: In the…\n\n🔗 Read more: https://en.wikipedia.org/wiki/World_Chess_Championship_2026\n\nData: Wikipedia, In the news (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #News",
+      "link": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "topics": [
+        "javokhir sindarov defeats gukesh dommaraju to win the world chess championship.",
+        "grand theft auto vi wins eight awards, including game of the year, at the game awards.",
+        "gadi eisenkot becomes the prime minister of israel following a general election and the formation of a coalition government."
+      ]
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-14:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 Qwen/Qwen4-35B-A3B (9,413 likes).\n\nAlso worth knowing:\n• unsloth/Qwen4-35B-A3B-GGUF (3,804 likes)\n• LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n\n🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#CuriosityPulse #Tech #AI #MachineLearning",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "topics": [
+        "qwen/qwen4-35b-a3b",
+        "unsloth/qwen4-35b-a3b-gguf",
+        "lingsante-3.1-flash: pushing the frontier of medical intelligence",
+        "understanding and harnessing latent knowledge in large foundation models",
+        "ai app hf-asdqqq/wan2-2-i2v-v3"
+      ]
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-14:reading",
+      "type": "reading",
+      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
+      "text": "👀 Why is Canada reading about NXT TLC: Tables, Ladders & Chairs?\n\nThe 2026 NXT TLC: Tables, Ladders & Chairs, also promoted as NXT TLC: Tables, Ladders & Chairs Orlando, was a professional wrestling premium live event (PLE) and television special produced by WWE, held for wrestlers from the promotion's developmental brand, NXT. It was NXT's first TLC: Tables, Ladders & Chairs, and WWE's 13th…\n\n📈 Its Wikipedia page had about 4,400 views in Canada on 13 Dec 2026.\n\n🔗 Read more: https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #Wikipedia #Trending",
+      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
+      "topics": [
+        "Q3938546",
+        "Q3481745",
+        "Q128543",
+        "Q796885",
+        "Q141962469"
+      ]
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-14:searching",
+      "type": "searching",
+      "title": "🔎 What the United States searched on 14 Dec 2026",
+      "text": "🔎 The United States is searching for \"Fred Vasseur\". Here is why.\n\nFrédéric Jean Henri Vasseur is a French motorsport executive, businessman and engineer. Since 2023, Vasseur has served as team principal of Ferrari in Formula One; he previously served as team principal of Renault, Sauber and Alfa Romeo.\n\n📈 200+ searches on Google in the United States on 14 Dec 2026.\n\nAlso trending:\n• Symptoms of COVID-19 (500+ searches)\n• Florida State Seminoles football (200+ searches)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Fred_Vasseur\n\nData source: Google Trends (trends.google.com)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #GoogleTrends #Trending",
+      "link": "https://trends.google.com/trending?geo=US",
+      "topics": [
+        "Q21634600",
+        "Q104185125",
+        "Q5461626"
+      ]
+    },
+    {
+      "id": "G",
       "draftId": "2026-12-14:sport",
       "type": "sport",
       "title": "⚽ Trending in sports",
@@ -34,120 +120,27 @@
       "photoOf": "Jeremiah Smith (American football)"
     },
     {
-      "id": "B",
-      "draftId": "2026-12-14:reading",
-      "type": "reading",
-      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
-      "text": "👀 Why is Canada reading about NXT TLC: Tables, Ladders & Chairs?\n\nThe 2026 NXT TLC: Tables, Ladders & Chairs, also promoted as NXT TLC: Tables, Ladders & Chairs Orlando, was a professional wrestling premium live event (PLE) and television special produced by WWE, held for wrestlers from the promotion's developmental brand, NXT. It was NXT's first TLC: Tables, Ladders & Chairs, and WWE's 13th…\n\n📈 Its Wikipedia page had about 4,400 views in Canada on 13 Dec 2026.\n\n🔗 Read more: https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #Wikipedia #Trending",
-      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
-      "topics": [
-        "Q3938546",
-        "Q3481745",
-        "Q128543",
-        "Q796885",
-        "Q141962469"
-      ]
-    },
-    {
-      "id": "C",
-      "draftId": "2026-12-14:earth",
-      "type": "earth",
-      "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth from space: Twin Cyclones, Opposite Spin.\n\nSeparated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.\n\nAlso worth knowing:\n• A magnitude 5.9 earthquake struck the western Indian-Antarctic Ridge on 9 Dec 2026\n• Tropical Cyclone Bertrand (Severe Storms)\n\n🔗 Read more: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\nSummary: science.nasa.gov\n#CuriosityPulse #Earth #Nature\n📷 Twin Cyclones, Opposite Spin. Image: NASA Earth Observatory",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-      "topics": [
-        "earth from space: twin cyclones, opposite spin",
-        "earthquake m5.9 - western indian-antarctic ridge",
-        "tropical cyclone bertrand",
-        "tropical cyclone kaani",
-        "mallard (anas platyrhynchos)"
-      ],
-      "photo": {
-        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&h=1600&fit=clip",
-        "credit": "Image: NASA Earth Observatory",
-        "page": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
-      },
-      "photoOf": "Twin Cyclones, Opposite Spin"
-    },
-    {
-      "id": "D",
-      "draftId": "2026-12-14:searching",
-      "type": "searching",
-      "title": "🔎 What the United States searched on 14 Dec 2026",
-      "text": "🔎 The United States is searching for \"Coleman Owen\". Here is why.\n\nColeman Owen is an American professional football wide receiver for the Green Bay Packers of the National Football League (NFL). He played college football for the Northern Arizona Lumberjacks and Ohio Bobcats.\n\n📈 200+ searches on Google in the United States on 14 Dec 2026.\n\nAlso trending:\n• Darius Acuff Jr. (500+ searches)\n• Downdetector (1000+ searches)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Coleman_Owen\n\nData source: Google Trends (trends.google.com)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #GoogleTrends #Trending",
-      "link": "https://trends.google.com/trending?geo=US",
-      "topics": [
-        "Q136032715",
-        "Q130749172",
-        "Q67176535",
-        "Q20826736"
-      ]
-    },
-    {
-      "id": "E",
-      "draftId": "2026-12-14:health",
-      "type": "health",
-      "title": "🩺 Health watch",
-      "text": "🩺 Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (WHO, 4 Dec 2026).\n\nSince the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the…\n\nAlso worth knowing:\n• New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n• Medicine in short supply in the US: Alglucosidase Alfa Injection (Endocrinology/Metabolism)\n\n🔗 Read more: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\nSummary: who.int\n#CuriosityPulse #Health #PublicHealth",
-      "link": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
-      "topics": [
-        "new medicine approved by the fda: velexbru (tirabrutinib)",
-        "outbreak update: ebola disease caused by bundibugyo virus- democratic republic of the congo",
-        "medicine in short supply in the us: alglucosidase alfa injection",
-        "serious us food recall: organic fine date powder",
-        "serious us food recall: lipofit extreme fat burner 2.0"
-      ]
-    },
-    {
-      "id": "F",
-      "draftId": "2026-12-14:safety",
-      "type": "safety",
-      "title": "🛡️ Safety recalls in the US",
-      "text": "🛡️ Oitnlaughter recalls Video Game LED Finger Lights Toys (risk of serious injury or death from battery ingestion).\n\nConsumers should stop using the recalled toys immediately, take them away from children and contact Oitnlaughter for a full refund. Consumers should then dispose of the product. Note: Button cell batteries can be hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.\n\nAlso worth knowing:\n• OLLIEGE recalls Halloween LED Finger Lights Toys (risk of serious injury or death from battery ingestion)\n• Trek Bicycle recalls Marlin Bicycles (risk of serious injury from fall hazard)\n\n🔗 Read more: https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys\n\nData: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.\nSummary: cpsc.gov\n#CuriosityPulse #Safety #Recall",
-      "link": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
-      "topics": [
-        "oitnlaughter recalls video game led finger lights toys",
-        "olliege recalls halloween led finger lights toys",
-        "trek bicycle recalls marlin bicycles",
-        "magnicore laboratories recalls magnecron fidget magnetic jewelry",
-        "serious us food recall: once upon a farm tractor wheels strawberry"
-      ]
-    },
-    {
-      "id": "G",
-      "draftId": "2026-12-14:space",
-      "type": "space",
-      "title": "🛰️ Space this week",
-      "text": "🛰️ Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day).\n\nAlso worth knowing:\n• ☄️ Asteroid 2026 XT4 flies past Earth on 14 Dec 2026, at 0.6 times the Earth–Moon distance\n• Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n\n🔗 Read more: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "topics": [
-        "geminid meteors over magic telescopes",
-        "asteroid 2026 xt4 passes earth",
-        "long march 12: satnet leo group tbd?",
-        "new planet toi-7550 b",
-        "hera’s asteroids glimpsed in alignment"
-      ]
-    },
-    {
       "id": "H",
-      "draftId": "2026-12-14:learn",
-      "type": "learn",
-      "title": "🎓 Learn something new",
-      "text": "🎓 Art of the day: Goblet, ca. 1475–1500 (modern foot).\n\nAlso worth knowing:\n• Word to know: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one…\n• Featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n\n🔗 Read more: https://www.metmuseum.org/art/collection/search/193614\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#CuriosityPulse #Learning #Knowledge\n📷 Goblet. Image: The Metropolitan Museum of Art, public domain (CC0)",
-      "link": "https://en.wiktionary.org/wiki/bestiary",
+      "draftId": "2026-12-14:history",
+      "type": "history",
+      "title": "📜 On this day, 15 Dec",
+      "text": "📜 On this day, 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n\nVenera 7 was a Soviet spacecraft, part of the Venera series of probes to Venus. When it landed on the Venusian surface on 15 December 1970, it became the first spacecraft to execute a successful soft landing on another planet and the first to transmit data from there back to Earth.\n\nAlso worth knowing:\n• 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto\n• 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer…\n\n🔗 Read more: https://en.wikipedia.org/wiki/Venera_7\n\nData: Wikipedia (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay\n📷 The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…. Photo: USSR Post via Wikimedia Commons, Public domain",
+      "link": "https://en.wikipedia.org/wiki/Venera_7",
       "topics": [
-        "word to know: bestiary, a medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
-        "art of the day: goblet",
-        "featured wikipedia article: rugrats: search for reptar",
-        "why your holiday memories keep changing – and how misremembering together can be a gift",
-        "free textbook: statistics"
+        "1970: the soviet spacecraft venera 7 touched down on the surface of venus, making the first successful landing of a spacecraft on another planet.",
+        "1945: the us-led occupying forces ordered the government of japan to cease state support for shinto.",
+        "1939: the american historical epic film gone with the wind, adapted from margaret mitchell's pulitzer prize–winning novel of the same name, premiered in atlanta, georgia.",
+        "1906: the great northern, piccadilly and brompton railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…",
+        "1871: sixteen-year-old ella stewart sent the first telegraphed message from arizona territory."
       ],
       "photo": {
-        "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP238557.jpg",
-        "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
-        "page": "https://www.metmuseum.org/art/collection/search/193614"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1972_CPA_4166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Photo: USSR Post via Wikimedia Commons, Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:1972_CPA_4166.jpg",
+        "width": 1241,
+        "height": 886
       },
-      "photoOf": "Goblet"
+      "photoOf": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…"
     }
   ]
 }

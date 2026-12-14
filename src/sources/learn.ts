@@ -51,7 +51,7 @@ export async function pictureOfTheDay(now = new Date()): Promise<SourceResult> {
 
 // ---------- Wikipedia "On this day": selected events, violent ones left out ----------
 
-const VIOLENT = /\b(kill|killed|killing|shoot|shooting|shot|gunman|massacre|bomb|bombing|terror|murder|assassinat|genocide|execut|suicide|hostage|rape|lynch|casualt|dead|deaths?|die[sd]?|crash|attack|war\b|invasion|coup|riot|stabb|abduct|kidnap)/i;
+export const VIOLENT = /\b(kill|killed|killing|shoot|shooting|shot|gunman|massacre|bomb|bombing|terror|murder|assassinat|genocide|execut|suicide|hostage|rape|lynch|casualt|dead|deaths?|die[sd]?|crash|attack|war\b|invasion|coup|riot|stabb|abduct|kidnap)/i;
 
 // No politics in posts (owner decision 2026-12-14): protests, elections, laws and parties are left out.
 const POLITICAL = /\b(protest|demonstrat|election|elected|referendum|parliament|congress|senate|citizenship|political|politician|party leader|impeach|sanction|regime|dictator)/i;

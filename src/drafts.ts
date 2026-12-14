@@ -125,19 +125,36 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
       creditOf([...new Set(science.keys)], science.items).replace('arXiv metadata (CC0)', 'arXiv metadata (CC0), not endorsed by arXiv'), ['#Science', '#Research']));
   }
 
-  // 5. Tech & AI: top AI model, rising GitHub project, security alert, Hacker News, fastest-growing package.
-  const tech = mixed([
-    ['huggingface:models', first('huggingface:models')],
-    ['github:rising', first('github:rising')],
-    ['tech:security', first('tech:security')],
-    ['hackernews:top', first('hackernews:top')],
-    ['tech:npm', first('tech:npm')],
-    ['tech:pypi', first('tech:pypi')],
-  ]);
-  if (tech.items.length >= 3) {
-    out.push(draft(today, 'tech', '🚀 Tech & AI: what is rising', tech.items, `${SITE_URL}/worldwide/#building`,
-      creditOf([...new Set(tech.keys)], tech.items), ['#Tech', '#AI']));
-  }
+  // 5. Tech (owner decision 2026-12-14: the most trending tech page). One post per kind of tech story,
+  // so a day can carry several tech posts: AI, GitHub, launches, what developers discuss, security.
+  const techPost = (type: string, title: string, parts: [string, Item[]][], tags: string[], min = 3) => {
+    const m = mixed(parts);
+    if (m.items.length < min) return;
+    out.push(draft(today, type, title, m.items, `${SITE_URL}/worldwide/#building`, creditOf([...new Set(m.keys)], m.items), type === 'news' || type === 'tv' ? tags : ['#Tech', ...tags]));
+  };
+  techPost('ai', '🤖 Trending in AI', [
+    ['huggingface:models', first('huggingface:models', 2)],
+    ['science:hf-papers', first('science:hf-papers', 2)],
+    ['dev:hf-spaces', first('dev:hf-spaces', 1)],
+  ], ['#AI', '#MachineLearning']);
+  techPost('github', '⭐ Rising on GitHub this week', [['github:rising', first('github:rising', 5)]], ['#GitHub', '#OpenSource']);
+  techPost('launches', '🚀 New tech launches', [
+    ['tech:producthunt', first('tech:producthunt', 3)],
+    ['tech:showhn', first('tech:showhn', 2)],
+  ], ['#ProductHunt', '#Startups']);
+  techPost('hn', '🔥 What the tech world is talking about', [
+    ['hackernews:top', first('hackernews:top', 3)],
+    ['dev:lobsters', first('dev:lobsters', 2)],
+  ], ['#HackerNews', '#TechNews']);
+  techPost('security', '🔐 Security alert: update now', [['tech:security', first('tech:security', 3)]], ['#CyberSecurity', '#InfoSec'], 1);
+  techPost('packages', '📦 Fastest-growing developer tools', [
+    ['tech:npm', first('tech:npm', 2)],
+    ['tech:pypi', first('tech:pypi', 2)],
+  ], ['#JavaScript', '#Python']);
+
+  // Trending beyond tech: the main news stories (Wikipedia "In the news") and new TV and streaming shows.
+  techPost('news', '📰 In the news', [['news:itn', first('news:itn', 4)]], ['#News'], 1);
+  techPost('tv', '📺 New on TV and streaming', [['tv:tvmaze', first('tv:tvmaze', 4)]], ['#TV', '#Streaming']);
 
   // 6. Space: picture of the day, closest asteroid, next launch, newest planet, aurora alert.
   const space = mixed([

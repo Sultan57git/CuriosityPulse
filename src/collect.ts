@@ -7,7 +7,7 @@ import { isoDate, paths, readJson, writeJson } from './lib/store.ts';
 import type { SourceResult } from './lib/types.ts';
 import { googleTrends } from './sources/google-trends.ts';
 import { wikipediaCountry, wikipediaLanguage } from './sources/wikipedia.ts';
-import { arxiv, githubRising, hackerNews, huggingFace } from './sources/worldwide.ts';
+import { arxiv, githubRising, hackerNews, huggingFace, showHN } from './sources/worldwide.ts';
 import { apod, closeApproaches, exoplanets, launches, moonPhases, peopleInSpace, spaceWeather } from './sources/space.ts';
 import { fdaApprovals, hfPapers, openAlex } from './sources/science.ts';
 import { cisaKev, npmRising, pypiRising } from './sources/tech.ts';
@@ -23,9 +23,13 @@ import { earthImage, earthquakes, naturalEvents, species } from './sources/earth
 import { drugShortages, medrxiv, recalls, whoOutbreaks } from './sources/health.ts';
 import { gutenberg, openLibrary } from './sources/books.ts';
 import { hfDatasets, hfSpaces, lobsters, softwareReleases, stackOverflow } from './sources/dev.ts';
+import { inTheNews, productHunt, tvTonight } from './sources/trending.ts';
 
 // Worldwide sources added on 2026-12-14: key, label and the function that fetches them.
 const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
+  ['news:itn', 'In the news (Wikipedia)', inTheNews],
+  ['tv:tvmaze', 'New on TV and streaming in the US', tvTonight],
+  ['tech:showhn', 'Show HN: new projects people built', showHN],
   ['space:apod', 'NASA Astronomy Picture of the Day', apod],
   ['space:asteroids', 'Asteroids passing Earth this week', closeApproaches],
   ['space:exoplanets', 'Newest planets beyond our solar system', exoplanets],
@@ -90,6 +94,7 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
         ['health:who', 'WHO disease outbreak news', whoOutbreaks],
         ['dev:stackoverflow', 'Top programming questions this week', stackOverflow],
         ['learn:xkcd', 'Newest xkcd comic (science humour)', xkcd],
+        ['tech:producthunt', 'New tech products on Product Hunt (terms: non-commercial)', productHunt],
       ] as [string, string, (now: Date) => Promise<SourceResult>][])
     : []),
 ];

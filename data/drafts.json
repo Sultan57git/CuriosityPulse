@@ -68,42 +68,34 @@
       "date": "2026-12-14",
       "type": "searching",
       "title": "🔎 What the United States searched on 14 Dec 2026",
-      "text": "🔎 What the United States searched on 14 Dec 2026\n\n1. Coleman Owen (200+ searches)\n2. Darius Acuff Jr. (500+ searches)\n3. Downdetector (1000+ searches)\n4. Robert Eggers (500+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Trending",
+      "text": "🔎 What the United States searched on 14 Dec 2026\n\n1. Fred Vasseur (200+ searches)\n2. Symptoms of COVID-19 (500+ searches)\n3. Florida State Seminoles football (200+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Trending",
       "link": "https://trends.google.com/trending?geo=US",
       "topics": [
-        "Q136032715",
-        "Q130749172",
-        "Q67176535",
-        "Q20826736"
+        "Q21634600",
+        "Q104185125",
+        "Q5461626"
       ],
       "items": [
         {
-          "title": "Coleman Owen",
+          "title": "Fred Vasseur",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "200+ searches",
-          "qid": "Q136032715",
-          "sport": true
-        },
-        {
-          "title": "Darius Acuff Jr.",
-          "url": "https://trends.google.com/trending?geo=US",
-          "detail": "500+ searches",
-          "qid": "Q130749172",
-          "sport": true
-        },
-        {
-          "title": "Downdetector",
-          "url": "https://trends.google.com/trending?geo=US",
-          "detail": "1000+ searches",
-          "qid": "Q67176535",
+          "qid": "Q21634600",
           "sport": false
         },
         {
-          "title": "Robert Eggers",
+          "title": "Symptoms of COVID-19",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "500+ searches",
-          "qid": "Q20826736",
+          "qid": "Q104185125",
           "sport": false
+        },
+        {
+          "title": "Florida State Seminoles football",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "200+ searches",
+          "qid": "Q5461626",
+          "sport": true
         }
       ],
       "credit": "Data source: Google Trends (trends.google.com)",
@@ -179,10 +171,10 @@
       "date": "2026-12-14",
       "type": "research",
       "title": "🔬 New in science",
-      "text": "🔬 New in science\n\n1. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (138 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (718 citations already)\n3. VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning (340 citations already)\n4. SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images (submitted 2026-12-11)\n5. True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models (submitted 2026-12-11)\n\nRead more: https://arxiv.org/abs/2612.17181\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#CuriosityPulse #Science #Research",
-      "link": "https://arxiv.org/abs/2612.17181",
+      "text": "🔬 New in science\n\n1. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (718 citations already)\n3. VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning (340 citations already)\n4. SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images (submitted 2026-12-11)\n5. True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models (submitted 2026-12-11)\n\nRead more: https://arxiv.org/abs/2612.16318\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#CuriosityPulse #Science #Research",
+      "link": "https://arxiv.org/abs/2612.16318",
       "topics": [
-        "3d coding: foundations, representations, methods, benchmarks, and applications",
+        "lingsante-3.1-flash: pushing the frontier of medical intelligence",
         "difference-in-differences with a continuous treatment",
         "videochat-r1: enhancing spatio-temporal perception via reinforcement fine-tuning",
         "schetch: benchmarking vlms for verifiable pcb schematic reconstruction from images",
@@ -190,10 +182,10 @@
       ],
       "items": [
         {
-          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-          "url": "https://arxiv.org/abs/2612.17181",
-          "detail": "138 upvotes on Hugging Face Papers",
-          "value": 138
+          "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "url": "https://arxiv.org/abs/2612.16318",
+          "detail": "113 upvotes on Hugging Face Papers",
+          "value": 113
         },
         {
           "title": "Difference-in-Differences with a Continuous Treatment",
@@ -225,54 +217,386 @@
       ]
     },
     {
-      "id": "2026-12-14:tech",
+      "id": "2026-12-14:ai",
       "date": "2026-12-14",
-      "type": "tech",
-      "title": "🚀 Tech & AI: what is rising",
-      "text": "🚀 Tech & AI: what is rising\n\n1. Qwen/Qwen4-35B-A3B (9,353 likes)\n2. tiann/iDroid (11,837 stars)\n3. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n4. Young viewers are losing interest in AI-made content (227 points)\n5. langchain (+7% downloads this week)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · GitHub · CISA Known Exploited Vulnerabilities (CC0) · Hacker News · npm\n#CuriosityPulse #Tech #AI",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 Trending in AI\n\n1. Qwen/Qwen4-35B-A3B (9,413 likes)\n2. unsloth/Qwen4-35B-A3B-GGUF (3,804 likes)\n3. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n4. Understanding and Harnessing Latent Knowledge in Large Foundation Models (90 upvotes on Hugging Face Papers)\n5. AI app hf-Asdqqq/wan2-2-i2v-v3 (501 likes)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#CuriosityPulse #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
         "qwen/qwen4-35b-a3b",
-        "tiann/idroid",
-        "security alert: vite flaw under active attack (cve-2026-140097)",
-        "young viewers are losing interest in ai-made content",
-        "langchain"
+        "unsloth/qwen4-35b-a3b-gguf",
+        "lingsante-3.1-flash: pushing the frontier of medical intelligence",
+        "understanding and harnessing latent knowledge in large foundation models",
+        "ai app hf-asdqqq/wan2-2-i2v-v3"
       ],
       "items": [
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,353 likes · 290,818 downloads",
-          "value": 9353
+          "detail": "9,413 likes · 290,818 downloads",
+          "value": 9413
         },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "detail": "3,804 likes · 28,462,711 downloads",
+          "value": 3804
+        },
+        {
+          "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "url": "https://arxiv.org/abs/2612.16318",
+          "detail": "113 upvotes on Hugging Face Papers",
+          "value": 113
+        },
+        {
+          "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+          "url": "https://arxiv.org/abs/2612.17246",
+          "detail": "90 upvotes on Hugging Face Papers",
+          "value": 90
+        },
+        {
+          "title": "AI app hf-Asdqqq/wan2-2-i2v-v3",
+          "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+          "detail": "501 likes",
+          "value": 209
+        }
+      ],
+      "credit": "Data: Hugging Face · Hugging Face Papers",
+      "tags": [
+        "#Tech",
+        "#AI",
+        "#MachineLearning"
+      ]
+    },
+    {
+      "id": "2026-12-14:github",
+      "date": "2026-12-14",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ Rising on GitHub this week\n\n1. tiann/iDroid (12,213 stars)\n2. RitOnchain/awesome-claude-trading (4,542 stars)\n3. 51bodila/quant-trading-math (3,844 stars)\n4. anshpay/simbox (3,244 stars)\n5. Misakago/banana-live2d-studio (3,180 stars)\n\nRead more: https://github.com/tiann/iDroid\n\nData: GitHub\n#CuriosityPulse #Tech #GitHub #OpenSource",
+      "link": "https://github.com/tiann/iDroid",
+      "topics": [
+        "tiann/idroid",
+        "ritonchain/awesome-claude-trading",
+        "51bodila/quant-trading-math",
+        "anshpay/simbox",
+        "misakago/banana-live2d-studio"
+      ],
+      "items": [
         {
           "title": "tiann/iDroid",
           "url": "https://github.com/tiann/iDroid",
-          "detail": "11,837 stars · Open an app. You're in iOS.",
-          "value": 11837
+          "detail": "12,213 stars · Open an app. You're in iOS.",
+          "value": 12213,
+          "summary": "iDroid: Open an app. You're in iOS."
         },
+        {
+          "title": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "detail": "4,542 stars · Curated list of awesome Claude trading resources.",
+          "value": 4542,
+          "summary": "awesome-claude-trading: Curated list of awesome Claude trading resources."
+        },
+        {
+          "title": "51bodila/quant-trading-math",
+          "url": "https://github.com/51bodila/quant-trading-math",
+          "detail": "3,844 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
+          "value": 3844,
+          "summary": "quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+        },
+        {
+          "title": "anshpay/simbox",
+          "url": "https://github.com/anshpay/simbox",
+          "detail": "3,244 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
+          "value": 3244,
+          "summary": "simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+        },
+        {
+          "title": "Misakago/banana-live2d-studio",
+          "url": "https://github.com/Misakago/banana-live2d-studio",
+          "detail": "3,180 stars · Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character",
+          "value": 3180,
+          "summary": "banana-live2d-studio: Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools."
+        }
+      ],
+      "credit": "Data: GitHub",
+      "tags": [
+        "#Tech",
+        "#GitHub",
+        "#OpenSource"
+      ]
+    },
+    {
+      "id": "2026-12-14:launches",
+      "date": "2026-12-14",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New tech launches\n\n1. Google Antigravity v2.39.0 (Product Hunt)\n2. Jason AI GTM Harness (Product Hunt)\n3. Doc2Doodle (Product Hunt)\n4. No Slop UI (203 points on Show HN)\n5. Fixing IKEA's locked air monitor by writing to its sensor's I²C bus (127 points on Show HN)\n\nRead more: https://www.producthunt.com/products/google-antigravity\n\nData: Product Hunt · Hacker News\n#CuriosityPulse #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/google-antigravity",
+      "topics": [
+        "google antigravity v2.39.0",
+        "jason ai gtm harness",
+        "doc2doodle",
+        "no slop ui",
+        "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
+      ],
+      "items": [
+        {
+          "title": "Google Antigravity v2.39.0",
+          "url": "https://www.producthunt.com/products/google-antigravity",
+          "detail": "Product Hunt",
+          "summary": "Google Antigravity v2.39.0: Fork conversations and bring your own Gemini API key."
+        },
+        {
+          "title": "Jason AI GTM Harness",
+          "url": "https://www.producthunt.com/products/reply-io",
+          "detail": "Product Hunt",
+          "summary": "Jason AI GTM Harness: A GTM team of nine specialists inside your AI agent."
+        },
+        {
+          "title": "Doc2Doodle",
+          "url": "https://www.producthunt.com/products/doc2doodle",
+          "detail": "Product Hunt",
+          "summary": "Doc2Doodle: Turn any document into an AI explainer video in minutes."
+        },
+        {
+          "title": "No Slop UI",
+          "url": "https://news.ycombinator.com/item?id=50865101",
+          "detail": "203 points on Show HN",
+          "value": 203
+        },
+        {
+          "title": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+          "url": "https://news.ycombinator.com/item?id=50868134",
+          "detail": "127 points on Show HN",
+          "value": 127
+        }
+      ],
+      "credit": "Data: Product Hunt · Hacker News",
+      "tags": [
+        "#Tech",
+        "#ProductHunt",
+        "#Startups"
+      ]
+    },
+    {
+      "id": "2026-12-14:hn",
+      "date": "2026-12-14",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 What the tech world is talking about\n\n1. I’m leaving Canonical and planning to support open source software in Namibia (409 points)\n2. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (545 points)\n3. Cryptography for normies – A brief primer on keys, tactics, and threats (30 points)\n4. A Language For Nobody (12 points)\n5. And now we are Rust (65 points)\n\nRead more: https://news.ycombinator.com/item?id=50882876\n\nData: Hacker News · Lobsters\n#CuriosityPulse #Tech #HackerNews #TechNews",
+      "link": "https://news.ycombinator.com/item?id=50882876",
+      "topics": [
+        "i’m leaving canonical and planning to support open source software in namibia",
+        "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravity linux release",
+        "cryptography for normies – a brief primer on keys, tactics, and threats",
+        "a language for nobody",
+        "and now we are rust"
+      ],
+      "items": [
+        {
+          "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+          "url": "https://news.ycombinator.com/item?id=50882876",
+          "detail": "409 points",
+          "value": 409
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://news.ycombinator.com/item?id=50880229",
+          "detail": "545 points",
+          "value": 545
+        },
+        {
+          "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+          "url": "https://news.ycombinator.com/item?id=50843049",
+          "detail": "30 points",
+          "value": 30
+        },
+        {
+          "title": "A Language For Nobody",
+          "url": "https://lobste.rs/s/byrvks/language_for_nobody",
+          "detail": "12 points · ai",
+          "value": 12
+        },
+        {
+          "title": "And now we are Rust",
+          "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
+          "detail": "65 points · release, rust",
+          "value": 65
+        }
+      ],
+      "credit": "Data: Hacker News · Lobsters",
+      "tags": [
+        "#Tech",
+        "#HackerNews",
+        "#TechNews"
+      ]
+    },
+    {
+      "id": "2026-12-14:security",
+      "date": "2026-12-14",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 Security alert: update now\n\n1. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n2. Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858) (added 10 Dec 2026)\n3. Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577) (added 10 Dec 2026)\n\nRead more: https://nvd.nist.gov/vuln/detail/CVE-2026-140097\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#CuriosityPulse #Tech #CyberSecurity #InfoSec",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "topics": [
+        "security alert: vite flaw under active attack (cve-2026-140097)",
+        "security alert: jetbrains teamcity flaw under active attack (cve-2026-136858)",
+        "security alert: fortinet fortianalyzer and fortimanager flaw under active attack (cve-2026-147577)"
+      ],
+      "items": [
         {
           "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
           "detail": "added 11 Dec 2026"
         },
         {
-          "title": "Young viewers are losing interest in AI-made content",
-          "url": "https://news.ycombinator.com/item?id=50883914",
-          "detail": "227 points",
-          "value": 227
+          "title": "Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+          "detail": "added 10 Dec 2026"
         },
+        {
+          "title": "Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "detail": "added 10 Dec 2026"
+        }
+      ],
+      "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
+      "tags": [
+        "#Tech",
+        "#CyberSecurity",
+        "#InfoSec"
+      ]
+    },
+    {
+      "id": "2026-12-14:packages",
+      "date": "2026-12-14",
+      "type": "packages",
+      "title": "📦 Fastest-growing developer tools",
+      "text": "📦 Fastest-growing developer tools\n\n1. langchain (+6% downloads this week)\n2. @anthropic-ai/sdk (+4% downloads this week)\n3. langchain (+11% vs a usual week)\n4. mcp (+11% vs a usual week)\n\nRead more: https://www.npmjs.com/package/langchain\n\nData: npm · pypistats.org\n#CuriosityPulse #Tech #JavaScript #Python",
+      "link": "https://www.npmjs.com/package/langchain",
+      "topics": [
+        "langchain",
+        "@anthropic-ai/sdk",
+        "langchain",
+        "mcp"
+      ],
+      "items": [
         {
           "title": "langchain",
           "url": "https://www.npmjs.com/package/langchain",
-          "detail": "+7% downloads this week",
-          "value": 0.06503144307715569
+          "detail": "+6% downloads this week",
+          "value": 0.05951226316100611
+        },
+        {
+          "title": "@anthropic-ai/sdk",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
+          "detail": "+4% downloads this week",
+          "value": 0.03799117749980874
+        },
+        {
+          "title": "langchain",
+          "url": "https://pypi.org/project/langchain/",
+          "detail": "+11% vs a usual week",
+          "value": 0.11462337671851142
+        },
+        {
+          "title": "mcp",
+          "url": "https://pypi.org/project/mcp/",
+          "detail": "+11% vs a usual week",
+          "value": 0.11349728420619964
         }
       ],
-      "credit": "Data: Hugging Face · GitHub · CISA Known Exploited Vulnerabilities (CC0) · Hacker News · npm",
+      "credit": "Data: npm · pypistats.org",
       "tags": [
         "#Tech",
-        "#AI"
+        "#JavaScript",
+        "#Python"
+      ]
+    },
+    {
+      "id": "2026-12-14:news",
+      "date": "2026-12-14",
+      "type": "news",
+      "title": "📰 In the news",
+      "text": "📰 In the news\n\n1. Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship. (Wikipedia: In the news)\n2. Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards. (Wikipedia: In the news)\n3. Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government. (Wikipedia: In the news)\n\nRead more: https://en.wikipedia.org/wiki/World_Chess_Championship_2026\n\nData: Wikipedia, In the news (CC BY-SA)\n#CuriosityPulse #News",
+      "link": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "topics": [
+        "javokhir sindarov defeats gukesh dommaraju to win the world chess championship.",
+        "grand theft auto vi wins eight awards, including game of the year, at the game awards.",
+        "gadi eisenkot becomes the prime minister of israel following a general election and the formation of a coalition government."
+      ],
+      "items": [
+        {
+          "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.",
+          "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+          "detail": "Wikipedia: In the news",
+          "commonsFile": "File:Javokhir_Sindarov_at_the_Naroditsky_Memorial_Rapid_and_Blitz_2026_cropped_2.jpg"
+        },
+        {
+          "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards.",
+          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+          "detail": "Wikipedia: In the news"
+        },
+        {
+          "title": "Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government.",
+          "url": "https://en.wikipedia.org/wiki/2026_Israeli_government_formation",
+          "detail": "Wikipedia: In the news"
+        }
+      ],
+      "credit": "Data: Wikipedia, In the news (CC BY-SA)",
+      "tags": [
+        "#News"
+      ]
+    },
+    {
+      "id": "2026-12-14:tv",
+      "date": "2026-12-14",
+      "type": "tv",
+      "title": "📺 New on TV and streaming",
+      "text": "📺 New on TV and streaming\n\n1. Inside the College Football Playoff: season 8 premiere on ESPN+ (2026-12-15)\n2. Only Murders in the Building: new episode on Hulu (2026-12-15)\n3. The Curse of Oak Island: new episode on History (2026-12-15)\n4. The Real Housewives of New York City: new episode on Bravo (2026-12-15)\n\nRead more: https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff\n\nData: TVmaze (CC BY-SA)\n#CuriosityPulse #TV #Streaming",
+      "link": "https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff",
+      "topics": [
+        "inside the college football playoff: season 8 premiere on espn+",
+        "only murders in the building: new episode on hulu",
+        "the curse of oak island: new episode on history",
+        "the real housewives of new york city: new episode on bravo"
+      ],
+      "items": [
+        {
+          "title": "Inside the College Football Playoff: season 8 premiere on ESPN+",
+          "url": "https://www.tvmaze.com/shows/89066/inside-the-college-football-playoff",
+          "detail": "2026-12-15 · Sports",
+          "value": 64,
+          "summary": "An all-access series gives viewers a glimpse into each of the top four teams' preparation leading up to and through the semifinals and national championship."
+        },
+        {
+          "title": "Only Murders in the Building: new episode on Hulu",
+          "url": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
+          "detail": "2026-12-15 · Comedy, Crime",
+          "value": 100,
+          "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building."
+        },
+        {
+          "title": "The Curse of Oak Island: new episode on History",
+          "url": "https://www.tvmaze.com/shows/1209/the-curse-of-oak-island",
+          "detail": "2026-12-15 · Adventure, Mystery",
+          "value": 99,
+          "summary": "The Curse of Oak Island documents brothers Rick and Marty Lagina as they pursue their lifelong dream of solving more than a 220-year old Oak Island mystery. For over two centuries, teams of searchers, including Franklin D. Roosevelt, have attempted to crack the code that will unearth the treasure believed to be buried on the small island off the coast of Nova Scotia. Armed with the knowledge of those that came before them, the muscle of heavy machinery and decades of engineering know-how, the Lagina's and their partners may be closer than anyone in history to finding the treasure that has so far claimed the lives of six men."
+        },
+        {
+          "title": "The Real Housewives of New York City: new episode on Bravo",
+          "url": "https://www.tvmaze.com/shows/750/the-real-housewives-of-new-york-city",
+          "detail": "2026-12-15",
+          "value": 98,
+          "summary": "The Real Housewives of New York City will feature an elite and powerful set of New York socialites as they juggle their careers and home lives with busy calendars packed with charity fund-raising galas, the social whirl of the Hamptons, and interviews for elite private schools. These driven and ambitious women show everyone what it takes to make it in the upper echelon of society, where money and status are an essential way of life."
+        }
+      ],
+      "credit": "Data: TVmaze (CC BY-SA)",
+      "tags": [
+        "#TV",
+        "#Streaming"
       ]
     },
     {
@@ -280,19 +604,19 @@
       "date": "2026-12-14",
       "type": "space",
       "title": "🛰️ Space this week",
-      "text": "🛰️ Space this week\n\n1. Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Hera’s asteroids glimpsed in alignment (published 2026-12-11)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "text": "🛰️ Space this week\n\n1. Wings of the Seagull Nebula (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Electron: BlackSky Gen-3 6 (14 Dec 2026 12:15 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Hera’s asteroids glimpsed in alignment (published 2026-12-11)\n\nRead more: https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
       "topics": [
-        "geminid meteors over magic telescopes",
+        "wings of the seagull nebula",
         "asteroid 2026 xt4 passes earth",
-        "long march 12: satnet leo group tbd?",
+        "electron: blacksky gen-3 6",
         "new planet toi-7550 b",
         "hera’s asteroids glimpsed in alignment"
       ],
       "items": [
         {
-          "title": "Geminid Meteors over MAGIC Telescopes",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+          "title": "Wings of the Seagull Nebula",
+          "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
           "detail": "NASA Astronomy Picture of the Day"
         },
         {
@@ -302,9 +626,9 @@
           "value": 0.5894757967660816
         },
         {
-          "title": "Long March 12: SatNet LEO Group TBD?",
-          "url": "https://spacelaunchnow.app/launch/long-march-12-satnet-leo-group-tbd/",
-          "detail": "14 Dec 2026 07:25 UTC · Go"
+          "title": "Electron: BlackSky Gen-3 6",
+          "url": "https://spacelaunchnow.app/launch/electron-blacksky-gen-3-6/",
+          "detail": "14 Dec 2026 12:15 UTC · Go"
         },
         {
           "title": "New planet TOI-7550 b",
@@ -375,10 +699,10 @@
       "date": "2026-12-14",
       "type": "earth",
       "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Twin Cyclones, Opposite Spin (published 2026-12-11)\n2. Earthquake M5.9 - western Indian-Antarctic Ridge (9 Dec 2026)\n3. Tropical Cyclone Bertrand (Severe Storms)\n4. Tropical Cyclone Kaani (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,766 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#CuriosityPulse #Earth #Nature",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Record Heat in California’s Coastal Waters (published 2026-12-14)\n2. Earthquake M5.9 - western Indian-Antarctic Ridge (9 Dec 2026)\n3. Tropical Cyclone Bertrand (Severe Storms)\n4. Tropical Cyclone Kaani (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,794 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#CuriosityPulse #Earth #Nature",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
       "topics": [
-        "earth from space: twin cyclones, opposite spin",
+        "earth from space: record heat in california’s coastal waters",
         "earthquake m5.9 - western indian-antarctic ridge",
         "tropical cyclone bertrand",
         "tropical cyclone kaani",
@@ -386,14 +710,9 @@
       ],
       "items": [
         {
-          "title": "Earth from space: Twin Cyclones, Opposite Spin",
-          "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-          "detail": "published 2026-12-11",
-          "photo": {
-            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&h=1600&fit=clip",
-            "credit": "Image: NASA Earth Observatory",
-            "page": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
-          }
+          "title": "Earth from space: Record Heat in California’s Coastal Waters",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+          "detail": "published 2026-12-14"
         },
         {
           "title": "Earthquake M5.9 - western Indian-Antarctic Ridge",
@@ -404,7 +723,7 @@
         {
           "title": "Tropical Cyclone Bertrand",
           "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
-          "detail": "Severe Storms · 13 Dec 2026"
+          "detail": "Severe Storms · 14 Dec 2026"
         },
         {
           "title": "Tropical Cyclone Kaani",
@@ -414,8 +733,8 @@
         {
           "title": "Mallard (Anas platyrhynchos)",
           "url": "https://www.inaturalist.org/taxa/6930",
-          "detail": "1,766 sightings this week",
-          "value": 1766
+          "detail": "1,794 sightings this week",
+          "value": 1794
         }
       ],
       "credit": "Data: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist",
@@ -429,21 +748,16 @@
       "date": "2026-12-14",
       "type": "history",
       "title": "📜 On this day, 15 Dec",
-      "text": "📜 On this day, 15 Dec\n\n1. 2019: Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.\n2. 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n3. 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto.\n4. 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.\n5. 1906: The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…\n\nRead more: https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests\n\nData: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay",
-      "link": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
+      "text": "📜 On this day, 15 Dec\n\n1. 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n2. 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto.\n3. 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.\n4. 1906: The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…\n5. 1871: Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.\n\nRead more: https://en.wikipedia.org/wiki/Venera_7\n\nData: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay",
+      "link": "https://en.wikipedia.org/wiki/Venera_7",
       "topics": [
-        "2019: citizenship amendment act protests: 10 to 15 local women blockaded a major road in delhi, india, to protest the exclusion of muslims from the amended citizenship act.",
         "1970: the soviet spacecraft venera 7 touched down on the surface of venus, making the first successful landing of a spacecraft on another planet.",
         "1945: the us-led occupying forces ordered the government of japan to cease state support for shinto.",
         "1939: the american historical epic film gone with the wind, adapted from margaret mitchell's pulitzer prize–winning novel of the same name, premiered in atlanta, georgia.",
-        "1906: the great northern, piccadilly and brompton railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…"
+        "1906: the great northern, piccadilly and brompton railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…",
+        "1871: sixteen-year-old ella stewart sent the first telegraphed message from arizona territory."
       ],
       "items": [
-        {
-          "title": "2019: Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
-          "url": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
-          "value": 2019
-        },
         {
           "title": "1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
           "url": "https://en.wikipedia.org/wiki/Venera_7",
@@ -463,6 +777,11 @@
           "title": "1906: The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…",
           "url": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway",
           "value": 1906
+        },
+        {
+          "title": "1871: Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
+          "url": "https://en.wikipedia.org/wiki/Ella_Stewart_Udall",
+          "value": 1871
         }
       ],
       "credit": "Data: Wikipedia (CC BY-SA)",
@@ -524,17 +843,67 @@
       ]
     },
     {
+      "id": "2026-12-14:books",
+      "date": "2026-12-14",
+      "type": "books",
+      "title": "📚 Books people are reading",
+      "text": "📚 Books people are reading\n\n1. Atomic Habits by James Clear (first published 2016)\n2. The 48 Laws of Power by Robert Greene (first published 1998)\n3. Pride and Prejudice by Jane Austen (free to read)\n4. Frankenstein by Mary Wollstonecraft Shelley (free to read)\n5. Moby Dick by Herman Melville (free to read)\n\nRead more: https://openlibrary.org/works/OL17930368W\n\nData: Open Library (Internet Archive) · Project Gutenberg (via Gutendex)\n#CuriosityPulse #Books #Reading",
+      "link": "https://openlibrary.org/works/OL17930368W",
+      "topics": [
+        "atomic habits by james clear",
+        "the 48 laws of power by robert greene",
+        "pride and prejudice by jane austen",
+        "frankenstein by mary wollstonecraft shelley",
+        "moby dick by herman melville"
+      ],
+      "items": [
+        {
+          "title": "Atomic Habits by James Clear",
+          "url": "https://openlibrary.org/works/OL17930368W",
+          "detail": "first published 2016"
+        },
+        {
+          "title": "The 48 Laws of Power by Robert Greene",
+          "url": "https://openlibrary.org/works/OL1968368W",
+          "detail": "first published 1998"
+        },
+        {
+          "title": "Pride and Prejudice by Jane Austen",
+          "url": "https://www.gutenberg.org/ebooks/1342",
+          "detail": "free to read · 208,430 recent downloads",
+          "value": 208430
+        },
+        {
+          "title": "Frankenstein by Mary Wollstonecraft Shelley",
+          "url": "https://www.gutenberg.org/ebooks/84",
+          "detail": "free to read · 182,729 recent downloads",
+          "value": 182729
+        },
+        {
+          "title": "Moby Dick by Herman Melville",
+          "url": "https://www.gutenberg.org/ebooks/2701",
+          "detail": "free to read · 172,569 recent downloads",
+          "value": 172569
+        }
+      ],
+      "credit": "Data: Open Library (Internet Archive) · Project Gutenberg (via Gutendex)",
+      "tags": [
+        "#Books",
+        "#Reading"
+      ]
+    },
+    {
       "id": "2026-12-14:dev",
       "date": "2026-12-14",
       "type": "dev",
       "title": "💻 For developers",
-      "text": "💻 For developers\n\n1. Docker Engine 29.10.2 released (2026-12-10)\n2. Laravel 12.77.0 released (2026-12-10)\n3. And now we are Rust (61 points)\n4. Multiple Return Values, Without Boxing (15 points)\n5. Vectorizing floating point reductions that filter out NaNs (8 votes)\n\nRead more: https://docs.docker.com/engine/release-notes/29/#29102\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#CuriosityPulse #Programming #Developers",
+      "text": "💻 For developers\n\n1. Docker Engine 29.10.2 released (2026-12-10)\n2. Laravel 12.77.0 released (2026-12-10)\n3. A Language For Nobody (12 points)\n4. And now we are Rust (65 points)\n5. Vectorizing floating point reductions that filter out NaNs (8 votes)\n\nRead more: https://docs.docker.com/engine/release-notes/29/#29102\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#CuriosityPulse #Programming #Developers",
       "link": "https://docs.docker.com/engine/release-notes/29/#29102",
       "topics": [
         "docker engine 29.10.2 released",
         "laravel 12.77.0 released",
+        "a language for nobody",
         "and now we are rust",
-        "multiple return values, without boxing",
         "vectorizing floating point reductions that filter out nans"
       ],
       "items": [
@@ -549,16 +918,16 @@
           "detail": "2026-12-10 · 2 release lines updated"
         },
         {
-          "title": "And now we are Rust",
-          "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
-          "detail": "61 points · release, rust",
-          "value": 61
+          "title": "A Language For Nobody",
+          "url": "https://lobste.rs/s/byrvks/language_for_nobody",
+          "detail": "12 points · ai",
+          "value": 12
         },
         {
-          "title": "Multiple Return Values, Without Boxing",
-          "url": "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing",
-          "detail": "15 points · javascript, performance",
-          "value": 15
+          "title": "And now we are Rust",
+          "url": "https://lobste.rs/s/fo3c2p/now_we_are_rust",
+          "detail": "65 points · release, rust",
+          "value": 65
         },
         {
           "title": "Vectorizing floating point reductions that filter out NaNs",
@@ -578,16 +947,22 @@
       "date": "2026-12-14",
       "type": "climate",
       "title": "🌡️ Climate & weather",
-      "text": "🌡️ Climate & weather\n\n1. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n2. 34.1% of the lower 48 US states is in drought (37.8% a week before) (US Drought Monitor, 8 Dec 2026)\n3. Volcano Pelorus Reef (Tonga): new eruptive activity (Smithsonian / USGS weekly report)\n4. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n5. Storm Warning: 26 active in the US (National Weather Service)\n\nRead more: https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies/\n\nData: NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA) · NOAA National Weather Service\n#CuriosityPulse #Climate #Weather",
-      "link": "https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies/",
+      "text": "🌡️ Climate & weather\n\n1. CO₂ in the air at Mauna Loa: 430.1 ppm (+2.8 ppm in a year) (week starting 6 Dec 2026)\n2. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n3. 34.1% of the lower 48 US states is in drought (37.8% a week before) (US Drought Monitor, 8 Dec 2026)\n4. Volcano Pelorus Reef (Tonga): new eruptive activity (Smithsonian / USGS weekly report)\n5. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n\nRead more: https://gml.noaa.gov/ccgg/trends/weekly.html\n\nData: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)\n#CuriosityPulse #Climate #Weather",
+      "link": "https://gml.noaa.gov/ccgg/trends/weekly.html",
       "topics": [
+        "co₂ in the air at mauna loa: 430.1 ppm (+2.8 ppm in a year)",
         "global temperature in november 2026: +1.63 °c above the 20th-century average",
         "34.1% of the lower 48 us states is in drought (37.8% a week before)",
         "volcano pelorus reef (tonga): new eruptive activity",
-        "major disaster declared in new jersey: severe storms",
-        "storm warning: 26 active in the us"
+        "major disaster declared in new jersey: severe storms"
       ],
       "items": [
+        {
+          "title": "CO₂ in the air at Mauna Loa: 430.1 ppm (+2.8 ppm in a year)",
+          "url": "https://gml.noaa.gov/ccgg/trends/weekly.html",
+          "detail": "week starting 6 Dec 2026",
+          "value": 430.05
+        },
         {
           "title": "Global temperature in November 2026: +1.63 °C above the 20th-century average",
           "url": "https://www.ncei.noaa.gov/access/monitoring/global-temperature-anomalies/",
@@ -609,15 +984,9 @@
           "title": "Major disaster declared in New Jersey: Severe storms",
           "url": "https://www.fema.gov/disaster/4967",
           "detail": "Coastal Storm · 2 Dec 2026"
-        },
-        {
-          "title": "Storm Warning: 26 active in the US",
-          "url": "https://alerts.weather.gov/#Storm%20Warning",
-          "detail": "National Weather Service",
-          "value": 26
         }
       ],
-      "credit": "Data: NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA) · NOAA National Weather Service",
+      "credit": "Data: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)",
       "tags": [
         "#Climate",
         "#Weather"
@@ -720,7 +1089,7 @@
       "date": "2026-12-14",
       "type": "travel",
       "title": "✈️ Travel safety updates",
-      "text": "✈️ Travel safety updates\n\n1. US travel advisory: Oman - Level 3: Reconsider Travel (updated 11 Dec 2026)\n2. US travel advisory: Barbados - Level 2: Exercise Increased Caution (updated 11 Dec 2026)\n3. US travel advisory: Antigua and Barbuda - Level 1: Exercise Normal Precautions (updated 2 Dec 2026)\n4. Travel health notice: Level 2 - Chikungunya in Cuba (CDC, 10 Dec 2026)\n5. Travel health notice: Level 1 - Rocky Mountain Spotted Fever in Mexico (CDC, 10 Dec 2026)\n\nRead more: https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html\n\nData: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.\n#CuriosityPulse #Travel #TravelSafety",
+      "text": "✈️ Travel safety updates\n\n1. US travel advisory: Oman - Level 3: Reconsider Travel (updated 10 Dec 2026)\n2. US travel advisory: Barbados - Level 2: Exercise Increased Caution (updated 10 Dec 2026)\n3. US travel advisory: Antigua and Barbuda - Level 1: Exercise Normal Precautions (updated 1 Dec 2026)\n4. Travel health notice: Level 2 - Chikungunya in Cuba (CDC, 10 Dec 2026)\n5. Travel health notice: Level 1 - Rocky Mountain Spotted Fever in Mexico (CDC, 10 Dec 2026)\n\nRead more: https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html\n\nData: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.\n#CuriosityPulse #Travel #TravelSafety",
       "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
       "topics": [
         "us travel advisory: oman - level 3: reconsider travel",
@@ -733,17 +1102,17 @@
         {
           "title": "US travel advisory: Oman - Level 3: Reconsider Travel",
           "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html",
-          "detail": "updated 11 Dec 2026"
+          "detail": "updated 10 Dec 2026"
         },
         {
           "title": "US travel advisory: Barbados - Level 2: Exercise Increased Caution",
           "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
-          "detail": "updated 11 Dec 2026"
+          "detail": "updated 10 Dec 2026"
         },
         {
           "title": "US travel advisory: Antigua and Barbuda - Level 1: Exercise Normal Precautions",
           "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.atg.html",
-          "detail": "updated 2 Dec 2026"
+          "detail": "updated 1 Dec 2026"
         },
         {
           "title": "Travel health notice: Level 2 - Chikungunya in Cuba",
@@ -855,12 +1224,12 @@
       "date": "2026-12-14",
       "type": "eu",
       "title": "🇪🇺 Europe this week",
-      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated (published 2026-12-11)\n3. EU safety alert: Rainwater harvesting systems (KSB Hya-Rain), fire risk (Safety Gate, 11 Dec 2026)\n4. EU food alert: Chlorpyriphos in precooked bulgur and quinoa mixture (reported by Switzerland)\n5. Euro-area prices rose 3.7% over the past year (November 2026, flash estimate) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#CuriosityPulse #EU #Europe",
+      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. EU’s ability to respond to health threats increase as three new EU Reference Laboratories for Public Health are designated (published 2026-12-11)\n3. EU safety alert: Rechargeable table lamp (RILIPS), burns, fire risk (Safety Gate, 14 Dec 2026)\n4. EU food alert: Chlorpyriphos in precooked bulgur and quinoa mixture (reported by Switzerland)\n5. Euro-area prices rose 3.7% over the past year (November 2026, flash estimate) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#CuriosityPulse #EU #Europe",
       "link": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
       "topics": [
         "new medicine authorised in the eu: gevalka (ensartinib)",
         "eu’s ability to respond to health threats increase as three new eu reference laboratories for public health are designated",
-        "eu safety alert: rainwater harvesting systems (ksb hya-rain), fire risk",
+        "eu safety alert: rechargeable table lamp (rilips), burns, fire risk",
         "eu food alert: chlorpyriphos in precooked bulgur and quinoa mixture",
         "euro-area prices rose 3.7% over the past year (november 2026, flash estimate)"
       ],
@@ -876,9 +1245,9 @@
           "detail": "published 2026-12-11"
         },
         {
-          "title": "EU safety alert: Rainwater harvesting systems (KSB Hya-Rain), fire risk",
-          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120013",
-          "detail": "Safety Gate, 11 Dec 2026"
+          "title": "EU safety alert: Rechargeable table lamp (RILIPS), burns, fire risk",
+          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120018",
+          "detail": "Safety Gate, 14 Dec 2026"
         },
         {
           "title": "EU food alert: Chlorpyriphos in precooked bulgur and quinoa mixture",

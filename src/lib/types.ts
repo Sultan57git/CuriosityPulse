@@ -13,6 +13,8 @@ export interface Item {
   photo?: Photo;
   /** A Wikimedia Commons file ("File:…"); its licence is checked before use. */
   commonsFile?: string;
+  /** The source's own one- or two-sentence description (e.g. a GitHub repo or TV show summary). */
+  summary?: string;
 }
 
 /** A photo we may post: free licence checked, credit line ready. */

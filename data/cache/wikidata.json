@@ -1516,5 +1516,475 @@
     },
     "enwiki": "Multiple citizenship",
     "checkedAt": "2026-12-14T04:56:57.693Z"
+  },
+  "Q697327": {
+    "facts": {
+      "qid": "Q697327",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lawsuit",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q3267414": {
+    "facts": {
+      "qid": "Q3267414",
+      "p31": [
+        "Q623109"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Pakistan Super League",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q7929147": {
+    "facts": {
+      "qid": "Q7929147",
+      "p31": [
+        "Q13406554"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Vijay Hazare Trophy",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q51403327": {
+    "facts": {
+      "qid": "Q51403327",
+      "p31": [
+        "Q20107444",
+        "Q13479982",
+        "Q25401607"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Binance",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q104185125": {
+    "facts": {
+      "qid": "Q104185125",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Symptoms of COVID-19",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q5461626": {
+    "facts": {
+      "qid": "Q5461626",
+      "p31": [
+        "Q17156793",
+        "Q18558301"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41323"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Florida State Seminoles football",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q643635": {
+    "facts": {
+      "qid": "Q643635",
+      "p31": [
+        "Q3231690"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nissan Skyline",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q325956": {
+    "facts": {
+      "qid": "Q325956",
+      "p31": [
+        "Q1142281"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Marianne",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q43059": {
+    "facts": {
+      "qid": "Q43059",
+      "p31": [
+        "Q813912",
+        "Q8065"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Drought",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q7826466": {
+    "facts": {
+      "qid": "Q7826466",
+      "p31": [
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Toronto Parking Authority",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q242066": {
+    "facts": {
+      "qid": "Q242066",
+      "p31": [
+        "Q644371",
+        "Q1248784",
+        "Q94993988",
+        "Q17109618"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Toronto Pearson International Airport",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q506616": {
+    "facts": {
+      "qid": "Q506616",
+      "p31": [
+        "Q1931388",
+        "Q2438541"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Drowning",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q19771": {
+    "facts": {
+      "qid": "Q19771",
+      "p31": [
+        "Q52110228",
+        "Q484652",
+        "Q245065",
+        "Q135236637"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "G20",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q849623": {
+    "facts": {
+      "qid": "Q849623",
+      "p31": [
+        "Q3024240",
+        "Q18920569",
+        "Q48349",
+        "Q16242623"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Oyo Empire",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q203567": {
+    "facts": {
+      "qid": "Q203567",
+      "p31": [
+        "Q8142"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nigerian naira",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q114": {
+    "facts": {
+      "qid": "Q114",
+      "p31": [
+        "Q3624078",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kenya",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q7246728": {
+    "facts": {
+      "qid": "Q7246728",
+      "p31": [
+        "Q15416"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pro Football Highlights",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q1952443": {
+    "facts": {
+      "qid": "Q1952443",
+      "p31": [
+        "Q46970"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Somali Airlines",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q8161": {
+    "facts": {
+      "qid": "Q8161",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Tax",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q1749879": {
+    "facts": {
+      "qid": "Q1749879",
+      "p31": [
+        "Q12737077",
+        "Q189970"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pensioner",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q142140665": {
+    "facts": {
+      "qid": "Q142140665",
+      "p31": [
+        "Q28914147"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2026 Microsoft outage",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q170404": {
+    "facts": {
+      "qid": "Q170404",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Travel visa",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q1039245": {
+    "facts": {
+      "qid": "Q1039245",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cyber espionage",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q1522225": {
+    "facts": {
+      "qid": "Q1522225",
+      "p31": [
+        "Q628523"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Telegram",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q209190": {
+    "facts": {
+      "qid": "Q209190",
+      "p31": [
+        "Q3267791",
+        "Q118733587"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Low-pressure area",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q81054": {
+    "facts": {
+      "qid": "Q81054",
+      "p31": [
+        "Q118733587"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Storm",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q848935": {
+    "facts": {
+      "qid": "Q848935",
+      "p31": [
+        "Q11032",
+        "Q11313190",
+        "Q35127"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Racing Post",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q6953782": {
+    "facts": {
+      "qid": "Q6953782",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "NFL playoff results",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q917973": {
+    "facts": {
+      "qid": "Q917973",
+      "p31": [
+        "Q43009164",
+        "Q43229"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5849",
+        "Q124354356"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Bristol Bears",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q7960008": {
+    "facts": {
+      "qid": "Q7960008",
+      "p31": [
+        "Q11032"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Waikato Times",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q7889": {
+    "facts": {
+      "qid": "Q7889",
+      "p31": [
+        "Q56055944",
+        "Q17155032"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Video game",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
+  },
+  "Q864923": {
+    "facts": {
+      "qid": "Q864923",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Singtel",
+    "checkedAt": "2026-12-14T09:49:14.317Z"
   }
 }

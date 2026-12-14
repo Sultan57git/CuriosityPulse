@@ -87,6 +87,7 @@ export async function githubRising(now = new Date()): Promise<SourceResult> {
       url: r.html_url,
       detail: `${num(r.stargazers_count)} stars` + (r.description ? ` · ${r.description.slice(0, 100)}` : ''),
       value: r.stargazers_count,
+      summary: r.description ? `${r.full_name.split('/')[1]}: ${r.description.trim().replace(/\.?$/, '.')}` : undefined,
     })),
   };
 }
@@ -119,6 +120,25 @@ export async function hackerNews(now = new Date()): Promise<SourceResult> {
     creditUrl: 'https://news.ycombinator.com/',
     sourceUrl: 'https://news.ycombinator.com/',
     items,
+  };
+}
+
+/** Show HN: new projects people built, ranked by Hacker News readers (added 2026-12-14, tech page). */
+export async function showHN(now = new Date()): Promise<SourceResult> {
+  const ids = z.array(z.number()).parse(await getJson('https://hacker-news.firebaseio.com/v0/showstories.json'));
+  const Story = z.object({ id: z.number(), title: z.string(), score: z.number().optional(), type: z.string() });
+  const items: Item[] = [];
+  for (const id of ids.slice(0, TOP_N + 5)) {
+    if (items.length >= TOP_N) break;
+    const s = Story.safeParse(await getJson(`https://hacker-news.firebaseio.com/v0/item/${id}.json`));
+    if (!s.success || !safeTech(s.data.title)) continue;
+    const title = s.data.title.replace(/^Show HN:\s*/i, '');
+    items.push({ title, url: `https://news.ycombinator.com/item?id=${s.data.id}`, detail: s.data.score ? `${num(s.data.score)} points on Show HN` : 'Show HN', value: s.data.score });
+  }
+  items.sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
+  return {
+    key: 'tech:showhn', source: 'Hacker News', label: 'Show HN: new projects people built', scope: 'worldwide', status: 'ok', fetchedAt: now.toISOString(),
+    credit: 'Data: Hacker News', creditUrl: 'https://news.ycombinator.com/', sourceUrl: 'https://news.ycombinator.com/show', items,
   };
 }
 
