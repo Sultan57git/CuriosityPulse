@@ -4,7 +4,7 @@
 export const SITE_NAME = 'TechUpdate Daily';
 export const HASHTAG = '#TechUpdateDaily';
 export const SITE_URL = (process.env.SITE_URL || 'https://curiositypulse.sultanpharu23.workers.dev').replace(/\/$/, '');
-export const CONTACT_URL = process.env.CONTACT_URL || 'https://www.facebook.com/curiositypulse24';
+export const CONTACT_URL = process.env.CONTACT_URL || 'https://www.facebook.com/techupdate365';
 
 // Wikimedia format: <client>/<version> (<contact>) <library>/<version>
 export const USER_AGENT = `TechUpdateDaily/0.1 (${CONTACT_URL}) node/${process.versions.node}`;

@@ -2,7 +2,7 @@
 
 A free daily view of what the world is reading, searching, researching, building and following, built only from open and official data.
 
-Name: **TechUpdate Daily** (renamed from Curiosity Pulse on 2026-12-14; no exact US trademark found in a web search, owner to confirm on USPTO). Brand files: `brand/techupdate-*`. The repository, Worker URL and Facebook page address keep the old name until the owner changes them.
+Name: **TechUpdate Daily** (renamed from Curiosity Pulse on 2026-12-14; no exact US trademark found in a web search, owner to confirm on USPTO). Brand files: `brand/techupdate-*`. Facebook Page: https://www.facebook.com/techupdate365 . The repository and Worker URL keep the old name.
 
 - DNS showed no records for curiositypulse.com on 2026-11-14. That does not prove the domain is free: check availability, price and trademarks (USPTO, EUIPO, WIPO) before buying.
 - These .com names are already taken: openpulse, interestatlas, curiositymap, interestpulse, trendatlas.
