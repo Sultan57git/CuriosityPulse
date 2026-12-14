@@ -437,7 +437,7 @@ Daily flow:
 
 1. 10:20 Dhaka: `daily.yml` collects every source and builds one draft per topic.
 2. 18:00 Dhaka (backup run 19:30, so it is ready well before the 21:00 deadline): `plan.yml` picks up to **8 candidates** for the next day. They are ranked by how widely the topic interests people (`TOPIC_WEIGHT` in `src/plan.ts`). A topic posted yesterday ranks lower. At least 4 of the 8 have a photo when one is available. The plan opens a GitHub issue "Posts for YYYY-MM-DD (Dhaka): pick 4", assigned to the owner, with the full text and photo of each candidate and the four times.
-3. The admin ticks 4 boxes (at least 2 with 📷) and presses **Close issue** (works in the GitHub mobile app).
+3. The admin approves on **our own Cloudflare site at `/admin`** (owner decision 2026-12-14). The page is password-protected and shows every candidate with its photo and full text. The admin chooses 4 (at least 2 with 📷) and presses **Approve**. The Worker (`src/worker.ts`) ticks those boxes on the GitHub issue and closes it. Ticking the boxes and closing the issue in the GitHub app works too. After approval the page shows the 4 posts with their times, a **Copy text** button and a **Download photo** link.
 4. `approve.yml` checks the ticks. Wrong picks reopen the issue with the reason. Valid picks are scheduled in Facebook with `scheduled_publish_time`, so Facebook publishes at the exact minute. While auto-posting is off (no Meta token yet, or `SOCIAL_POSTING_ENABLED` not true), the bot instead comments each post's text, photo link and time for scheduling by hand in Meta Business Suite.
 5. Reminders are posted on the issue at 23:00 and 02:30 Dhaka if it is not approved yet. A slot less than 15 minutes away is marked "missed", never posted late automatically.
 
@@ -562,7 +562,10 @@ Go live (one time):
    - Variables: `SITE_URL` (same as above) and `CONTACT_URL` (the Facebook Page URL).
    - Optional secret: `HF_TOKEN`.
 3. **Run the first collection:** go to Actions, then Daily collect, then Run workflow. Cloudflare rebuilds the site when the data is committed.
-4. **Facebook Page:** create the "Curiosity Pulse" Page. Every evening an issue "Posts for DATE (Dhaka): pick 4" arrives (GitHub app or email): tick 4, close it, then schedule the posts the bot lists, in Meta Business Suite.
+4. **Admin page on Cloudflare** (`/admin` on the site): in Cloudflare, go to Workers & Pages → curiositypulse → Settings → Variables and Secrets, and add two **secrets**:
+   - `ADMIN_PASSWORD`: a long password only the admin knows.
+   - `GITHUB_TOKEN`: create it on GitHub under Settings → Developer settings → Fine-grained tokens. Give it access to this repository only, with "Issues: Read and write" and "Contents: Read".
+   Then open `https://…workers.dev/admin` every evening: choose 4 → Approve → schedule the posts it lists in Meta Business Suite.
 5. **Automatic scheduling** (when ready, so step 4 needs only the ticks): create a Meta app, then get a long-lived Page access token with `pages_manage_posts`. Then add:
    - Variables: `META_PAGE_ID` and `META_GRAPH_VERSION` (the current Graph API version, for example `v24.0`).
    - Secret: `META_PAGE_TOKEN`.
