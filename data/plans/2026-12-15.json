@@ -1,13 +1,13 @@
 {
   "date": "2026-12-15",
-  "createdAt": "2026-12-14T11:42:38.705Z",
+  "createdAt": "2026-12-14T11:56:51.942Z",
   "postsPerDay": 4,
   "minPhotoPosts": 2,
   "times": [
-    "04:19",
-    "14:52",
-    "19:42",
-    "21:12"
+    "05:00",
+    "14:24",
+    "19:15",
+    "21:18"
   ],
   "candidates": [
     {
@@ -15,15 +15,12 @@
       "draftId": "2026-12-14:ai",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Qwen/Qwen4-35B-A3B (9,439 likes).\n\nQwen4-35B-A3B is an AI model for image text to text, published by Qwen on Hugging Face, where 9,439 people have liked it.\n\nAlso worth knowing:\n• unsloth/Qwen4-35B-A3B-GGUF (3,815 likes)\n• LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n\n🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "text": "🤖 Qwen4-35B-A3B, a new open AI model from Qwen, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n9,442 likes · 290,818 downloads in the last month · released Dec 3\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
-        "qwen/qwen4-35b-a3b",
-        "unsloth/qwen4-35b-a3b-gguf",
-        "lingsante-3.1-flash: pushing the frontier of medical intelligence",
-        "understanding and harnessing latent knowledge in large foundation models",
-        "ai app hf-asdqqq/wan2-2-i2v-v3"
+        "qwen/qwen4-35b-a3b"
       ],
+      "comment": "Source: https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "photo": {
         "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-A.png",
         "credit": "Image: TechUpdate Daily",
@@ -34,18 +31,15 @@
     },
     {
       "id": "B",
-      "draftId": "2026-12-14:launches",
-      "type": "launches",
-      "title": "🚀 New tech launches",
-      "text": "🚀 Sunzu.\n\nSunzu: Validate your product experience, from discovery to CI/CD.\n\nAlso worth knowing:\n• Voyager\n• Alrighty\n\n🔗 Read more: https://www.producthunt.com/products/sunzu\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/sunzu",
+      "draftId": "2026-12-14:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ iDroid by tiann got 12,372 stars on GitHub in its first week.\n\nWhat it is: Open an app. You're in iOS.\nTopics: android, ios, virtual machine.\nWritten in C++ · Licence: GPL 3.0 · created Dec 9\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso trending:\n• simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadO… (3,265 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/tiann/iDroid",
       "topics": [
-        "sunzu",
-        "voyager",
-        "alrighty",
-        "no slop ui",
-        "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
+        "tiann/idroid"
       ],
+      "comment": "Source: https://github.com/tiann/iDroid",
       "photo": {
         "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-B.png",
         "credit": "Image: TechUpdate Daily",
@@ -56,18 +50,15 @@
     },
     {
       "id": "C",
-      "draftId": "2026-12-14:github",
-      "type": "github",
-      "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ tiann/iDroid (12,213 stars).\n\niDroid: Open an app. You're in iOS.\n\nAlso worth knowing:\n• RitOnchain/awesome-claude-trading (4,542 stars)\n• 51bodila/quant-trading-math (3,844 stars)\n\n🔗 Read more: https://github.com/tiann/iDroid\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
-      "link": "https://github.com/tiann/iDroid",
+      "draftId": "2026-12-14:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Vite, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nVite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-140097 · on CISA's list of actively exploited flaws since Dec 11.\n\nAlso on CISA's list this week:\n• JetBrains TeamCity (CVE-2026-136858)\n• Fortinet FortiAnalyzer and FortiManager (CVE-2026-147577)\n\nSource: the Vite security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
       "topics": [
-        "tiann/idroid",
-        "ritonchain/awesome-claude-trading",
-        "51bodila/quant-trading-math",
-        "anshpay/simbox",
-        "misakago/banana-live2d-studio"
+        "security alert: vite flaw under active attack (cve-2026-140097)"
       ],
+      "comment": "Source: https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097",
       "photo": {
         "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-C.png",
         "credit": "Image: TechUpdate Daily",
@@ -78,16 +69,15 @@
     },
     {
       "id": "D",
-      "draftId": "2026-12-14:security",
-      "type": "security",
-      "title": "🔐 Security alert: update now",
-      "text": "🔐 Security alert: Vite flaw under active attack (CVE-2026-140097).\n\nVite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.\n\nAlso worth knowing:\n• Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)\n• Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)\n\n🔗 Read more: https://nvd.nist.gov/vuln/detail/CVE-2026-140097\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "draftId": "2026-12-14:github:2",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ simbox by anshpay got 3,265 stars on GitHub in its first week.\n\nWhat it is: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.\nTopics: apple, devtools, ios simulator, kvm.\nWritten in Python · Licence: MIT · created Dec 8\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso on the radar:\n• iDroid: Open an app. You're in iOS. (12,372 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/anshpay/simbox",
       "topics": [
-        "security alert: vite flaw under active attack (cve-2026-140097)",
-        "security alert: jetbrains teamcity flaw under active attack (cve-2026-136858)",
-        "security alert: fortinet fortianalyzer and fortimanager flaw under active attack (cve-2026-147577)"
+        "anshpay/simbox"
       ],
+      "comment": "Source: https://github.com/anshpay/simbox",
       "photo": {
         "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-D.png",
         "credit": "Image: TechUpdate Daily",
@@ -98,18 +88,15 @@
     },
     {
       "id": "E",
-      "draftId": "2026-12-14:hn",
-      "type": "hn",
-      "title": "🔥 What the tech world is talking about",
-      "text": "🔥 I’m leaving Canonical and planning to support open source software in Namibia (409 points).\n\nAlso worth knowing:\n• Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (545 points)\n• Cryptography for normies – A brief primer on keys, tactics, and threats (30 points)\n\n🔗 Read more: https://news.ycombinator.com/item?id=50882876\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
-      "link": "https://news.ycombinator.com/item?id=50882876",
+      "draftId": "2026-12-14:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New project: A logic puzzle game where you guide lasers with mirrors and portals\n\nFrom lasergrid.app: \"Turn the mirrors and guide the light to every crystal, from easy to hard. Free, with no ads and no sign-up, on your phone or computer.\"\n100+ points and 67 comments on Hacker News (Show HN, where people share what they built).\n\nAlso on the radar:\n• No Slop UI (200+ points)\n\nSource: lasergrid.app (link in the first comment)\n\n#TechUpdateDaily #Tech #IndieDev",
+      "link": "https://lasergrid.app/",
       "topics": [
-        "i’m leaving canonical and planning to support open source software in namibia",
-        "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravity linux release",
-        "cryptography for normies – a brief primer on keys, tactics, and threats",
-        "a language for nobody",
-        "and now we are rust"
+        "a logic puzzle game where you guide lasers with mirrors and portals"
       ],
+      "comment": "Source: https://lasergrid.app/\nMore: https://news.ycombinator.com/item?id=50854572",
       "photo": {
         "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-E.png",
         "credit": "Image: TechUpdate Daily",
@@ -120,41 +107,17 @@
     },
     {
       "id": "F",
-      "draftId": "2026-12-14:packages",
-      "type": "packages",
-      "title": "📦 Fastest-growing developer tools",
-      "text": "📦 langchain (+6% downloads this week).\n\nAlso worth knowing:\n• @anthropic-ai/sdk (+4% downloads this week)\n• langchain (+11% vs a usual week)\n\n🔗 Read more: https://www.npmjs.com/package/langchain\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
-      "link": "https://www.npmjs.com/package/langchain",
-      "topics": [
-        "langchain",
-        "@anthropic-ai/sdk",
-        "langchain",
-        "mcp"
-      ],
-      "photo": {
-        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-F.png",
-        "credit": "Image: TechUpdate Daily",
-        "card": true,
-        "width": 1080,
-        "height": 1350
-      }
-    },
-    {
-      "id": "G",
       "draftId": "2026-12-14:dev",
       "type": "dev",
       "title": "💻 For developers",
-      "text": "💻 Docker Engine 29.10.2 released (2026-12-10).\n\nAlso worth knowing:\n• Laravel 12.77.0 released (2026-12-10)\n• A Language For Nobody (12 points)\n\n🔗 Read more: https://docs.docker.com/engine/release-notes/29/#29102\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
+      "text": "🆕 Docker Engine 29.10.2 is out (Dec 10).\n\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nMore today:\n• Laravel 12.77.0 (Dec 10)\n\nSource: docs.docker.com (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
       "link": "https://docs.docker.com/engine/release-notes/29/#29102",
       "topics": [
-        "docker engine 29.10.2 released",
-        "laravel 12.77.0 released",
-        "a language for nobody",
-        "and now we are rust",
-        "vectorizing floating point reductions that filter out nans"
+        "docker engine 29.10.2 released"
       ],
+      "comment": "Source: https://docs.docker.com/engine/release-notes/29/#29102",
       "photo": {
-        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-G.png",
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-F.png",
         "credit": "Image: TechUpdate Daily",
         "card": true,
         "width": 1080,

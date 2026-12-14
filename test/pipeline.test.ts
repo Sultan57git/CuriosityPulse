@@ -130,7 +130,7 @@ test('plan: tech and AI only, photo posts first when available; issue links to t
   assert.equal(chosen.length, 7, 'tech and AI only: 7 tech topics');
   assert.ok(chosen.filter(has).length >= 2);
   assert.ok(!chosen.some((c) => ['reading', 'news', 'sport', 'learn'].includes(c.type)), 'non-tech topics are never offered');
-  assert.equal(chosen[0].type, 'launches'); // ai went out yesterday, so it ranks lower
+  assert.equal(chosen[0].type, 'github'); // ai went out yesterday, so it ranks lower
   const plan: Plan = { date: '2026-12-15', createdAt: '', postsPerDay: 4, minPhotoPosts: 2, times: ['04:07', '14:33', '19:12', '21:48'],
     candidates: chosen.map((c, i) => ({ id: 'ABCDEFGH'[i], draftId: c.id, type: c.type, title: c.title, text: c.text, link: 'l', topics: [], photo: has(c) ? { url: 'u', credit: 'c' } : undefined })) };
   const body = issueBody(plan);

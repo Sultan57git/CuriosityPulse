@@ -15,6 +15,8 @@ export interface Item {
   commonsFile?: string;
   /** The source's own one- or two-sentence description (e.g. a GitHub repo or TV show summary). */
   summary?: string;
+  /** Raw facts from the source used by the tech post templates (src/techstory.ts), e.g. { points: '488' }. */
+  facts?: Record<string, string>;
 }
 
 /** A photo we may post: free licence checked, credit line ready. */

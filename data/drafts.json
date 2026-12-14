@@ -221,7 +221,7 @@
       "date": "2026-12-14",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Trending in AI\n\n1. Qwen/Qwen4-35B-A3B (9,439 likes)\n2. unsloth/Qwen4-35B-A3B-GGUF (3,815 likes)\n3. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n4. Understanding and Harnessing Latent Knowledge in Large Foundation Models (90 upvotes on Hugging Face Papers)\n5. AI app hf-Asdqqq/wan2-2-i2v-v3 (501 likes)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "text": "🤖 Trending in AI\n\n1. Qwen/Qwen4-35B-A3B (9,442 likes)\n2. unsloth/Qwen4-35B-A3B-GGUF (3,816 likes)\n3. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n4. Understanding and Harnessing Latent Knowledge in Large Foundation Models (90 upvotes on Hugging Face Papers)\n5. AI app hf-Asdqqq/wan2-2-i2v-v3 (501 likes)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
         "qwen/qwen4-35b-a3b",
@@ -234,16 +234,16 @@
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,439 likes · 290,818 downloads",
-          "value": 9439,
-          "summary": "Qwen4-35B-A3B is an AI model for image text to text, published by Qwen on Hugging Face, where 9,439 people have liked it."
+          "detail": "9,442 likes · 290,818 downloads",
+          "value": 9442,
+          "summary": "Qwen4-35B-A3B is an AI model for understanding images and text, published by Qwen on Hugging Face, where 9,442 people have liked it."
         },
         {
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "detail": "3,815 likes · 28,462,711 downloads",
-          "value": 3815,
-          "summary": "Qwen4-35B-A3B-GGUF is an AI model for image text to text, published by unsloth on Hugging Face, where 3,815 people have liked it."
+          "detail": "3,816 likes · 28,462,711 downloads",
+          "value": 3816,
+          "summary": "Qwen4-35B-A3B-GGUF is an AI model for understanding images and text, published by unsloth on Hugging Face, where 3,816 people have liked it."
         },
         {
           "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
@@ -276,50 +276,90 @@
       "date": "2026-12-14",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ Rising on GitHub this week\n\n1. tiann/iDroid (12,213 stars)\n2. RitOnchain/awesome-claude-trading (4,542 stars)\n3. 51bodila/quant-trading-math (3,844 stars)\n4. anshpay/simbox (3,244 stars)\n5. Misakago/banana-live2d-studio (3,180 stars)\n\nRead more: https://github.com/tiann/iDroid\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
+      "text": "⭐ Rising on GitHub this week\n\n1. tiann/iDroid (12,372 stars)\n2. RitOnchain/awesome-claude-trading (4,546 stars)\n3. 51bodila/quant-trading-math (3,855 stars)\n4. anshpay/simbox (3,265 stars)\n5. Misakago/langcore-live2d-studio (3,190 stars)\n\nRead more: https://github.com/tiann/iDroid\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
       "link": "https://github.com/tiann/iDroid",
       "topics": [
         "tiann/idroid",
         "ritonchain/awesome-claude-trading",
         "51bodila/quant-trading-math",
         "anshpay/simbox",
-        "misakago/banana-live2d-studio"
+        "misakago/langcore-live2d-studio"
       ],
       "items": [
         {
           "title": "tiann/iDroid",
           "url": "https://github.com/tiann/iDroid",
-          "detail": "12,213 stars · Open an app. You're in iOS.",
-          "value": 12213,
-          "summary": "iDroid: Open an app. You're in iOS."
+          "detail": "12,372 stars · Open an app. You're in iOS.",
+          "value": 12372,
+          "summary": "iDroid: Open an app. You're in iOS.",
+          "facts": {
+            "stars": "12372",
+            "description": "Open an app. You're in iOS.",
+            "language": "C++",
+            "license": "GPL-3.0",
+            "created": "2026-12-09T12:52:57Z",
+            "topics": "android,ios,virtual-machine"
+          }
         },
         {
           "title": "RitOnchain/awesome-claude-trading",
           "url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "detail": "4,542 stars · Curated list of awesome Claude trading resources.",
-          "value": 4542,
-          "summary": "awesome-claude-trading: Curated list of awesome Claude trading resources."
+          "detail": "4,546 stars · Curated list of awesome Claude trading resources.",
+          "value": 4546,
+          "summary": "awesome-claude-trading: Curated list of awesome Claude trading resources.",
+          "facts": {
+            "stars": "4546",
+            "description": "Curated list of awesome Claude trading resources.",
+            "language": "Python",
+            "license": "",
+            "created": "2026-12-08T10:52:45Z",
+            "topics": "algorithmic-trading,claude"
+          }
         },
         {
           "title": "51bodila/quant-trading-math",
           "url": "https://github.com/51bodila/quant-trading-math",
-          "detail": "3,844 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
-          "value": 3844,
-          "summary": "quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+          "detail": "3,855 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
+          "value": 3855,
+          "summary": "quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "facts": {
+            "stars": "3855",
+            "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+            "language": "Python",
+            "license": "MIT",
+            "created": "2026-12-09T22:03:13Z",
+            "topics": "algorithmic-trading,black-scholes,python,quant,quant-interview,quantitative-finance"
+          }
         },
         {
           "title": "anshpay/simbox",
           "url": "https://github.com/anshpay/simbox",
-          "detail": "3,244 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
-          "value": 3244,
-          "summary": "simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+          "detail": "3,265 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
+          "value": 3265,
+          "summary": "simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+          "facts": {
+            "stars": "3265",
+            "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+            "language": "Python",
+            "license": "MIT",
+            "created": "2026-12-08T11:49:20Z",
+            "topics": "apple,devtools,ios-simulator,kvm,linux,macos,qemu,swift,swiftui,vulkan,x86sim,xcode"
+          }
         },
         {
-          "title": "Misakago/banana-live2d-studio",
-          "url": "https://github.com/Misakago/banana-live2d-studio",
-          "detail": "3,180 stars · Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character",
-          "value": 3180,
-          "summary": "banana-live2d-studio: Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools."
+          "title": "Misakago/langcore-live2d-studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio",
+          "detail": "3,190 stars · LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+          "value": 3190,
+          "summary": "langcore-live2d-studio: LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.",
+          "facts": {
+            "stars": "3190",
+            "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+            "language": "TypeScript",
+            "license": "AGPL-3.0",
+            "created": "2026-12-09T12:17:22Z",
+            "topics": "2d-animation,agent-skills,ai-agent,anime,arkit,avatar,cloudflare-workers,face-tracking,gemini,live2d,mediapipe,nano-banana-3,physics,react,typescript,vtuber,webgl2,zero-sdk"
+          }
         }
       ],
       "credit": "Data: GitHub",
@@ -334,14 +374,14 @@
       "date": "2026-12-14",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 New tech launches\n\n1. Sunzu\n2. Voyager\n3. Alrighty\n4. No Slop UI (203 points on Show HN)\n5. Fixing IKEA's locked air monitor by writing to its sensor's I²C bus (127 points on Show HN)\n\nRead more: https://www.producthunt.com/products/sunzu\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "text": "🚀 New tech launches\n\n1. Sunzu\n2. Voyager\n3. Alrighty\n4. No Slop UI (203 points on Show HN)\n5. A logic puzzle game where you guide lasers with mirrors and portals (117 points on Show HN)\n\nRead more: https://www.producthunt.com/products/sunzu\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
       "link": "https://www.producthunt.com/products/sunzu",
       "topics": [
         "sunzu",
         "voyager",
         "alrighty",
         "no slop ui",
-        "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
+        "a logic puzzle game where you guide lasers with mirrors and portals"
       ],
       "items": [
         {
@@ -363,13 +403,23 @@
           "title": "No Slop UI",
           "url": "https://news.ycombinator.com/item?id=50865101",
           "detail": "203 points on Show HN",
-          "value": 203
+          "value": 203,
+          "facts": {
+            "origin": "https://no-slop-ui.dev/",
+            "points": "203",
+            "comments": "134"
+          }
         },
         {
-          "title": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-          "url": "https://news.ycombinator.com/item?id=50868134",
-          "detail": "127 points on Show HN",
-          "value": 127
+          "title": "A logic puzzle game where you guide lasers with mirrors and portals",
+          "url": "https://news.ycombinator.com/item?id=50854572",
+          "detail": "117 points on Show HN",
+          "value": 117,
+          "facts": {
+            "origin": "https://lasergrid.app/?from=rd-hn2",
+            "points": "117",
+            "comments": "67"
+          }
         }
       ],
       "credit": "Data: Product Hunt · Hacker News",
@@ -384,12 +434,12 @@
       "date": "2026-12-14",
       "type": "hn",
       "title": "🔥 What the tech world is talking about",
-      "text": "🔥 What the tech world is talking about\n\n1. I’m leaving Canonical and planning to support open source software in Namibia (409 points)\n2. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (545 points)\n3. Cryptography for normies – A brief primer on keys, tactics, and threats (30 points)\n4. A Language For Nobody (12 points)\n5. And now we are Rust (65 points)\n\nRead more: https://news.ycombinator.com/item?id=50882876\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
+      "text": "🔥 What the tech world is talking about\n\n1. I’m leaving Canonical and planning to support open source software in Namibia (500 points)\n2. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (588 points)\n3. Advent of NT4 (5 points)\n4. A Language For Nobody (12 points)\n5. And now we are Rust (65 points)\n\nRead more: https://news.ycombinator.com/item?id=50882876\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
       "link": "https://news.ycombinator.com/item?id=50882876",
       "topics": [
         "i’m leaving canonical and planning to support open source software in namibia",
         "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravity linux release",
-        "cryptography for normies – a brief primer on keys, tactics, and threats",
+        "advent of nt4",
         "a language for nobody",
         "and now we are rust"
       ],
@@ -397,20 +447,35 @@
         {
           "title": "I’m leaving Canonical and planning to support open source software in Namibia",
           "url": "https://news.ycombinator.com/item?id=50882876",
-          "detail": "409 points",
-          "value": 409
+          "detail": "500 points",
+          "value": 500,
+          "facts": {
+            "origin": "https://vurt.org/articles/leaving-canonical/",
+            "points": "500",
+            "comments": "120"
+          }
         },
         {
           "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
           "url": "https://news.ycombinator.com/item?id=50880229",
-          "detail": "545 points",
-          "value": 545
+          "detail": "588 points",
+          "value": 588,
+          "facts": {
+            "origin": "https://gravitylinux.org/blog/m4-release/",
+            "points": "588",
+            "comments": "270"
+          }
         },
         {
-          "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
-          "url": "https://news.ycombinator.com/item?id=50843049",
-          "detail": "30 points",
-          "value": 30
+          "title": "Advent of NT4",
+          "url": "https://news.ycombinator.com/item?id=50888384",
+          "detail": "5 points",
+          "value": 5,
+          "facts": {
+            "origin": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+            "points": "5",
+            "comments": "2"
+          }
         },
         {
           "title": "A Language For Nobody",
@@ -437,8 +502,8 @@
       "date": "2026-12-14",
       "type": "security",
       "title": "🔐 Security alert: update now",
-      "text": "🔐 Security alert: update now\n\n1. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n2. Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858) (added 10 Dec 2026)\n3. Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577) (added 10 Dec 2026)\n\nRead more: https://nvd.nist.gov/vuln/detail/CVE-2026-140097\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "text": "🔐 Security alert: update now\n\n1. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n2. Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858) (added 10 Dec 2026)\n3. Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577) (added 10 Dec 2026)\n\nRead more: https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
+      "link": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
       "topics": [
         "security alert: vite flaw under active attack (cve-2026-140097)",
         "security alert: jetbrains teamcity flaw under active attack (cve-2026-136858)",
@@ -447,19 +512,40 @@
       "items": [
         {
           "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+          "facts": {
+            "product": "Vite",
+            "cve": "CVE-2026-140097",
+            "added": "2026-12-11",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097"
+          },
           "detail": "added 11 Dec 2026",
           "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+          "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858",
+          "facts": {
+            "product": "JetBrains TeamCity",
+            "cve": "CVE-2026-136858",
+            "added": "2026-12-10",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858"
+          },
           "detail": "added 10 Dec 2026",
           "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "facts": {
+            "product": "Fortinet FortiAnalyzer and FortiManager",
+            "cve": "CVE-2026-147577",
+            "added": "2026-12-10",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577"
+          },
           "detail": "added 10 Dec 2026",
           "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         }

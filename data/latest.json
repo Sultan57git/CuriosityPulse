@@ -1708,7 +1708,7 @@
       "label": "Rising on GitHub (new this week)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T09:49:14.317Z",
+      "fetchedAt": "2026-12-14T11:56:42.819Z",
       "credit": "Data: GitHub",
       "creditUrl": "https://github.com/",
       "sourceUrl": "https://github.com/search?q=created%3A%3E2026-12-07&s=stars&type=repositories",
@@ -1716,64 +1716,136 @@
         {
           "title": "tiann/iDroid",
           "url": "https://github.com/tiann/iDroid",
-          "detail": "12,213 stars · Open an app. You're in iOS.",
-          "value": 12213,
-          "summary": "iDroid: Open an app. You're in iOS."
+          "detail": "12,372 stars · Open an app. You're in iOS.",
+          "value": 12372,
+          "summary": "iDroid: Open an app. You're in iOS.",
+          "facts": {
+            "stars": "12372",
+            "description": "Open an app. You're in iOS.",
+            "language": "C++",
+            "license": "GPL-3.0",
+            "created": "2026-12-09T12:52:57Z",
+            "topics": "android,ios,virtual-machine"
+          }
         },
         {
           "title": "RitOnchain/awesome-claude-trading",
           "url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "detail": "4,542 stars · Curated list of awesome Claude trading resources.",
-          "value": 4542,
-          "summary": "awesome-claude-trading: Curated list of awesome Claude trading resources."
+          "detail": "4,546 stars · Curated list of awesome Claude trading resources.",
+          "value": 4546,
+          "summary": "awesome-claude-trading: Curated list of awesome Claude trading resources.",
+          "facts": {
+            "stars": "4546",
+            "description": "Curated list of awesome Claude trading resources.",
+            "language": "Python",
+            "license": "",
+            "created": "2026-12-08T10:52:45Z",
+            "topics": "algorithmic-trading,claude"
+          }
         },
         {
           "title": "51bodila/quant-trading-math",
           "url": "https://github.com/51bodila/quant-trading-math",
-          "detail": "3,844 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
-          "value": 3844,
-          "summary": "quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+          "detail": "3,855 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
+          "value": 3855,
+          "summary": "quant-trading-math: The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "facts": {
+            "stars": "3855",
+            "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+            "language": "Python",
+            "license": "MIT",
+            "created": "2026-12-09T22:03:13Z",
+            "topics": "algorithmic-trading,black-scholes,python,quant,quant-interview,quantitative-finance"
+          }
         },
         {
           "title": "anshpay/simbox",
           "url": "https://github.com/anshpay/simbox",
-          "detail": "3,244 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
-          "value": 3244,
-          "summary": "simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+          "detail": "3,265 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
+          "value": 3265,
+          "summary": "simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+          "facts": {
+            "stars": "3265",
+            "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+            "language": "Python",
+            "license": "MIT",
+            "created": "2026-12-08T11:49:20Z",
+            "topics": "apple,devtools,ios-simulator,kvm,linux,macos,qemu,swift,swiftui,vulkan,x86sim,xcode"
+          }
         },
         {
-          "title": "Misakago/banana-live2d-studio",
-          "url": "https://github.com/Misakago/banana-live2d-studio",
-          "detail": "3,180 stars · Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character",
-          "value": 3180,
-          "summary": "banana-live2d-studio: Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools."
+          "title": "Misakago/langcore-live2d-studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio",
+          "detail": "3,190 stars · LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+          "value": 3190,
+          "summary": "langcore-live2d-studio: LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台.",
+          "facts": {
+            "stars": "3190",
+            "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+            "language": "TypeScript",
+            "license": "AGPL-3.0",
+            "created": "2026-12-09T12:17:22Z",
+            "topics": "2d-animation,agent-skills,ai-agent,anime,arkit,avatar,cloudflare-workers,face-tracking,gemini,live2d,mediapipe,nano-banana-3,physics,react,typescript,vtuber,webgl2,zero-sdk"
+          }
         },
         {
           "title": "QwenLM/Qwen-SVG",
           "url": "https://github.com/QwenLM/Qwen-SVG",
-          "detail": "3,171 stars",
-          "value": 3171
+          "detail": "3,181 stars",
+          "value": 3181,
+          "facts": {
+            "stars": "3181",
+            "description": "",
+            "language": "",
+            "license": "",
+            "created": "2026-12-08T14:10:15Z",
+            "topics": ""
+          }
         },
         {
           "title": "RitOnchain/awesome-free-ai-apis",
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-          "detail": "2,790 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
-          "value": 2790,
-          "summary": "awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+          "detail": "2,795 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
+          "value": 2795,
+          "summary": "awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+          "facts": {
+            "stars": "2795",
+            "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+            "language": "Python",
+            "license": "",
+            "created": "2026-12-10T15:21:20Z",
+            "topics": "awesome-list,free-llm-api"
+          }
         },
         {
           "title": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "2,189 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
-          "value": 2189,
-          "summary": "ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+          "detail": "2,227 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
+          "value": 2227,
+          "summary": "ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+          "facts": {
+            "stars": "2227",
+            "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+            "language": "Python",
+            "license": "Apache-2.0",
+            "created": "2026-12-11T04:21:45Z",
+            "topics": "llama-cpp,local-ai,looped-transformer,mlx,music-generation,song-generation,text-to-audio,text-to-music,vllm"
+          }
         },
         {
           "title": "anomalyco/tear",
           "url": "https://github.com/anomalyco/tear",
-          "detail": "1,756 stars · Deterministic simulation and model-based testing. Verify your code.",
-          "value": 1756,
-          "summary": "tear: Deterministic simulation and model-based testing. Verify your code."
+          "detail": "1,762 stars · Deterministic simulation and model-based testing. Verify your code.",
+          "value": 1762,
+          "summary": "tear: Deterministic simulation and model-based testing. Verify your code.",
+          "facts": {
+            "stars": "1762",
+            "description": "Deterministic simulation and model-based testing. Verify your code.",
+            "language": "TypeScript",
+            "license": "MIT",
+            "created": "2026-12-10T17:27:35Z",
+            "topics": ""
+          }
         }
       ]
     },
@@ -1783,7 +1855,7 @@
       "label": "Top on Hacker News",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T09:49:14.317Z",
+      "fetchedAt": "2026-12-14T11:54:23.930Z",
       "credit": "Data: Hacker News",
       "creditUrl": "https://news.ycombinator.com/",
       "sourceUrl": "https://news.ycombinator.com/",
@@ -1791,62 +1863,112 @@
         {
           "title": "I’m leaving Canonical and planning to support open source software in Namibia",
           "url": "https://news.ycombinator.com/item?id=50882876",
-          "detail": "409 points",
-          "value": 409
+          "detail": "500 points",
+          "value": 500,
+          "facts": {
+            "origin": "https://vurt.org/articles/leaving-canonical/",
+            "points": "500",
+            "comments": "120"
+          }
         },
         {
           "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
           "url": "https://news.ycombinator.com/item?id=50880229",
-          "detail": "545 points",
-          "value": 545
+          "detail": "588 points",
+          "value": 588,
+          "facts": {
+            "origin": "https://gravitylinux.org/blog/m4-release/",
+            "points": "588",
+            "comments": "270"
+          }
         },
         {
-          "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
-          "url": "https://news.ycombinator.com/item?id=50843049",
-          "detail": "30 points",
-          "value": 30
+          "title": "Advent of NT4",
+          "url": "https://news.ycombinator.com/item?id=50888384",
+          "detail": "5 points",
+          "value": 5,
+          "facts": {
+            "origin": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+            "points": "5",
+            "comments": "2"
+          }
         },
         {
-          "title": "An Update from Woolworths Group",
-          "url": "https://news.ycombinator.com/item?id=50887013",
-          "detail": "13 points",
-          "value": 13
-        },
-        {
-          "title": "Ask HN: What are you working on? (December 2026)",
-          "url": "https://news.ycombinator.com/item?id=50880426",
-          "detail": "278 points",
-          "value": 278
-        },
-        {
-          "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-          "url": "https://news.ycombinator.com/item?id=50854572",
-          "detail": "84 points",
-          "value": 84
-        },
-        {
-          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-          "url": "https://news.ycombinator.com/item?id=50839932",
-          "detail": "357 points",
-          "value": 357
-        },
-        {
-          "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-          "url": "https://news.ycombinator.com/item?id=50851402",
-          "detail": "173 points",
-          "value": 173
-        },
-        {
-          "title": "Slatedb, Etcd in Rust",
-          "url": "https://news.ycombinator.com/item?id=50788156",
-          "detail": "60 points",
-          "value": 60
+          "title": "Soddy's Hexlet",
+          "url": "https://news.ycombinator.com/item?id=50852820",
+          "detail": "15 points",
+          "value": 15,
+          "facts": {
+            "origin": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
+            "points": "15",
+            "comments": "0"
+          }
         },
         {
           "title": "Loading the Dice in SQLite",
           "url": "https://news.ycombinator.com/item?id=50853562",
-          "detail": "8 points",
-          "value": 8
+          "detail": "26 points",
+          "value": 26,
+          "facts": {
+            "origin": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+            "points": "26",
+            "comments": "0"
+          }
+        },
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "url": "https://news.ycombinator.com/item?id=50880426",
+          "detail": "309 points",
+          "value": 309,
+          "facts": {
+            "origin": "",
+            "points": "309",
+            "comments": "1010"
+          }
+        },
+        {
+          "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+          "url": "https://news.ycombinator.com/item?id=50854572",
+          "detail": "117 points",
+          "value": 117,
+          "facts": {
+            "origin": "https://lasergrid.app/?from=rd-hn2",
+            "points": "117",
+            "comments": "67"
+          }
+        },
+        {
+          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "url": "https://news.ycombinator.com/item?id=50839932",
+          "detail": "378 points",
+          "value": 378,
+          "facts": {
+            "origin": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+            "points": "378",
+            "comments": "168"
+          }
+        },
+        {
+          "title": "New Written Message from Helen Keller Found in Montana",
+          "url": "https://news.ycombinator.com/item?id=50848756",
+          "detail": "10 points",
+          "value": 10,
+          "facts": {
+            "origin": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
+            "points": "10",
+            "comments": "0"
+          }
+        },
+        {
+          "title": "Slatedb, Etcd in Rust",
+          "url": "https://news.ycombinator.com/item?id=50788156",
+          "detail": "77 points",
+          "value": 77,
+          "facts": {
+            "origin": "https://github.com/slatedb/slatedb",
+            "points": "77",
+            "comments": "14"
+          }
         }
       ]
     },
@@ -1856,7 +1978,7 @@
       "label": "Trending AI models on Hugging Face",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T11:41:33.660Z",
+      "fetchedAt": "2026-12-14T11:54:37.041Z",
       "credit": "Data: Hugging Face",
       "creditUrl": "https://huggingface.co/",
       "sourceUrl": "https://huggingface.co/models?sort=trending",
@@ -1864,72 +1986,72 @@
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,439 likes · 290,818 downloads",
-          "value": 9439,
-          "summary": "Qwen4-35B-A3B is an AI model for image text to text, published by Qwen on Hugging Face, where 9,439 people have liked it."
+          "detail": "9,442 likes · 290,818 downloads",
+          "value": 9442,
+          "summary": "Qwen4-35B-A3B is an AI model for understanding images and text, published by Qwen on Hugging Face, where 9,442 people have liked it."
         },
         {
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "detail": "3,815 likes · 28,462,711 downloads",
-          "value": 3815,
-          "summary": "Qwen4-35B-A3B-GGUF is an AI model for image text to text, published by unsloth on Hugging Face, where 3,815 people have liked it."
+          "detail": "3,816 likes · 28,462,711 downloads",
+          "value": 3816,
+          "summary": "Qwen4-35B-A3B-GGUF is an AI model for understanding images and text, published by unsloth on Hugging Face, where 3,816 people have liked it."
         },
         {
           "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "detail": "2,131 likes · 4,099,129 downloads",
-          "value": 2131,
-          "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF is an AI model for image text to text, published by ISTA-DASLab on Hugging Face, where 2,131 people have liked it."
+          "detail": "2,134 likes · 4,099,129 downloads",
+          "value": 2134,
+          "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF is an AI model for understanding images and text, published by ISTA-DASLab on Hugging Face, where 2,134 people have liked it."
         },
         {
           "title": "ideogram-ai/Ideogram-4.6-dev",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-          "detail": "1,044 likes · 6,432 downloads",
-          "value": 1044,
-          "summary": "Ideogram-4.6-dev is an AI model for image to image, published by ideogram-ai on Hugging Face, where 1,044 people have liked it."
+          "detail": "1,045 likes · 6,432 downloads",
+          "value": 1045,
+          "summary": "Ideogram-4.6-dev is an AI model for editing images, published by ideogram-ai on Hugging Face, where 1,045 people have liked it."
         },
         {
           "title": "CohereLabs/cohere-transcribe-2.0",
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-          "detail": "987 likes · 26,424 downloads",
-          "value": 987,
-          "summary": "cohere-transcribe-2.0 is an AI model for automatic speech recognition, published by CohereLabs on Hugging Face, where 987 people have liked it."
+          "detail": "988 likes · 26,424 downloads",
+          "value": 988,
+          "summary": "cohere-transcribe-2.0 is an AI model for turning speech into text, published by CohereLabs on Hugging Face, where 988 people have liked it."
         },
         {
           "title": "Nanbeige/Nanbeige4.3-3B",
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
           "detail": "1,496 likes · 10,420 downloads",
           "value": 1496,
-          "summary": "Nanbeige4.3-3B is an AI model for text generation, published by Nanbeige on Hugging Face, where 1,496 people have liked it."
+          "summary": "Nanbeige4.3-3B is an AI model for writing and chatting, published by Nanbeige on Hugging Face, where 1,496 people have liked it."
         },
         {
           "title": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
           "detail": "654 likes · 3,428 downloads",
           "value": 654,
-          "summary": "ACE-Music-V1-Flash is an AI model for text to audio, published by ACE-Music on Hugging Face, where 654 people have liked it."
+          "summary": "ACE-Music-V1-Flash is an AI model for creating audio and music, published by ACE-Music on Hugging Face, where 654 people have liked it."
         },
         {
           "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
           "detail": "853 likes · 267,159 downloads",
           "value": 853,
-          "summary": "Ideogram-4.6-dev-Comfy is an AI model for image to image, published by ideogram-ai on Hugging Face, where 853 people have liked it."
+          "summary": "Ideogram-4.6-dev-Comfy is an AI model for editing images, published by ideogram-ai on Hugging Face, where 853 people have liked it."
         },
         {
           "title": "ukisai/Swift-Qwen4-35B-A3B",
           "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
           "detail": "449 likes · 2,184 downloads",
           "value": 449,
-          "summary": "Swift-Qwen4-35B-A3B is an AI model for image text to text, published by ukisai on Hugging Face, where 449 people have liked it."
+          "summary": "Swift-Qwen4-35B-A3B is an AI model for understanding images and text, published by ukisai on Hugging Face, where 449 people have liked it."
         },
         {
           "title": "GensPI/Vidu-S3",
           "url": "https://huggingface.co/GensPI/Vidu-S3",
           "detail": "679 likes · 0 downloads",
           "value": 679,
-          "summary": "Vidu-S3 is an AI model for image to video, published by GensPI on Hugging Face, where 679 people have liked it."
+          "summary": "Vidu-S3 is an AI model for turning images into video, published by GensPI on Hugging Face, where 679 people have liked it."
         }
       ]
     },
@@ -2521,68 +2643,138 @@
       "label": "Software flaws under active attack",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T11:41:33.377Z",
+      "fetchedAt": "2026-12-14T11:54:22.694Z",
       "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
       "creditUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "items": [
         {
           "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7",
+          "facts": {
+            "product": "Vite",
+            "cve": "CVE-2026-140097",
+            "added": "2026-12-11",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097"
+          },
           "detail": "added 11 Dec 2026",
           "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+          "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858",
+          "facts": {
+            "product": "JetBrains TeamCity",
+            "cve": "CVE-2026-136858",
+            "added": "2026-12-10",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858"
+          },
           "detail": "added 10 Dec 2026",
           "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "facts": {
+            "product": "Fortinet FortiAnalyzer and FortiManager",
+            "cve": "CVE-2026-147577",
+            "added": "2026-12-10",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577"
+          },
           "detail": "added 10 Dec 2026",
           "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Palo Alto Networks PAN-OS flaw under active attack (CVE-2026-0342)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "facts": {
+            "product": "Palo Alto Networks PAN-OS",
+            "cve": "CVE-2026-0342",
+            "added": "2026-12-10",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342"
+          },
           "detail": "added 10 Dec 2026",
           "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Microsoft Windows flaw under active attack (CVE-2026-105519)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+          "facts": {
+            "product": "Microsoft Windows",
+            "cve": "CVE-2026-105519",
+            "added": "2026-12-10",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519"
+          },
           "detail": "added 10 Dec 2026",
           "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Meta Platforms WhatsApp flaw under active attack (CVE-2026-23871)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+          "url": "https://www.whatsapp.com/security/advisories/2026",
+          "facts": {
+            "product": "Meta Platforms WhatsApp",
+            "cve": "CVE-2026-23871",
+            "added": "2026-12-09",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-23871"
+          },
           "detail": "added 9 Dec 2026",
           "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Linux Kernel flaw under active attack (CVE-2026-52910)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+          "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+          "facts": {
+            "product": "Linux Kernel",
+            "cve": "CVE-2026-52910",
+            "added": "2026-12-09",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52910"
+          },
           "detail": "added 9 Dec 2026",
           "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Microsoft .NET Framework flaw under active attack (CVE-2026-142748)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+          "facts": {
+            "product": "Microsoft .NET Framework",
+            "cve": "CVE-2026-142748",
+            "added": "2026-12-09",
+            "ransomware": "yes",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142748"
+          },
           "detail": "added 9 Dec 2026 · used by ransomware",
           "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: F5 BIG-IP APM flaw under active attack (CVE-2026-145717)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+          "url": "https://my.f5.com/manage/s/article/K000163963",
+          "facts": {
+            "product": "F5 BIG-IP APM",
+            "cve": "CVE-2026-145717",
+            "added": "2026-12-09",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145717"
+          },
           "detail": "added 9 Dec 2026",
           "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: F5 AI Guardrails and Red Team flaw under active attack (CVE-2026-144435)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+          "url": "https://my.f5.com/manage/s/article/K000163962",
+          "facts": {
+            "product": "F5 AI Guardrails and Red Team",
+            "cve": "CVE-2026-144435",
+            "added": "2026-12-09",
+            "ransomware": "no",
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144435"
+          },
           "detail": "added 9 Dec 2026",
           "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         }
@@ -5326,7 +5518,7 @@
       "label": "Show HN: new projects people built",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T09:49:14.317Z",
+      "fetchedAt": "2026-12-14T11:54:30.433Z",
       "credit": "Data: Hacker News",
       "creditUrl": "https://news.ycombinator.com/",
       "sourceUrl": "https://news.ycombinator.com/show",
@@ -5335,61 +5527,111 @@
           "title": "No Slop UI",
           "url": "https://news.ycombinator.com/item?id=50865101",
           "detail": "203 points on Show HN",
-          "value": 203
+          "value": 203,
+          "facts": {
+            "origin": "https://no-slop-ui.dev/",
+            "points": "203",
+            "comments": "134"
+          }
         },
         {
-          "title": "Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-          "url": "https://news.ycombinator.com/item?id=50868134",
-          "detail": "127 points on Show HN",
-          "value": 127
+          "title": "A logic puzzle game where you guide lasers with mirrors and portals",
+          "url": "https://news.ycombinator.com/item?id=50854572",
+          "detail": "117 points on Show HN",
+          "value": 117,
+          "facts": {
+            "origin": "https://lasergrid.app/?from=rd-hn2",
+            "points": "117",
+            "comments": "67"
+          }
         },
         {
           "title": "A mashup between array-oriented lang and Korean Hangul",
           "url": "https://news.ycombinator.com/item?id=50809004",
           "detail": "110 points on Show HN",
-          "value": 110
-        },
-        {
-          "title": "A logic puzzle game where you guide lasers with mirrors and portals",
-          "url": "https://news.ycombinator.com/item?id=50854572",
-          "detail": "84 points on Show HN",
-          "value": 84
+          "value": 110,
+          "facts": {
+            "origin": "https://garo-lang.interjectedfuture.com/",
+            "points": "110",
+            "comments": "40"
+          }
         },
         {
           "title": "Factorio-Like with Unreliable Components",
           "url": "https://news.ycombinator.com/item?id=50854081",
-          "detail": "20 points on Show HN",
-          "value": 20
+          "detail": "21 points on Show HN",
+          "value": 21,
+          "facts": {
+            "origin": "https://think-twice.me/public/rely/beta/",
+            "points": "21",
+            "comments": "10"
+          }
         },
         {
           "title": "Just Dashboard – a self-hosted control panel for a single Linux server",
           "url": "https://news.ycombinator.com/item?id=50885345",
-          "detail": "14 points on Show HN",
-          "value": 14
+          "detail": "20 points on Show HN",
+          "value": 20,
+          "facts": {
+            "origin": "https://github.com/JustDashboard/Just-Dashboard",
+            "points": "20",
+            "comments": "4"
+          }
         },
         {
           "title": "SuggestAPI – The discovery layer for modern commerce",
           "url": "https://news.ycombinator.com/item?id=50884005",
           "detail": "5 points on Show HN",
-          "value": 5
+          "value": 5,
+          "facts": {
+            "origin": "https://www.suggestapi.com/",
+            "points": "5",
+            "comments": "1"
+          }
+        },
+        {
+          "title": "Claude Code that calls you, with local speech and no API key",
+          "url": "https://news.ycombinator.com/item?id=50888478",
+          "detail": "4 points on Show HN",
+          "value": 4,
+          "facts": {
+            "origin": "https://github.com/Aayush-683/yap-fc",
+            "points": "4",
+            "comments": "0"
+          }
+        },
+        {
+          "title": "Image to 3D Models – Turn one image into a game-ready GLB",
+          "url": "https://news.ycombinator.com/item?id=50886635",
+          "detail": "3 points on Show HN",
+          "value": 3,
+          "facts": {
+            "origin": "https://imageto3dmodels.com",
+            "points": "3",
+            "comments": "0"
+          }
         },
         {
           "title": "Forward Tree – a Forward button that remembers every branch",
           "url": "https://news.ycombinator.com/item?id=50887248",
           "detail": "2 points on Show HN",
-          "value": 2
+          "value": 2,
+          "facts": {
+            "origin": "https://1vcian.me/ForwardTree/",
+            "points": "2",
+            "comments": "0"
+          }
         },
         {
           "title": "A word game that blends Wordle and Crossword",
           "url": "https://news.ycombinator.com/item?id=50886893",
           "detail": "2 points on Show HN",
-          "value": 2
-        },
-        {
-          "title": "Image to 3D Models – Turn one image into a game-ready GLB",
-          "url": "https://news.ycombinator.com/item?id=50886635",
-          "detail": "2 points on Show HN",
-          "value": 2
+          "value": 2,
+          "facts": {
+            "origin": "https://switchwords.app",
+            "points": "2",
+            "comments": "0"
+          }
         }
       ]
     },

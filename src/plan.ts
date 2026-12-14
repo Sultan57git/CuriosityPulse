@@ -7,15 +7,15 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
 import { CARDS_URL, SITE_URL, envNumber } from './config.ts';
-import { CARD_CREDIT, KIND, cardFile, renderCard } from './cards.ts';
+import { CARD_CREDIT, cardFile, renderCard } from './cards.ts';
 import { fetchApproval } from './lib/approvals.ts';
-import { photoFor } from './lib/photos.ts';
-import { makeStory } from './story.ts';
+import { techPost, type TechPost } from './techstory.ts';
 import { paths, readJson, writeJson } from './lib/store.ts';
 import type { Draft, Item, Photo } from './lib/types.ts';
 import { addDays, hhmm, nextTimes } from './schedule.ts';
 
 export const MAX_CANDIDATES = 8;
+const topicOf = (i: Item) => i.qid ?? i.title.toLowerCase();
 export const POSTS_PER_DAY = envNumber('POSTS_PER_DAY', 4); // first month: 4 a day
 export const MIN_PHOTO_POSTS = envNumber('MIN_PHOTO_POSTS', 2);
 const LETTERS = 'ABCDEFGH';
@@ -28,7 +28,7 @@ const LETTERS = 'ABCDEFGH';
 // Owner decision 2026-12-14 (later the same day): TechUpdate Daily is tech and AI only. Every other topic
 // is still collected for the private site but never offered as a post (weight 0 or missing).
 export const TOPIC_WEIGHT: Record<string, number> = {
-  ai: 10, launches: 10, github: 9, hn: 9, security: 8, packages: 6, dev: 6,
+  ai: 10, github: 9, security: 9, hn: 8, launches: 7, packages: 6, dev: 4,
 };
 
 export interface Candidate {
@@ -42,6 +42,8 @@ export interface Candidate {
   topics: string[];
   photo?: Photo;
   photoOf?: string;
+  /** First comment to add after posting: the source link(s) (captions carry no links). */
+  comment?: string;
 }
 
 export interface Plan {
@@ -115,51 +117,38 @@ async function main() {
     const approvedYesterday = await fetchApproval(addDays(date, -1));
     const yesterday = new Set((approvedYesterday?.posts ?? []).map((a) => prev?.candidates.find((c) => c.id === a.id)?.type).filter((x): x is string => !!x));
 
-    // Look up photos and stories for the most interesting drafts first (bounded number of API calls).
-    // Each post tells one story (src/story.ts): the photo's item when there is a photo.
-    const photos = new Map<string, { photo: Photo; title: string }>();
-    const stories = new Map<string, { text: string; told: boolean; lead: Item; summary?: string }>();
-    const pool = rank(drafts, () => false, yesterday).slice(0, 20); // every topic on the page, so photo posts are found
-    for (const d of pool) {
-      const hit = await photoFor(d.items ?? []);
-      if (hit) photos.set(d.id, { photo: hit.photo, title: hit.item.title });
-      const s = await makeStory(d, hit?.item);
-      if (s.skip) continue; // nothing safe and explained to tell
-      stories.set(d.id, { text: s.text, told: s.told, lead: s.lead, summary: s.summary });
-      if (hit && s.lead !== hit.item) photos.delete(d.id); // the photo must show what the story is about
+    // Tech posts (src/techstory.ts): one credible story each, gated for notability; weak drafts are dropped.
+    // If fewer than the day's posts pass, a second AI model and a second GitHub project are offered.
+    const posts = new Map<string, TechPost>();
+    const pool: Draft[] = [];
+    for (const d of rank(drafts, () => false, yesterday)) {
+      const p = await techPost(d);
+      if (!p) continue;
+      posts.set(d.id, p);
+      pool.push({ ...d, text: p.text, link: p.link, topics: [topicOf(p.lead)] });
     }
-    const hasPhoto = (d: Draft) => photos.has(d.id);
-    const told = (d: Draft) => !!stories.get(d.id)?.told;
-    const storyDrafts = pool.filter((d) => stories.has(d.id)).map((d) => ({ ...d, text: stories.get(d.id)!.text }));
-    const chosen = choose(rank(storyDrafts, hasPhoto, yesterday, told), hasPhoto, Math.max(MIN_PHOTO_POSTS * 2, 4));
+    for (const type of ['ai', 'github']) {
+      if (pool.length >= MAX_CANDIDATES - 1) break;
+      const d = drafts.find((x) => x.type === type);
+      const p = d ? await techPost(d, undefined, 1) : null;
+      if (d && p) {
+        const id = `${d.id}:2`;
+        posts.set(id, p);
+        pool.push({ ...d, id, text: p.text, link: p.link, topics: [topicOf(p.lead)] });
+      }
+    }
+    const chosen = rank(pool, () => false, yesterday).slice(0, MAX_CANDIDATES);
     plan = {
       date,
       createdAt: new Date().toISOString(),
       postsPerDay: POSTS_PER_DAY,
       minPhotoPosts: MIN_PHOTO_POSTS,
       times: nextTimes(prev?.times.map((t) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5))), Math.random, POSTS_PER_DAY).map(hhmm),
-      candidates: chosen.map((d, i) => {
-        const p = photos.get(d.id);
-        const t = p ? p.title.replace(/^(Art of the day|Wikimedia picture|Earth from space|\d{3,4}):\s*/, '') : '';
-        const photoOf = p ? (t.length > 80 ? t.slice(0, 77).replace(/\s+\S*$/, '') + '…' : t) : undefined;
-        return { id: LETTERS[i], draftId: d.id, type: d.type, title: d.title, text: caption(d, p?.photo, photoOf), link: d.link, topics: d.topics, photo: p?.photo, photoOf };
-      }),
+      candidates: chosen.map((d, i) => ({ id: LETTERS[i], draftId: d.id, type: d.type, title: d.title, text: d.text, link: d.link, topics: d.topics, comment: posts.get(d.id)!.comment })),
     };
-    // Tech stories rarely have a free photo: give every candidate without one our own image card.
+    // Tech stories rarely have a free photo: every candidate gets our own image card (src/cards.ts).
     for (const c of plan.candidates) {
-      if (c.photo) continue;
-      const d = chosen.find((x) => x.id === c.draftId)!;
-      const st = stories.get(d.id);
-      const lead = st?.lead ?? d.items?.[0];
-      if (!lead) continue;
-      const ok = await renderCard({
-        kind: KIND[c.type] ?? 'Tech',
-        headline: lead.title,
-        sub: st?.summary,
-        also: (d.items ?? []).filter((i) => i !== lead).slice(0, 2).map((i) => i.title.replace(/^Security alert:\s*/i, '')),
-        stat: lead.detail?.split(' · ')[0],
-        source: (d.credit ?? '').split('\n')[0].replace(/^Data( source)?:\s*/i, '').split(' · ')[0] || 'public data',
-      }, cardFile(date, c.id));
+      const ok = await renderCard(posts.get(c.draftId)!.card, cardFile(date, c.id));
       if (ok) c.photo = { url: `${CARDS_URL}/${date}-${c.id}.png`, credit: CARD_CREDIT, card: true, width: 1080, height: 1350 };
     }
     if (plan.candidates.length < plan.postsPerDay) throw new Error(`only ${plan.candidates.length} drafts available; need ${plan.postsPerDay}`);

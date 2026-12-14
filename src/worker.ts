@@ -21,7 +21,7 @@ interface Env {
   META_GRAPH_VERSION?: string;
 }
 
-interface Candidate { id: string; draftId: string; type: string; title: string; text: string; link: string; topics: string[]; photo?: { url: string; credit: string; page?: string } }
+interface Candidate { id: string; draftId: string; type: string; title: string; text: string; link: string; topics: string[]; photo?: { url: string; credit: string; page?: string; card?: boolean }; comment?: string }
 interface Plan { date: string; postsPerDay: number; minPhotoPosts: number; times: string[]; candidates: Candidate[] }
 export interface ApprovedPost { id: string; slot: number; time: string; at: string; status: 'manual' | 'scheduled' | 'missed' | 'failed'; postId?: string; error?: string; draftId: string; topics: string[] }
 export interface Approval { date: string; approvedAt: string; posts: ApprovedPost[] }
@@ -153,18 +153,18 @@ function approvedView(p: Plan, a: Approval): string {
   const cards = a.posts.map((x) => {
     const c = p.candidates.find((y) => y.id === x.id)!;
     return `<div class="card"><b>Post ${x.slot} · ${h(x.time)} Dhaka</b> · ${STATE[x.status]}${x.error ? `<div class="err muted">${h(x.error)}</div>` : ''}<div>${h(c.title)}</div>
-${c.photo ? `<img src="${h(c.photo.url)}" alt="" loading="lazy"><a class="btn" href="${h(c.photo.url)}" target="_blank" rel="noopener">Download photo</a>` : ''}<button type="button" class="copy" data-t="${h(c.text)}">Copy text</button>
-<details><summary>Show text</summary><pre>${h(c.text)}</pre></details></div>`;
+${c.photo ? `<img src="${h(c.photo.url)}" alt="" loading="lazy"><a class="btn" href="${h(c.photo.url)}" target="_blank" rel="noopener">Download photo</a>` : ''}<button type="button" class="copy" data-t="${h(c.text)}">Copy text</button>${c.comment ? `<button type="button" class="copy" data-t="${h(c.comment)}">Copy first comment (source link)</button>` : ''}
+<details><summary>Show text</summary><pre>${h(c.text)}${c.comment ? `\n\n— first comment —\n${h(c.comment)}` : ''}</pre></details></div>`;
   });
   const manual = a.posts.some((x) => x.status !== 'scheduled');
-  return `<h2>${h(p.date)}: approved ✓</h2>${manual ? '<p class="muted">To schedule by hand: Meta Business Suite → Planner → Create post → paste the text → add the photo → Schedule → the date and time shown.</p>' : ''}${cards.join('')}`;
+  return `<h2>${h(p.date)}: approved ✓</h2>${manual ? '<p class="muted">To schedule by hand: Meta Business Suite → Planner → Create post → paste the text → add the photo → Schedule → the date and time shown.</p>' : ''}<p class="muted">After each post goes live, add its first comment (the source link). Captions carry no links: Meta shows link-free captions more, and the source stays one tap away.</p>${cards.join('')}`;
 }
 
 function chooseView(p: Plan, error = ''): string {
   const need = Math.min(p.minPhotoPosts, p.candidates.filter((c) => c.photo).length);
   const cards = p.candidates.map((c) => `<label class="card"><div class="row"><input type="checkbox" name="id" value="${c.id}" data-photo="${c.photo ? 1 : 0}">
 <div><b>${c.id}</b> ${c.photo ? '📷' : '📝'} ${h(c.title)}</div></div>${c.photo ? `<img src="${h(c.photo.url)}" alt="" loading="lazy"><div class="muted">${h(c.photo.credit)}</div>` : ''}
-<details><summary>Show the full post</summary><pre>${h(c.text)}</pre></details></label>`).join('');
+<details><summary>Show the full post</summary><pre>${h(c.text)}${c.comment ? `\n\n— first comment —\n${h(c.comment)}` : ''}</pre></details></label>`).join('');
   return `<h2>Choose ${p.postsPerDay} posts for ${h(p.date)}</h2>
 <p class="muted">Times (Dhaka): ${p.times.map((t, i) => `${i + 1}) ${h(t)}`).join(' · ')}. At least ${need} with 📷. Chosen posts go out in the order shown.</p>
 ${error ? `<p class="err">${h(error)}</p>` : ''}

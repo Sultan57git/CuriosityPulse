@@ -66,7 +66,7 @@ export async function githubRising(now = new Date()): Promise<SourceResult> {
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
   const Resp = z.object({
     items: z.array(
-      z.object({ full_name: z.string(), html_url: z.string(), stargazers_count: z.number(), description: z.string().nullable() }),
+      z.object({ full_name: z.string(), html_url: z.string(), stargazers_count: z.number(), description: z.string().nullable(), language: z.string().nullable().optional(), license: z.object({ spdx_id: z.string().nullable().optional() }).nullable().optional(), created_at: z.string().optional(), topics: z.array(z.string()).optional() }),
     ),
   });
   const data = Resp.parse(
@@ -88,6 +88,7 @@ export async function githubRising(now = new Date()): Promise<SourceResult> {
       detail: `${num(r.stargazers_count)} stars` + (r.description ? ` · ${r.description.slice(0, 100)}` : ''),
       value: r.stargazers_count,
       summary: r.description ? `${r.full_name.split('/')[1]}: ${r.description.trim().replace(/\.?$/, '.')}` : undefined,
+      facts: { stars: String(r.stargazers_count), description: r.description ?? '', language: r.language ?? '', license: r.license?.spdx_id && r.license.spdx_id !== 'NOASSERTION' ? r.license.spdx_id : '', created: r.created_at ?? '', topics: (r.topics ?? []).join(',') },
     })),
   };
 }
@@ -96,7 +97,7 @@ export async function githubRising(now = new Date()): Promise<SourceResult> {
 
 export async function hackerNews(now = new Date()): Promise<SourceResult> {
   const ids = z.array(z.number()).parse(await getJson('https://hacker-news.firebaseio.com/v0/topstories.json'));
-  const Story = z.object({ id: z.number(), title: z.string(), score: z.number().optional(), url: z.string().optional(), type: z.string() });
+  const Story = z.object({ id: z.number(), title: z.string(), score: z.number().optional(), url: z.string().optional(), type: z.string(), descendants: z.number().optional() });
   const items: Item[] = [];
   for (const id of ids.slice(0, TOP_N + 5)) {
     if (items.length >= TOP_N) break;
@@ -107,6 +108,7 @@ export async function hackerNews(now = new Date()): Promise<SourceResult> {
       url: `https://news.ycombinator.com/item?id=${s.data.id}`,
       detail: s.data.score ? `${num(s.data.score)} points` : undefined,
       value: s.data.score,
+      facts: { origin: s.data.url ?? '', points: String(s.data.score ?? 0), comments: String(s.data.descendants ?? 0) },
     });
   }
   return {
@@ -126,14 +128,15 @@ export async function hackerNews(now = new Date()): Promise<SourceResult> {
 /** Show HN: new projects people built, ranked by Hacker News readers (added 2026-12-14, tech page). */
 export async function showHN(now = new Date()): Promise<SourceResult> {
   const ids = z.array(z.number()).parse(await getJson('https://hacker-news.firebaseio.com/v0/showstories.json'));
-  const Story = z.object({ id: z.number(), title: z.string(), score: z.number().optional(), type: z.string() });
+  const Story = z.object({ id: z.number(), title: z.string(), score: z.number().optional(), type: z.string(), url: z.string().optional(), descendants: z.number().optional() });
   const items: Item[] = [];
   for (const id of ids.slice(0, TOP_N + 5)) {
     if (items.length >= TOP_N) break;
     const s = Story.safeParse(await getJson(`https://hacker-news.firebaseio.com/v0/item/${id}.json`));
     if (!s.success || !safeTech(s.data.title)) continue;
     const title = s.data.title.replace(/^Show HN:\s*/i, '');
-    items.push({ title, url: `https://news.ycombinator.com/item?id=${s.data.id}`, detail: s.data.score ? `${num(s.data.score)} points on Show HN` : 'Show HN', value: s.data.score });
+    items.push({ title, url: `https://news.ycombinator.com/item?id=${s.data.id}`, detail: s.data.score ? `${num(s.data.score)} points on Show HN` : 'Show HN', value: s.data.score,
+      facts: { origin: s.data.url ?? '', points: String(s.data.score ?? 0), comments: String(s.data.descendants ?? 0) } });
   }
   items.sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
   return {
