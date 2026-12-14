@@ -3,7 +3,7 @@
 // Fixed templates, no AI. English only.
 
 import type { Latest } from './collect.ts';
-import { COUNTRIES, SITE_URL } from './config.ts';
+import { COUNTRIES, HASHTAG, SITE_URL } from './config.ts';
 import { niceDate } from './lib/format.ts';
 import { fetchApproval } from './lib/approvals.ts';
 import { isoDate, paths, readJson, writeJson } from './lib/store.ts';
@@ -35,7 +35,7 @@ function list(items: Item[]): string {
 function draft(date: string, type: string, title: string, items: Item[], _siteLink: string, credit: string, tags: string[]): Draft {
   const shown = items.slice(0, POST_ITEMS);
   const link = shown[0]?.url ?? '';
-  const text = `${title}\n\n${list(shown)}\n\nRead more: ${link}\n\n${credit}\n${['#CuriosityPulse', ...tags].join(' ')}`;
+  const text = `${title}\n\n${list(shown)}\n\nRead more: ${link}\n\n${credit}\n${[HASHTAG, ...tags].join(' ')}`;
   return { id: `${date}:${type}`, date, type, title, text, link, topics: shown.map(topicKey), items: shown, credit, tags };
 }
 

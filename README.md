@@ -1,8 +1,8 @@
-# CuriosityPulse: what the world is reading, searching, researching, building and following
+# TechUpdate Daily (formerly CuriosityPulse): what the tech world and everyone else are talking about
 
 A free daily view of what the world is reading, searching, researching, building and following, built only from open and official data.
 
-Working name: CuriosityPulse.
+Name: **TechUpdate Daily** (renamed from Curiosity Pulse on 2026-12-14; no exact US trademark found in a web search, owner to confirm on USPTO). Brand files: `brand/techupdate-*`. The repository, Worker URL and Facebook page address keep the old name until the owner changes them.
 
 - DNS showed no records for curiositypulse.com on 2026-11-14. That does not prove the domain is free: check availability, price and trademarks (USPTO, EUIPO, WIPO) before buying.
 - These .com names are already taken: openpulse, interestatlas, curiositymap, interestpulse, trendatlas.
@@ -398,7 +398,7 @@ Cloudflare Worker (src/worker.ts), the admin presses Approve on /admin
 
 How we work (owner decision, 2026-12-14):
 
-1. The **Curiosity Pulse** Facebook Page is the main product. The website exists to feed it.
+1. The **TechUpdate Daily** Facebook Page is the main product. The website exists to feed it.
 2. The Cloudflare site is private in practice (not indexed, not linked from posts) for at least two years; it keeps the lists and the **Ready to post** page for the admin.
 3. Every post is approved by the admin the evening before on `/admin` (section 11). Approved posts are scheduled on Facebook automatically once the Meta token is set; until then the page gives the exact texts, photos and times to schedule by hand.
 4. Posts use only data from credible, open or official sources, and only items that have already passed every filter on the site.

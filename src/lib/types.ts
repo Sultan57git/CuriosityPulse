@@ -67,6 +67,6 @@ export interface Draft {
   items?: Item[];
   /** Credit line(s), including any "not advice" note. */
   credit?: string;
-  /** Hashtags after #CuriosityPulse. */
+  /** Hashtags after the brand hashtag (config HASHTAG). */
   tags?: string[];
 }

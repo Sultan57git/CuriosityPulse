@@ -3,7 +3,7 @@
 import { cp, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { Latest, RunLog } from './collect.ts';
-import { COUNTRIES, DIST_DIR, LANGUAGES, SITE_NAME, SITE_URL } from './config.ts';
+import { CONTACT_URL, COUNTRIES, DIST_DIR, LANGUAGES, SITE_NAME, SITE_URL } from './config.ts';
 import { escapeHtml as h, niceDate } from './lib/format.ts';
 import { paths, readJson, writeText } from './lib/store.ts';
 import type { Draft, SourceResult } from './lib/types.ts';
@@ -39,8 +39,8 @@ function layout(title: string, body: string, path: string, description = 'What t
 <header class="top"><div class="wrap"><a class="brand" href="/"><span class="dot"></span>${SITE_NAME}</a><nav>${nav}</nav></div></header>
 <main class="wrap">${body}</main>
 <footer class="wrap foot">
-<p>${SITE_NAME} shows what people are interested in, from open and official data. Every item links to its source. No music, film or celebrity gossip. No scores or fixtures.</p>
-<p><a href="https://www.facebook.com/curiositypulse24" rel="noopener"><b>Follow on Facebook</b></a> · <a href="/about/">About &amp; takedowns</a> · <a href="/privacy/">Privacy</a> · <a href="/status/">Pipeline status</a> · <a href="/methodology/">Methodology</a></p>
+<p>${SITE_NAME} shows what the tech world and everyone else are talking about, from open and official data. Every item links to its source.</p>
+<p><a href="${CONTACT_URL}" rel="noopener"><b>Follow on Facebook</b></a> · <a href="/about/">About &amp; takedowns</a> · <a href="/privacy/">Privacy</a> · <a href="/status/">Pipeline status</a> · <a href="/methodology/">Methodology</a></p>
 </footer>
 </body>
 </html>
@@ -232,7 +232,7 @@ const about = layout(
 <div class="prose">
 <p>${SITE_NAME} is a free daily view of what the world is reading, searching, researching and building, built only from open and official data. It also posts daily lists on the ${SITE_NAME} Facebook Page.</p>
 <h2>Takedowns</h2>
-<p>If an item should not appear, send the page link and the item name through a message to our <a href="https://www.facebook.com/curiositypulse24">Facebook Page</a>. Named items are hidden on the next update and removed from posts.</p>
+<p>If an item should not appear, send the page link and the item name through a message to our <a href="${CONTACT_URL}">Facebook Page</a>. Named items are hidden on the next update and removed from posts.</p>
 </div>`,
   '/about/',
 );

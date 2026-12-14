@@ -31,7 +31,7 @@ test('story: one item told in plain words; politics, adult and unexplained names
   assert.match(s.text, /^👀 Why is the United States reading about Coleman Owen\?\n\nColeman Owen is an American football/);
   assert.match(s.text, /Also trending:\n• Jeremiah Smith/);
   assert.doesNotMatch(s.text, /Eisenkot|Velez/);
-  assert.match(s.text, /Summary: Wikipedia \(CC BY-SA\)\n#CuriosityPulse #Wikipedia$/);
+  assert.match(s.text, /Summary: Wikipedia \(CC BY-SA\)\n#TechUpdateDaily #Wikipedia$/);
 
   const none = await makeStory(draft('reading', [it('Karen Velez')]), undefined, async () => null);
   assert.equal(none.skip, true);

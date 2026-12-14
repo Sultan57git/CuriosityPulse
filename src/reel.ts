@@ -76,8 +76,8 @@ async function main() {
     parts.push(`s${i}.mp4`);
   }
   // Closing card.
-  await writeFile(join(dir, 'end.txt'), 'Curiosity Pulse\nFollow for daily facts\nfrom trusted data');
-  ff(['-f', 'lavfi', '-t', '3', '-i', `color=c=0xd9480f:s=${W}x${H}:r=30`, '-vf',
+  await writeFile(join(dir, 'end.txt'), 'TechUpdate Daily\nFollow for daily tech\nfrom trusted sources');
+  ff(['-f', 'lavfi', '-t', '3', '-i', `color=c=0x0b1220:s=${W}x${H}:r=30`, '-vf',
     'drawtext=fontfile=font.ttf:textfile=end.txt:fontsize=72:fontcolor=white:x=(w-text_w)/2:y=(h-text_h)/2:line_spacing=24,format=yuv420p',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', 'end.mp4'], dir);
   parts.push('end.mp4');
@@ -86,11 +86,11 @@ async function main() {
   ff(['-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', '-movflags', '+faststart', file], dir);
 
   const reelCaption = [
-    `This week on Curiosity Pulse: ${slides.map((c) => c.photoOf ?? c.type).join(' · ')}`,
+    `This week on TechUpdate Daily: ${slides.map((c) => c.photoOf ?? c.type).join(' · ')}`,
     '',
     ...slides.map((c) => `📷 ${c.photo!.credit}`),
     '',
-    '#CuriosityPulse #Reels #Science #Learning',
+    '#TechUpdateDaily #Reels #Tech #AI',
   ].join('\n');
   await writeFile(resolve('out', `reel-${date}.txt`), reelCaption);
   if (bodyPath) {

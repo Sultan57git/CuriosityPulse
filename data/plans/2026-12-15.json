@@ -1,13 +1,13 @@
 {
   "date": "2026-12-15",
-  "createdAt": "2026-12-14T10:01:41.628Z",
+  "createdAt": "2026-12-14T10:59:38.979Z",
   "postsPerDay": 4,
   "minPhotoPosts": 2,
   "times": [
-    "04:15",
-    "14:55",
-    "19:53",
-    "21:53"
+    "04:31",
+    "14:05",
+    "19:09",
+    "22:00"
   ],
   "candidates": [
     {
@@ -15,7 +15,7 @@
       "draftId": "2026-12-14:launches",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 Google Antigravity v2.39.0 (Product Hunt).\n\nGoogle Antigravity v2.39.0: Fork conversations and bring your own Gemini API key.\n\nAlso worth knowing:\n• Jason AI GTM Harness (Product Hunt)\n• Doc2Doodle (Product Hunt)\n\n🔗 Read more: https://www.producthunt.com/products/google-antigravity\n\nData: Product Hunt · Hacker News\n#CuriosityPulse #Tech #ProductHunt #Startups",
+      "text": "🚀 Google Antigravity v2.39.0 (Product Hunt).\n\nGoogle Antigravity v2.39.0: Fork conversations and bring your own Gemini API key.\n\nAlso worth knowing:\n• Jason AI GTM Harness (Product Hunt)\n• Doc2Doodle (Product Hunt)\n\n🔗 Read more: https://www.producthunt.com/products/google-antigravity\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
       "link": "https://www.producthunt.com/products/google-antigravity",
       "topics": [
         "google antigravity v2.39.0",
@@ -30,7 +30,7 @@
       "draftId": "2026-12-14:github",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ tiann/iDroid (12,213 stars).\n\niDroid: Open an app. You're in iOS.\n\nAlso worth knowing:\n• RitOnchain/awesome-claude-trading (4,542 stars)\n• 51bodila/quant-trading-math (3,844 stars)\n\n🔗 Read more: https://github.com/tiann/iDroid\n\nData: GitHub\n#CuriosityPulse #Tech #GitHub #OpenSource",
+      "text": "⭐ tiann/iDroid (12,213 stars).\n\niDroid: Open an app. You're in iOS.\n\nAlso worth knowing:\n• RitOnchain/awesome-claude-trading (4,542 stars)\n• 51bodila/quant-trading-math (3,844 stars)\n\n🔗 Read more: https://github.com/tiann/iDroid\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
       "link": "https://github.com/tiann/iDroid",
       "topics": [
         "tiann/idroid",
@@ -45,7 +45,7 @@
       "draftId": "2026-12-14:news",
       "type": "news",
       "title": "📰 In the news",
-      "text": "📰 Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.\n\nThe World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026. The match took place from 24 November to 12 December 2026 in Cologny, Geneva, Switzerland.\n\nAlso worth knowing:\n• Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards. (Wikipedia: In the…\n\n🔗 Read more: https://en.wikipedia.org/wiki/World_Chess_Championship_2026\n\nData: Wikipedia, In the news (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #News",
+      "text": "📰 Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.\n\nThe World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026. The match took place from 24 November to 12 December 2026 in Cologny, Geneva, Switzerland.\n\nAlso worth knowing:\n• Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards. (Wikipedia: In the…\n\n🔗 Read more: https://en.wikipedia.org/wiki/World_Chess_Championship_2026\n\nData: Wikipedia, In the news (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #News",
       "link": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
       "topics": [
         "javokhir sindarov defeats gukesh dommaraju to win the world chess championship.",
@@ -58,7 +58,7 @@
       "draftId": "2026-12-14:ai",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Qwen/Qwen4-35B-A3B (9,413 likes).\n\nAlso worth knowing:\n• unsloth/Qwen4-35B-A3B-GGUF (3,804 likes)\n• LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n\n🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#CuriosityPulse #Tech #AI #MachineLearning",
+      "text": "🤖 Qwen/Qwen4-35B-A3B (9,413 likes).\n\nAlso worth knowing:\n• unsloth/Qwen4-35B-A3B-GGUF (3,804 likes)\n• LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n\n🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
         "qwen/qwen4-35b-a3b",
@@ -73,7 +73,7 @@
       "draftId": "2026-12-14:reading",
       "type": "reading",
       "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
-      "text": "👀 Why is Canada reading about NXT TLC: Tables, Ladders & Chairs?\n\nThe 2026 NXT TLC: Tables, Ladders & Chairs, also promoted as NXT TLC: Tables, Ladders & Chairs Orlando, was a professional wrestling premium live event (PLE) and television special produced by WWE, held for wrestlers from the promotion's developmental brand, NXT. It was NXT's first TLC: Tables, Ladders & Chairs, and WWE's 13th…\n\n📈 Its Wikipedia page had about 4,400 views in Canada on 13 Dec 2026.\n\n🔗 Read more: https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #Wikipedia #Trending",
+      "text": "👀 Why is Canada reading about NXT TLC: Tables, Ladders & Chairs?\n\nThe 2026 NXT TLC: Tables, Ladders & Chairs, also promoted as NXT TLC: Tables, Ladders & Chairs Orlando, was a professional wrestling premium live event (PLE) and television special produced by WWE, held for wrestlers from the promotion's developmental brand, NXT. It was NXT's first TLC: Tables, Ladders & Chairs, and WWE's 13th…\n\n📈 Its Wikipedia page had about 4,400 views in Canada on 13 Dec 2026.\n\n🔗 Read more: https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #Wikipedia #Trending",
       "link": "https://en.wikipedia.org/wiki/Karen_Velez",
       "topics": [
         "Q3938546",
@@ -88,7 +88,7 @@
       "draftId": "2026-12-14:searching",
       "type": "searching",
       "title": "🔎 What the United States searched on 14 Dec 2026",
-      "text": "🔎 The United States is searching for \"Fred Vasseur\". Here is why.\n\nFrédéric Jean Henri Vasseur is a French motorsport executive, businessman and engineer. Since 2023, Vasseur has served as team principal of Ferrari in Formula One; he previously served as team principal of Renault, Sauber and Alfa Romeo.\n\n📈 200+ searches on Google in the United States on 14 Dec 2026.\n\nAlso trending:\n• Symptoms of COVID-19 (500+ searches)\n• Florida State Seminoles football (200+ searches)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Fred_Vasseur\n\nData source: Google Trends (trends.google.com)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #GoogleTrends #Trending",
+      "text": "🔎 The United States is searching for \"Fred Vasseur\". Here is why.\n\nFrédéric Jean Henri Vasseur is a French motorsport executive, businessman and engineer. Since 2023, Vasseur has served as team principal of Ferrari in Formula One; he previously served as team principal of Renault, Sauber and Alfa Romeo.\n\n📈 200+ searches on Google in the United States on 14 Dec 2026.\n\nAlso trending:\n• Symptoms of COVID-19 (500+ searches)\n• Florida State Seminoles football (200+ searches)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Fred_Vasseur\n\nData source: Google Trends (trends.google.com)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #GoogleTrends #Trending",
       "link": "https://trends.google.com/trending?geo=US",
       "topics": [
         "Q21634600",
@@ -101,7 +101,7 @@
       "draftId": "2026-12-14:sport",
       "type": "sport",
       "title": "⚽ Trending in sports",
-      "text": "⚽ Jeremiah Smith is one of the most-followed sports stories right now.\n\nJeremiah Javon Smith is an American college football wide receiver for the Ohio State Buckeyes.\n\n📈 About 71,000 views on Wikipedia.\n\nAlso trending:\n• Diego Lopes (fighter) (about 73,000 views)\n• Alex Pereira (about 36,000 views)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #Sports #Trending\n📷 Jeremiah Smith (American football). Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
+      "text": "⚽ Jeremiah Smith is one of the most-followed sports stories right now.\n\nJeremiah Javon Smith is an American college football wide receiver for the Ohio State Buckeyes.\n\n📈 About 71,000 views on Wikipedia.\n\nAlso trending:\n• Diego Lopes (fighter) (about 73,000 views)\n• Alex Pereira (about 36,000 views)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #Sports #Trending\n📷 Jeremiah Smith (American football). Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
       "link": "https://en.wikipedia.org/wiki/UFC_335",
       "topics": [
         "Q141219932",
@@ -124,7 +124,7 @@
       "draftId": "2026-12-14:history",
       "type": "history",
       "title": "📜 On this day, 15 Dec",
-      "text": "📜 On this day, 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n\nVenera 7 was a Soviet spacecraft, part of the Venera series of probes to Venus. When it landed on the Venusian surface on 15 December 1970, it became the first spacecraft to execute a successful soft landing on another planet and the first to transmit data from there back to Earth.\n\nAlso worth knowing:\n• 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto\n• 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer…\n\n🔗 Read more: https://en.wikipedia.org/wiki/Venera_7\n\nData: Wikipedia (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay\n📷 The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…. Photo: USSR Post via Wikimedia Commons, Public domain",
+      "text": "📜 On this day, 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n\nVenera 7 was a Soviet spacecraft, part of the Venera series of probes to Venus. When it landed on the Venusian surface on 15 December 1970, it became the first spacecraft to execute a successful soft landing on another planet and the first to transmit data from there back to Earth.\n\nAlso worth knowing:\n• 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto\n• 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer…\n\n🔗 Read more: https://en.wikipedia.org/wiki/Venera_7\n\nData: Wikipedia (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay\n📷 The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…. Photo: USSR Post via Wikimedia Commons, Public domain",
       "link": "https://en.wikipedia.org/wiki/Venera_7",
       "topics": [
         "1970: the soviet spacecraft venera 7 touched down on the surface of venus, making the first successful landing of a spacecraft on another planet.",

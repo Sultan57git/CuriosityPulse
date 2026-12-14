@@ -3,6 +3,7 @@
 // the source's own words (Wikipedia summary, or the official page's description), never written by AI.
 // Layout: hook → 2–3 sentences that explain → why it is trending (the data) → also → link → credits.
 
+import { HASHTAG } from './config.ts';
 import { getJson, getText } from './lib/http.ts';
 import { adultOrGambling } from './lib/filter/sensitive.ts';
 import type { Draft, Item } from './lib/types.ts';
@@ -150,7 +151,7 @@ export function storyText(d: Draft, lead: Item, ex: Explanation | null, alsoItem
   const also = others.length ? `Also ${TREND.has(d.type) ? 'trending' : 'worth knowing'}:\n${others.map((o) => `• ${short(factLine(o).replace(/\.$/, ''), 110)}`).join('\n')}` : '';
   const credit = [d.credit ?? '', ex?.from ? `Summary: ${ex.from}` : ''].filter(Boolean).join('\n');
   const link = ex?.url && /trends\.google/.test(lead.url) ? ex.url : lead.url;
-  return [headline, story, fact, dataLine(d, lead), also, `🔗 Read more: ${link}`, `${credit}\n${['#CuriosityPulse', ...(d.tags ?? [])].join(' ')}`]
+  return [headline, story, fact, dataLine(d, lead), also, `🔗 Read more: ${link}`, `${credit}\n${[HASHTAG, ...(d.tags ?? [])].join(' ')}`]
     .filter(Boolean)
     .join('\n\n');
 }

@@ -139,7 +139,7 @@ function page(title: string, body: string): Response {
   });
 }
 
-const loginPage = (msg = '') => page('Admin login', `<h1>Curiosity Pulse admin</h1>${msg ? `<p class="err">${h(msg)}</p>` : ''}
+const loginPage = (msg = '') => page('Admin login', `<h1>TechUpdate Daily admin</h1>${msg ? `<p class="err">${h(msg)}</p>` : ''}
 <form method="post" action="/admin/login"><input type="password" name="password" autocomplete="current-password" placeholder="Password" required autofocus><button>Log in</button></form>`);
 
 const STATE: Record<ApprovedPost['status'], string> = {
@@ -179,7 +179,7 @@ n.textContent=on.length+' of ${p.postsPerDay} chosen · '+ph+' with photo';go.di
 const COPY_JS = `<script>document.addEventListener('click',async e=>{const b=e.target.closest('button.copy');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent='Copied ✓'}catch{b.textContent='Copy failed'}setTimeout(()=>b.textContent='Copy text',2000)});</script>`;
 
 async function adminHome(env: Env, url: URL): Promise<Response> {
-  const parts = [`<h1>Curiosity Pulse admin</h1><p class="muted">Dhaka today: ${dhakaDate()} · ${autoPosting(env) ? 'Facebook auto-scheduling: on' : 'Facebook auto-scheduling: off (schedule by hand)'} · <a href="/admin/logout">Log out</a></p>`];
+  const parts = [`<h1>TechUpdate Daily admin</h1><p class="muted">Dhaka today: ${dhakaDate()} · ${autoPosting(env) ? 'Facebook auto-scheduling: on' : 'Facebook auto-scheduling: off (schedule by hand)'} · <a href="/admin/logout">Log out</a></p>`];
   const error = url.searchParams.get('error') ?? '';
   if (error) parts.push(`<p class="err">${h(error)}</p>`);
   let waiting = false;
