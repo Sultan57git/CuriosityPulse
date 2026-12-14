@@ -283,7 +283,7 @@ test('safety: CPSC titles are shortened, the hazard goes into the detail', () =>
 
 test('learn: Wiktionary word of the day is parsed', () => {
   const html = '<span id="WOTD-rss-title">bestiary</span><li id="WOTD-rss-description"> A medieval <a>treatise</a> of beasts .</li>';
-  assert.equal(parseWordOfTheDay(html)[0].title, 'Word of the day: bestiary, A medieval treatise of beasts.');
+  assert.equal(parseWordOfTheDay(html)[0].title, 'Word to know: bestiary, A medieval treatise of beasts.');
 });
 
 test('drought share and travel advisories, newest first', () => {

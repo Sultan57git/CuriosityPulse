@@ -34,7 +34,7 @@ export async function featuredArticle(now = new Date()): Promise<SourceResult> {
   const f = await featuredFeed(now);
   const t = f.tfa;
   const items: Item[] = t?.titles?.normalized && t.content_urls?.desktop?.page && !sensitiveTitle(t.titles.normalized) && !adultOrGambling(t.titles.normalized)
-    ? [{ title: `Today's featured Wikipedia article: ${t.titles.normalized}`, url: t.content_urls.desktop.page, detail: t.description ? clean(t.description) : 'chosen by Wikipedia editors' }]
+    ? [{ title: `Featured Wikipedia article: ${t.titles.normalized}`, url: t.content_urls.desktop.page, detail: t.description ? clean(t.description) : 'chosen by Wikipedia editors' }]
     : [];
   return { ...base('learn:featured', 'Wikipedia', "Today's featured article", 'Data: Wikipedia (CC BY-SA)', 'https://en.wikipedia.org/wiki/Wikipedia:Today%27s_featured_article', 'https://en.wikipedia.org/wiki/Main_Page', now), dataDate: isoDate(now), items };
 }
@@ -44,7 +44,7 @@ export async function pictureOfTheDay(now = new Date()): Promise<SourceResult> {
   const img = f.image;
   const text = img?.description?.text ? clean(img.description.text) : '';
   const items: Item[] = img?.file_page && text && !adultOrGambling(text)
-    ? [{ title: `Picture of the day: ${text.length > 140 ? text.slice(0, 137).replace(/\s+\S*$/, '') + '…' : text}`, url: img.file_page, detail: 'Wikimedia Commons', commonsFile: img.title }]
+    ? [{ title: `Wikimedia picture: ${text.length > 140 ? text.slice(0, 137).replace(/\s+\S*$/, '') + '…' : text}`, url: img.file_page, detail: 'Wikimedia Commons', commonsFile: img.title }]
     : [];
   return { ...base('learn:picture', 'Wikimedia Commons', 'Picture of the day', 'Data: Wikimedia Commons', 'https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day', 'https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day', now), dataDate: isoDate(now), items };
 }
@@ -61,13 +61,15 @@ export function historyEvents(events: { text: string; year: number; pages?: { ti
 }
 
 export async function onThisDay(now = new Date()): Promise<SourceResult> {
-  const [, m, d] = isoDate(now).split('-');
+  // Posts are approved the evening before and go out the next day, so fetch tomorrow's anniversaries.
+  const day = isoDate(new Date(now.getTime() + 86_400_000));
+  const [, m, d] = day.split('-');
   const Ev = z.object({ text: z.string(), year: z.number(), pages: z.array(z.any()).optional() });
   const r = z.object({ selected: z.array(Ev).optional(), events: z.array(Ev).optional() })
     .parse(await getJson(`https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/all/${m}/${d}`, { timeoutMs: 60_000 }));
   return {
     ...base('history:onthisday', 'Wikipedia', 'On this day in history', 'Data: Wikipedia (CC BY-SA)', 'https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries', 'https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries', now),
-    dataDate: isoDate(now),
+    dataDate: day,
     items: historyEvents([...(r.selected ?? []), ...(r.events ?? [])].filter((e, i, a) => a.findIndex((x) => x.text === e.text) === i)),
   };
 }
@@ -137,7 +139,7 @@ export function parseWordOfTheDay(html: string): Item[] {
   const meaning = clean(html.slice(html.indexOf('>', i) + 1, end > i ? end : i + 2000)).replace(/\s+([,.;:)])/g, '$1').replace(/\(\s+/g, '(');
   const word = clean(t[1]);
   return [{
-    title: `Word of the day: ${word}${meaning ? `, ${meaning.length > 140 ? meaning.slice(0, 137).replace(/\s+\S*$/, '') + '…' : meaning}` : ''}`,
+    title: `Word to know: ${word}${meaning ? `, ${meaning.length > 140 ? meaning.slice(0, 137).replace(/\s+\S*$/, '') + '…' : meaning}` : ''}`,
     url: `https://en.wiktionary.org/wiki/${encodeURIComponent(word.replace(/ /g, '_'))}`,
     detail: 'Wiktionary',
   }];
@@ -160,7 +162,7 @@ export async function chessPuzzle(now = new Date()): Promise<SourceResult> {
   return {
     ...base('learn:puzzle', 'Lichess', 'Chess puzzle of the day', 'Data: Lichess (CC0)', 'https://database.lichess.org/', 'https://lichess.org/training/daily', now),
     dataDate: isoDate(now),
-    items: [{ title: `Chess puzzle of the day (rating ${r.puzzle.rating})${themes.length ? `: ${themes.join(', ')}` : ''}`, url: `https://lichess.org/training/${r.puzzle.id}`, detail: 'free on Lichess' }],
+    items: [{ title: `Chess puzzle (rating ${r.puzzle.rating})${themes.length ? `: ${themes.join(', ')}` : ''}`, url: `https://lichess.org/training/${r.puzzle.id}`, detail: 'free on Lichess' }],
   };
 }
 

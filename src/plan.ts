@@ -135,7 +135,7 @@ async function main() {
       times: nextTimes(prev?.times.map((t) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5))), Math.random, POSTS_PER_DAY).map(hhmm),
       candidates: chosen.map((d, i) => {
         const p = photos.get(d.id);
-        const t = p ? p.title.replace(/^(Art of the day|Picture of the day|Earth from space|\d{3,4}):\s*/, '') : '';
+        const t = p ? p.title.replace(/^(Art of the day|Wikimedia picture|Earth from space|\d{3,4}):\s*/, '') : '';
         const photoOf = p ? (t.length > 80 ? t.slice(0, 77).replace(/\s+\S*$/, '') + '…' : t) : undefined;
         return { id: LETTERS[i], draftId: d.id, type: d.type, title: d.title, text: caption(d, p?.photo, photoOf), link: d.link, topics: d.topics, photo: p?.photo, photoOf };
       }),

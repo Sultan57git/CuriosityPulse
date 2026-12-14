@@ -76,7 +76,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   // 2. Searching: trending searches, US first.
   const searching = firstWith(latest, 'google-trends', (x) => fresh(x.items), 3);
   if (searching) {
-    out.push(draft(today, 'searching', `🔎 What ${countryPhrase(countryName(searching.iso2))} is searching today`, searching.items,
+    out.push(draft(today, 'searching', `🔎 What ${countryPhrase(countryName(searching.iso2))} searched on ${niceDate((searching.src.fetchedAt ?? today).slice(0, 10))}`, searching.items,
       `${SITE_URL}/c/${searching.iso2.toLowerCase()}/`, `${searching.src.credit} (trends.google.com)`, ['#GoogleTrends', '#Trending']));
   }
 
@@ -95,7 +95,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     }
   }
   if (sportItems.length >= 3) {
-    out.push(draft(today, 'sport', '⚽ What sports fans are following today', sportItems, `${SITE_URL}/c/us/`,
+    out.push(draft(today, 'sport', '⚽ Trending in sports', sportItems, `${SITE_URL}/c/us/`,
       [...credits].join(' · '), ['#Sports', '#Trending']));
   }
 
@@ -120,7 +120,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ...arxivFirst,
   ]);
   if (science.items.length >= 3) {
-    out.push(draft(today, 'research', '🔬 New in science today', science.items, `${SITE_URL}/worldwide/#research`,
+    out.push(draft(today, 'research', '🔬 New in science', science.items, `${SITE_URL}/worldwide/#research`,
       creditOf([...new Set(science.keys)], science.items).replace('arXiv metadata (CC0)', 'arXiv metadata (CC0), not endorsed by arXiv'), ['#Science', '#Research']));
   }
 
@@ -134,7 +134,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ['tech:pypi', first('tech:pypi')],
   ]);
   if (tech.items.length >= 3) {
-    out.push(draft(today, 'tech', '🚀 Tech & AI: what is rising today', tech.items, `${SITE_URL}/worldwide/#building`,
+    out.push(draft(today, 'tech', '🚀 Tech & AI: what is rising', tech.items, `${SITE_URL}/worldwide/#building`,
       creditOf([...new Set(tech.keys)], tech.items), ['#Tech', '#AI']));
   }
 
@@ -151,7 +151,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ['space:launches', first('space:launches', 2).slice(1)],
   ]);
   if (space.items.length >= 3) {
-    out.push(draft(today, 'space', '🛰️ Space today', space.items, `${SITE_URL}/worldwide/#space`,
+    out.push(draft(today, 'space', '🛰️ Space this week', space.items, `${SITE_URL}/worldwide/#space`,
       creditOf([...new Set(space.keys)], space.items), ['#Space', '#Astronomy']));
   }
 
@@ -180,11 +180,12 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   ], 'earth', ['#Earth', '#Nature']);
 
   // 9. History: selected "On this day" events (violent events are left out).
-  const day = niceDate(today).replace(/\s*\d{4}$/, '');
+  // The history list is fetched for the day the post goes out (tomorrow), see onThisDay().
+  const day = niceDate(s['history:onthisday']?.dataDate ?? today).replace(/\s*\d{4}$/, '');
   topic('history', `📜 On this day, ${day}`, [['history:onthisday', first('history:onthisday', 5)]], 'history', ['#History', '#OnThisDay']);
 
   // 10. Learn: featured article, picture of the day, artwork, researchers explain, NSF news.
-  topic('learn', '🎓 Learn something today', [
+  topic('learn', '🎓 Learn something new', [
     ['learn:word', first('learn:word')],
     ['learn:art', first('learn:art')],
     ['learn:featured', first('learn:featured')],
@@ -203,7 +204,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   ], 'books', ['#Books', '#Reading']);
 
   // 12. Developers: links picked by developers and the top programming questions.
-  topic('dev', '💻 For developers today', [
+  topic('dev', '💻 For developers', [
     ['dev:releases', first('dev:releases', 2)],
     ['dev:lobsters', first('dev:lobsters', 2)],
     ['dev:stackoverflow', first('dev:stackoverflow', 2)],
@@ -248,7 +249,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   topic('civic', '🏛️ New US federal rules', [['civic:rules', first('civic:rules', 4)]], 'civic', ['#USGov', '#FederalRegister']);
 
   // 19. Europe: new medicine, disease news, product and food alerts, euro-area numbers (official EU data).
-  topic('eu', '🇪🇺 Europe today', [
+  topic('eu', '🇪🇺 Europe this week', [
     ['eu:ema', first('eu:ema')],
     ['eu:ecdc', first('eu:ecdc')],
     ['eu:safety-gate', first('eu:safety-gate')],
