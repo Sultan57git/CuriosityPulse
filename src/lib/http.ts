@@ -36,6 +36,8 @@ export interface FetchOptions {
   headers?: Record<string, string>;
   timeoutMs?: number;
   retries?: number;
+  /** POST with a JSON body (used only where an API asks for it, e.g. BLS). */
+  jsonBody?: unknown;
 }
 
 async function doFetch(url: string, opts: FetchOptions): Promise<Response> {
@@ -45,7 +47,9 @@ async function doFetch(url: string, opts: FetchOptions): Promise<Response> {
     let res: Response;
     try {
       res = await fetch(url, {
-        headers: { 'User-Agent': USER_AGENT, 'Api-User-Agent': USER_AGENT, ...opts.headers },
+        method: opts.jsonBody === undefined ? 'GET' : 'POST',
+        body: opts.jsonBody === undefined ? undefined : JSON.stringify(opts.jsonBody),
+        headers: { 'User-Agent': USER_AGENT, 'Api-User-Agent': USER_AGENT, ...(opts.jsonBody === undefined ? {} : { 'Content-Type': 'application/json' }), ...opts.headers },
         signal: AbortSignal.timeout(opts.timeoutMs ?? 30_000),
       });
     } catch (e) {

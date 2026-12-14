@@ -13,6 +13,10 @@ import { historyEvents, parseFeed } from '../src/sources/learn.ts';
 import { recallItems } from '../src/sources/health.ts';
 import { strongestQuakes } from '../src/sources/earth.ts';
 import { authorName } from '../src/sources/books.ts';
+import { co2Items, globalTempItems, warningCounts } from '../src/sources/climate.ts';
+import { blsItems } from '../src/sources/economy.ts';
+import { cpscItems } from '../src/sources/safety.ts';
+import { parseWordOfTheDay } from '../src/sources/learn.ts';
 
 const NOW = new Date('2026-12-14T06:00:00Z');
 
@@ -105,8 +109,8 @@ test('social: off by default, gap of 1 h, no repeat within 7 days, daily cap', (
   const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
   assert.equal(pickNext(drafts, sameTopic, NOW), null);
 
-  const full: SocialLog = { posts: Array.from({ length: 12 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
-  assert.equal(pickNext(drafts, full, new Date('2026-12-14T15:00:00Z')), null);
+  const full: SocialLog = { posts: Array.from({ length: 15 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
+  assert.equal(pickNext(drafts, full, new Date('2026-12-14T18:00:00Z')), null);
   assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
 });
 
@@ -210,4 +214,38 @@ test('new topics: health, earth and history posts, with a medical note', () => {
   assert.deepEqual(d.map((x) => x.type), ['health', 'history']); // earth has only 2 items: skipped
   assert.match(d[0].text, /not medical advice/);
   assert.match(d[1].title, /On this day, 14 Dec/);
+});
+
+test('climate: CO2 vs a year ago, temperature rank, warnings grouped by type', () => {
+  const csv = '# header\n2026,11,29,2026.9,430.81,6,427.08,404.65,152\n2026,12,6,2026.93,430.05,7,427.27,404.09,150\n2026,12,13,2026.95,-999.99,0,427.5,404,150\n';
+  assert.match(co2Items(csv)[0].title, /430\.1 ppm \(\+2\.8 ppm in a year\)/);
+  const t = globalTempItems({ '202411': { departure: 1.4 }, '202510': { departure: 1.5 }, '202511': { departure: 1.63 } });
+  assert.match(t[0].title, /November 2025: \+1\.63 °C/);
+  assert.equal(t[0].detail, 'warmest November since 1850');
+  assert.deepEqual(warningCounts(['Flood Warning', 'Storm Warning', 'Flood Warning']).map((i) => i.title), ['Flood Warning: 2 active in the US', 'Storm Warning: 1 active in the US']);
+});
+
+test('economy: inflation over 12 months, annual averages ignored, jobs change', () => {
+  const p = (year: string, period: string, value: string) => ({ year, period, periodName: period === 'M11' ? 'November' : 'October', value });
+  const items = blsItems({
+    CUUR0000SA0: [p('2026', 'M11', '110'), p('2025', 'M13', '99'), p('2025', 'M11', '100')],
+    LNS14000000: [p('2026', 'M11', '4.0'), p('2026', 'M10', '4.1')],
+    CES0000000001: [p('2026', 'M11', '159209'), p('2026', 'M10', '159215')],
+  });
+  assert.deepEqual(items.map((i) => i.title), [
+    'US prices rose 10.0% over the past year (November 2026)',
+    'US unemployment rate: 4.0% in November 2026 (4.1% the month before)',
+    'US employers cut 6,000 jobs in November 2026',
+  ]);
+});
+
+test('safety: CPSC titles are shortened, the hazard goes into the detail', () => {
+  const [i] = cpscItems([{ RecallID: 1, RecallDate: '2026-12-10T00:00:00', Title: 'Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard; Sold at Trek', URL: 'https://cpsc.gov/x', Products: [{ NumberOfUnits: 'About 8,730 (In addition, 50 in Canada)' }] }]);
+  assert.equal(i.title, 'Trek Bicycle recalls Marlin Bicycles');
+  assert.equal(i.detail, 'risk of serious injury from fall hazard · about 8,730 units · 10 Dec 2026');
+});
+
+test('learn: Wiktionary word of the day is parsed', () => {
+  const html = '<span id="WOTD-rss-title">bestiary</span><li id="WOTD-rss-description"> A medieval <a>treatise</a> of beasts .</li>';
+  assert.equal(parseWordOfTheDay(html)[0].title, 'Word of the day: bestiary, A medieval treatise of beasts.');
 });

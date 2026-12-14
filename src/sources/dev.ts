@@ -55,3 +55,40 @@ export async function hfSpaces(now = new Date()): Promise<SourceResult> {
     items: r.filter((x) => safeTech(x.id)).slice(0, TOP_N).map((x) => ({ title: `AI app ${x.id}`, url: `https://huggingface.co/spaces/${x.id}`, detail: `${num(x.likes ?? 0)} likes`, value: x.trendingScore })),
   };
 }
+
+// ---------- endoflife.date: new releases of widely used software this week ----------
+
+export const RELEASE_PRODUCTS = [
+  'python', 'nodejs', 'go', 'rust', 'php', 'ruby', 'kotlin', 'dotnet', 'eclipse-temurin', 'postgresql', 'mysql', 'sqlite', 'redis',
+  'kubernetes', 'docker-engine', 'nginx', 'linux', 'ubuntu', 'debian', 'fedora', 'android', 'ios', 'macos', 'windows', 'chrome',
+  'firefox', 'django', 'react', 'angular', 'vue', 'nextjs', 'laravel', 'rails', 'electron',
+];
+
+export async function softwareReleases(now = new Date()): Promise<SourceResult> {
+  const Rel = z.object({ name: z.string(), latest: z.object({ name: z.string(), date: z.string().nullable().optional(), link: z.string().nullable().optional() }).nullable().optional() });
+  const P = z.object({ result: z.object({ name: z.string(), label: z.string(), releases: z.array(Rel) }) });
+  const since = new Date(now.getTime() - 7 * 86_400_000).toISOString().slice(0, 10);
+  const items: { title: string; url: string; detail: string; date: string }[] = [];
+  for (const name of RELEASE_PRODUCTS) {
+    let p: z.infer<typeof P>;
+    try {
+      p = P.parse(await getJson(`https://endoflife.date/api/v1/products/${name}/`));
+    } catch {
+      continue; // one missing product must not fail the list
+    }
+    const fresh = p.result.releases.filter((r) => r.latest?.date && r.latest.date >= since).sort((a, b) => b.latest!.date!.localeCompare(a.latest!.date!));
+    const top = fresh[0];
+    if (!top?.latest) continue;
+    items.push({
+      title: `${p.result.label} ${top.latest.name} released`,
+      url: top.latest.link || `https://endoflife.date/${name}`,
+      detail: `${top.latest.date}${fresh.length > 1 ? ` · ${fresh.length} release lines updated` : ''}`,
+      date: top.latest.date!,
+    });
+  }
+  items.sort((a, b) => b.date.localeCompare(a.date));
+  return {
+    ...base('dev:releases', 'endoflife.date', 'New versions of popular software this week', 'Data: endoflife.date (MIT)', 'https://endoflife.date/', 'https://endoflife.date/', now),
+    items: items.slice(0, TOP_N).map(({ date: _d, ...i }) => i),
+  };
+}

@@ -125,3 +125,27 @@ export async function nsfNews(now = new Date()): Promise<SourceResult> {
     items: parseFeed(await getText('https://www.nsf.gov/rss/rss_www_news.xml')).filter((i) => !/^podcast/i.test(i.title)),
   };
 }
+
+// ---------- Wiktionary: word of the day (CC BY-SA) ----------
+
+export function parseWordOfTheDay(html: string): Item[] {
+  const t = html.match(/id="WOTD-rss-title"[^>]*>([^<]+)</);
+  const i = html.indexOf('id="WOTD-rss-description"');
+  if (!t || i < 0) return [];
+  const end = html.indexOf('</li>', i);
+  const meaning = clean(html.slice(html.indexOf('>', i) + 1, end > i ? end : i + 2000)).replace(/\s+([,.;:)])/g, '$1').replace(/\(\s+/g, '(');
+  const word = clean(t[1]);
+  return [{
+    title: `Word of the day: ${word}${meaning ? `, ${meaning.length > 140 ? meaning.slice(0, 137).replace(/\s+\S*$/, '') + '…' : meaning}` : ''}`,
+    url: `https://en.wiktionary.org/wiki/${encodeURIComponent(word.replace(/ /g, '_'))}`,
+    detail: 'Wiktionary',
+  }];
+}
+
+export async function wordOfTheDay(now = new Date()): Promise<SourceResult> {
+  return {
+    ...base('learn:word', 'Wiktionary', 'Word of the day', 'Data: Wiktionary (CC BY-SA)', 'https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day', 'https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day', now),
+    dataDate: isoDate(now),
+    items: parseWordOfTheDay(await getText('https://en.wiktionary.org/api/rest_v1/page/html/Wiktionary%3AWord_of_the_day')),
+  };
+}

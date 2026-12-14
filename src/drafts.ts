@@ -142,6 +142,8 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ['space:asteroids', first('space:asteroids')],
     ['space:launches', first('space:launches')],
     ['space:exoplanets', first('space:exoplanets')],
+    ['space:people', first('space:people')],
+    ['space:moon', first('space:moon')],
     ['space:launches', first('space:launches', 2).slice(1)],
   ]);
   if (space.items.length >= 3) {
@@ -178,6 +180,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
 
   // 10. Learn: featured article, picture of the day, artwork, researchers explain, NSF news.
   topic('learn', '🎓 Learn something today', [
+    ['learn:word', first('learn:word')],
     ['learn:featured', first('learn:featured')],
     ['learn:conversation', first('learn:conversation')],
     ['learn:art', first('learn:art')],
@@ -193,9 +196,30 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
 
   // 12. Developers: links picked by developers and the top programming questions.
   topic('dev', '💻 For developers today', [
-    ['dev:lobsters', first('dev:lobsters', 3)],
+    ['dev:releases', first('dev:releases', 2)],
+    ['dev:lobsters', first('dev:lobsters', 2)],
     ['dev:stackoverflow', first('dev:stackoverflow', 2)],
   ], 'dev', ['#Programming', '#Developers']);
+
+  // 13. Climate & weather: CO₂, global temperature, US disaster declarations and warnings.
+  topic('climate', '🌡️ Climate & weather', [
+    ['climate:co2', first('climate:co2')],
+    ['climate:temperature', first('climate:temperature')],
+    ['climate:fema', first('climate:fema')],
+    ['climate:warnings', first('climate:warnings', 2)],
+  ], 'climate', ['#Climate', '#Weather']);
+
+  // 14. Safety: newest US product recalls (CPSC), then a serious food or medicine recall.
+  topic('safety', '🛡️ Safety recalls in the US', [
+    ['safety:cpsc', first('safety:cpsc', 4)],
+    ['health:recalls', first('health:recalls', 3).slice(2)],
+  ], 'safety', ['#Safety', '#Recall'], '\nCheck the link for model numbers and what to do.');
+
+  // 15. US economy in numbers (official statistics; never financial advice).
+  topic('economy', '📊 The US economy in numbers', [
+    ['economy:bls', first('economy:bls', 3)],
+    ['economy:debt', first('economy:debt')],
+  ], 'economy', ['#Economy', '#Data'], '\nOfficial statistics, not financial advice.');
   return out;
 }
 

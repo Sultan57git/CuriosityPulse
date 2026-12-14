@@ -130,7 +130,10 @@ function worldwide(latest: Latest): string {
 <h2 id="history">On this day</h2><div class="grid two">${group('history:')}</div>
 <h2 id="learn">Learn something</h2><div class="grid two">${group('learn:')}</div>
 <h2 id="books">Books</h2><div class="grid two">${group('books:')}</div>
-<h2 id="dev">For developers</h2><div class="grid two">${group('dev:')}</div>`,
+<h2 id="dev">For developers</h2><div class="grid two">${group('dev:')}</div>
+<h2 id="climate">Climate and weather</h2><div class="grid two">${group('climate:')}</div>
+<h2 id="safety">Safety recalls (US)</h2><div class="grid two">${group('safety:')}${column(s['health:recalls'])}</div>
+<h2 id="economy">The US economy in numbers</h2><p class="note">Official statistics, not financial advice.</p><div class="grid two">${group('economy:')}</div>`,
     '/worldwide/',
   );
 }

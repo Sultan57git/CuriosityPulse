@@ -137,3 +137,29 @@ export async function spaceWeather(now = new Date()): Promise<SourceResult> {
   };
 }
 
+
+// ---------- US Naval Observatory: next Moon phases ----------
+
+export async function moonPhases(now = new Date()): Promise<SourceResult> {
+  const r = z.object({ phasedata: z.array(z.object({ phase: z.string(), year: z.number(), month: z.number(), day: z.number(), time: z.string() })) }).parse(
+    await getJson(`https://aa.usno.navy.mil/api/moon/phases/date?date=${isoDate(now)}&nump=4`),
+  );
+  const items = r.phasedata.map((p) => {
+    const iso = `${p.year}-${String(p.month).padStart(2, '0')}-${String(p.day).padStart(2, '0')}`;
+    return { title: `Next ${p.phase.toLowerCase()}: ${niceDate(iso)}, ${p.time} UTC`, url: `https://aa.usno.navy.mil/data/MoonPhases#${iso}`, detail: 'US Naval Observatory' };
+  });
+  return { ...base('space:moon', 'USNO', 'Moon phases ahead', 'Data: U.S. Naval Observatory', 'https://aa.usno.navy.mil/data/api', 'https://aa.usno.navy.mil/data/MoonPhases', now), items };
+}
+
+// ---------- Launch Library 2: people in space right now ----------
+
+export async function peopleInSpace(now = new Date()): Promise<SourceResult> {
+  const A = z.object({ name: z.string(), agency: z.object({ abbrev: z.string().optional() }).nullable().optional(), type: z.object({ name: z.string() }).optional() });
+  const r = z.object({ count: z.number(), results: z.array(A) }).parse(await getJson('https://ll.thespacedevs.com/2.3.0/astronauts/?in_space=true&limit=50&mode=list'));
+  const humans = r.results.filter((a) => a.type?.name !== 'Non-Human');
+  const agencies = [...new Set(humans.map((a) => a.agency?.abbrev).filter(Boolean))].join(', ');
+  const items: Item[] = humans.length
+    ? [{ title: `${humans.length} people are in space right now`, url: 'https://spacelaunchnow.app/astronauts/', detail: agencies ? `from ${agencies}` : undefined, value: humans.length }]
+    : [];
+  return { ...base('space:people', 'Launch Library 2', 'People in space right now', 'Data: The Space Devs (Launch Library 2)', 'https://thespacedevs.com/llapi', 'https://thespacedevs.com/llapi', now), items };
+}

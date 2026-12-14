@@ -8,14 +8,17 @@ import type { SourceResult } from './lib/types.ts';
 import { googleTrends } from './sources/google-trends.ts';
 import { wikipediaCountry, wikipediaLanguage } from './sources/wikipedia.ts';
 import { arxiv, githubRising, hackerNews, huggingFace } from './sources/worldwide.ts';
-import { apod, closeApproaches, exoplanets, launches, spaceWeather } from './sources/space.ts';
+import { apod, closeApproaches, exoplanets, launches, moonPhases, peopleInSpace, spaceWeather } from './sources/space.ts';
 import { fdaApprovals, hfPapers, openAlex } from './sources/science.ts';
 import { cisaKev, npmRising, pypiRising } from './sources/tech.ts';
-import { conversation, featuredArticle, metArtwork, nsfNews, onThisDay, pictureOfTheDay } from './sources/learn.ts';
+import { conversation, featuredArticle, metArtwork, nsfNews, onThisDay, pictureOfTheDay, wordOfTheDay } from './sources/learn.ts';
+import { co2, femaDisasters, globalTemperature, weatherWarnings } from './sources/climate.ts';
+import { bls, nationalDebt } from './sources/economy.ts';
+import { cpscRecalls } from './sources/safety.ts';
 import { earthImage, earthquakes, naturalEvents, species } from './sources/earth.ts';
 import { medrxiv, recalls, whoOutbreaks } from './sources/health.ts';
 import { gutenberg, openLibrary } from './sources/books.ts';
-import { hfDatasets, hfSpaces, lobsters, stackOverflow } from './sources/dev.ts';
+import { hfDatasets, hfSpaces, lobsters, softwareReleases, stackOverflow } from './sources/dev.ts';
 
 // Worldwide sources added on 2026-12-14: key, label and the function that fetches them.
 const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
@@ -46,6 +49,17 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
   ['dev:lobsters', 'Hottest on Lobsters', lobsters],
   ['dev:hf-datasets', 'Trending open datasets on Hugging Face', hfDatasets],
   ['dev:hf-spaces', 'Trending AI demo apps (Spaces)', hfSpaces],
+  ['dev:releases', 'New versions of popular software this week', softwareReleases],
+  ['learn:word', 'Word of the day', wordOfTheDay],
+  ['space:moon', 'Moon phases ahead', moonPhases],
+  ['space:people', 'People in space right now', peopleInSpace],
+  ['climate:co2', 'Carbon dioxide in the air (Mauna Loa)', co2],
+  ['climate:temperature', 'Global temperature, latest month', globalTemperature],
+  ['climate:warnings', 'US weather warnings right now', weatherWarnings],
+  ['climate:fema', 'New US disaster declarations', femaDisasters],
+  ['safety:cpsc', 'US product recalls', cpscRecalls],
+  ['economy:bls', 'US prices, jobs and unemployment', bls],
+  ['economy:debt', 'US national debt', nationalDebt],
   // 🟠 Non-commercial only (owner decision): off when NONCOMMERCIAL_SOURCES_ENABLED=false.
   ...(NONCOMMERCIAL_SOURCES_ENABLED
     ? ([
