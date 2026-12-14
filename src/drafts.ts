@@ -142,6 +142,7 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ['space:asteroids', first('space:asteroids')],
     ['space:launches', first('space:launches')],
     ['space:exoplanets', first('space:exoplanets')],
+    ['space:esa', first('space:esa')],
     ['space:people', first('space:people')],
     ['space:moon', first('space:moon')],
     ['space:launches', first('space:launches', 2).slice(1)],
@@ -242,6 +243,16 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
 
   // 18. New significant US federal rules (official titles only, no opinion).
   topic('civic', '🏛️ New US federal rules', [['civic:rules', first('civic:rules', 4)]], 'civic', ['#USGov', '#FederalRegister']);
+
+  // 19. Europe: new medicine, disease news, product and food alerts, euro-area numbers (official EU data).
+  topic('eu', '🇪🇺 Europe today', [
+    ['eu:ema', first('eu:ema')],
+    ['eu:ecdc', first('eu:ecdc')],
+    ['eu:safety-gate', first('eu:safety-gate')],
+    ['eu:rasff', first('eu:rasff')],
+    ['eu:eurostat', first('eu:eurostat')],
+    ['eu:ecb', first('eu:ecb')],
+  ], 'eu', ['#EU', '#Europe'], '\nInformation only, not medical or financial advice.');
   return out;
 }
 

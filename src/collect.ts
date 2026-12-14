@@ -16,6 +16,7 @@ import { co2, drought, femaDisasters, globalTemperature, hurricanes, volcanoes, 
 import { cdcTravelNotices, travelAdvisories } from './sources/travel.ts';
 import { goodFirstIssues, zooniverse } from './sources/community.ts';
 import { federalRules } from './sources/civic.ts';
+import { ecbRate, ecdc, emaMedicines, esaNews, eurostat, rasff, safetyGate } from './sources/eu.ts';
 import { bls, nationalDebt } from './sources/economy.ts';
 import { cpscRecalls } from './sources/safety.ts';
 import { earthImage, earthquakes, naturalEvents, species } from './sources/earth.ts';
@@ -74,6 +75,13 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
   ['community:zooniverse', 'New citizen-science projects anyone can join', zooniverse],
   ['community:first-issues', 'Beginner-friendly open-source tasks', goodFirstIssues],
   ['civic:rules', 'New significant US federal rules', federalRules],
+  ['eu:safety-gate', 'EU alerts on dangerous products', safetyGate],
+  ['eu:rasff', 'Serious EU food safety alerts', rasff],
+  ['eu:ecdc', 'European disease prevention news (ECDC)', ecdc],
+  ['eu:ema', 'New medicines authorised in the EU', emaMedicines],
+  ['eu:eurostat', 'Euro-area prices and unemployment', eurostat],
+  ['eu:ecb', 'Euro reference rate (US dollar)', ecbRate],
+  ['space:esa', 'European Space Agency news', esaNews],
   // 🟠 Non-commercial only (owner decision): off when NONCOMMERCIAL_SOURCES_ENABLED=false.
   ...(NONCOMMERCIAL_SOURCES_ENABLED
     ? ([

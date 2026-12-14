@@ -136,7 +136,8 @@ function worldwide(latest: Latest): string {
 <h2 id="economy">The US economy in numbers</h2><p class="note">Official statistics, not financial advice.</p><div class="grid two">${group('economy:')}</div>
 <h2 id="travel">Travel safety</h2><div class="grid two">${group('travel:')}</div>
 <h2 id="community">Ways to help</h2><div class="grid two">${group('community:')}</div>
-<h2 id="civic">New US federal rules</h2><div class="grid two">${group('civic:')}</div>`,
+<h2 id="civic">New US federal rules</h2><div class="grid two">${group('civic:')}</div>
+<h2 id="eu">Europe</h2><p class="note">Official EU data. Information only, not medical or financial advice.</p><div class="grid two">${group('eu:')}</div>`,
     '/worldwide/',
   );
 }

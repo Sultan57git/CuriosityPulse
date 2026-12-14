@@ -19,6 +19,7 @@ import { cpscItems } from '../src/sources/safety.ts';
 import { parseWordOfTheDay } from '../src/sources/learn.ts';
 import { droughtItems } from '../src/sources/climate.ts';
 import { advisoryItems } from '../src/sources/travel.ts';
+import { emaNewMedicines, latestStat, rasffItems, safetyGateItems } from '../src/sources/eu.ts';
 
 const NOW = new Date('2026-12-14T06:00:00Z');
 
@@ -111,8 +112,8 @@ test('social: off by default, gap of 1 h, no repeat within 7 days, daily cap', (
   const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
   assert.equal(pickNext(drafts, sameTopic, NOW), null);
 
-  const full: SocialLog = { posts: Array.from({ length: 18 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
-  assert.equal(pickNext(drafts, full, new Date('2026-12-14T21:00:00Z')), null);
+  const full: SocialLog = { posts: Array.from({ length: 19 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
+  assert.equal(pickNext(drafts, full, new Date('2026-12-14T22:00:00Z')), null);
   assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
 });
 
@@ -257,4 +258,21 @@ test('drought share and travel advisories, newest first', () => {
   assert.equal(droughtItems(csv)[0].title, '34.1% of the lower 48 US states is in drought (37.8% a week before)');
   const rss = '<rss><channel><item><title>Peru - Level 2</title><link>https://a</link><pubDate>Fri, 04 Dec 2026</pubDate></item><item><title>Oman - Level 3</title><link>https://b</link><pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>';
   assert.deepEqual(advisoryItems(rss).map((i) => i.title), ['US travel advisory: Oman - Level 3', 'US travel advisory: Peru - Level 2']);
+});
+
+test('EU: serious food alerts only, product alerts named with risk, new non-generic medicines, latest stat', () => {
+  const n = (id: number, cls: string, risk: string, subject: string) => ({ notifId: id, ecValidationDate: '11-12-2026 16:11:27', subject, notifyingCountry: { organizationName: 'Germany' }, notificationClassification: { description: cls }, riskDecision: { description: risk } });
+  const food = rasffItems([n(1, 'alert notification', 'serious', 'Salmonella in flour from Spain'), n(2, 'information notification for follow-up', 'not serious', 'x'), n(3, 'alert notification', 'serious', 'obecność // presence of Salmonella in chicken')]);
+  assert.deepEqual(food.map((i) => i.title), ['EU food alert: Salmonella in flour from Spain', 'EU food alert: Presence of Salmonella in chicken']);
+  assert.match(food[0].detail ?? '', /reported by Germany · 11 Dec 2026/);
+  const [alert] = safetyGateItems([{ id: 7, publicationDate: '2026-12-11T16:41:10Z', product: { name: 'Rainwater harvesting systems', nameSpecific: 'Hya-Rain', brands: [{ brand: 'KSB' }] }, risk: { riskType: [{ name: 'FIRE' }] } }]);
+  assert.equal(alert.title, 'EU safety alert: Rainwater harvesting systems (KSB Hya-Rain), fire risk');
+  const meds = emaNewMedicines([
+    { category: 'Human', name_of_medicine: 'Newmed', medicine_status: 'Authorised', generic: 'No', biosimilar: 'No', active_substance: 'ABC', marketing_authorisation_date: '01/12/2026', medicine_url: 'https://ema/x' },
+    { category: 'Human', name_of_medicine: 'Copy', medicine_status: 'Authorised', generic: 'Yes', marketing_authorisation_date: '02/12/2026', medicine_url: 'https://ema/y' },
+    { category: 'Human', name_of_medicine: 'Old', medicine_status: 'Authorised', generic: 'No', marketing_authorisation_date: '01/01/2020', medicine_url: 'https://ema/z' },
+  ], NOW);
+  assert.deepEqual(meds.map((i) => i.title), ['New medicine authorised in the EU: Newmed (abc)']);
+  const st = latestStat({ value: { '0': 4.0, '1': 3.7 }, status: { '1': 'e' }, dimension: { time: { category: { index: { '2026-10': 0, '2026-11': 1 } } } } });
+  assert.deepEqual(st, { period: '2026-11', value: 3.7, prev: 4.0, estimate: true });
 });
