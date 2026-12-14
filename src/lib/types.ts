@@ -27,6 +27,8 @@ export interface Photo {
   page?: string;
   width?: number;
   height?: number;
+  /** Our own designed image card (src/cards.ts), not a photo. */
+  card?: boolean;
 }
 
 export type SourceStatus = 'ok' | 'stale' | 'unavailable' | 'no-data';

@@ -6,12 +6,13 @@
 
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
-import { SITE_URL, envNumber } from './config.ts';
+import { CARDS_URL, SITE_URL, envNumber } from './config.ts';
+import { CARD_CREDIT, KIND, cardFile, renderCard } from './cards.ts';
 import { fetchApproval } from './lib/approvals.ts';
 import { photoFor } from './lib/photos.ts';
 import { makeStory } from './story.ts';
 import { paths, readJson, writeJson } from './lib/store.ts';
-import type { Draft, Photo } from './lib/types.ts';
+import type { Draft, Item, Photo } from './lib/types.ts';
 import { addDays, hhmm, nextTimes } from './schedule.ts';
 
 export const MAX_CANDIDATES = 8;
@@ -24,10 +25,10 @@ const LETTERS = 'ABCDEFGH';
  * trending tech page. Tech first, then what everyone is talking about, then big events now and then.
  * Based on two independent research reviews (Meta originality rules, Pew, Reuters, Google Year in Search).
  */
+// Owner decision 2026-12-14 (later the same day): TechUpdate Daily is tech and AI only. Every other topic
+// is still collected for the private site but never offered as a post (weight 0 or missing).
 export const TOPIC_WEIGHT: Record<string, number> = {
-  ai: 10, launches: 10, github: 9, hn: 9, security: 8, news: 8, reading: 7, searching: 7, packages: 6, dev: 6,
-  tv: 6, research: 5, space: 5, sport: 5, health: 3, earth: 3, climate: 3, history: 2,
-  learn: 0, books: 0, community: 0, civic: 0, safety: 0, economy: 0, travel: 0, eu: 0,
+  ai: 10, launches: 10, github: 9, hn: 9, security: 8, packages: 6, dev: 6,
 };
 
 export interface Candidate {
@@ -54,8 +55,8 @@ export interface Plan {
 
 /** Rank drafts: topic weight, +2 with a photo, +3 when a real story was found, -4 if the same topic went out yesterday. */
 export function rank(drafts: Draft[], hasPhoto: (d: Draft) => boolean, yesterdayTypes: Set<string>, told: (d: Draft) => boolean = () => false): Draft[] {
-  const score = (d: Draft) => (TOPIC_WEIGHT[d.type] ?? 3) + (hasPhoto(d) ? 2 : 0) + (told(d) ? 3 : 0) - (yesterdayTypes.has(d.type) ? 4 : 0);
-  return drafts.filter((d) => TOPIC_WEIGHT[d.type] !== 0).sort((a, b) => score(b) - score(a));
+  const score = (d: Draft) => (TOPIC_WEIGHT[d.type] ?? 0) + (hasPhoto(d) ? 2 : 0) + (told(d) ? 3 : 0) - (yesterdayTypes.has(d.type) ? 4 : 0);
+  return drafts.filter((d) => (TOPIC_WEIGHT[d.type] ?? 0) > 0).sort((a, b) => score(b) - score(a));
 }
 
 /** Pick up to 8, making sure at least `minPhotos` candidates have a photo when possible. */
@@ -73,7 +74,7 @@ export function choose(ranked: Draft[], hasPhoto: (d: Draft) => boolean, minPhot
 }
 
 export function caption(d: Draft, photo?: Photo, photoOf?: string): string {
-  return photo ? `${d.text}\n📷 ${photoOf ? `${photoOf}. ` : ''}${photo.credit}` : d.text;
+  return photo && !photo.card ? `${d.text}\n📷 ${photoOf ? `${photoOf}. ` : ''}${photo.credit}` : d.text;
 }
 
 export function issueBody(plan: Plan): string {
@@ -117,14 +118,14 @@ async function main() {
     // Look up photos and stories for the most interesting drafts first (bounded number of API calls).
     // Each post tells one story (src/story.ts): the photo's item when there is a photo.
     const photos = new Map<string, { photo: Photo; title: string }>();
-    const stories = new Map<string, { text: string; told: boolean }>();
+    const stories = new Map<string, { text: string; told: boolean; lead: Item; summary?: string }>();
     const pool = rank(drafts, () => false, yesterday).slice(0, 20); // every topic on the page, so photo posts are found
     for (const d of pool) {
       const hit = await photoFor(d.items ?? []);
       if (hit) photos.set(d.id, { photo: hit.photo, title: hit.item.title });
       const s = await makeStory(d, hit?.item);
       if (s.skip) continue; // nothing safe and explained to tell
-      stories.set(d.id, { text: s.text, told: s.told });
+      stories.set(d.id, { text: s.text, told: s.told, lead: s.lead, summary: s.summary });
       if (hit && s.lead !== hit.item) photos.delete(d.id); // the photo must show what the story is about
     }
     const hasPhoto = (d: Draft) => photos.has(d.id);
@@ -144,6 +145,23 @@ async function main() {
         return { id: LETTERS[i], draftId: d.id, type: d.type, title: d.title, text: caption(d, p?.photo, photoOf), link: d.link, topics: d.topics, photo: p?.photo, photoOf };
       }),
     };
+    // Tech stories rarely have a free photo: give every candidate without one our own image card.
+    for (const c of plan.candidates) {
+      if (c.photo) continue;
+      const d = chosen.find((x) => x.id === c.draftId)!;
+      const st = stories.get(d.id);
+      const lead = st?.lead ?? d.items?.[0];
+      if (!lead) continue;
+      const ok = await renderCard({
+        kind: KIND[c.type] ?? 'Tech',
+        headline: lead.title,
+        sub: st?.summary,
+        also: (d.items ?? []).filter((i) => i !== lead).slice(0, 2).map((i) => i.title.replace(/^Security alert:\s*/i, '')),
+        stat: lead.detail?.split(' · ')[0],
+        source: (d.credit ?? '').split('\n')[0].replace(/^Data( source)?:\s*/i, '').split(' · ')[0] || 'public data',
+      }, cardFile(date, c.id));
+      if (ok) c.photo = { url: `${CARDS_URL}/${date}-${c.id}.png`, credit: CARD_CREDIT, card: true, width: 1080, height: 1350 };
+    }
     if (plan.candidates.length < plan.postsPerDay) throw new Error(`only ${plan.candidates.length} drafts available; need ${plan.postsPerDay}`);
     await writeJson(paths.plan(date), plan);
   }

@@ -121,23 +121,23 @@ test('times: each slot moves 1-10 minutes a day and stays in its Dhaka window', 
   assert.equal(hhmm(1261), '21:01');
 });
 
-test('plan: 8 candidates, photo posts guaranteed when available; issue links to the admin page', () => {
+test('plan: tech and AI only, photo posts first when available; issue links to the admin page', () => {
   const d = (type: string) => ({ id: `x:${type}`, date: '', type, title: type, text: type, link: 'l', topics: [type] });
-  const drafts = ['reading', 'searching', 'sport', 'space', 'health', 'research', 'ai', 'github', 'history', 'news', 'tv', 'learn', 'books'].map(d);
-  const photo = new Set(['x:news', 'x:space', 'x:history', 'x:reading', 'x:learn']);
+  const drafts = ['ai', 'github', 'launches', 'hn', 'security', 'packages', 'dev', 'reading', 'news', 'sport', 'learn'].map(d);
+  const photo = new Set(['x:dev', 'x:packages', 'x:news', 'x:reading']);
   const has = (x: { id: string }) => photo.has(x.id);
-  const chosen = choose(rank(drafts, has, new Set(['reading'])), has, 4);
-  assert.equal(chosen.length, 8);
-  assert.ok(chosen.filter(has).length >= 4);
-  assert.ok(!chosen.some((c) => c.type === 'learn' || c.type === 'books'), 'topics off the page are never offered');
-  assert.deepEqual(chosen.slice(0, 2).map((c) => c.type), ['ai', 'news']); // news 8 + photo 2 beats github 9
+  const chosen = choose(rank(drafts, has, new Set(['ai'])), has, 4);
+  assert.equal(chosen.length, 7, 'tech and AI only: 7 tech topics');
+  assert.ok(chosen.filter(has).length >= 2);
+  assert.ok(!chosen.some((c) => ['reading', 'news', 'sport', 'learn'].includes(c.type)), 'non-tech topics are never offered');
+  assert.equal(chosen[0].type, 'launches'); // ai went out yesterday, so it ranks lower
   const plan: Plan = { date: '2026-12-15', createdAt: '', postsPerDay: 4, minPhotoPosts: 2, times: ['04:07', '14:33', '19:12', '21:48'],
     candidates: chosen.map((c, i) => ({ id: 'ABCDEFGH'[i], draftId: c.id, type: c.type, title: c.title, text: c.text, link: 'l', topics: [], photo: has(c) ? { url: 'u', credit: 'c' } : undefined })) };
   const body = issueBody(plan);
   assert.match(body, /<!-- plan:2026-12-15 -->/);
   assert.match(body, /Approve them here: https:\/\/[^ ]+\/admin/);
   assert.match(body, /before \*\*03:37 Dhaka/);
-  assert.equal((body.match(/^- \*\*[A-H]\*\*/gm) ?? []).length, 8);
+  assert.equal((body.match(/^- \*\*[A-H]\*\*/gm) ?? []).length, 7);
 });
 
 test('photos: only free licences; reel captions wrapped without emoji', () => {

@@ -144,10 +144,18 @@ export async function showHN(now = new Date()): Promise<SourceResult> {
 
 // ---------- Hugging Face (names, likes and links only; NSFW filtered) ----------
 
+/** Hugging Face task tags in plain words. */
+const TASK: Record<string, string> = {
+  'text-generation': 'writing and chatting', 'image-text-to-text': 'understanding images and text', 'text-to-image': 'creating images from text',
+  'text-to-video': 'creating videos from text', 'image-to-video': 'turning images into video', 'text-to-speech': 'turning text into speech',
+  'automatic-speech-recognition': 'turning speech into text', 'feature-extraction': 'search and embeddings', 'sentence-similarity': 'search and embeddings',
+  'any-to-any': 'text, images and audio', 'image-to-image': 'editing images', 'text-to-audio': 'creating audio and music', 'translation': 'translation',
+};
+
 export async function huggingFace(now = new Date()): Promise<SourceResult> {
   const headers: Record<string, string> = {};
   if (process.env.HF_TOKEN) headers.Authorization = `Bearer ${process.env.HF_TOKEN}`;
-  const Model = z.object({ id: z.string(), likes: z.number().optional(), downloads: z.number().optional(), tags: z.array(z.string()).optional() });
+  const Model = z.object({ id: z.string(), likes: z.number().optional(), downloads: z.number().optional(), tags: z.array(z.string()).optional(), pipeline_tag: z.string().optional() });
   const list = z.array(Model).parse(await getJson('https://huggingface.co/api/models?sort=trendingScore&limit=30', { headers }));
   const items = list
     .filter((m) => !(m.tags ?? []).includes('not-for-all-audiences') && safeTech(m.id))
@@ -159,6 +167,10 @@ export async function huggingFace(now = new Date()): Promise<SourceResult> {
         .filter(Boolean)
         .join(' · '),
       value: m.likes,
+      // A plain description from the model's own Hugging Face data (its task and who published it).
+      summary: m.pipeline_tag
+        ? `${m.id.split('/')[1]} is an AI model for ${TASK[m.pipeline_tag] ?? m.pipeline_tag.replace(/-/g, ' ')}, published by ${m.id.split('/')[0]} on Hugging Face${m.likes !== undefined ? `, where ${num(m.likes)} people have liked it` : ''}.`
+        : undefined,
     }));
   return {
     key: 'huggingface:models',

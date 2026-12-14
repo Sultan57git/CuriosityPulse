@@ -1,32 +1,61 @@
 {
   "date": "2026-12-15",
-  "createdAt": "2026-12-14T10:59:38.979Z",
+  "createdAt": "2026-12-14T11:42:38.705Z",
   "postsPerDay": 4,
   "minPhotoPosts": 2,
   "times": [
-    "04:31",
-    "14:05",
-    "19:09",
-    "22:00"
+    "04:19",
+    "14:52",
+    "19:42",
+    "21:12"
   ],
   "candidates": [
     {
       "id": "A",
-      "draftId": "2026-12-14:launches",
-      "type": "launches",
-      "title": "🚀 New tech launches",
-      "text": "🚀 Google Antigravity v2.39.0 (Product Hunt).\n\nGoogle Antigravity v2.39.0: Fork conversations and bring your own Gemini API key.\n\nAlso worth knowing:\n• Jason AI GTM Harness (Product Hunt)\n• Doc2Doodle (Product Hunt)\n\n🔗 Read more: https://www.producthunt.com/products/google-antigravity\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/google-antigravity",
+      "draftId": "2026-12-14:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 Qwen/Qwen4-35B-A3B (9,439 likes).\n\nQwen4-35B-A3B is an AI model for image text to text, published by Qwen on Hugging Face, where 9,439 people have liked it.\n\nAlso worth knowing:\n• unsloth/Qwen4-35B-A3B-GGUF (3,815 likes)\n• LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n\n🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
-        "google antigravity v2.39.0",
-        "jason ai gtm harness",
-        "doc2doodle",
-        "no slop ui",
-        "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
-      ]
+        "qwen/qwen4-35b-a3b",
+        "unsloth/qwen4-35b-a3b-gguf",
+        "lingsante-3.1-flash: pushing the frontier of medical intelligence",
+        "understanding and harnessing latent knowledge in large foundation models",
+        "ai app hf-asdqqq/wan2-2-i2v-v3"
+      ],
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
     },
     {
       "id": "B",
+      "draftId": "2026-12-14:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 Sunzu.\n\nSunzu: Validate your product experience, from discovery to CI/CD.\n\nAlso worth knowing:\n• Voyager\n• Alrighty\n\n🔗 Read more: https://www.producthunt.com/products/sunzu\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/sunzu",
+      "topics": [
+        "sunzu",
+        "voyager",
+        "alrighty",
+        "no slop ui",
+        "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
+      ],
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
       "draftId": "2026-12-14:github",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
@@ -38,109 +67,99 @@
         "51bodila/quant-trading-math",
         "anshpay/simbox",
         "misakago/banana-live2d-studio"
-      ]
-    },
-    {
-      "id": "C",
-      "draftId": "2026-12-14:news",
-      "type": "news",
-      "title": "📰 In the news",
-      "text": "📰 Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.\n\nThe World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026. The match took place from 24 November to 12 December 2026 in Cologny, Geneva, Switzerland.\n\nAlso worth knowing:\n• Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards. (Wikipedia: In the…\n\n🔗 Read more: https://en.wikipedia.org/wiki/World_Chess_Championship_2026\n\nData: Wikipedia, In the news (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #News",
-      "link": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
-      "topics": [
-        "javokhir sindarov defeats gukesh dommaraju to win the world chess championship.",
-        "grand theft auto vi wins eight awards, including game of the year, at the game awards.",
-        "gadi eisenkot becomes the prime minister of israel following a general election and the formation of a coalition government."
-      ]
+      ],
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
     },
     {
       "id": "D",
-      "draftId": "2026-12-14:ai",
-      "type": "ai",
-      "title": "🤖 Trending in AI",
-      "text": "🤖 Qwen/Qwen4-35B-A3B (9,413 likes).\n\nAlso worth knowing:\n• unsloth/Qwen4-35B-A3B-GGUF (3,804 likes)\n• LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n\n🔗 Read more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
-      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "draftId": "2026-12-14:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 Security alert: Vite flaw under active attack (CVE-2026-140097).\n\nVite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.\n\nAlso worth knowing:\n• Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)\n• Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)\n\n🔗 Read more: https://nvd.nist.gov/vuln/detail/CVE-2026-140097\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
       "topics": [
-        "qwen/qwen4-35b-a3b",
-        "unsloth/qwen4-35b-a3b-gguf",
-        "lingsante-3.1-flash: pushing the frontier of medical intelligence",
-        "understanding and harnessing latent knowledge in large foundation models",
-        "ai app hf-asdqqq/wan2-2-i2v-v3"
-      ]
+        "security alert: vite flaw under active attack (cve-2026-140097)",
+        "security alert: jetbrains teamcity flaw under active attack (cve-2026-136858)",
+        "security alert: fortinet fortianalyzer and fortimanager flaw under active attack (cve-2026-147577)"
+      ],
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
     },
     {
       "id": "E",
-      "draftId": "2026-12-14:reading",
-      "type": "reading",
-      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
-      "text": "👀 Why is Canada reading about NXT TLC: Tables, Ladders & Chairs?\n\nThe 2026 NXT TLC: Tables, Ladders & Chairs, also promoted as NXT TLC: Tables, Ladders & Chairs Orlando, was a professional wrestling premium live event (PLE) and television special produced by WWE, held for wrestlers from the promotion's developmental brand, NXT. It was NXT's first TLC: Tables, Ladders & Chairs, and WWE's 13th…\n\n📈 Its Wikipedia page had about 4,400 views in Canada on 13 Dec 2026.\n\n🔗 Read more: https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #Wikipedia #Trending",
-      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
+      "draftId": "2026-12-14:hn",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 I’m leaving Canonical and planning to support open source software in Namibia (409 points).\n\nAlso worth knowing:\n• Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (545 points)\n• Cryptography for normies – A brief primer on keys, tactics, and threats (30 points)\n\n🔗 Read more: https://news.ycombinator.com/item?id=50882876\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
+      "link": "https://news.ycombinator.com/item?id=50882876",
       "topics": [
-        "Q3938546",
-        "Q3481745",
-        "Q128543",
-        "Q796885",
-        "Q141962469"
-      ]
+        "i’m leaving canonical and planning to support open source software in namibia",
+        "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravity linux release",
+        "cryptography for normies – a brief primer on keys, tactics, and threats",
+        "a language for nobody",
+        "and now we are rust"
+      ],
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
     },
     {
       "id": "F",
-      "draftId": "2026-12-14:searching",
-      "type": "searching",
-      "title": "🔎 What the United States searched on 14 Dec 2026",
-      "text": "🔎 The United States is searching for \"Fred Vasseur\". Here is why.\n\nFrédéric Jean Henri Vasseur is a French motorsport executive, businessman and engineer. Since 2023, Vasseur has served as team principal of Ferrari in Formula One; he previously served as team principal of Renault, Sauber and Alfa Romeo.\n\n📈 200+ searches on Google in the United States on 14 Dec 2026.\n\nAlso trending:\n• Symptoms of COVID-19 (500+ searches)\n• Florida State Seminoles football (200+ searches)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Fred_Vasseur\n\nData source: Google Trends (trends.google.com)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #GoogleTrends #Trending",
-      "link": "https://trends.google.com/trending?geo=US",
+      "draftId": "2026-12-14:packages",
+      "type": "packages",
+      "title": "📦 Fastest-growing developer tools",
+      "text": "📦 langchain (+6% downloads this week).\n\nAlso worth knowing:\n• @anthropic-ai/sdk (+4% downloads this week)\n• langchain (+11% vs a usual week)\n\n🔗 Read more: https://www.npmjs.com/package/langchain\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
+      "link": "https://www.npmjs.com/package/langchain",
       "topics": [
-        "Q21634600",
-        "Q104185125",
-        "Q5461626"
-      ]
+        "langchain",
+        "@anthropic-ai/sdk",
+        "langchain",
+        "mcp"
+      ],
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
     },
     {
       "id": "G",
-      "draftId": "2026-12-14:sport",
-      "type": "sport",
-      "title": "⚽ Trending in sports",
-      "text": "⚽ Jeremiah Smith is one of the most-followed sports stories right now.\n\nJeremiah Javon Smith is an American college football wide receiver for the Ohio State Buckeyes.\n\n📈 About 71,000 views on Wikipedia.\n\nAlso trending:\n• Diego Lopes (fighter) (about 73,000 views)\n• Alex Pereira (about 36,000 views)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #Sports #Trending\n📷 Jeremiah Smith (American football). Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
-      "link": "https://en.wikipedia.org/wiki/UFC_335",
+      "draftId": "2026-12-14:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "💻 Docker Engine 29.10.2 released (2026-12-10).\n\nAlso worth knowing:\n• Laravel 12.77.0 released (2026-12-10)\n• A Language For Nobody (12 points)\n\n🔗 Read more: https://docs.docker.com/engine/release-notes/29/#29102\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
+      "link": "https://docs.docker.com/engine/release-notes/29/#29102",
       "topics": [
-        "Q141219932",
-        "Q124217612",
-        "Q122850316",
-        "Q15987809",
-        "Q5081361"
+        "docker engine 29.10.2 released",
+        "laravel 12.77.0 released",
+        "a language for nobody",
+        "and now we are rust",
+        "vectorizing floating point reductions that filter out nans"
       ],
       "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg",
-        "width": 1806,
-        "height": 1806
-      },
-      "photoOf": "Jeremiah Smith (American football)"
-    },
-    {
-      "id": "H",
-      "draftId": "2026-12-14:history",
-      "type": "history",
-      "title": "📜 On this day, 15 Dec",
-      "text": "📜 On this day, 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n\nVenera 7 was a Soviet spacecraft, part of the Venera series of probes to Venus. When it landed on the Venusian surface on 15 December 1970, it became the first spacecraft to execute a successful soft landing on another planet and the first to transmit data from there back to Earth.\n\nAlso worth knowing:\n• 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto\n• 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer…\n\n🔗 Read more: https://en.wikipedia.org/wiki/Venera_7\n\nData: Wikipedia (CC BY-SA)\nSummary: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay\n📷 The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…. Photo: USSR Post via Wikimedia Commons, Public domain",
-      "link": "https://en.wikipedia.org/wiki/Venera_7",
-      "topics": [
-        "1970: the soviet spacecraft venera 7 touched down on the surface of venus, making the first successful landing of a spacecraft on another planet.",
-        "1945: the us-led occupying forces ordered the government of japan to cease state support for shinto.",
-        "1939: the american historical epic film gone with the wind, adapted from margaret mitchell's pulitzer prize–winning novel of the same name, premiered in atlanta, georgia.",
-        "1906: the great northern, piccadilly and brompton railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…",
-        "1871: sixteen-year-old ella stewart sent the first telegraphed message from arizona territory."
-      ],
-      "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1972_CPA_4166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "Photo: USSR Post via Wikimedia Commons, Public domain",
-        "page": "https://commons.wikimedia.org/wiki/File:1972_CPA_4166.jpg",
-        "width": 1241,
-        "height": 886
-      },
-      "photoOf": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…"
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-15-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
     }
   ]
 }

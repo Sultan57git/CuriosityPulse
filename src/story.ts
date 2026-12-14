@@ -169,7 +169,7 @@ const UNSAFE = (t: string) => POLITICAL.test(t) || adultOrGambling(t) || /\b(pla
  * item that has an explanation. Trend posts (reading, searching, sport) only show items whose
  * summary was found and is safe; with none, `told` is false and the post is not offered.
  */
-export async function makeStory(d: Draft, photoItem?: Item, explainFn = explain): Promise<{ text: string; lead: Item; told: boolean; skip?: boolean }> {
+export async function makeStory(d: Draft, photoItem?: Item, explainFn = explain): Promise<{ text: string; lead: Item; told: boolean; skip?: boolean; summary?: string }> {
   const items = d.items ?? [];
   const order = photoItem ? [photoItem, ...items.filter((i) => i !== photoItem)] : items;
   if (TREND.has(d.type)) {
@@ -181,13 +181,13 @@ export async function makeStory(d: Draft, photoItem?: Item, explainFn = explain)
     }
     if (!okItems.length) return { text: d.text, lead: items[0], told: false, skip: true };
     const [first, ...rest] = okItems;
-    return { text: storyText(d, first.it, first.ex, rest.map((r) => r.it)), lead: first.it, told: true };
+    return { text: storyText(d, first.it, first.ex, rest.map((r) => r.it)), lead: first.it, told: true, summary: first.ex.text };
   }
   const unsafe = new Set<Item>();
   for (const it of order.slice(0, 4)) {
     const ex = await explainFn(it);
     if (ex && UNSAFE(ex.text)) { unsafe.add(it); continue; } // no politics, nothing adult or gambling
-    if (ex) return { text: storyText(d, it, ex), lead: it, told: true };
+    if (ex) return { text: storyText(d, it, ex), lead: it, told: true, summary: ex.text };
     if (it === photoItem) break; // keep the photo's item as the lead even without a summary
   }
   const lead = order.find((i) => !unsafe.has(i));

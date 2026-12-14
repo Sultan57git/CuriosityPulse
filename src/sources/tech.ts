@@ -15,7 +15,7 @@ const base = (key: string, source: string, label: string, credit: string, credit
 export async function cisaKev(now = new Date()): Promise<SourceResult> {
   const r = z
     .object({
-      vulnerabilities: z.array(z.object({ cveID: z.string(), vendorProject: z.string(), product: z.string(), dateAdded: z.string(), knownRansomwareCampaignUse: z.string().optional() })),
+      vulnerabilities: z.array(z.object({ cveID: z.string(), vendorProject: z.string(), product: z.string(), dateAdded: z.string(), knownRansomwareCampaignUse: z.string().optional(), shortDescription: z.string().optional(), requiredAction: z.string().optional() })),
     })
     .parse(await getJson('https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json', { timeoutMs: 60_000 }));
   const items = [...r.vulnerabilities]
@@ -25,6 +25,8 @@ export async function cisaKev(now = new Date()): Promise<SourceResult> {
       title: `Security alert: ${v.product.toLowerCase().startsWith(v.vendorProject.toLowerCase()) ? v.product : `${v.vendorProject} ${v.product}`} flaw under active attack (${v.cveID})`,
       url: `https://nvd.nist.gov/vuln/detail/${v.cveID}`,
       detail: `added ${niceDate(v.dateAdded)}${v.knownRansomwareCampaignUse === 'Known' ? ' · used by ransomware' : ''}`,
+      // CISA's own words (CC0): what the flaw does and what to do.
+      summary: v.shortDescription ? `${v.shortDescription.trim().replace(/\.?$/, '.')}${v.requiredAction ? ` What to do: ${v.requiredAction.trim().replace(/\.?$/, '.')}` : ''}` : undefined,
     }));
   return {
     ...base('tech:security', 'CISA', 'Software flaws under active attack', 'Data: CISA Known Exploited Vulnerabilities (CC0)', 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog', 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog', now),

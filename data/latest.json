@@ -1856,7 +1856,7 @@
       "label": "Trending AI models on Hugging Face",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T09:49:14.317Z",
+      "fetchedAt": "2026-12-14T11:41:33.660Z",
       "credit": "Data: Hugging Face",
       "creditUrl": "https://huggingface.co/",
       "sourceUrl": "https://huggingface.co/models?sort=trending",
@@ -1864,62 +1864,72 @@
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,413 likes · 290,818 downloads",
-          "value": 9413
+          "detail": "9,439 likes · 290,818 downloads",
+          "value": 9439,
+          "summary": "Qwen4-35B-A3B is an AI model for image text to text, published by Qwen on Hugging Face, where 9,439 people have liked it."
         },
         {
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "detail": "3,804 likes · 28,462,711 downloads",
-          "value": 3804
+          "detail": "3,815 likes · 28,462,711 downloads",
+          "value": 3815,
+          "summary": "Qwen4-35B-A3B-GGUF is an AI model for image text to text, published by unsloth on Hugging Face, where 3,815 people have liked it."
         },
         {
           "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "detail": "2,123 likes · 4,099,129 downloads",
-          "value": 2123
+          "detail": "2,131 likes · 4,099,129 downloads",
+          "value": 2131,
+          "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF is an AI model for image text to text, published by ISTA-DASLab on Hugging Face, where 2,131 people have liked it."
         },
         {
           "title": "ideogram-ai/Ideogram-4.6-dev",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-          "detail": "1,039 likes · 6,432 downloads",
-          "value": 1039
+          "detail": "1,044 likes · 6,432 downloads",
+          "value": 1044,
+          "summary": "Ideogram-4.6-dev is an AI model for image to image, published by ideogram-ai on Hugging Face, where 1,044 people have liked it."
         },
         {
           "title": "CohereLabs/cohere-transcribe-2.0",
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
           "detail": "987 likes · 26,424 downloads",
-          "value": 987
+          "value": 987,
+          "summary": "cohere-transcribe-2.0 is an AI model for automatic speech recognition, published by CohereLabs on Hugging Face, where 987 people have liked it."
         },
         {
           "title": "Nanbeige/Nanbeige4.3-3B",
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-          "detail": "1,491 likes · 10,420 downloads",
-          "value": 1491
+          "detail": "1,496 likes · 10,420 downloads",
+          "value": 1496,
+          "summary": "Nanbeige4.3-3B is an AI model for text generation, published by Nanbeige on Hugging Face, where 1,496 people have liked it."
         },
         {
           "title": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "646 likes · 3,428 downloads",
-          "value": 646
+          "detail": "654 likes · 3,428 downloads",
+          "value": 654,
+          "summary": "ACE-Music-V1-Flash is an AI model for text to audio, published by ACE-Music on Hugging Face, where 654 people have liked it."
         },
         {
           "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-          "detail": "842 likes · 267,159 downloads",
-          "value": 842
+          "detail": "853 likes · 267,159 downloads",
+          "value": 853,
+          "summary": "Ideogram-4.6-dev-Comfy is an AI model for image to image, published by ideogram-ai on Hugging Face, where 853 people have liked it."
         },
         {
           "title": "ukisai/Swift-Qwen4-35B-A3B",
           "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-          "detail": "444 likes · 2,184 downloads",
-          "value": 444
+          "detail": "449 likes · 2,184 downloads",
+          "value": 449,
+          "summary": "Swift-Qwen4-35B-A3B is an AI model for image text to text, published by ukisai on Hugging Face, where 449 people have liked it."
         },
         {
-          "title": "baidu/Unlimited-SVG",
-          "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "detail": "3,260 likes · 40,463 downloads",
-          "value": 3260
+          "title": "GensPI/Vidu-S3",
+          "url": "https://huggingface.co/GensPI/Vidu-S3",
+          "detail": "679 likes · 0 downloads",
+          "value": 679,
+          "summary": "Vidu-S3 is an AI model for image to video, published by GensPI on Hugging Face, where 679 people have liked it."
         }
       ]
     },
@@ -2511,7 +2521,7 @@
       "label": "Software flaws under active attack",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T09:49:14.317Z",
+      "fetchedAt": "2026-12-14T11:41:33.377Z",
       "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
       "creditUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2519,52 +2529,62 @@
         {
           "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-          "detail": "added 11 Dec 2026"
+          "detail": "added 11 Dec 2026",
+          "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-          "detail": "added 10 Dec 2026"
+          "detail": "added 10 Dec 2026",
+          "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-          "detail": "added 10 Dec 2026"
+          "detail": "added 10 Dec 2026",
+          "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Palo Alto Networks PAN-OS flaw under active attack (CVE-2026-0342)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-          "detail": "added 10 Dec 2026"
+          "detail": "added 10 Dec 2026",
+          "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Microsoft Windows flaw under active attack (CVE-2026-105519)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-          "detail": "added 10 Dec 2026"
+          "detail": "added 10 Dec 2026",
+          "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Meta Platforms WhatsApp flaw under active attack (CVE-2026-23871)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-          "detail": "added 9 Dec 2026"
+          "detail": "added 9 Dec 2026",
+          "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Linux Kernel flaw under active attack (CVE-2026-52910)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-          "detail": "added 9 Dec 2026"
+          "detail": "added 9 Dec 2026",
+          "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Microsoft .NET Framework flaw under active attack (CVE-2026-142748)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-          "detail": "added 9 Dec 2026 · used by ransomware"
+          "detail": "added 9 Dec 2026 · used by ransomware",
+          "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: F5 BIG-IP APM flaw under active attack (CVE-2026-145717)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-          "detail": "added 9 Dec 2026"
+          "detail": "added 9 Dec 2026",
+          "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: F5 AI Guardrails and Red Team flaw under active attack (CVE-2026-144435)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-          "detail": "added 9 Dec 2026"
+          "detail": "added 9 Dec 2026",
+          "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         }
       ]
     },
@@ -5379,70 +5399,60 @@
       "label": "New tech products on Product Hunt",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T09:49:14.317Z",
+      "fetchedAt": "2026-12-14T11:41:34.022Z",
       "credit": "Data: Product Hunt",
       "creditUrl": "https://www.producthunt.com/",
       "sourceUrl": "https://www.producthunt.com/",
       "items": [
         {
-          "title": "Google Antigravity v2.39.0",
-          "url": "https://www.producthunt.com/products/google-antigravity",
-          "detail": "Product Hunt",
-          "summary": "Google Antigravity v2.39.0: Fork conversations and bring your own Gemini API key."
-        },
-        {
-          "title": "Jason AI GTM Harness",
-          "url": "https://www.producthunt.com/products/reply-io",
-          "detail": "Product Hunt",
-          "summary": "Jason AI GTM Harness: A GTM team of nine specialists inside your AI agent."
-        },
-        {
-          "title": "Doc2Doodle",
-          "url": "https://www.producthunt.com/products/doc2doodle",
-          "detail": "Product Hunt",
-          "summary": "Doc2Doodle: Turn any document into an AI explainer video in minutes."
-        },
-        {
-          "title": "PixVerse V7",
-          "url": "https://www.producthunt.com/products/pixverse",
-          "detail": "Product Hunt",
-          "summary": "PixVerse V7: A flagship AI video model for fast, precise production."
-        },
-        {
-          "title": "Searchlight",
-          "url": "https://www.producthunt.com/products/searchlight-3",
-          "detail": "Product Hunt",
-          "summary": "Searchlight: Search Mac apps, files and your Codex and Claude threads."
-        },
-        {
-          "title": "Alrighty",
-          "url": "https://www.producthunt.com/products/alrighty",
-          "detail": "Product Hunt",
-          "summary": "Alrighty: A 10x better email experience."
-        },
-        {
-          "title": "own.page 2.0",
-          "url": "https://www.producthunt.com/products/own-page",
-          "detail": "Product Hunt",
-          "summary": "own.page 2.0: Paste one link. AI builds your bento link in bio."
-        },
-        {
-          "title": "DFIRST",
-          "url": "https://www.producthunt.com/products/dfirst",
-          "detail": "Product Hunt",
-          "summary": "DFIRST: One shared Claude Code agent for marketing teams."
+          "title": "Sunzu",
+          "url": "https://www.producthunt.com/products/sunzu",
+          "summary": "Sunzu: Validate your product experience, from discovery to CI/CD."
         },
         {
           "title": "Voyager",
           "url": "https://www.producthunt.com/products/voyager-8",
-          "detail": "Product Hunt",
           "summary": "Voyager: The AI studio for video, animation, music and 3D."
         },
         {
-          "title": "CodeRabbit v2 Review Harness",
-          "url": "https://www.producthunt.com/products/coderabbit",
-          "detail": "Product Hunt",
-          "summary": "CodeRabbit v2 Review Harness: Pay-per-review AI code checks with deeper codebase tracing."
+          "title": "Alrighty",
+          "url": "https://www.producthunt.com/products/alrighty",
+          "summary": "Alrighty: A 10x better email experience."
+        },
+        {
+          "title": "Oey! by VoiceTaking",
+          "url": "https://www.producthunt.com/products/voicetaking",
+          "summary": "Oey! by VoiceTaking: Meeting notes with AI buddies, plus a one-line journal."
+        },
+        {
+          "title": "Lumier",
+          "url": "https://www.producthunt.com/products/lumier",
+          "summary": "Lumier: Chat any idea into a studio-quality video."
+        },
+        {
+          "title": "Instinct app",
+          "url": "https://www.producthunt.com/products/instinct-3",
+          "summary": "Instinct app: Message-first personal AI agent, now with its own app."
+        },
+        {
+          "title": "Monid: Free Social API",
+          "url": "https://www.producthunt.com/products/monid",
+          "summary": "Monid: Free Social API: Scrape TikTok, YouTube, Reddit for free.."
+        },
+        {
+          "title": "Filament",
+          "url": "https://www.producthunt.com/products/filament-3",
+          "summary": "Filament: The free group chat for friends and their agents."
+        },
+        {
+          "title": "DFIRST",
+          "url": "https://www.producthunt.com/products/dfirst",
+          "summary": "DFIRST: One shared Claude Code agent for marketing teams."
+        },
+        {
+          "title": "own.page 2.0",
+          "url": "https://www.producthunt.com/products/own-page",
+          "summary": "own.page 2.0: Paste one link. AI builds your bento link in bio."
         }
       ]
     }

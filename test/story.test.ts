@@ -39,3 +39,12 @@ test('story: one item told in plain words; politics, adult and unexplained names
   const earth = await makeStory(draft('earth', [it('Earthquake M5.9 - western Indian-Antarctic Ridge', 'https://earthquake.usgs.gov/x', '9 Dec 2026')]), undefined, async () => null);
   assert.match(earth.text, /^✨|^🌍 A magnitude 5\.9 earthquake struck/);
 });
+
+test('cards: our own image for tech posts, no emoji, security prefix dropped, short source', async () => {
+  const { cardHtml } = await import('../src/cards.ts');
+  const html = cardHtml({ kind: 'Security alert', headline: '🔐 Security alert: Vite flaw under active attack', sub: 'x'.repeat(300), source: 'CISA Known Exploited Vulnerabilities (CC0)', also: ['A', 'B', 'C'] });
+  assert.match(html, /<h1>Vite flaw under active attack<\/h1>/);
+  assert.match(html, /Source: CISA</);
+  assert.match(html, /More alerts<\/b>• A<br>• B<\/div>/);
+  assert.doesNotMatch(html, /🔐/);
+});

@@ -53,6 +53,22 @@ jobs:
       - name: Build tomorrow's plan
         if: steps.exists.outputs.count == '0'
         run: node src/plan.ts ${{ steps.day.outputs.date }} out/issue.md
+      - name: Publish image cards (branch "cards", last 3 days only, so the repository stays small)
+        if: steps.exists.outputs.count == '0'
+        run: |
+          ls out/cards/*.png >/dev/null 2>&1 || exit 0
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GH_REPO}.git"
+          d=$(mktemp -d)
+          cd "$d"
+          git init -q
+          git checkout -q -b cards
+          if git fetch -q --depth 1 "$remote" cards 2>/dev/null; then git checkout -q FETCH_HEAD -- . ; fi
+          keep=$(date -u -d '3 days ago' +%F)
+          for f in *.png; do [ -e "$f" ] || continue; if [[ "${f:0:10}" < "$keep" ]]; then rm -f "$f"; fi; done
+          cp "$GITHUB_WORKSPACE"/out/cards/*.png .
+          git add -A
+          git -c user.name=curiositypulse-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "cards ${{ steps.day.outputs.date }}"
+          git push -qf "$remote" cards
       - name: Install ffmpeg for the weekly reel
         if: steps.exists.outputs.count == '0' && steps.day.outputs.weekday == '5'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core

@@ -221,7 +221,7 @@
       "date": "2026-12-14",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Trending in AI\n\n1. Qwen/Qwen4-35B-A3B (9,413 likes)\n2. unsloth/Qwen4-35B-A3B-GGUF (3,804 likes)\n3. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n4. Understanding and Harnessing Latent Knowledge in Large Foundation Models (90 upvotes on Hugging Face Papers)\n5. AI app hf-Asdqqq/wan2-2-i2v-v3 (501 likes)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "text": "🤖 Trending in AI\n\n1. Qwen/Qwen4-35B-A3B (9,439 likes)\n2. unsloth/Qwen4-35B-A3B-GGUF (3,815 likes)\n3. LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence (113 upvotes on Hugging Face Papers)\n4. Understanding and Harnessing Latent Knowledge in Large Foundation Models (90 upvotes on Hugging Face Papers)\n5. AI app hf-Asdqqq/wan2-2-i2v-v3 (501 likes)\n\nRead more: https://huggingface.co/Qwen/Qwen4-35B-A3B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "topics": [
         "qwen/qwen4-35b-a3b",
@@ -234,14 +234,16 @@
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,413 likes · 290,818 downloads",
-          "value": 9413
+          "detail": "9,439 likes · 290,818 downloads",
+          "value": 9439,
+          "summary": "Qwen4-35B-A3B is an AI model for image text to text, published by Qwen on Hugging Face, where 9,439 people have liked it."
         },
         {
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "detail": "3,804 likes · 28,462,711 downloads",
-          "value": 3804
+          "detail": "3,815 likes · 28,462,711 downloads",
+          "value": 3815,
+          "summary": "Qwen4-35B-A3B-GGUF is an AI model for image text to text, published by unsloth on Hugging Face, where 3,815 people have liked it."
         },
         {
           "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
@@ -332,33 +334,30 @@
       "date": "2026-12-14",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 New tech launches\n\n1. Google Antigravity v2.39.0 (Product Hunt)\n2. Jason AI GTM Harness (Product Hunt)\n3. Doc2Doodle (Product Hunt)\n4. No Slop UI (203 points on Show HN)\n5. Fixing IKEA's locked air monitor by writing to its sensor's I²C bus (127 points on Show HN)\n\nRead more: https://www.producthunt.com/products/google-antigravity\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/google-antigravity",
+      "text": "🚀 New tech launches\n\n1. Sunzu\n2. Voyager\n3. Alrighty\n4. No Slop UI (203 points on Show HN)\n5. Fixing IKEA's locked air monitor by writing to its sensor's I²C bus (127 points on Show HN)\n\nRead more: https://www.producthunt.com/products/sunzu\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/sunzu",
       "topics": [
-        "google antigravity v2.39.0",
-        "jason ai gtm harness",
-        "doc2doodle",
+        "sunzu",
+        "voyager",
+        "alrighty",
         "no slop ui",
         "fixing ikea's locked air monitor by writing to its sensor's i²c bus"
       ],
       "items": [
         {
-          "title": "Google Antigravity v2.39.0",
-          "url": "https://www.producthunt.com/products/google-antigravity",
-          "detail": "Product Hunt",
-          "summary": "Google Antigravity v2.39.0: Fork conversations and bring your own Gemini API key."
+          "title": "Sunzu",
+          "url": "https://www.producthunt.com/products/sunzu",
+          "summary": "Sunzu: Validate your product experience, from discovery to CI/CD."
         },
         {
-          "title": "Jason AI GTM Harness",
-          "url": "https://www.producthunt.com/products/reply-io",
-          "detail": "Product Hunt",
-          "summary": "Jason AI GTM Harness: A GTM team of nine specialists inside your AI agent."
+          "title": "Voyager",
+          "url": "https://www.producthunt.com/products/voyager-8",
+          "summary": "Voyager: The AI studio for video, animation, music and 3D."
         },
         {
-          "title": "Doc2Doodle",
-          "url": "https://www.producthunt.com/products/doc2doodle",
-          "detail": "Product Hunt",
-          "summary": "Doc2Doodle: Turn any document into an AI explainer video in minutes."
+          "title": "Alrighty",
+          "url": "https://www.producthunt.com/products/alrighty",
+          "summary": "Alrighty: A 10x better email experience."
         },
         {
           "title": "No Slop UI",
@@ -449,17 +448,20 @@
         {
           "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-          "detail": "added 11 Dec 2026"
+          "detail": "added 11 Dec 2026",
+          "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-          "detail": "added 10 Dec 2026"
+          "detail": "added 10 Dec 2026",
+          "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
           "title": "Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-          "detail": "added 10 Dec 2026"
+          "detail": "added 10 Dec 2026",
+          "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         }
       ],
       "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
