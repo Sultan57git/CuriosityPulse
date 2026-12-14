@@ -26,6 +26,32 @@ export interface PageVerdict {
   ok: boolean;
   qid?: string;
   reason?: string;
+  sport?: boolean;
+}
+
+// Athlete occupations, for pages without a "sport" (P641) statement.
+export const ATHLETE_OCCUPATIONS = new Set([
+  'Q2066131', // athlete
+  'Q937857', // association football player
+  'Q3665646', // basketball player
+  'Q19204627', // American football player
+  'Q10871364', // baseball player
+  'Q11338576', // boxer
+  'Q11774891', // ice hockey player
+  'Q10833314', // tennis player
+  'Q12299841', // cricketer
+  'Q11303721', // golfer
+  'Q378622', // racing driver
+  'Q13474373', // professional wrestler
+  'Q11607585', // mixed martial artist
+  'Q15972912', // darts player
+  'Q11513337', // athletics competitor
+  'Q10843402', // swimmer
+  'Q628099', // association football manager
+]);
+
+export function isSport(f: EntityFacts): boolean {
+  return (f.p641?.length ?? 0) > 0 || f.p106.some((q) => ATHLETE_OCCUPATIONS.has(q));
 }
 
 type Claims = Record<string, { mainsnak?: { datavalue?: { value?: unknown } } }[]>;
@@ -47,6 +73,7 @@ export function factsFromEntity(qid: string, entity: { claims?: Claims }): Entit
     p31: claimIds(entity.claims, 'P31'),
     p106: claimIds(entity.claims, 'P106'),
     p360: claimIds(entity.claims, 'P360'),
+    p641: claimIds(entity.claims, 'P641'),
     dob: claimTime(entity.claims, 'P569'),
     dod: claimTime(entity.claims, 'P570'),
     convicted: (entity.claims?.P1399 ?? []).length > 0,
@@ -256,7 +283,7 @@ export async function classifyPages(pages: PageRef[], now = new Date()): Promise
     const isEnglish = k.startsWith('en.wikipedia|');
     const personCats = v.enwiki ? english : isEnglish ? local : undefined;
     const sensitive = sensitiveReason(v.facts, personCats, now);
-    verdicts.set(k, sensitive ? { ok: false, qid: q, reason: sensitive } : { ok: true, qid: q });
+    verdicts.set(k, sensitive ? { ok: false, qid: q, reason: sensitive } : { ok: true, qid: q, sport: isSport(v.facts) });
   }
 
   // Keep only non-human entries in the cache file.

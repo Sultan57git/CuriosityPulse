@@ -1,71 +1,4 @@
 {
-  "Q135196186": {
-    "facts": {
-      "qid": "Q135196186",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Ramayana (2026 film)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q140471519": {
-    "facts": {
-      "qid": "Q140471519",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Eetha",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q6622409": {
-    "facts": {
-      "qid": "Q6622409",
-      "p31": [
-        "Q13406463"
-      ],
-      "p106": [],
-      "p360": [
-        "Q11424"
-      ],
-      "convicted": false
-    },
-    "enwiki": "List of highest-grossing Indian films",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141335984": {
-    "facts": {
-      "qid": "Q141335984",
-      "p31": [
-        "Q3464665"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bigg Boss (Hindi TV series) season 20",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q139665861": {
-    "facts": {
-      "qid": "Q139665861",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Maatrubhumi: May War Rest in Peace",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
   "Q141426863": {
     "facts": {
       "qid": "Q141426863",
@@ -74,224 +7,11 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "Wrestlepalooza (2026)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141438727": {
-    "facts": {
-      "qid": "Q141438727",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Scene (2026 film)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q140089028": {
-    "facts": {
-      "qid": "Q140089028",
-      "p31": [
-        "Q3464665"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bigg Boss (Tamil TV series) season 10",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q142153439": {
-    "facts": {
-      "qid": "Q142153439",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "John Doe (film)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q113244839": {
-    "facts": {
-      "qid": "Q113244839",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Avengers: Doomsday",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q25136249": {
-    "facts": {
-      "qid": "Q25136249",
-      "p31": [
-        "Q24856"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "XXX (film series)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141409027": {
-    "facts": {
-      "qid": "Q141409027",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Nayyi Navelli",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q142133320": {
-    "facts": {
-      "qid": "Q142133320",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bouma (film)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q140800638": {
-    "facts": {
-      "qid": "Q140800638",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "O.M: Operation Mole",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q140694628": {
-    "facts": {
-      "qid": "Q140694628",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Prahaar: The Untold Story of Ujjwal Nikam",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q130714582": {
-    "facts": {
-      "qid": "Q130714582",
-      "p31": [
-        "Q13406463"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "List of Hindi films of 2026",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q30641014": {
-    "facts": {
-      "qid": "Q30641014",
-      "p31": [
-        "Q89290172"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "TamilRockers",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q142414401": {
-    "facts": {
-      "qid": "Q142414401",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Itllu Arjuna",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q28134166": {
-    "facts": {
-      "qid": "Q28134166",
-      "p31": [
-        "Q35127",
-        "Q66382991"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "1337x",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q142307220": {
-    "facts": {
-      "qid": "Q142307220",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Vrushakarma",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q866": {
-    "facts": {
-      "qid": "Q866",
-      "p31": [
-        "Q59152282",
-        "Q559856",
-        "Q122759350",
-        "Q6576792",
-        "Q102336293",
-        "Q35127"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "YouTube",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q131178539": {
-    "facts": {
-      "qid": "Q131178539",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "King (2026 film)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q1439106": {
     "facts": {
@@ -303,10 +23,13 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [
+        "Q41323"
+      ],
       "convicted": false
     },
     "enwiki": "Army–Navy Game",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q3312185": {
     "facts": {
@@ -319,10 +42,11 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "Microdata (HTML)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q6108942": {
     "facts": {
@@ -336,10 +60,11 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "JSON-LD",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q507673": {
     "facts": {
@@ -351,10 +76,11 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "RDFa",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q142495178": {
     "facts": {
@@ -367,10 +93,25 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "2026 Milwaukee Islamic Dawa Center shooting",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
+  },
+  "Q113244839": {
+    "facts": {
+      "qid": "Q113244839",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Avengers: Doomsday",
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q120491297": {
     "facts": {
@@ -381,10 +122,13 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [
+        "Q5372"
+      ],
       "convicted": false
     },
     "enwiki": "NBA Cup",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q138358320": {
     "facts": {
@@ -395,12 +139,13 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "dob": "+2025-07-25T00:00:00Z",
       "dod": "+2026-12-11T00:00:00Z",
       "convicted": false
     },
     "enwiki": "Punch (monkey)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q137363932": {
     "facts": {
@@ -410,10 +155,11 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "The Game Awards 2026",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
   "Q23648408": {
     "facts": {
@@ -423,744 +169,25 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "Grand Theft Auto VI",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
+    "checkedAt": "2026-12-14T02:06:15.586Z"
   },
-  "Q24278982": {
+  "Q136538": {
     "facts": {
-      "qid": "Q24278982",
+      "qid": "Q136538",
       "p31": [
-        "Q11424"
+        "Q1254874"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Indiana Jones and the Dial of Destiny",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q139379985": {
-    "facts": {
-      "qid": "Q139379985",
-      "p31": [
-        "Q27020041"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "2027 PDC World Darts Championship",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q139889688": {
-    "facts": {
-      "qid": "Q139889688",
-      "p31": [
-        "Q3464665"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Strictly Come Dancing series 24",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q1703467": {
-    "facts": {
-      "qid": "Q1703467",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Tea with Mussolini",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141219932": {
-    "facts": {
-      "qid": "Q141219932",
-      "p31": [
-        "Q18536800"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "UFC 335",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q124714245": {
-    "facts": {
-      "qid": "Q124714245",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Dune: Part Three",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q115288326": {
-    "facts": {
-      "qid": "Q115288326",
-      "p31": [
-        "Q35127",
-        "Q21040941",
-        "Q114106"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Anna's Archive",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q115826851": {
-    "facts": {
-      "qid": "Q115826851",
-      "p31": [
-        "Q107394355",
-        "Q2618461"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "2026 Victorian state election",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q25048844": {
-    "facts": {
-      "qid": "Q25048844",
-      "p31": [
-        "Q1058914",
-        "Q891723"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Dynatrace",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141336617": {
-    "facts": {
-      "qid": "Q141336617",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "You Can See Everything",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q24905490": {
-    "facts": {
-      "qid": "Q24905490",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "The Death of Stalin",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q137383251": {
-    "facts": {
-      "qid": "Q137383251",
-      "p31": [
-        "Q21480300",
-        "Q750215",
-        "Q459409",
-        "Q2223653"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bondi Beach shooting",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q601431": {
-    "facts": {
-      "qid": "Q601431",
-      "p31": [
-        "Q1824674"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Carling Knockout Cup",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q140183860": {
-    "facts": {
-      "qid": "Q140183860",
-      "p31": [
-        "Q2658935"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "MGI All Stars 2nd Edition",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141306717": {
-    "facts": {
-      "qid": "Q141306717",
-      "p31": [
-        "Q3464665"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Pinoy Big Brother: Collab 3.0",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q137690922": {
-    "facts": {
-      "qid": "Q137690922",
-      "p31": [
-        "Q2658935"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "MGI All Stars 1st Edition",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q132191008": {
-    "facts": {
-      "qid": "Q132191008",
-      "p31": [
-        "Q5398426"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Tantara (TV series)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q137479134": {
-    "facts": {
-      "qid": "Q137479134",
-      "p31": [
-        "Q43229"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "MGI All Stars",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q141935467": {
-    "facts": {
-      "qid": "Q141935467",
-      "p31": [
-        "Q56829666",
-        "Q114609228"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "2026 East Asia Baseball Cup",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q157879": {
-    "facts": {
-      "qid": "Q157879",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "The Ghost Writer (film)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q207921": {
-    "facts": {
-      "qid": "Q207921",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Chariots of Fire",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q113900996": {
-    "facts": {
-      "qid": "Q113900996",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q902": {
-    "facts": {
-      "qid": "Q902",
-      "p31": [
-        "Q3624078",
-        "Q465613",
-        "Q6256"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bangladesh",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q8042632": {
-    "facts": {
-      "qid": "Q8042632",
-      "p31": [
-        "Q482994"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "XXXX (album)",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q138639183": {
-    "facts": {
-      "qid": "Q138639183",
-      "p31": [
-        "Q2483208",
-        "Q7551358",
-        "Q116687357"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Family Card",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q9610": {
-    "facts": {
-      "qid": "Q9610",
-      "p31": [
-        "Q33742",
-        "Q1288568"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bengali language",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q22815330": {
-    "facts": {
-      "qid": "Q22815330",
-      "p31": [
-        "Q421702",
-        "Q41770487"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q8392": {
-    "facts": {
-      "qid": "Q8392",
-      "p31": [
-        "Q2275640",
-        "Q112193867",
-        "Q1242529"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Zoophilia",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q52": {
-    "facts": {
-      "qid": "Q52",
-      "p31": [
-        "Q33120876",
-        "Q1293664",
-        "Q114955954",
-        "Q122759350",
-        "Q118140435",
-        "Q1322494",
-        "Q115471117",
-        "Q102440913"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Wikipedia",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q1356": {
-    "facts": {
-      "qid": "Q1356",
-      "p31": [
-        "Q12443800"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "West Bengal",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q41195": {
-    "facts": {
-      "qid": "Q41195",
-      "p31": [
-        "Q42032"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": ".bf",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q8398": {
-    "facts": {
-      "qid": "Q8398",
-      "p31": [
-        "Q608"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Anal sex",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q2369": {
-    "facts": {
-      "qid": "Q2369",
-      "p31": [
-        "Q14795564"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "December 12",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q371394": {
-    "facts": {
-      "qid": "Q371394",
-      "p31": [
-        "Q198"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bangladesh Liberation War",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q22075020": {
-    "facts": {
-      "qid": "Q22075020",
-      "p31": [
-        "Q11424"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "XXX: Return of Xander Cage",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q4211207": {
-    "facts": {
-      "qid": "Q4211207",
-      "p31": [
-        "Q23384401",
-        "Q948437"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Inna lillahi wa inna ilayhi raji'un",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q483794": {
-    "facts": {
-      "qid": "Q483794",
-      "p31": [
-        "Q8463186",
-        "Q1478437"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Copa del Rey",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q324867": {
-    "facts": {
-      "qid": "Q324867",
-      "p31": [
-        "Q15991303",
-        "Q15991290"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "La Liga",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q9820": {
-    "facts": {
-      "qid": "Q9820",
-      "p31": [
-        "Q19776628"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "C",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q8682": {
-    "facts": {
-      "qid": "Q8682",
-      "p31": [
-        "Q476028"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Real Madrid CF",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q142140665": {
-    "facts": {
-      "qid": "Q142140665",
-      "p31": [
-        "Q28914147"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "2026 Microsoft outage",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q13479982": {
-    "facts": {
-      "qid": "Q13479982",
-      "p31": [
-        "Q137552198"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Cryptocurrency",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q65090045": {
-    "facts": {
-      "qid": "Q65090045",
-      "p31": [
-        "Q28140340",
-        "Q18558301"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Duke Blue Devils women's soccer",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q2283": {
-    "facts": {
-      "qid": "Q2283",
-      "p31": [
-        "Q1058914",
-        "Q18388277",
-        "Q891723"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Microsoft",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q725967": {
-    "facts": {
-      "qid": "Q725967",
-      "p31": [
-        "Q483639",
-        "Q1346018",
-        "Q117350903",
-        "Q241317"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Microsoft Azure",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q847931": {
-    "facts": {
-      "qid": "Q847931",
-      "p31": [
-        "Q4830453",
-        "Q6881511",
-        "Q891723"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Origin Energy",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q42848": {
-    "facts": {
-      "qid": "Q42848",
-      "p31": [],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Data",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q8092": {
-    "facts": {
-      "qid": "Q8092",
-      "p31": [
-        "Q118733512"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Tropical cyclone",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q128446": {
-    "facts": {
-      "qid": "Q128446",
-      "p31": [
-        "Q476028",
-        "Q13580678"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "FC Porto",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q2641": {
-    "facts": {
-      "qid": "Q2641",
-      "p31": [
-        "Q476028"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "SSC Napoli",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q11152": {
-    "facts": {
-      "qid": "Q11152",
-      "p31": [
-        "Q1824674"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "EFL Cup",
-    "checkedAt": "2026-12-14T01:07:03.840Z"
-  },
-  "Q131939402": {
-    "facts": {
-      "qid": "Q131939402",
-      "p31": [
-        "Q2618461"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "2027 Uttar Pradesh Legislative Assembly election",
-    "checkedAt": "2026-12-14T01:57:56.679Z"
-  },
-  "Q8031007": {
-    "facts": {
-      "qid": "Q8031007",
-      "p31": [
-        "Q623109"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Women's National Cricket League",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
-  },
-  "Q11466": {
-    "facts": {
-      "qid": "Q11466",
-      "p31": [
-        "Q230937",
-        "Q110653654"
-      ],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Temperature",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Telemundo",
+    "checkedAt": "2026-12-14T02:06:23.283Z"
   },
   "Q15330": {
     "facts": {
@@ -1172,195 +199,168 @@
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
     "enwiki": "Waymo",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "checkedAt": "2026-12-14T02:06:23.283Z"
   },
-  "Q5372": {
+  "Q24278982": {
     "facts": {
-      "qid": "Q5372",
+      "qid": "Q24278982",
       "p31": [
-        "Q31629",
-        "Q212434",
-        "Q47728"
+        "Q11424"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Basketball",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Indiana Jones and the Dial of Destiny",
+    "checkedAt": "2026-12-14T02:06:36.530Z"
   },
-  "Q1108172": {
+  "Q139379985": {
     "facts": {
-      "qid": "Q1108172",
+      "qid": "Q139379985",
       "p31": [
-        "Q4830453",
-        "Q18043413"
+        "Q27020041"
       ],
       "p106": [],
       "p360": [],
+      "p641": [
+        "Q131471"
+      ],
       "convicted": false
     },
-    "enwiki": "Coles Supermarkets",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "2027 PDC World Darts Championship",
+    "checkedAt": "2026-12-14T02:06:36.530Z"
   },
-  "Q16": {
+  "Q139889688": {
     "facts": {
-      "qid": "Q16",
+      "qid": "Q139889688",
       "p31": [
-        "Q223832",
-        "Q202686",
-        "Q3624078",
-        "Q6256",
-        "Q43702"
+        "Q3464665"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Canada",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Strictly Come Dancing series 24",
+    "checkedAt": "2026-12-14T02:06:36.530Z"
   },
-  "Q81888": {
+  "Q1703467": {
     "facts": {
-      "qid": "Q81888",
+      "qid": "Q1703467",
       "p31": [
-        "Q476028",
-        "Q891723"
+        "Q11424"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "AFC Ajax",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Tea with Mussolini",
+    "checkedAt": "2026-12-14T02:06:36.530Z"
   },
-  "Q1483757": {
+  "Q135196186": {
     "facts": {
-      "qid": "Q1483757",
-      "p31": [],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Solar power",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
-  },
-  "Q19845823": {
-    "facts": {
-      "qid": "Q19845823",
+      "qid": "Q135196186",
       "p31": [
-        "Q811701"
+        "Q11424"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Tesla Powerwall",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Ramayana (2026 film)",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
   },
-  "Q157512": {
+  "Q140471519": {
     "facts": {
-      "qid": "Q157512",
-      "p31": [],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Engagement",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
-  },
-  "Q639669": {
-    "facts": {
-      "qid": "Q639669",
+      "qid": "Q140471519",
       "p31": [
-        "Q66715801",
-        "Q12737077",
-        "Q103810966"
+        "Q11424"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Musician",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Eetha",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
   },
-  "Q159": {
+  "Q6622409": {
     "facts": {
-      "qid": "Q159",
+      "qid": "Q6622409",
       "p31": [
-        "Q3624078",
-        "Q859563",
-        "Q6256",
-        "Q1323642",
-        "Q127693126"
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q11424"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of highest-grossing Indian films",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
+  },
+  "Q140183860": {
+    "facts": {
+      "qid": "Q140183860",
+      "p31": [
+        "Q2658935"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Russia",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "MGI All Stars 2nd Edition",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
   },
-  "Q1861": {
+  "Q139665861": {
     "facts": {
-      "qid": "Q1861",
+      "qid": "Q139665861",
       "p31": [
-        "Q515",
-        "Q15634695",
-        "Q10864048",
-        "Q1549591",
-        "Q174844",
-        "Q51929311",
-        "Q108178728",
-        "Q1066984"
+        "Q11424"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Bangkok",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Maatrubhumi: May War Rest in Peace",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
   },
-  "Q756296": {
+  "Q141335984": {
     "facts": {
-      "qid": "Q756296",
+      "qid": "Q141335984",
       "p31": [
-        "Q2628882"
+        "Q3464665"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Multiple citizenship",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Bigg Boss (Hindi TV series) season 20",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
   },
-  "Q11660": {
+  "Q124714245": {
     "facts": {
-      "qid": "Q11660",
+      "qid": "Q124714245",
       "p31": [
-        "Q112057532",
-        "Q123370638",
-        "Q125161275"
+        "Q11424"
       ],
       "p106": [],
       "p360": [],
+      "p641": [],
       "convicted": false
     },
-    "enwiki": "Artificial intelligence",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
-  },
-  "Q22687": {
-    "facts": {
-      "qid": "Q22687",
-      "p31": [],
-      "p106": [],
-      "p360": [],
-      "convicted": false
-    },
-    "enwiki": "Bank",
-    "checkedAt": "2026-12-14T01:59:09.199Z"
+    "enwiki": "Dune: Part Three",
+    "checkedAt": "2026-12-14T02:06:45.351Z"
   }
 }

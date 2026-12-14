@@ -1,5 +1,77 @@
 [
   {
+    "at": "2026-12-14T02:07:24.681Z",
+    "durationMs": 478,
+    "sources": [
+      {
+        "key": "huggingface:models",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:07:23.171Z",
+    "durationMs": 1049,
+    "sources": [
+      {
+        "key": "github:rising",
+        "status": "ok",
+        "items": 9,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:06:45.351Z",
+    "durationMs": 9770,
+    "sources": [
+      {
+        "key": "wikipedia-language:en",
+        "status": "ok",
+        "items": 10,
+        "hidden": 21
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:06:36.530Z",
+    "durationMs": 8246,
+    "sources": [
+      {
+        "key": "wikipedia-country:GB",
+        "status": "ok",
+        "items": 10,
+        "hidden": 15
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:06:23.283Z",
+    "durationMs": 12536,
+    "sources": [
+      {
+        "key": "google-trends:US",
+        "status": "ok",
+        "items": 5,
+        "hidden": 5
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:06:15.586Z",
+    "durationMs": 7214,
+    "sources": [
+      {
+        "key": "wikipedia-country:US",
+        "status": "ok",
+        "items": 10,
+        "hidden": 11
+      }
+    ]
+  },
+  {
     "at": "2026-12-14T01:59:09.199Z",
     "durationMs": 159103,
     "sources": [

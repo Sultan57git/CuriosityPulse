@@ -16,7 +16,8 @@
     "daily": "node src/collect.ts && node src/drafts.ts && node src/build.ts",
     "preview": "node src/preview.ts",
     "typecheck": "tsc --noEmit",
-    "test": "node --test \"test/**/*.test.ts\""
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check-ids": "node src/check-ids.ts"
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1",

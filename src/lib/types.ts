@@ -7,6 +7,8 @@ export interface Item {
   value?: number;
   /** Wikidata ID when classified. */
   qid?: string;
+  /** Sport topic (athlete, team, competition, season). */
+  sport?: boolean;
 }
 
 export type SourceStatus = 'ok' | 'stale' | 'unavailable' | 'no-data';

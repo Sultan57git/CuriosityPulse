@@ -15,7 +15,7 @@ export const EXCLUDED_TYPES: Record<string, string> = {
   Q216337: 'boy band',
   Q641066: 'girl group',
   Q9212979: 'musical duo',
-  Q1300270: 'concert tour',
+  Q1573906: 'concert tour',
   Q11424: 'film',
   Q202866: 'animated film',
   Q29168811: 'animated feature film',
@@ -33,7 +33,7 @@ export const EXCLUDED_TYPES: Record<string, string> = {
 export const EXCLUDED_OCCUPATIONS: Record<string, string> = {
   Q639669: 'musician',
   Q177220: 'singer',
-  Q2643890: 'playback singer',
+  Q2643890: 'vocalist',
   Q488205: 'singer-songwriter',
   Q2252262: 'rapper',
   Q753110: 'songwriter',
@@ -49,7 +49,7 @@ export const EXCLUDED_OCCUPATIONS: Record<string, string> = {
   Q2259451: 'stage actor',
   Q970153: 'child actor',
   Q2405480: 'voice actor',
-  Q488111: 'pornographic actor',
+  Q488111: 'pornographic film actor',
 };
 
 /** "Wikimedia list article": checked through "is a list of" (P360) and the title. */

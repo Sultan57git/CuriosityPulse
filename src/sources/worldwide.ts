@@ -6,7 +6,15 @@ import { TOP_N } from '../config.ts';
 import { num } from '../lib/format.ts';
 import { getJson, getText } from '../lib/http.ts';
 import { daysAgo, isoDate } from '../lib/store.ts';
+import { adultOrGambling } from '../lib/filter/sensitive.ts';
 import type { Item, SourceResult } from '../lib/types.ts';
+
+const UNSAFE_TECH = /uncensored|abliterat|nsfw|jailbreak|\bcrack|keygen|\bwarez|\bhentai|\bnude|undress|deepnude|onlyfans/i;
+
+/** Hide adult, gambling, piracy and "uncensored" projects from tech lists. */
+export function safeTech(text: string): boolean {
+  return !UNSAFE_TECH.test(text) && !adultOrGambling(text);
+}
 
 // ---------- arXiv (metadata CC0; one request every 3 s; not endorsed by arXiv) ----------
 
@@ -74,7 +82,7 @@ export async function githubRising(now = new Date()): Promise<SourceResult> {
     credit: 'Data: GitHub',
     creditUrl: 'https://github.com/',
     sourceUrl: `https://github.com/search?q=created%3A%3E${since}&s=stars&type=repositories`,
-    items: data.items.map((r) => ({
+    items: data.items.filter((r) => safeTech(`${r.full_name} ${r.description ?? ''}`)).map((r) => ({
       title: r.full_name,
       url: r.html_url,
       detail: `${num(r.stargazers_count)} stars` + (r.description ? ` · ${r.description.slice(0, 100)}` : ''),
@@ -92,7 +100,7 @@ export async function hackerNews(now = new Date()): Promise<SourceResult> {
   for (const id of ids.slice(0, TOP_N + 5)) {
     if (items.length >= TOP_N) break;
     const s = Story.safeParse(await getJson(`https://hacker-news.firebaseio.com/v0/item/${id}.json`));
-    if (!s.success || s.data.type !== 'story') continue;
+    if (!s.success || s.data.type !== 'story' || !safeTech(s.data.title)) continue;
     items.push({
       title: s.data.title,
       url: `https://news.ycombinator.com/item?id=${s.data.id}`,
@@ -122,7 +130,7 @@ export async function huggingFace(now = new Date()): Promise<SourceResult> {
   const Model = z.object({ id: z.string(), likes: z.number().optional(), downloads: z.number().optional(), tags: z.array(z.string()).optional() });
   const list = z.array(Model).parse(await getJson('https://huggingface.co/api/models?sort=trendingScore&limit=30', { headers }));
   const items = list
-    .filter((m) => !(m.tags ?? []).includes('not-for-all-audiences'))
+    .filter((m) => !(m.tags ?? []).includes('not-for-all-audiences') && safeTech(m.id))
     .slice(0, TOP_N)
     .map((m) => ({
       title: m.id,

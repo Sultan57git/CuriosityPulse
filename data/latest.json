@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:59:09.199Z",
+  "generatedAt": "2026-12-14T02:07:24.681Z",
   "sources": {
     "wikipedia-country:IN": {
       "key": "wikipedia-country:IN",
@@ -95,7 +95,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:57:56.679Z",
+      "fetchedAt": "2026-12-14T02:06:15.586Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -103,70 +103,80 @@
           "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
           "detail": "about 140,000 views",
           "value": 144600,
-          "qid": "Q1000592"
+          "qid": "Q1000592",
+          "sport": true
         },
         {
           "title": "Wrestlepalooza (2026)",
           "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
           "detail": "about 77,000 views",
           "value": 77300,
-          "qid": "Q141426863"
+          "qid": "Q141426863",
+          "sport": false
         },
         {
           "title": "Deontay Wilder",
           "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
           "detail": "about 76,000 views",
           "value": 75800,
-          "qid": "Q933423"
+          "qid": "Q933423",
+          "sport": true
         },
         {
           "title": "Martin Bakole",
           "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
           "detail": "about 57,000 views",
           "value": 56900,
-          "qid": "Q78170415"
+          "qid": "Q78170415",
+          "sport": true
         },
         {
           "title": "Army–Navy Game",
           "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game",
           "detail": "about 54,000 views",
           "value": 54000,
-          "qid": "Q1439106"
+          "qid": "Q1439106",
+          "sport": true
         },
         {
           "title": "Microdata (HTML)",
           "url": "https://en.wikipedia.org/wiki/Microdata_(HTML)",
           "detail": "about 53,000 views",
           "value": 52600,
-          "qid": "Q3312185"
+          "qid": "Q3312185",
+          "sport": false
         },
         {
           "title": "JSON-LD",
           "url": "https://en.wikipedia.org/wiki/JSON-LD",
           "detail": "about 49,000 views",
           "value": 49400,
-          "qid": "Q6108942"
+          "qid": "Q6108942",
+          "sport": false
         },
         {
           "title": "RDFa",
           "url": "https://en.wikipedia.org/wiki/RDFa",
           "detail": "about 48,000 views",
           "value": 47900,
-          "qid": "Q507673"
+          "qid": "Q507673",
+          "sport": false
         },
         {
           "title": "Gadi Eisenkot",
           "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
           "detail": "about 40,000 views",
           "value": 40100,
-          "qid": "Q796885"
+          "qid": "Q796885",
+          "sport": false
         },
         {
           "title": "Jake Dickert",
           "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
           "detail": "about 40,000 views",
           "value": 39600,
-          "qid": "Q108932686"
+          "qid": "Q108932686",
+          "sport": true
         }
       ],
       "hiddenCount": 11,
@@ -189,7 +199,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:57:56.679Z",
+      "fetchedAt": "2026-12-14T02:06:36.530Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -197,70 +207,80 @@
           "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
           "detail": "about 110,000 views",
           "value": 113000,
-          "qid": "Q1000592"
+          "qid": "Q1000592",
+          "sport": true
         },
         {
           "title": "Martin Bakole",
           "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
           "detail": "about 88,000 views",
           "value": 88200,
-          "qid": "Q78170415"
+          "qid": "Q78170415",
+          "sport": true
         },
         {
           "title": "John Nellis",
           "url": "https://en.wikipedia.org/wiki/John_Nellis",
           "detail": "about 81,000 views",
           "value": 81300,
-          "qid": "Q141045174"
+          "qid": "Q141045174",
+          "sport": false
         },
         {
           "title": "Deontay Wilder",
           "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
           "detail": "about 70,000 views",
           "value": 69500,
-          "qid": "Q933423"
+          "qid": "Q933423",
+          "sport": true
         },
         {
           "title": "Beau Greaves",
           "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
           "detail": "about 36,000 views",
           "value": 35700,
-          "qid": "Q69754002"
+          "qid": "Q69754002",
+          "sport": true
         },
         {
           "title": "Wrestlepalooza (2026)",
           "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
           "detail": "about 27,000 views",
           "value": 26900,
-          "qid": "Q141426863"
+          "qid": "Q141426863",
+          "sport": false
         },
         {
           "title": "2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
           "detail": "about 23,000 views",
           "value": 22600,
-          "qid": "Q139379985"
+          "qid": "Q139379985",
+          "sport": true
         },
         {
           "title": "Tabitha Stoecker",
           "url": "https://en.wikipedia.org/wiki/Tabitha_Stoecker",
           "detail": "about 22,000 views",
           "value": 22100,
-          "qid": "Q113732608"
+          "qid": "Q113732608",
+          "sport": true
         },
         {
           "title": "Daniel Dubois",
           "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
           "detail": "about 22,000 views",
           "value": 22000,
-          "qid": "Q30122489"
+          "qid": "Q30122489",
+          "sport": true
         },
         {
           "title": "Harry McKirdy",
           "url": "https://en.wikipedia.org/wiki/Harry_McKirdy",
           "detail": "about 20,000 views",
           "value": 20100,
-          "qid": "Q26837822"
+          "qid": "Q26837822",
+          "sport": true
         }
       ],
       "hiddenCount": 15,
@@ -776,7 +796,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:57:56.679Z",
+      "fetchedAt": "2026-12-14T02:06:45.351Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -784,70 +804,80 @@
           "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
           "detail": "about 380,000 views",
           "value": 384550,
-          "qid": "Q1000592"
+          "qid": "Q1000592",
+          "sport": true
         },
         {
           "title": "Martin Bakole",
           "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
           "detail": "about 230,000 views",
           "value": 231750,
-          "qid": "Q78170415"
+          "qid": "Q78170415",
+          "sport": true
         },
         {
           "title": "Deontay Wilder",
           "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
           "detail": "about 220,000 views",
           "value": 215453,
-          "qid": "Q933423"
+          "qid": "Q933423",
+          "sport": true
         },
         {
           "title": "Wrestlepalooza (2026)",
           "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
           "detail": "about 210,000 views",
           "value": 206907,
-          "qid": "Q141426863"
+          "qid": "Q141426863",
+          "sport": false
         },
         {
           "title": "Gadi Eisenkot",
           "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
           "detail": "about 110,000 views",
           "value": 113072,
-          "qid": "Q796885"
+          "qid": "Q796885",
+          "sport": false
         },
         {
           "title": "John Nellis",
           "url": "https://en.wikipedia.org/wiki/John_Nellis",
           "detail": "about 86,000 views",
           "value": 85612,
-          "qid": "Q141045174"
+          "qid": "Q141045174",
+          "sport": false
         },
         {
           "title": "Daniel Dubois",
           "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
           "detail": "about 76,000 views",
           "value": 75893,
-          "qid": "Q30122489"
+          "qid": "Q30122489",
+          "sport": true
         },
         {
           "title": "The Game Awards 2026",
           "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
           "detail": "about 62,000 views",
           "value": 62376,
-          "qid": "Q137363932"
+          "qid": "Q137363932",
+          "sport": false
         },
         {
           "title": "2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
           "detail": "about 60,000 views",
           "value": 60375,
-          "qid": "Q139379985"
+          "qid": "Q139379985",
+          "sport": true
         },
         {
           "title": "Grand Theft Auto VI",
           "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
           "detail": "about 60,000 views",
           "value": 59809,
-          "qid": "Q23648408"
+          "qid": "Q23648408",
+          "sport": false
         }
       ],
       "hiddenCount": 21,
@@ -928,39 +958,51 @@
       "scope": "country",
       "geo": "US",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:59:09.199Z",
+      "fetchedAt": "2026-12-14T02:06:23.283Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=US",
       "items": [
         {
+          "title": "Telemundo",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q136538",
+          "sport": false
+        },
+        {
           "title": "Waymo",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "1000+ searches",
-          "qid": "Q15330"
-        },
-        {
-          "title": "Greg Rousseau",
-          "url": "https://trends.google.com/trending?geo=US",
-          "detail": "500+ searches",
-          "qid": "Q77631993"
+          "qid": "Q15330",
+          "sport": false
         },
         {
           "title": "Kevin Zeitler",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "500+ searches",
-          "qid": "Q3195833"
+          "qid": "Q3195833",
+          "sport": true
+        },
+        {
+          "title": "Greg Rousseau",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q77631993",
+          "sport": true
         },
         {
           "title": "Terrel Bernard",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "500+ searches",
-          "qid": "Q111769506"
+          "qid": "Q111769506",
+          "sport": true
         }
       ],
-      "hiddenCount": 6,
+      "hiddenCount": 5,
       "hiddenReasons": {
-        "not-classified": 5,
+        "not-classified": 3,
+        "convicted": 1,
         "occupation:actor": 1
       }
     },
@@ -1497,7 +1539,7 @@
       "label": "Rising on GitHub (new this week)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T02:07:23.171Z",
       "credit": "Data: GitHub",
       "creditUrl": "https://github.com/",
       "sourceUrl": "https://github.com/search?q=created%3A%3E2026-12-07&s=stars&type=repositories",
@@ -1505,56 +1547,50 @@
         {
           "title": "tiann/iDroid",
           "url": "https://github.com/tiann/iDroid",
-          "detail": "11,554 stars · Open an app. You're in iOS.",
-          "value": 11554
-        },
-        {
-          "title": "51bodila/all-uncensored-ai",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "detail": "6,258 stars · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
-          "value": 6258
+          "detail": "11,617 stars · Open an app. You're in iOS.",
+          "value": 11617
         },
         {
           "title": "RitOnchain/awesome-claude-trading",
           "url": "https://github.com/RitOnchain/awesome-claude-trading",
-          "detail": "4,514 stars · Curated list of awesome Claude trading resources.",
-          "value": 4514
+          "detail": "4,519 stars · Curated list of awesome Claude trading resources.",
+          "value": 4519
         },
         {
           "title": "51bodila/quant-trading-math",
           "url": "https://github.com/51bodila/quant-trading-math",
-          "detail": "3,780 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
-          "value": 3780
+          "detail": "3,782 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
+          "value": 3782
         },
         {
           "title": "anshpay/simbox",
           "url": "https://github.com/anshpay/simbox",
-          "detail": "3,131 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
-          "value": 3131
+          "detail": "3,141 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
+          "value": 3141
         },
         {
           "title": "QwenLM/Qwen-SVG",
           "url": "https://github.com/QwenLM/Qwen-SVG",
-          "detail": "3,104 stars",
-          "value": 3104
+          "detail": "3,115 stars",
+          "value": 3115
         },
         {
           "title": "Misakago/langcore-live2d-studio",
           "url": "https://github.com/Misakago/langcore-live2d-studio",
-          "detail": "3,093 stars · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 priv",
-          "value": 3093
+          "detail": "3,097 stars · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 priv",
+          "value": 3097
         },
         {
           "title": "RitOnchain/awesome-free-ai-apis",
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-          "detail": "2,728 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
-          "value": 2728
+          "detail": "2,734 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
+          "value": 2734
         },
         {
           "title": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "1,991 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
-          "value": 1991
+          "detail": "2,011 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
+          "value": 2011
         },
         {
           "title": "anomalyco/tear",
@@ -1643,7 +1679,7 @@
       "label": "Trending AI models on Hugging Face",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T02:07:24.681Z",
       "credit": "Data: Hugging Face",
       "creditUrl": "https://huggingface.co/",
       "sourceUrl": "https://huggingface.co/models?sort=trending",
@@ -1651,62 +1687,62 @@
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,295 likes · 290,818 downloads",
-          "value": 9295
+          "detail": "9,307 likes · 290,818 downloads",
+          "value": 9307
         },
         {
           "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
           "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "detail": "2,085 likes · 4,099,129 downloads",
-          "value": 2085
+          "detail": "2,091 likes · 4,099,129 downloads",
+          "value": 2091
         },
         {
           "title": "unsloth/Qwen4-35B-A3B-GGUF",
           "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "detail": "3,761 likes · 28,462,711 downloads",
-          "value": 3761
-        },
-        {
-          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-          "detail": "3,463 likes · 10,046,735 downloads",
-          "value": 3463
+          "detail": "3,766 likes · 28,462,711 downloads",
+          "value": 3766
         },
         {
           "title": "ideogram-ai/Ideogram-4.6-dev",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-          "detail": "1,012 likes · 6,432 downloads",
-          "value": 1012
+          "detail": "1,013 likes · 6,432 downloads",
+          "value": 1013
         },
         {
           "title": "CohereLabs/cohere-transcribe-2.0",
           "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-          "detail": "971 likes · 26,424 downloads",
-          "value": 971
+          "detail": "973 likes · 26,424 downloads",
+          "value": 973
         },
         {
           "title": "Nanbeige/Nanbeige4.3-3B",
           "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-          "detail": "1,372 likes · 10,420 downloads",
-          "value": 1372
+          "detail": "1,381 likes · 10,420 downloads",
+          "value": 1381
         },
         {
           "title": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "605 likes · 3,428 downloads",
-          "value": 605
+          "detail": "607 likes · 3,428 downloads",
+          "value": 607
         },
         {
           "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
           "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-          "detail": "822 likes · 267,159 downloads",
-          "value": 822
+          "detail": "826 likes · 267,159 downloads",
+          "value": 826
         },
         {
           "title": "baidu/Unlimited-SVG",
           "url": "https://huggingface.co/baidu/Unlimited-SVG",
           "detail": "3,251 likes · 40,463 downloads",
           "value": 3251
+        },
+        {
+          "title": "ukisai/Swift-Qwen4-35B-A3B",
+          "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+          "detail": "428 likes · 2,184 downloads",
+          "value": 428
         }
       ]
     },

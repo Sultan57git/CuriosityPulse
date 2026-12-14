@@ -63,6 +63,7 @@ export async function filterArticles(
       detail: `${about(c.views)} views`,
       value: c.views,
       qid: v!.qid,
+      sport: v!.sport,
     });
   }
   return { items, hiddenCount, hiddenReasons };

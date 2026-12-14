@@ -38,12 +38,12 @@ export const SENSITIVE_EVENT_TYPES: Record<string, string> = {
   Q9687: 'traffic collision',
   Q3839081: 'disaster',
   Q8065: 'natural disaster',
-  Q1520311: 'kidnapping',
-  Q16510064: 'missing person case',
+  Q318296: 'kidnapping',
+  Q1520311: 'violent crime',
+  Q7884274: 'unexplained disappearance',
   Q750215: 'mass murder',
   Q178561: 'battle',
   Q2001676: 'offensive',
-  Q1190554: 'event of death',
 };
 
 const SENSITIVE_TITLE = /^(killing|murder|murders|death|deaths|assassination|shooting|stabbing|disappearance|kidnapping|abduction|massacre|bombing|attack|crash|trial|execution|suicide)s?\b/i;
@@ -101,6 +101,8 @@ export interface EntityFacts {
   p106: string[];
   /** "is a list of" (P360), for list articles. */
   p360: string[];
+  /** "sport" (P641): set on athletes, teams, competitions and seasons. */
+  p641?: string[];
   /** Wikidata time strings, e.g. "+1990-05-12T00:00:00Z". */
   dob?: string;
   dod?: string;

@@ -1,21 +1,26 @@
-// Ready-to-post Facebook drafts, built only from items already published on the site
-// (every filter has run). Fixed templates, no AI. English, worldwide audience.
+// Ready-to-post Facebook drafts: one post per topic per day, US-centric (owner decision 2026-12-14).
+// Built only from items already published on the site (every filter has run).
+// Fixed templates, no AI. English only.
 
 import type { Latest } from './collect.ts';
-import { COUNTRIES, LANGUAGES, SITE_URL } from './config.ts';
+import { COUNTRIES, SITE_URL } from './config.ts';
 import { niceDate } from './lib/format.ts';
 import { isoDate, paths, readJson, writeJson } from './lib/store.ts';
 import type { Draft, Item, SourceResult } from './lib/types.ts';
 
 const POST_ITEMS = 5;
+const NO_REPEAT_DAYS = 7;
+
+/** Country order for each topic: the US first, then other large English-speaking audiences. */
+export const FOCUS = ['US', 'GB', 'CA', 'AU'];
 
 export function countryPhrase(name: string): string {
   return /^(United |Philippines|Netherlands|Czech Republic)/.test(name) ? `the ${name}` : name;
 }
 
-function usable(s: SourceResult | undefined, min: number): s is SourceResult {
-  return !!s && s.status === 'ok' && s.items.length >= min;
-}
+const countryName = (iso2: string) => COUNTRIES.find((c) => c.iso2 === iso2)?.name ?? iso2;
+const ok = (s: SourceResult | undefined): s is SourceResult => !!s && s.status === 'ok';
+const topicKey = (i: Item) => i.qid ?? i.title.toLowerCase();
 
 function list(items: Item[]): string {
   return items
@@ -24,80 +29,107 @@ function list(items: Item[]): string {
     .join('\n');
 }
 
-function draft(date: string, type: string, title: string, body: string, link: string, credit: string, tags: string[], items: Item[]): Draft {
-  const text = `${title}\n\n${body}\n\nFull list: ${link}\n\n${credit}\n${['#CuriosityPulse', ...tags].join(' ')}`;
-  return {
-    id: `${date}:${type}`,
-    date,
-    type,
-    title,
-    text,
-    link,
-    topics: items.slice(0, POST_ITEMS).map((i) => i.qid ?? i.title),
-  };
+function draft(date: string, type: string, title: string, items: Item[], link: string, credit: string, tags: string[]): Draft {
+  const shown = items.slice(0, POST_ITEMS);
+  const text = `${title}\n\n${list(shown)}\n\nFull list: ${link}\n\n${credit}\n${['#CuriosityPulse', ...tags].join(' ')}`;
+  return { id: `${date}:${type}`, date, type, title, text, link, topics: shown.map(topicKey) };
 }
 
-export function buildDrafts(latest: Latest, today: string): Draft[] {
+/** First list in FOCUS order that has at least `min` usable items. */
+function firstWith(
+  latest: Latest,
+  prefix: string,
+  pick: (s: SourceResult) => Item[],
+  min: number,
+): { iso2: string; src: SourceResult; items: Item[] } | null {
+  for (const iso2 of FOCUS) {
+    const src = latest.sources[`${prefix}:${iso2}`];
+    if (!ok(src)) continue;
+    const items = pick(src);
+    if (items.length >= min) return { iso2, src, items };
+  }
+  return null;
+}
+
+export function buildDrafts(latest: Latest, today: string, recentTopics: Set<string> = new Set()): Draft[] {
   const s = latest.sources;
+  const fresh = (items: Item[]) => items.filter((i) => !recentTopics.has(topicKey(i)));
   const out: Draft[] = [];
 
-  for (const c of COUNTRIES) {
-    const w = s[`wikipedia-country:${c.iso2}`];
-    if (usable(w, 5)) {
-      const when = w.dataDate ? ` (${niceDate(w.dataDate)})` : '';
-      out.push(
-        draft(today, `wikipedia-country:${c.iso2}`, `📖 Most-read on Wikipedia in ${countryPhrase(c.name)}${when}`, list(w.items),
-          `${SITE_URL}/c/${c.iso2.toLowerCase()}/`, w.credit, ['#Wikipedia', `#${c.name.replace(/\s+/g, '')}`], w.items),
-      );
-    }
-    const g = s[`google-trends:${c.iso2}`];
-    if (usable(g, 3)) {
-      out.push(
-        draft(today, `google-trends:${c.iso2}`, `🔎 Trending searches in ${countryPhrase(c.name)} today`, list(g.items),
-          `${SITE_URL}/c/${c.iso2.toLowerCase()}/`, `${g.credit} (trends.google.com)`, ['#GoogleTrends', `#${c.name.replace(/\s+/g, '')}`], g.items),
-      );
+  // 1. Reading: most-read (non-sport) Wikipedia pages, US first, then English Wikipedia worldwide.
+  const reading = firstWith(latest, 'wikipedia-country', (x) => fresh(x.items.filter((i) => !i.sport)), 5);
+  if (reading) {
+    const when = reading.src.dataDate ? ` (${niceDate(reading.src.dataDate)})` : '';
+    out.push(draft(today, 'reading', `📖 What ${countryPhrase(countryName(reading.iso2))} is reading on Wikipedia${when}`, reading.items,
+      `${SITE_URL}/c/${reading.iso2.toLowerCase()}/`, reading.src.credit, ['#Wikipedia', '#Trending']));
+  } else {
+    const en = s['wikipedia-language:en'];
+    const items = ok(en) ? fresh(en.items.filter((i) => !i.sport)) : [];
+    if (en && items.length >= 5) {
+      out.push(draft(today, 'reading', '📖 What the world is reading on Wikipedia', items, `${SITE_URL}/worldwide/#reading`, en.credit, ['#Wikipedia', '#Trending']));
     }
   }
 
-  for (const l of LANGUAGES) {
-    const w = s[`wikipedia-language:${l.code}`];
-    if (usable(w, 5)) {
-      const when = w.dataDate ? ` (${niceDate(w.dataDate)})` : '';
-      out.push(
-        draft(today, `wikipedia-language:${l.code}`, `📚 Most-read on ${l.name} Wikipedia${when}`, list(w.items),
-          `${SITE_URL}/worldwide/#lang-${l.code}`, w.credit, ['#Wikipedia', `#${l.name}`], w.items),
-      );
-    }
+  // 2. Searching: trending searches, US first.
+  const searching = firstWith(latest, 'google-trends', (x) => fresh(x.items), 3);
+  if (searching) {
+    out.push(draft(today, 'searching', `🔎 What ${countryPhrase(countryName(searching.iso2))} is searching today`, searching.items,
+      `${SITE_URL}/c/${searching.iso2.toLowerCase()}/`, `${searching.src.credit} (trends.google.com)`, ['#GoogleTrends', '#Trending']));
   }
 
-  const arxivItems = Object.values(s)
-    .filter((x) => x.source === 'arXiv' && x.status === 'ok')
-    .flatMap((x) => x.items.slice(0, 2).map((it) => ({ ...it, detail: x.label.replace('New on arXiv: ', '') })));
-  if (arxivItems.length >= 3) {
-    out.push(
-      draft(today, 'arxiv', '🔬 New on arXiv today', list(arxivItems), `${SITE_URL}/worldwide/#research`,
-        'arXiv metadata (CC0). Not endorsed by arXiv.', ['#arXiv', '#Science'], arxivItems),
-    );
-  }
-
-  const simple: [string, string, string, string[]][] = [
-    ['github:rising', '🚀 Rising on GitHub this week', 'building', ['#GitHub', '#OpenSource']],
-    ['huggingface:models', '🤖 Trending AI models on Hugging Face', 'building', ['#HuggingFace', '#AI']],
-    ['hackernews:top', '💬 Top on Hacker News right now', 'building', ['#HackerNews', '#Tech']],
-  ];
-  for (const [key, title, anchor, tags] of simple) {
+  // 3. Sport: sport pages and searches, US first, deduplicated.
+  const sportItems: Item[] = [];
+  const credits = new Set<string>();
+  const seen = new Set<string>(searching ? searching.items.slice(0, POST_ITEMS).map(topicKey) : []);
+  for (const key of [...FOCUS.flatMap((c) => [`wikipedia-country:${c}`, `google-trends:${c}`]), 'wikipedia-language:en']) {
     const src = s[key];
-    if (usable(src, 5)) out.push(draft(today, key, title, list(src.items), `${SITE_URL}/worldwide/#${anchor}`, src.credit, tags, src.items));
+    if (!ok(src)) continue;
+    for (const it of fresh(src.items.filter((i) => i.sport))) {
+      if (seen.has(topicKey(it)) || sportItems.length >= POST_ITEMS) continue;
+      seen.add(topicKey(it));
+      sportItems.push(it);
+      credits.add(src.credit);
+    }
+  }
+  if (sportItems.length >= 3) {
+    out.push(draft(today, 'sport', '⚽ What sports fans are following today', sportItems, `${SITE_URL}/c/us/`,
+      [...credits].join(' · '), ['#Sports', '#Trending']));
+  }
+
+  // 4. Research: newest arXiv papers, two per field.
+  const arxivItems = fresh(
+    Object.values(s)
+      .filter((x) => x.source === 'arXiv' && x.status === 'ok')
+      .flatMap((x) => x.items.slice(0, 2).map((it) => ({ ...it, detail: x.label.replace('New on arXiv: ', '') }))),
+  );
+  if (arxivItems.length >= 3) {
+    out.push(draft(today, 'research', '🔬 New in science today', arxivItems, `${SITE_URL}/worldwide/#research`,
+      'arXiv metadata (CC0). Not endorsed by arXiv.', ['#Science', '#Research']));
+  }
+
+  // 5. Tech & AI: top AI models, rising GitHub projects and Hacker News, mixed.
+  const hf = ok(s['huggingface:models']) ? fresh(s['huggingface:models'].items) : [];
+  const gh = ok(s['github:rising']) ? fresh(s['github:rising'].items) : [];
+  const hn = ok(s['hackernews:top']) ? fresh(s['hackernews:top'].items) : [];
+  const tech = [hf[0], gh[0], hn[0], hf[1], gh[1]].filter((x): x is Item => !!x);
+  if (tech.length >= 3) {
+    out.push(draft(today, 'tech', '🚀 Tech & AI: what is rising today', tech, `${SITE_URL}/worldwide/#building`,
+      'Data: Hugging Face · GitHub · Hacker News', ['#Tech', '#AI']));
   }
   return out;
 }
 
 async function main() {
   const latest = await readJson<Latest>(paths.latest, { generatedAt: '', sources: {} });
-  const today = isoDate(new Date());
-  const drafts = buildDrafts(latest, today);
+  const now = new Date();
+  const today = isoDate(now);
+  const social = await readJson<{ posts: { at: string; topics: string[] }[] }>(paths.social, { posts: [] });
+  const recent = new Set(
+    social.posts.filter((p) => now.getTime() - Date.parse(p.at) < NO_REPEAT_DAYS * 86_400_000).flatMap((p) => p.topics),
+  );
+  const drafts = buildDrafts(latest, today, recent);
   await writeJson(paths.drafts, { date: today, drafts });
-  console.log(`${drafts.length} drafts for ${today}`);
+  console.log(`${drafts.length} drafts for ${today}: ${drafts.map((d) => d.type).join(', ')}`);
 }
 
 if (import.meta.main) await main();

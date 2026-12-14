@@ -93,6 +93,7 @@ export async function googleTrends(country: Country, hiddenTitles: Set<string>, 
       url: `https://trends.google.com/trending?geo=${country.iso2}`,
       detail: m.traffic ? `${m.traffic} searches` : undefined,
       qid: v.qid,
+      sport: v.sport,
     });
   }
   return {

@@ -60,38 +60,48 @@ test('failed source keeps last good data marked stale, then unavailable after 48
   assert.equal(onFailure(undefined, skel, 'x', NOW).status, 'unavailable');
 });
 
-test('drafts use only published lists, carry credits and a link', () => {
+test('one post per topic per day, US first, credits and link included', () => {
+  const sport = (n: number) => Array.from({ length: n }, (_, i) => ({ title: `Athlete ${i + 1}`, url: 'u', detail: 'about 9,000 views', qid: `Q${i + 900}`, sport: true }));
   const latest: Latest = {
     generatedAt: NOW.toISOString(),
     sources: {
       'wikipedia-country:GB': src({}),
-      'wikipedia-country:US': src({ key: 'wikipedia-country:US', status: 'stale' }),
-      'wikipedia-country:BD': src({ key: 'wikipedia-country:BD', status: 'no-data', items: [] }),
+      'wikipedia-country:US': src({ key: 'wikipedia-country:US', items: [...src({}).items, ...sport(4)] }),
+      'wikipedia-country:IN': src({ key: 'wikipedia-country:IN', status: 'stale' }),
     },
   };
   const drafts = buildDrafts(latest, '2026-12-14');
-  assert.equal(drafts.length, 1);
-  const d = drafts[0];
-  assert.match(d.text, /Data: Wikimedia \(CC0\)/);
-  assert.match(d.text, /\/c\/gb\//);
-  assert.match(d.title, /the United Kingdom/);
-  assert.match(d.text, /5\. Topic 5/);
-  assert.doesNotMatch(d.text, /Topic 6/);
+  assert.deepEqual(drafts.map((d) => d.type), ['reading', 'sport']);
+  const reading = drafts[0];
+  assert.match(reading.title, /the United States/);
+  assert.match(reading.text, /Data: Wikimedia \(CC0\)/);
+  assert.match(reading.text, /\/c\/us\//);
+  assert.match(reading.text, /5\. Topic 5/);
+  assert.doesNotMatch(reading.text, /Topic 6|Athlete/);
+  assert.match(drafts[1].text, /1\. Athlete 1/);
   assert.equal(countryPhrase('Canada'), 'Canada');
 });
 
-test('social: off by default, gap of 2 h, no repeat within 7 days, daily cap', () => {
-  const drafts = buildDrafts({ generatedAt: '', sources: { 'wikipedia-country:GB': src({}) } }, '2026-12-14');
-  const empty: SocialLog = { posts: [] };
-  assert.equal(pickNext(drafts, empty, NOW)?.id, '2026-12-14:wikipedia-country:GB');
+test('falls back to the next country when the US list is missing, and skips recent topics', () => {
+  const latest: Latest = { generatedAt: '', sources: { 'wikipedia-country:GB': src({}) } };
+  const d = buildDrafts(latest, '2026-12-14');
+  assert.match(d[0].title, /the United Kingdom/);
+  const recent = new Set(['Q100', 'Q101']);
+  assert.equal(buildDrafts(latest, '2026-12-14', recent).length, 0); // only 4 fresh items left: below 5
+});
 
-  const justPosted: SocialLog = { posts: [{ draftId: 'x:hackernews:top', postId: '1', at: new Date(NOW.getTime() - 3_600_000).toISOString(), topics: [], text: '', link: '' }] };
+test('social: off by default, gap of 2 h, no repeat within 7 days, daily cap', () => {
+  const drafts = buildDrafts({ generatedAt: '', sources: { 'wikipedia-country:US': src({ key: 'wikipedia-country:US' }) } }, '2026-12-14');
+  const empty: SocialLog = { posts: [] };
+  assert.equal(pickNext(drafts, empty, NOW)?.id, '2026-12-14:reading');
+
+  const justPosted: SocialLog = { posts: [{ draftId: 'x:tech', postId: '1', at: new Date(NOW.getTime() - 3_600_000).toISOString(), topics: [], text: '', link: '' }] };
   assert.equal(pickNext(drafts, justPosted, NOW), null);
 
-  const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:wikipedia-country:US', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
+  const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
   assert.equal(pickNext(drafts, sameTopic, NOW), null);
 
-  const full: SocialLog = { posts: Array.from({ length: 6 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T0${i}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
+  const full: SocialLog = { posts: Array.from({ length: 5 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T0${i}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
   assert.equal(pickNext(drafts, full, new Date('2026-12-14T09:00:00Z')), null);
   assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
 });
@@ -113,4 +123,14 @@ test('arXiv entries are parsed; future-dated entries are skipped', () => {
   assert.equal(items.length, 1);
   assert.equal(items[0].title, 'A Paper Title');
   assert.equal(items[0].url, 'https://arxiv.org/abs/2612.00001');
+});
+
+import { safeTech } from '../src/sources/worldwide.ts';
+
+test('tech lists drop uncensored, jailbreak and adult projects', () => {
+  assert.ok(!safeTech('51bodila/all-uncensored-ai'));
+  assert.ok(!safeTech('someone/Llama-abliterated'));
+  assert.ok(!safeTech('tool to jailbreak chatbots'));
+  assert.ok(safeTech('Qwen/Qwen4-35B-A3B'));
+  assert.ok(safeTech('tiann/iDroid'));
 });

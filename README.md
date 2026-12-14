@@ -372,7 +372,7 @@ All posts are in English, for a worldwide audience, and are made automatically t
 
 Frequency and content:
 
-- Start at 4–6 posts a day, at least 2 hours apart, rotating post types: a country's most-read list, rising searches, "Rising on GitHub", "New on arXiv", "Rising together". Increase only if reach and clicks grow (section 15).
+- **One post per topic per day, US-centric** (owner decision 2026-12-14): five posts a day, at least 2 hours apart: 📖 Reading (most-read Wikipedia pages), 🔎 Searching (Google Trends), ⚽ Sport, 🔬 Research (arXiv) and 🚀 Tech & AI (Hugging Face, GitHub, Hacker News). Country topics use the United States first, then the UK, Canada and Australia when the US list is too short. Items posted in the last 7 days are left out.
 - Each post is built from a fixed template in code; no AI writes posts.
 - Every post links to the matching page on our site and carries the source credits from section 10.
 - Never: YouTube data, news images or snippets from the Google Trends feed, sensitive people (section 4), politics, private individuals, or anything hidden on the site.
