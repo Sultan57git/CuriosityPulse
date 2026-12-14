@@ -7,7 +7,6 @@ import { onFailure } from '../src/lib/heal.ts';
 import type { SourceResult } from '../src/lib/types.ts';
 import { SLOTS, dhakaToUtc, nextTimes, hhmm } from '../src/schedule.ts';
 import { choose, issueBody, rank, type Plan } from '../src/plan.ts';
-import { picked, validate } from '../src/approve.ts';
 import { freeLicence } from '../src/lib/photos.ts';
 import { wrap } from '../src/reel.ts';
 import { isGoodMatch, parseTrendsRss } from '../src/sources/google-trends.ts';
@@ -122,7 +121,7 @@ test('times: each slot moves 1-10 minutes a day and stays in its Dhaka window', 
   assert.equal(hhmm(1261), '21:01');
 });
 
-test('plan: 8 candidates, photo posts guaranteed when available; approval needs 4 with 2 photos', () => {
+test('plan: 8 candidates, photo posts guaranteed when available; issue links to the admin page', () => {
   const d = (type: string) => ({ id: `x:${type}`, date: '', type, title: type, text: type, link: 'l', topics: [type] });
   const drafts = ['reading', 'searching', 'sport', 'space', 'health', 'research', 'tech', 'earth', 'history', 'learn', 'books'].map(d);
   const photo = new Set(['x:learn', 'x:books', 'x:history', 'x:reading']);
@@ -134,14 +133,9 @@ test('plan: 8 candidates, photo posts guaranteed when available; approval needs 
     candidates: chosen.map((c, i) => ({ id: 'ABCDEFGH'[i], draftId: c.id, type: c.type, title: c.title, text: c.text, link: 'l', topics: [], photo: has(c) ? { url: 'u', credit: 'c' } : undefined })) };
   const body = issueBody(plan);
   assert.match(body, /<!-- plan:2026-12-15 -->/);
-  assert.match(body, /Please approve before \*\*03:37 Dhaka/);
-  const withPhoto = plan.candidates.filter((c) => c.photo).map((c) => c.id);
-  const without = plan.candidates.filter((c) => !c.photo).map((c) => c.id);
-  const tick = (ids: string[]) => ids.reduce((b, id) => b.replace(`- [ ] **${id}**`, `- [x] **${id}**`), body);
-  assert.deepEqual(picked(tick(['A', 'C'])), ['A', 'C']);
-  assert.match(validate(plan, picked(tick(without.slice(0, 4)))) ?? '', /at least 2 posts with/);
-  assert.match(validate(plan, picked(tick([...withPhoto.slice(0, 2), ...without.slice(0, 1)]))) ?? '', /exactly 4/);
-  assert.equal(validate(plan, picked(tick([...withPhoto.slice(0, 2), ...without.slice(0, 2)]))), null);
+  assert.match(body, /Approve them here: https:\/\/[^ ]+\/admin/);
+  assert.match(body, /before \*\*03:37 Dhaka/);
+  assert.equal((body.match(/^- \*\*[A-H]\*\*/gm) ?? []).length, 8);
 });
 
 test('photos: only free licences; reel captions wrapped without emoji', () => {

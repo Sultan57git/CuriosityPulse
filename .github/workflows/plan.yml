@@ -93,10 +93,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Remind the admin if tomorrow's posts are not approved
+      - name: Remind the admin if tomorrow's posts are not approved; close the issue once they are
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://curiositypulse.sultanpharu23.workers.dev' }}
         run: |
           # At 02:30 Dhaka "tomorrow's" posts are already today's.
           if [ "$(TZ=Asia/Dhaka date +%H)" -lt 12 ]; then d=$(TZ=Asia/Dhaka date +%F); else d=$(TZ=Asia/Dhaka date -d tomorrow +%F); fi
-          for n in $(gh issue list --label daily-posts --state open --search "Posts for $d in:title" --json number --jq '.[].number'); do
-            gh issue comment "$n" --body "⏰ Reminder: please pick and approve the posts for $d (tick the boxes, then close this issue). The first post is due before 05:00 Dhaka."
+          approval=$(curl -fsS "$SITE_URL/api/approvals?date=$d" || echo error)
+          for n in $(gh issue list --label daily-posts --state open --json number,title --jq '.[] | select(.title | test("Posts for [0-9-]+")) | .number'); do
+            t=$(gh issue view "$n" --json title --jq .title)
+            idate=$(echo "$t" | grep -oE '[0-9]{4}-[0-9]{2}-[0-9]{2}')
+            if [ "$idate" != "$d" ]; then
+              a=$(curl -fsS "$SITE_URL/api/approvals?date=$idate" || echo error)
+              if [ "$a" != "null" ] && [ "$a" != "error" ]; then gh issue close "$n" --comment "✅ Approved on the admin page."; fi
+              continue
+            fi
+            if [ "$approval" = "null" ]; then
+              gh issue comment "$n" --body "⏰ Reminder: please approve the posts for $d on $SITE_URL/admin . The first post is due before 05:00 Dhaka."
+            elif [ "$approval" != "error" ]; then
+              gh issue close "$n" --comment "✅ Approved on the admin page."
+            fi
           done

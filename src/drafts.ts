@@ -5,6 +5,7 @@
 import type { Latest } from './collect.ts';
 import { COUNTRIES, SITE_URL } from './config.ts';
 import { niceDate } from './lib/format.ts';
+import { fetchApproval } from './lib/approvals.ts';
 import { isoDate, paths, readJson, writeJson } from './lib/store.ts';
 import type { Draft, Item, SourceResult } from './lib/types.ts';
 
@@ -264,10 +265,12 @@ async function main() {
   const latest = await readJson<Latest>(paths.latest, { generatedAt: '', sources: {} });
   const now = new Date();
   const today = isoDate(now);
-  const social = await readJson<{ posts: { at: string; topics: string[] }[] }>(paths.social, { posts: [] });
-  const recent = new Set(
-    social.posts.filter((p) => now.getTime() - Date.parse(p.at) < NO_REPEAT_DAYS * 86_400_000).flatMap((p) => p.topics),
-  );
+  // Topics approved in the last 7 days (stored by the admin page on Cloudflare) are left out.
+  const recent = new Set<string>();
+  for (let i = -1; i < NO_REPEAT_DAYS; i++) {
+    const a = await fetchApproval(isoDate(new Date(now.getTime() - i * 86_400_000)));
+    for (const p of a?.posts ?? []) for (const t of p.topics) recent.add(t);
+  }
   const drafts = buildDrafts(latest, today, recent);
   await writeJson(paths.drafts, { date: today, drafts });
   console.log(`${drafts.length} drafts for ${today}: ${drafts.map((d) => d.type).join(', ')}`);

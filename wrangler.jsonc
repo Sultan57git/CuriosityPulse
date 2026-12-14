@@ -1,6 +1,8 @@
-// Cloudflare Worker: `npm run build` writes dist/ (static site); src/worker.ts serves the private
-// admin page at /admin (approve tomorrow's posts). Secrets ADMIN_PASSWORD and GITHUB_TOKEN are set
-// in the Cloudflare dashboard, never here.
+// Cloudflare Worker: `npm run build` writes dist/ (static files + data/plans); src/worker.ts serves
+// the private admin page at /admin (approve tomorrow's posts) and stores approvals in a Durable
+// Object (free plan, SQLite). Only one secret is needed: ADMIN_PASSWORD, set in the Cloudflare
+// dashboard, never here. Optional auto-scheduling on Facebook: secret META_PAGE_TOKEN plus
+// variables META_PAGE_ID and META_GRAPH_VERSION.
 {
   "name": "curiositypulse",
   "main": "src/worker.ts",
@@ -9,9 +11,10 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "run_worker_first": ["/admin", "/admin/*"]
+    "run_worker_first": ["/admin", "/admin/*", "/api/*"]
   },
-  "vars": {
-    "GITHUB_REPO": "Sultan57git/CuriosityPulse"
-  }
+  "durable_objects": {
+    "bindings": [{ "name": "APPROVALS", "class_name": "Approvals" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Approvals"] }]
 }

@@ -6,7 +6,8 @@
 
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
-import { envNumber } from './config.ts';
+import { SITE_URL, envNumber } from './config.ts';
+import { fetchApproval } from './lib/approvals.ts';
 import { photoFor } from './lib/photos.ts';
 import { paths, readJson, writeJson } from './lib/store.ts';
 import type { Draft, Photo } from './lib/types.ts';
@@ -43,8 +44,6 @@ export interface Plan {
   minPhotoPosts: number;
   times: string[]; // Dhaka HH:MM per slot
   candidates: Candidate[];
-  approved?: { id: string; slot: number; at: string; status: string; postId?: string; error?: string }[];
-  approvedAt?: string;
 }
 
 /** Rank drafts: topic weight, +2 with a photo, -4 if the same topic went out yesterday. */
@@ -75,31 +74,20 @@ export function issueBody(plan: Plan): string {
   const [y, m, d] = plan.date.split('-').map(Number);
   const day = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const photos = plan.candidates.filter((c) => c.photo).length;
-  const lines = [
+  return [
     `<!-- plan:${plan.date} -->`,
-    `## Posts for ${day} (Dhaka time)`,
+    `## ${plan.candidates.length} posts are ready for ${day}`,
     '',
-    `**Pick ${plan.postsPerDay}**, at least ${Math.min(plan.minPhotoPosts, photos)} with 📷: tick the boxes, then press **Close issue**.`,
-    `Nothing is posted without your approval. Please approve before **${plan.times[0] ? subtract(plan.times[0], 30) : '03:30'} Dhaka**.`,
+    `👉 **Approve them here: ${SITE_URL}/admin**`,
+    `Choose ${plan.postsPerDay}, at least ${Math.min(plan.minPhotoPosts, photos)} with 📷, before **${plan.times[0] ? subtract(plan.times[0], 30) : '03:30'} Dhaka**. Nothing is posted without your approval.`,
     '',
-    '| Post | Time (Dhaka) |',
-    '|---|---|',
-    ...plan.times.map((t, i) => `| ${i + 1} | ${t} |`),
+    `Times (Dhaka): ${plan.times.map((t, i) => `${i + 1}) ${t}`).join(' · ')}`,
     '',
-    'Ticked posts go out in the order shown here.',
+    ...plan.candidates.map((c) => `- **${c.id}** ${c.photo ? '📷' : '📝'} ${c.title}`),
     '',
-    '### Candidates',
+    'This issue closes itself once the posts are approved.',
     '',
-  ];
-  for (const c of plan.candidates) {
-    lines.push(`- [ ] **${c.id}** ${c.photo ? '📷' : '📝'} ${c.title}`);
-    lines.push('');
-    lines.push('<details><summary>Show the full post</summary>');
-    lines.push('');
-    if (c.photo) lines.push(`<img src="${c.photo.url}" width="360" alt="">`, '');
-    lines.push('```text', c.text, '```', '</details>', '');
-  }
-  return lines.join('\n');
+  ].join('\n');
 }
 
 function subtract(t: string, min: number): string {
@@ -117,7 +105,8 @@ async function main() {
   } else {
     const { drafts } = await readJson<{ drafts: Draft[] }>(paths.drafts, { drafts: [] });
     const prev = await readJson<Plan | null>(paths.plan(addDays(date, -1)), null);
-    const yesterday = new Set((prev?.approved ?? []).map((a) => prev!.candidates.find((c) => c.id === a.id)?.type).filter((x): x is string => !!x));
+    const approvedYesterday = await fetchApproval(addDays(date, -1));
+    const yesterday = new Set((approvedYesterday?.posts ?? []).map((a) => prev?.candidates.find((c) => c.id === a.id)?.type).filter((x): x is string => !!x));
 
     // Look up photos for the most interesting drafts first (bounded number of API calls).
     const photos = new Map<string, { photo: Photo; title: string }>();

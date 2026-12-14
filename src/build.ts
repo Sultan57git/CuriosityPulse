@@ -296,6 +296,8 @@ async function main() {
   await w('privacy/index.html', privacy);
   await w('styles.css', css);
   await w('_headers', headers);
+  // Post plans for the admin page (/admin reads them through the Worker's ASSETS binding).
+  await cp(join('data', 'plans'), join(DIST_DIR, 'plans'), { recursive: true }).catch(() => undefined);
   // Owner decision 2026-12-14: no public website for at least two years. The site only holds the
   // data and the admin's drafts, so search engines are asked not to index it and no sitemap is made.
   await w('robots.txt', 'User-agent: *\nDisallow: /\n');

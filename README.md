@@ -388,19 +388,19 @@ GitHub Actions, daily 04:20 UTC (.github/workflows/daily.yml)
 
 GitHub Actions, 12:00 UTC = 18:00 Dhaka, backup 19:30 (.github/workflows/plan.yml)
   npm run plan      8 candidates for tomorrow, licensed photos, Dhaka times ─▶ data/plans/DATE.json
-                    ─▶ GitHub issue "Posts for DATE (Dhaka): pick 4" (Thursday: + weekly reel)
-  reminders         23:00 and 02:30 Dhaka on the issue if not approved yet
+                    ─▶ GitHub issue "Posts for DATE (Dhaka)" that links to /admin (Thursday: + reel)
+  reminders         23:00 and 02:30 Dhaka if /api/approvals has nothing yet; closes the issue once approved
 
-GitHub Actions, when the owner closes that issue (.github/workflows/approve.yml)
-  npm run approve   check the ticks (4 posts, 2+ photos) ─▶ schedule on Facebook (Graph API,
-                    scheduled_publish_time) or comment the texts and times to schedule by hand
+Cloudflare Worker (src/worker.ts), the admin presses Approve on /admin
+  check 4 posts, 2+ photos ─▶ save in a Durable Object (Approvals) ─▶ schedule on Facebook
+  (Graph API, scheduled_publish_time) when the Meta token is set, otherwise Copy text / Download photo
 ```
 
 How we work (owner decision, 2026-12-14):
 
 1. The **Curiosity Pulse** Facebook Page is the main product. The website exists to feed it.
 2. The Cloudflare site is private in practice (not indexed, not linked from posts) for at least two years; it keeps the lists and the **Ready to post** page for the admin.
-3. Every post is approved by the admin the evening before (section 11). Approved posts are scheduled on Facebook automatically once the Meta token is set; until then the bot gives the exact texts and times to schedule by hand.
+3. Every post is approved by the admin the evening before on `/admin` (section 11). Approved posts are scheduled on Facebook automatically once the Meta token is set; until then the page gives the exact texts, photos and times to schedule by hand.
 4. Posts use only data from credible, open or official sources, and only items that have already passed every filter on the site.
 
 ## 10. Public pages
@@ -436,10 +436,10 @@ Owner decisions (2026-12-14):
 Daily flow:
 
 1. 10:20 Dhaka: `daily.yml` collects every source and builds one draft per topic.
-2. 18:00 Dhaka (backup run 19:30, so it is ready well before the 21:00 deadline): `plan.yml` picks up to **8 candidates** for the next day. They are ranked by how widely the topic interests people (`TOPIC_WEIGHT` in `src/plan.ts`). A topic posted yesterday ranks lower. At least 4 of the 8 have a photo when one is available. The plan opens a GitHub issue "Posts for YYYY-MM-DD (Dhaka): pick 4", assigned to the owner, with the full text and photo of each candidate and the four times.
-3. The admin approves on **our own Cloudflare site at `/admin`** (owner decision 2026-12-14). The page is password-protected and shows every candidate with its photo and full text. The admin chooses 4 (at least 2 with 📷) and presses **Approve**. The Worker (`src/worker.ts`) ticks those boxes on the GitHub issue and closes it. Ticking the boxes and closing the issue in the GitHub app works too. After approval the page shows the 4 posts with their times, a **Copy text** button and a **Download photo** link.
-4. `approve.yml` checks the ticks. Wrong picks reopen the issue with the reason. Valid picks are scheduled in Facebook with `scheduled_publish_time`, so Facebook publishes at the exact minute. While auto-posting is off (no Meta token yet, or `SOCIAL_POSTING_ENABLED` not true), the bot instead comments each post's text, photo link and time for scheduling by hand in Meta Business Suite.
-5. Reminders are posted on the issue at 23:00 and 02:30 Dhaka if it is not approved yet. A slot less than 15 minutes away is marked "missed", never posted late automatically.
+2. 18:00 Dhaka (backup run 19:30, so it is ready well before the 21:00 deadline): `plan.yml` picks up to **8 candidates** for the next day. They are ranked by how widely the topic interests people (`TOPIC_WEIGHT` in `src/plan.ts`). A topic posted yesterday ranks lower. At least 4 of the 8 have a photo when one is available. The plan opens a GitHub issue "Posts for YYYY-MM-DD (Dhaka): pick 4", assigned to the owner, as a notification: it lists the candidates and links to the admin page.
+3. The admin approves on **our own Cloudflare site at `/admin`** (owner decision 2026-12-14). The page is password-protected and shows every candidate with its photo and full text. The admin chooses 4 (at least 2 with 📷) and presses **Approve**. The Worker (`src/worker.ts`) checks the pick and saves it in Cloudflare itself (a Durable Object, free plan); no GitHub token is needed. After approval the page shows the 4 posts with their times, a **Copy text** button and a **Download photo** link.
+4. A wrong pick (not 4, or fewer than 2 photos) is refused on the page with the reason. A valid pick is scheduled in Facebook straight from the Worker with `scheduled_publish_time`, so Facebook publishes at the exact minute, once `META_PAGE_TOKEN`, `META_PAGE_ID` and `META_GRAPH_VERSION` are set. Until then the admin schedules the 4 posts by hand in Meta Business Suite with Copy text and Download photo. The approved topics are public at `/api/approvals?date=YYYY-MM-DD` so tomorrow's plan avoids repeats.
+5. Reminders are posted on the issue at 23:00 and 02:30 Dhaka if the date is not approved yet; the issue is closed automatically once it is. A slot less than 15 minutes away is marked "missed", never posted late automatically.
 
 Photos (`src/lib/photos.ts`):
 
@@ -457,8 +457,8 @@ Content:
 
 Safety:
 
-- If Meta refuses a post, the issue comment shows the error for that post; nothing is retried in a loop.
-- Only the repository owner's close counts as approval; anyone else closing the issue does nothing.
+- If Meta refuses a post, the admin page shows the error for that post; nothing is retried in a loop.
+- Only someone with `ADMIN_PASSWORD` can approve: signed, HttpOnly, SameSite=Strict cookie; cross-site posts are refused; a wrong password waits 1.5 s.
 - Instagram, TikTok and YouTube: not planned for now.
 
 ## 12. Automation: what runs by itself and what needs a person
@@ -562,15 +562,13 @@ Go live (one time):
    - Variables: `SITE_URL` (same as above) and `CONTACT_URL` (the Facebook Page URL).
    - Optional secret: `HF_TOKEN`.
 3. **Run the first collection:** go to Actions, then Daily collect, then Run workflow. Cloudflare rebuilds the site when the data is committed.
-4. **Admin page on Cloudflare** (`/admin` on the site): in Cloudflare, go to Workers & Pages → curiositypulse → Settings → Variables and Secrets, and add two **secrets**:
-   - `ADMIN_PASSWORD`: a long password only the admin knows.
-   - `GITHUB_TOKEN`: create it on GitHub under Settings → Developer settings → Fine-grained tokens. Give it access to this repository only, with "Issues: Read and write" and "Contents: Read".
+4. **Admin page on Cloudflare** (`/admin` on the site): in Cloudflare, go to Workers & Pages → curiositypulse → Settings → Variables and Secrets, and add one **secret**:
+   - `ADMIN_PASSWORD`: a long password only the admin knows. That is all; approvals are stored in Cloudflare.
    Then open `https://…workers.dev/admin` every evening: choose 4 → Approve → schedule the posts it lists in Meta Business Suite.
-5. **Automatic scheduling** (when ready, so step 4 needs only the ticks): create a Meta app, then get a long-lived Page access token with `pages_manage_posts`. Then add:
+5. **Automatic scheduling** (optional, when ready, so Approve also schedules on Facebook): create a Meta app, then get a long-lived Page access token with `pages_manage_posts`. Then add, in the same Cloudflare Variables and Secrets page:
    - Variables: `META_PAGE_ID` and `META_GRAPH_VERSION` (the current Graph API version, for example `v24.0`).
    - Secret: `META_PAGE_TOKEN`.
-   - Last, set the variable `SOCIAL_POSTING_ENABLED` = `true`.
-   - If Facebook refuses a post, the approval comment shows the error for that post; schedule that one by hand.
+   - If Facebook refuses a post, the admin page shows the error for that post; schedule that one by hand.
 
 Licence: Proprietary, all rights reserved.
 
