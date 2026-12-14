@@ -1,0 +1,147 @@
+// Worldwide sources (no country dimension). Titles, counts and links only.
+
+import { XMLParser } from 'fast-xml-parser';
+import { z } from 'zod';
+import { TOP_N } from '../config.ts';
+import { num } from '../lib/format.ts';
+import { getJson, getText } from '../lib/http.ts';
+import { daysAgo, isoDate } from '../lib/store.ts';
+import type { Item, SourceResult } from '../lib/types.ts';
+
+// ---------- arXiv (metadata CC0; one request every 3 s; not endorsed by arXiv) ----------
+
+export function parseArxiv(xml: string): Item[] {
+  const parsed = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@' }).parse(xml);
+  const raw = parsed?.feed?.entry;
+  const entries: unknown[] = Array.isArray(raw) ? raw : raw ? [raw] : [];
+  const Entry = z.object({ id: z.string(), title: z.string(), published: z.string() });
+  return entries.flatMap((e) => {
+    const r = Entry.safeParse(e);
+    if (!r.success) return [];
+    const published = r.data.published.slice(0, 10);
+    if (Date.parse(published) > Date.now() + 86_400_000) return []; // future-dated: skip
+    return [
+      {
+        title: r.data.title.replace(/\s+/g, ' ').trim(),
+        url: r.data.id.replace('http://', 'https://').replace(/v\d+$/, ''),
+        detail: `submitted ${published}`,
+      },
+    ];
+  });
+}
+
+export async function arxiv(cat: { id: string; name: string }, now = new Date()): Promise<SourceResult> {
+  const q = cat.id.includes('.') ? `cat:${cat.id}` : `cat:${cat.id}*`;
+  const xml = await getText(
+    `https://export.arxiv.org/api/query?search_query=${encodeURIComponent(q)}&sortBy=submittedDate&sortOrder=descending&max_results=${TOP_N}`,
+    { timeoutMs: 90_000, retries: 2 },
+  );
+  return {
+    key: `arxiv:${cat.id}`,
+    source: 'arXiv',
+    label: `New on arXiv: ${cat.name}`,
+    scope: 'worldwide',
+    status: 'ok',
+    fetchedAt: now.toISOString(),
+    credit: 'arXiv metadata (CC0)',
+    creditUrl: 'https://arxiv.org/',
+    sourceUrl: `https://arxiv.org/list/${cat.id}/new`,
+    items: parseArxiv(xml),
+  };
+}
+
+// ---------- GitHub (repository names and links only; one token) ----------
+
+export async function githubRising(now = new Date()): Promise<SourceResult> {
+  const since = isoDate(daysAgo(7, now));
+  const headers: Record<string, string> = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  const Resp = z.object({
+    items: z.array(
+      z.object({ full_name: z.string(), html_url: z.string(), stargazers_count: z.number(), description: z.string().nullable() }),
+    ),
+  });
+  const data = Resp.parse(
+    await getJson(`https://api.github.com/search/repositories?q=created:>${since}&sort=stars&order=desc&per_page=${TOP_N}`, { headers }),
+  );
+  return {
+    key: 'github:rising',
+    source: 'GitHub',
+    label: 'Rising on GitHub (new this week)',
+    scope: 'worldwide',
+    status: 'ok',
+    fetchedAt: now.toISOString(),
+    credit: 'Data: GitHub',
+    creditUrl: 'https://github.com/',
+    sourceUrl: `https://github.com/search?q=created%3A%3E${since}&s=stars&type=repositories`,
+    items: data.items.map((r) => ({
+      title: r.full_name,
+      url: r.html_url,
+      detail: `${num(r.stargazers_count)} stars` + (r.description ? ` · ${r.description.slice(0, 100)}` : ''),
+      value: r.stargazers_count,
+    })),
+  };
+}
+
+// ---------- Hacker News (titles and links only) ----------
+
+export async function hackerNews(now = new Date()): Promise<SourceResult> {
+  const ids = z.array(z.number()).parse(await getJson('https://hacker-news.firebaseio.com/v0/topstories.json'));
+  const Story = z.object({ id: z.number(), title: z.string(), score: z.number().optional(), url: z.string().optional(), type: z.string() });
+  const items: Item[] = [];
+  for (const id of ids.slice(0, TOP_N + 5)) {
+    if (items.length >= TOP_N) break;
+    const s = Story.safeParse(await getJson(`https://hacker-news.firebaseio.com/v0/item/${id}.json`));
+    if (!s.success || s.data.type !== 'story') continue;
+    items.push({
+      title: s.data.title,
+      url: `https://news.ycombinator.com/item?id=${s.data.id}`,
+      detail: s.data.score ? `${num(s.data.score)} points` : undefined,
+      value: s.data.score,
+    });
+  }
+  return {
+    key: 'hackernews:top',
+    source: 'Hacker News',
+    label: 'Top on Hacker News',
+    scope: 'worldwide',
+    status: 'ok',
+    fetchedAt: now.toISOString(),
+    credit: 'Data: Hacker News',
+    creditUrl: 'https://news.ycombinator.com/',
+    sourceUrl: 'https://news.ycombinator.com/',
+    items,
+  };
+}
+
+// ---------- Hugging Face (names, likes and links only; NSFW filtered) ----------
+
+export async function huggingFace(now = new Date()): Promise<SourceResult> {
+  const headers: Record<string, string> = {};
+  if (process.env.HF_TOKEN) headers.Authorization = `Bearer ${process.env.HF_TOKEN}`;
+  const Model = z.object({ id: z.string(), likes: z.number().optional(), downloads: z.number().optional(), tags: z.array(z.string()).optional() });
+  const list = z.array(Model).parse(await getJson('https://huggingface.co/api/models?sort=trendingScore&limit=30', { headers }));
+  const items = list
+    .filter((m) => !(m.tags ?? []).includes('not-for-all-audiences'))
+    .slice(0, TOP_N)
+    .map((m) => ({
+      title: m.id,
+      url: `https://huggingface.co/${m.id}`,
+      detail: [m.likes !== undefined ? `${num(m.likes)} likes` : '', m.downloads !== undefined ? `${num(m.downloads)} downloads` : '']
+        .filter(Boolean)
+        .join(' · '),
+      value: m.likes,
+    }));
+  return {
+    key: 'huggingface:models',
+    source: 'Hugging Face',
+    label: 'Trending AI models on Hugging Face',
+    scope: 'worldwide',
+    status: 'ok',
+    fetchedAt: now.toISOString(),
+    credit: 'Data: Hugging Face',
+    creditUrl: 'https://huggingface.co/',
+    sourceUrl: 'https://huggingface.co/models?sort=trending',
+    items,
+  };
+}

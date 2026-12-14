@@ -1,0 +1,48 @@
+name: Daily collect
+
+# Collects every source, builds the ready-to-post drafts and commits data/.
+# Cloudflare Pages rebuilds the site from that commit.
+on:
+  schedule:
+    - cron: '20 4 * * *' # 04:20 UTC (10:20 in Bangladesh), after Wikimedia publishes yesterday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Collect
+        run: npm run collect
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          CONTACT_URL: ${{ vars.CONTACT_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      - name: Drafts
+        run: npm run drafts
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+      - name: Commit data
+        run: |
+          git config user.name "curiositypulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "data: daily update $(date -u +%F)"
+          git pull --rebase
+          git push

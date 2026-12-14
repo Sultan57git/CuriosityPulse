@@ -1,0 +1,29 @@
+{
+  "name": "curiositypulse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daily view of what the world is reading, searching, researching and building, from open and official data.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "collect": "node src/collect.ts",
+    "drafts": "node src/drafts.ts",
+    "build": "node src/build.ts",
+    "post": "node src/post-facebook.ts",
+    "daily": "node src/collect.ts && node src/drafts.ts && node src/build.ts",
+    "preview": "node src/preview.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3"
+  }
+}

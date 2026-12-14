@@ -1,0 +1,53 @@
+// Central settings. Secrets come only from environment variables (GitHub secrets).
+
+export const SITE_NAME = 'Curiosity Pulse';
+export const SITE_URL = (process.env.SITE_URL || 'https://curiositypulse.pages.dev').replace(/\/$/, '');
+export const CONTACT_URL = process.env.CONTACT_URL || `${SITE_URL}/about/`;
+
+// Wikimedia format: <client>/<version> (<contact>) <library>/<version>
+export const USER_AGENT = `CuriosityPulse/0.1 (${CONTACT_URL}) node/${process.versions.node}`;
+
+export const DATA_DIR = 'data';
+export const DIST_DIR = 'dist';
+
+export interface Country {
+  iso2: string;
+  name: string;
+}
+
+// ISO codes (GB, not UK). Countries without Wikimedia data show "no data published".
+export const COUNTRIES: Country[] = [
+  { iso2: 'BD', name: 'Bangladesh' },
+  { iso2: 'IN', name: 'India' },
+  { iso2: 'PK', name: 'Pakistan' },
+  { iso2: 'US', name: 'United States' },
+  { iso2: 'GB', name: 'United Kingdom' },
+  { iso2: 'CA', name: 'Canada' },
+  { iso2: 'AU', name: 'Australia' },
+  { iso2: 'NG', name: 'Nigeria' },
+  { iso2: 'KE', name: 'Kenya' },
+  { iso2: 'ZA', name: 'South Africa' },
+  { iso2: 'PH', name: 'Philippines' },
+  { iso2: 'IE', name: 'Ireland' },
+];
+
+// Per-language Wikipedia lists (labelled by language, never as a country).
+export const LANGUAGES: { code: string; name: string }[] = [
+  { code: 'bn', name: 'Bangla' },
+  { code: 'en', name: 'English' },
+];
+
+export const ARXIV_CATEGORIES: { id: string; name: string }[] = [
+  { id: 'cs.AI', name: 'Artificial intelligence' },
+  { id: 'cs.CL', name: 'Language and computation' },
+  { id: 'astro-ph', name: 'Astrophysics' },
+  { id: 'q-bio', name: 'Biology' },
+];
+
+export const TOP_N = 10;
+
+export function envFlag(name: string, defaultValue: boolean): boolean {
+  const v = process.env[name];
+  if (v === undefined || v === '') return defaultValue;
+  return v.toLowerCase() === 'true' || v === '1';
+}

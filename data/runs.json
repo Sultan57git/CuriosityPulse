@@ -1,0 +1,297 @@
+[
+  {
+    "at": "2026-12-14T01:12:02.668Z",
+    "durationMs": 75220,
+    "sources": [
+      {
+        "key": "wikipedia-country:BD",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:IN",
+        "status": "ok",
+        "items": 5,
+        "hidden": 35
+      },
+      {
+        "key": "wikipedia-country:PK",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:US",
+        "status": "ok",
+        "items": 10,
+        "hidden": 13
+      },
+      {
+        "key": "wikipedia-country:GB",
+        "status": "ok",
+        "items": 10,
+        "hidden": 15
+      },
+      {
+        "key": "wikipedia-country:CA",
+        "status": "ok",
+        "items": 10,
+        "hidden": 22
+      },
+      {
+        "key": "wikipedia-country:AU",
+        "status": "ok",
+        "items": 10,
+        "hidden": 14
+      },
+      {
+        "key": "wikipedia-country:NG",
+        "status": "ok",
+        "items": 3,
+        "hidden": 2
+      },
+      {
+        "key": "wikipedia-country:KE",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:ZA",
+        "status": "ok",
+        "items": 5,
+        "hidden": 2
+      },
+      {
+        "key": "wikipedia-country:PH",
+        "status": "ok",
+        "items": 10,
+        "hidden": 8
+      },
+      {
+        "key": "wikipedia-country:IE",
+        "status": "ok",
+        "items": 9,
+        "hidden": 18
+      },
+      {
+        "key": "wikipedia-language:bn",
+        "status": "ok",
+        "items": 10,
+        "hidden": 22
+      },
+      {
+        "key": "wikipedia-language:en",
+        "status": "ok",
+        "items": 10,
+        "hidden": 21
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T01:07:03.840Z",
+    "durationMs": 257892,
+    "sources": [
+      {
+        "key": "wikipedia-country:BD",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:IN",
+        "status": "ok",
+        "items": 7,
+        "hidden": 33
+      },
+      {
+        "key": "wikipedia-country:PK",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:US",
+        "status": "ok",
+        "items": 10,
+        "hidden": 13
+      },
+      {
+        "key": "wikipedia-country:GB",
+        "status": "ok",
+        "items": 10,
+        "hidden": 15
+      },
+      {
+        "key": "wikipedia-country:CA",
+        "status": "ok",
+        "items": 10,
+        "hidden": 22
+      },
+      {
+        "key": "wikipedia-country:AU",
+        "status": "ok",
+        "items": 10,
+        "hidden": 14
+      },
+      {
+        "key": "wikipedia-country:NG",
+        "status": "ok",
+        "items": 3,
+        "hidden": 2
+      },
+      {
+        "key": "wikipedia-country:KE",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:ZA",
+        "status": "ok",
+        "items": 5,
+        "hidden": 2
+      },
+      {
+        "key": "wikipedia-country:PH",
+        "status": "ok",
+        "items": 10,
+        "hidden": 8
+      },
+      {
+        "key": "wikipedia-country:IE",
+        "status": "ok",
+        "items": 9,
+        "hidden": 18
+      },
+      {
+        "key": "wikipedia-language:bn",
+        "status": "ok",
+        "items": 10,
+        "hidden": 17
+      },
+      {
+        "key": "wikipedia-language:en",
+        "status": "ok",
+        "items": 10,
+        "hidden": 21
+      },
+      {
+        "key": "google-trends:BD",
+        "status": "ok",
+        "items": 3,
+        "hidden": 7
+      },
+      {
+        "key": "google-trends:IN",
+        "status": "ok",
+        "items": 0,
+        "hidden": 9
+      },
+      {
+        "key": "google-trends:PK",
+        "status": "ok",
+        "items": 2,
+        "hidden": 8
+      },
+      {
+        "key": "google-trends:US",
+        "status": "ok",
+        "items": 4,
+        "hidden": 6
+      },
+      {
+        "key": "google-trends:GB",
+        "status": "ok",
+        "items": 1,
+        "hidden": 9
+      },
+      {
+        "key": "google-trends:CA",
+        "status": "ok",
+        "items": 5,
+        "hidden": 5
+      },
+      {
+        "key": "google-trends:AU",
+        "status": "ok",
+        "items": 4,
+        "hidden": 6
+      },
+      {
+        "key": "google-trends:NG",
+        "status": "ok",
+        "items": 5,
+        "hidden": 5
+      },
+      {
+        "key": "google-trends:KE",
+        "status": "ok",
+        "items": 3,
+        "hidden": 7
+      },
+      {
+        "key": "google-trends:ZA",
+        "status": "ok",
+        "items": 6,
+        "hidden": 4
+      },
+      {
+        "key": "google-trends:PH",
+        "status": "ok",
+        "items": 7,
+        "hidden": 3
+      },
+      {
+        "key": "google-trends:IE",
+        "status": "ok",
+        "items": 2,
+        "hidden": 8
+      },
+      {
+        "key": "arxiv:cs.AI",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "arxiv:cs.CL",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "arxiv:astro-ph",
+        "status": "unavailable",
+        "items": 0,
+        "hidden": 0,
+        "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph*&sortBy=submittedDate&sortOrder=descending&max_results=10"
+      },
+      {
+        "key": "arxiv:q-bio",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "github:rising",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "hackernews:top",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "huggingface:models",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+// Daily collector: fetch every source, filter, keep last good data on failure,
+// write data/latest.json, a dated snapshot and a run log.
+
+import { ARXIV_CATEGORIES, COUNTRIES, LANGUAGES } from './config.ts';
+import { onFailure } from './lib/heal.ts';
+import { isoDate, paths, readJson, writeJson } from './lib/store.ts';
+import type { SourceResult } from './lib/types.ts';
+import { googleTrends } from './sources/google-trends.ts';
+import { wikipediaCountry, wikipediaLanguage } from './sources/wikipedia.ts';
+import { arxiv, githubRising, hackerNews, huggingFace } from './sources/worldwide.ts';
+
+interface Job {
+  key: string;
+  skeleton: Omit<SourceResult, 'status' | 'items'>;
+  run: () => Promise<SourceResult>;
+}
+
+export interface Latest {
+  generatedAt: string;
+  sources: Record<string, SourceResult>;
+}
+
+export interface RunLog {
+  at: string;
+  durationMs: number;
+  sources: { key: string; status: string; items: number; hidden: number; error?: string }[];
+}
+
+function skeleton(key: string, source: string, label: string, scope: SourceResult['scope'], credit: string, creditUrl: string, sourceUrl: string, geo?: string) {
+  return { key, source, label, scope, geo, credit, creditUrl, sourceUrl };
+}
+
+async function main() {
+  const started = Date.now();
+  const now = new Date();
+  const prev = await readJson<Latest>(paths.latest, { generatedAt: '', sources: {} });
+  const takedowns = await readJson<{ items: { title?: string; qid?: string }[] }>(paths.takedowns, { items: [] });
+  const hidden = new Set(takedowns.items.flatMap((t) => [t.title?.replace(/ /g, '_'), t.qid].filter((x): x is string => !!x)));
+
+  const wm = 'Data: Wikimedia (CC0)';
+  const jobs: Job[] = [
+    ...COUNTRIES.map((c) => ({
+      key: `wikipedia-country:${c.iso2}`,
+      skeleton: skeleton(`wikipedia-country:${c.iso2}`, 'Wikipedia', `Most-read on Wikipedia in ${c.name}`, 'country', wm, 'https://wikimedia.org/api/rest_v1/', 'https://pageviews.wmcloud.org/topviews/', c.iso2),
+      run: () => wikipediaCountry(c, hidden, now),
+    })),
+    ...LANGUAGES.map((l) => ({
+      key: `wikipedia-language:${l.code}`,
+      skeleton: skeleton(`wikipedia-language:${l.code}`, 'Wikipedia', `Most-read on ${l.name} Wikipedia`, 'language', wm, 'https://wikimedia.org/api/rest_v1/', 'https://pageviews.wmcloud.org/topviews/', l.code),
+      run: () => wikipediaLanguage(l, hidden, now),
+    })),
+    ...COUNTRIES.map((c) => ({
+      key: `google-trends:${c.iso2}`,
+      skeleton: skeleton(`google-trends:${c.iso2}`, 'Google Trends', `Trending searches in ${c.name}`, 'country', 'Data source: Google Trends', 'https://trends.google.com/', `https://trends.google.com/trending?geo=${c.iso2}`, c.iso2),
+      run: () => googleTrends(c, hidden, now),
+    })),
+    ...ARXIV_CATEGORIES.map((cat) => ({
+      key: `arxiv:${cat.id}`,
+      skeleton: skeleton(`arxiv:${cat.id}`, 'arXiv', `New on arXiv: ${cat.name}`, 'worldwide', 'arXiv metadata (CC0)', 'https://arxiv.org/', `https://arxiv.org/list/${cat.id}/new`),
+      run: () => arxiv(cat, now),
+    })),
+    {
+      key: 'github:rising',
+      skeleton: skeleton('github:rising', 'GitHub', 'Rising on GitHub (new this week)', 'worldwide', 'Data: GitHub', 'https://github.com/', 'https://github.com/'),
+      run: () => githubRising(now),
+    },
+    {
+      key: 'hackernews:top',
+      skeleton: skeleton('hackernews:top', 'Hacker News', 'Top on Hacker News', 'worldwide', 'Data: Hacker News', 'https://news.ycombinator.com/', 'https://news.ycombinator.com/'),
+      run: () => hackerNews(now),
+    },
+    {
+      key: 'huggingface:models',
+      skeleton: skeleton('huggingface:models', 'Hugging Face', 'Trending AI models on Hugging Face', 'worldwide', 'Data: Hugging Face', 'https://huggingface.co/', 'https://huggingface.co/models?sort=trending'),
+      run: () => huggingFace(now),
+    },
+  ];
+
+  const only = process.argv[2]; // optional filter, e.g. "arxiv" or "wikipedia-country:GB"
+  const sources: Record<string, SourceResult> = { ...prev.sources };
+  const log: RunLog = { at: now.toISOString(), durationMs: 0, sources: [] };
+
+  for (const job of jobs) {
+    if (only && !job.key.startsWith(only)) continue;
+    let result: SourceResult;
+    try {
+      result = await job.run();
+    } catch (e) {
+      result = onFailure(prev.sources[job.key], job.skeleton, e instanceof Error ? e.message : String(e), now);
+    }
+    sources[job.key] = result;
+    log.sources.push({ key: job.key, status: result.status, items: result.items.length, hidden: result.hiddenCount ?? 0, error: result.error });
+    console.log(`${result.status.padEnd(11)} ${job.key}  items=${result.items.length} hidden=${result.hiddenCount ?? 0}${result.error ? '  ' + result.error : ''}`);
+  }
+
+  log.durationMs = Date.now() - started;
+  const latest: Latest = { generatedAt: now.toISOString(), sources };
+  await writeJson(paths.latest, latest);
+  await writeJson(paths.snapshot(isoDate(now)), latest);
+  const runs = await readJson<RunLog[]>(paths.runs, []);
+  await writeJson(paths.runs, [log, ...runs].slice(0, 60));
+  console.log(`done in ${Math.round(log.durationMs / 1000)} s`);
+}
+
+if (import.meta.main) await main();

@@ -1,0 +1,1885 @@
+{
+  "generatedAt": "2026-12-14T01:12:02.668Z",
+  "sources": {
+    "wikipedia-country:BD": {
+      "key": "wikipedia-country:BD",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Bangladesh",
+      "scope": "country",
+      "geo": "BD",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "no-data",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "items": []
+    },
+    "wikipedia-country:IN": {
+      "key": "wikipedia-country:IN",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in India",
+      "scope": "country",
+      "geo": "IN",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Ujjwal Nikam",
+          "url": "https://en.wikipedia.org/wiki/Ujjwal_Nikam",
+          "detail": "about 37,000 views",
+          "value": 37000,
+          "qid": "Q7878228"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 25,000 views",
+          "value": 25100,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Abbas Kazmi",
+          "url": "https://en.wikipedia.org/wiki/Abbas_Kazmi",
+          "detail": "about 17,000 views",
+          "value": 16900,
+          "qid": "Q4663763"
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 13,000 views",
+          "value": 12800,
+          "qid": "Q796885"
+        },
+        {
+          "title": "YouTube",
+          "url": "https://en.wikipedia.org/wiki/YouTube",
+          "detail": "about 10,000 views",
+          "value": 10300,
+          "qid": "Q866"
+        }
+      ],
+      "hiddenCount": 35,
+      "hiddenReasons": {
+        "adult-or-gambling": 5,
+        "type:film": 13,
+        "list:music-or-film": 2,
+        "type:television series season": 2,
+        "disambiguation": 2,
+        "occupation:singer": 1,
+        "type:film series": 1,
+        "convicted": 1,
+        "occupation:film actor": 3,
+        "occupation:actor": 3,
+        "sensitive-category": 2
+      }
+    },
+    "wikipedia-country:PK": {
+      "key": "wikipedia-country:PK",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Pakistan",
+      "scope": "country",
+      "geo": "PK",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "no-data",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "items": []
+    },
+    "wikipedia-country:US": {
+      "key": "wikipedia-country:US",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in United States",
+      "scope": "country",
+      "geo": "US",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 140,000 views",
+          "value": 144600,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 77,000 views",
+          "value": 77300,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 76,000 views",
+          "value": 75800,
+          "qid": "Q933423"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 57,000 views",
+          "value": 56900,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Army–Navy Game",
+          "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game",
+          "detail": "about 54,000 views",
+          "value": 54000,
+          "qid": "Q1439106"
+        },
+        {
+          "title": "Microdata (HTML)",
+          "url": "https://en.wikipedia.org/wiki/Microdata_(HTML)",
+          "detail": "about 53,000 views",
+          "value": 52600,
+          "qid": "Q3312185"
+        },
+        {
+          "title": "JSON-LD",
+          "url": "https://en.wikipedia.org/wiki/JSON-LD",
+          "detail": "about 49,000 views",
+          "value": 49400,
+          "qid": "Q6108942"
+        },
+        {
+          "title": "RDFa",
+          "url": "https://en.wikipedia.org/wiki/RDFa",
+          "detail": "about 48,000 views",
+          "value": 47900,
+          "qid": "Q507673"
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 40,000 views",
+          "value": 40100,
+          "qid": "Q796885"
+        },
+        {
+          "title": "Jake Dickert",
+          "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
+          "detail": "about 40,000 views",
+          "value": 39600,
+          "qid": "Q108932686"
+        }
+      ],
+      "hiddenCount": 13,
+      "hiddenReasons": {
+        "sensitive-category": 4,
+        "sensitive-title": 3,
+        "main-page": 2,
+        "occupation:film actor": 1,
+        "occupation:singer-songwriter": 1,
+        "event:murder": 1,
+        "type:film": 1
+      }
+    },
+    "wikipedia-country:GB": {
+      "key": "wikipedia-country:GB",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in United Kingdom",
+      "scope": "country",
+      "geo": "GB",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 110,000 views",
+          "value": 113000,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 88,000 views",
+          "value": 88200,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "John Nellis",
+          "url": "https://en.wikipedia.org/wiki/John_Nellis",
+          "detail": "about 81,000 views",
+          "value": 81300,
+          "qid": "Q141045174"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 70,000 views",
+          "value": 69500,
+          "qid": "Q933423"
+        },
+        {
+          "title": "Beau Greaves",
+          "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+          "detail": "about 36,000 views",
+          "value": 35700,
+          "qid": "Q69754002"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 27,000 views",
+          "value": 26900,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "2027 PDC World Darts Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+          "detail": "about 23,000 views",
+          "value": 22600,
+          "qid": "Q139379985"
+        },
+        {
+          "title": "Tabitha Stoecker",
+          "url": "https://en.wikipedia.org/wiki/Tabitha_Stoecker",
+          "detail": "about 22,000 views",
+          "value": 22100,
+          "qid": "Q113732608"
+        },
+        {
+          "title": "Daniel Dubois",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
+          "detail": "about 22,000 views",
+          "value": 22000,
+          "qid": "Q30122489"
+        },
+        {
+          "title": "Harry McKirdy",
+          "url": "https://en.wikipedia.org/wiki/Harry_McKirdy",
+          "detail": "about 20,000 views",
+          "value": 20100,
+          "qid": "Q26837822"
+        }
+      ],
+      "hiddenCount": 15,
+      "hiddenReasons": {
+        "sensitive-category": 1,
+        "sensitive-title": 2,
+        "occupation:singer": 2,
+        "occupation:singer-songwriter": 2,
+        "occupation:film actor": 2,
+        "type:film": 1,
+        "occupation:actor": 2,
+        "occupation:television actor": 1,
+        "recent-death": 1,
+        "type:television series season": 1
+      }
+    },
+    "wikipedia-country:CA": {
+      "key": "wikipedia-country:CA",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Canada",
+      "scope": "country",
+      "geo": "CA",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 26,000 views",
+          "value": 26200,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 12,000 views",
+          "value": 11900,
+          "qid": "Q933423"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 11,000 views",
+          "value": 11100,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 10,000 views",
+          "value": 10200,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 6,800 views",
+          "value": 6800,
+          "qid": "Q796885"
+        },
+        {
+          "title": "Narendra Modi",
+          "url": "https://en.wikipedia.org/wiki/Narendra_Modi",
+          "detail": "about 5,600 views",
+          "value": 5600,
+          "qid": "Q1058"
+        },
+        {
+          "title": "Daniel Dubois",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
+          "detail": "about 4,700 views",
+          "value": 4700,
+          "qid": "Q30122489"
+        },
+        {
+          "title": "UFC 335",
+          "url": "https://en.wikipedia.org/wiki/UFC_335",
+          "detail": "about 4,600 views",
+          "value": 4600,
+          "qid": "Q141219932"
+        },
+        {
+          "title": "The Game Awards 2026",
+          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+          "detail": "about 4,100 views",
+          "value": 4100,
+          "qid": "Q137363932"
+        },
+        {
+          "title": "Punch (monkey)",
+          "url": "https://en.wikipedia.org/wiki/Punch_(monkey)",
+          "detail": "about 3,500 views",
+          "value": 3500,
+          "qid": "Q138358320"
+        }
+      ],
+      "hiddenCount": 22,
+      "hiddenReasons": {
+        "sensitive-category": 5,
+        "sensitive-title": 3,
+        "main-page": 1,
+        "occupation:film actor": 2,
+        "occupation:singer-songwriter": 1,
+        "type:film": 1,
+        "event:murder": 1,
+        "convicted": 1,
+        "occupation:pianist": 1,
+        "recent-death": 1,
+        "occupation:actor": 5
+      }
+    },
+    "wikipedia-country:AU": {
+      "key": "wikipedia-country:AU",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Australia",
+      "scope": "country",
+      "geo": "AU",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 15,000 views",
+          "value": 14700,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 8,700 views",
+          "value": 8700,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 7,800 views",
+          "value": 7800,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 7,400 views",
+          "value": 7400,
+          "qid": "Q933423"
+        },
+        {
+          "title": "Jack Clayton (cricketer)",
+          "url": "https://en.wikipedia.org/wiki/Jack_Clayton_(cricketer)",
+          "detail": "about 6,400 views",
+          "value": 6400,
+          "qid": "Q110441548"
+        },
+        {
+          "title": "Michael Bracewell (cricketer)",
+          "url": "https://en.wikipedia.org/wiki/Michael_Bracewell_(cricketer)",
+          "detail": "about 4,600 views",
+          "value": 4600,
+          "qid": "Q21620929"
+        },
+        {
+          "title": "2026 Victorian state election",
+          "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+          "detail": "about 4,300 views",
+          "value": 4300,
+          "qid": "Q115826851"
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 3,300 views",
+          "value": 3300,
+          "qid": "Q796885"
+        },
+        {
+          "title": "Dynatrace",
+          "url": "https://en.wikipedia.org/wiki/Dynatrace",
+          "detail": "about 2,900 views",
+          "value": 2900,
+          "qid": "Q25048844"
+        },
+        {
+          "title": "Corey Rocchiccioli",
+          "url": "https://en.wikipedia.org/wiki/Corey_Rocchiccioli",
+          "detail": "about 2,800 views",
+          "value": 2800,
+          "qid": "Q108672964"
+        }
+      ],
+      "hiddenCount": 14,
+      "hiddenReasons": {
+        "sensitive-category": 3,
+        "sensitive-title": 3,
+        "occupation:film actor": 1,
+        "occupation:singer-songwriter": 2,
+        "minor": 1,
+        "occupation:pianist": 1,
+        "occupation:songwriter": 1,
+        "convicted": 1,
+        "type:film": 1
+      }
+    },
+    "wikipedia-country:NG": {
+      "key": "wikipedia-country:NG",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Nigeria",
+      "scope": "country",
+      "geo": "NG",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 3,000 views",
+          "value": 3000,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 2,400 views",
+          "value": 2400,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 1,600 views",
+          "value": 1600,
+          "qid": "Q933423"
+        }
+      ],
+      "hiddenCount": 2,
+      "hiddenReasons": {
+        "sensitive-category": 1,
+        "occupation:film actor": 1
+      }
+    },
+    "wikipedia-country:KE": {
+      "key": "wikipedia-country:KE",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Kenya",
+      "scope": "country",
+      "geo": "KE",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "no-data",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "items": []
+    },
+    "wikipedia-country:ZA": {
+      "key": "wikipedia-country:ZA",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in South Africa",
+      "scope": "country",
+      "geo": "ZA",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 2,300 views",
+          "value": 2300,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Abdeslam Ouaddou",
+          "url": "https://en.wikipedia.org/wiki/Abdeslam_Ouaddou",
+          "detail": "about 1,700 views",
+          "value": 1700,
+          "qid": "Q308119"
+        },
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 1,600 views",
+          "value": 1600,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 1,500 views",
+          "value": 1500,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Carling Knockout Cup",
+          "url": "https://en.wikipedia.org/wiki/Carling_Knockout_Cup",
+          "detail": "about 1,200 views",
+          "value": 1200,
+          "qid": "Q601431"
+        }
+      ],
+      "hiddenCount": 2,
+      "hiddenReasons": {
+        "sensitive-title": 1,
+        "sensitive-category": 1
+      }
+    },
+    "wikipedia-country:PH": {
+      "key": "wikipedia-country:PH",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Philippines",
+      "scope": "country",
+      "geo": "PH",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "MGI All Stars 2nd Edition",
+          "url": "https://en.wikipedia.org/wiki/MGI_All_Stars_2nd_Edition",
+          "detail": "about 20,000 views",
+          "value": 20400,
+          "qid": "Q140183860"
+        },
+        {
+          "title": "Vanessa Pulgarin",
+          "url": "https://en.wikipedia.org/wiki/Vanessa_Pulgarin",
+          "detail": "about 4,500 views",
+          "value": 4500,
+          "qid": "Q30117154"
+        },
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 4,200 views",
+          "value": 4200,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 3,900 views",
+          "value": 3900,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 3,500 views",
+          "value": 3500,
+          "qid": "Q933423"
+        },
+        {
+          "title": "MGI All Stars 1st Edition",
+          "url": "https://en.wikipedia.org/wiki/MGI_All_Stars_1st_Edition",
+          "detail": "about 3,100 views",
+          "value": 3100,
+          "qid": "Q137690922"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 3,000 views",
+          "value": 3000,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Mara Topić",
+          "url": "https://en.wikipedia.org/wiki/Mara_Topi%C4%87",
+          "detail": "about 2,000 views",
+          "value": 2000,
+          "qid": "Q126453822"
+        },
+        {
+          "title": "Punch (monkey)",
+          "url": "https://en.wikipedia.org/wiki/Punch_(monkey)",
+          "detail": "about 1,900 views",
+          "value": 1900,
+          "qid": "Q138358320"
+        },
+        {
+          "title": "Paul George",
+          "url": "https://en.wikipedia.org/wiki/Paul_George",
+          "detail": "about 1,800 views",
+          "value": 1800,
+          "qid": "Q973121"
+        }
+      ],
+      "hiddenCount": 8,
+      "hiddenReasons": {
+        "type:television series season": 1,
+        "sensitive-category": 1,
+        "disambiguation": 1,
+        "adult-or-gambling": 1,
+        "type:television series": 1,
+        "occupation:pianist": 1,
+        "type:film": 1,
+        "occupation:film actor": 1
+      }
+    },
+    "wikipedia-country:IE": {
+      "key": "wikipedia-country:IE",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Ireland",
+      "scope": "country",
+      "geo": "IE",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 7,200 views",
+          "value": 7200,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 4,700 views",
+          "value": 4700,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 3,900 views",
+          "value": 3900,
+          "qid": "Q933423"
+        },
+        {
+          "title": "Beau Greaves",
+          "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
+          "detail": "about 3,700 views",
+          "value": 3700,
+          "qid": "Q69754002"
+        },
+        {
+          "title": "2027 PDC World Darts Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+          "detail": "about 2,900 views",
+          "value": 2900,
+          "qid": "Q139379985"
+        },
+        {
+          "title": "John Nellis",
+          "url": "https://en.wikipedia.org/wiki/John_Nellis",
+          "detail": "about 2,200 views",
+          "value": 2200,
+          "qid": "Q141045174"
+        },
+        {
+          "title": "Jennifer Carroll MacNeill",
+          "url": "https://en.wikipedia.org/wiki/Jennifer_Carroll_MacNeill",
+          "detail": "about 1,800 views",
+          "value": 1800,
+          "qid": "Q84732712"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 1,800 views",
+          "value": 1800,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Harry McKirdy",
+          "url": "https://en.wikipedia.org/wiki/Harry_McKirdy",
+          "detail": "about 1,400 views",
+          "value": 1400,
+          "qid": "Q26837822"
+        }
+      ],
+      "hiddenCount": 18,
+      "hiddenReasons": {
+        "sensitive-category": 4,
+        "sensitive-title": 1,
+        "main-page": 2,
+        "occupation:film actor": 1,
+        "occupation:actor": 2,
+        "recent-death": 1,
+        "occupation:singer-songwriter": 3,
+        "type:film": 2,
+        "occupation:singer": 2
+      }
+    },
+    "wikipedia-language:bn": {
+      "key": "wikipedia-language:bn",
+      "source": "Wikipedia",
+      "label": "Most-read on Bangla Wikipedia",
+      "scope": "language",
+      "geo": "bn",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=bn.wikipedia.org",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "বাংলাদেশ",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
+          "detail": "about 710 views · bn.wikipedia",
+          "value": 705,
+          "qid": "Q902"
+        },
+        {
+          "title": "গাদি আইজেনকোট",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%97%E0%A6%BE%E0%A6%A6%E0%A6%BF_%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F",
+          "detail": "about 670 views · bn.wikipedia",
+          "value": 668,
+          "qid": "Q796885"
+        },
+        {
+          "title": "ফ্যামিলি কার্ড",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AB%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1",
+          "detail": "about 600 views · bn.wikipedia",
+          "value": 595,
+          "qid": "Q138639183"
+        },
+        {
+          "title": "বাংলা ভাষা",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE",
+          "detail": "about 590 views · bn.wikipedia",
+          "value": 591,
+          "qid": "Q9610"
+        },
+        {
+          "title": "মোহাম্মদ ফয়সাল বিপ্লব",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AB%E0%A6%AF%E0%A6%BC%E0%A6%B8%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC",
+          "detail": "about 440 views · bn.wikipedia",
+          "value": 442,
+          "qid": "Q124246860"
+        },
+        {
+          "title": "শেখ লুৎফুর রহমান",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A7%87%E0%A6%96_%E0%A6%B2%E0%A7%81%E0%A7%8E%E0%A6%AB%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8",
+          "detail": "about 430 views · bn.wikipedia",
+          "value": 431,
+          "qid": "Q39087865"
+        },
+        {
+          "title": "সায়েরা খাতুন",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%BE_%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%81%E0%A6%A8",
+          "detail": "about 390 views · bn.wikipedia",
+          "value": 390,
+          "qid": "Q43917441"
+        },
+        {
+          "title": "পশ্চিমবঙ্গ",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97",
+          "detail": "about 330 views · bn.wikipedia",
+          "value": 330,
+          "qid": "Q1356"
+        },
+        {
+          "title": ".বিএফ",
+          "url": "https://bn.wikipedia.org/wiki/.%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%AB",
+          "detail": "about 300 views · bn.wikipedia",
+          "value": 302,
+          "qid": "Q41195"
+        },
+        {
+          "title": "রাবেয়া চৌধুরী",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80",
+          "detail": "about 300 views · bn.wikipedia",
+          "value": 298,
+          "qid": "Q89858189"
+        }
+      ],
+      "hiddenCount": 22,
+      "hiddenReasons": {
+        "main-page": 1,
+        "occupation:pornographic actor": 2,
+        "no-wikidata-item": 2,
+        "adult-or-gambling": 5,
+        "occupation:actor": 1,
+        "type:film": 1,
+        "sensitive-category": 4,
+        "type:album": 1,
+        "single-character": 1,
+        "not-an-article": 1,
+        "self-reference": 1,
+        "occupation:singer": 1,
+        "occupation:composer": 1
+      }
+    },
+    "wikipedia-language:en": {
+      "key": "wikipedia-language:en",
+      "source": "Wikipedia",
+      "label": "Most-read on English Wikipedia",
+      "scope": "language",
+      "geo": "en",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 380,000 views",
+          "value": 384550,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 230,000 views",
+          "value": 231750,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 220,000 views",
+          "value": 215453,
+          "qid": "Q933423"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 210,000 views",
+          "value": 206907,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 110,000 views",
+          "value": 113072,
+          "qid": "Q796885"
+        },
+        {
+          "title": "John Nellis",
+          "url": "https://en.wikipedia.org/wiki/John_Nellis",
+          "detail": "about 86,000 views",
+          "value": 85612,
+          "qid": "Q141045174"
+        },
+        {
+          "title": "Daniel Dubois",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Dubois",
+          "detail": "about 76,000 views",
+          "value": 75893,
+          "qid": "Q30122489"
+        },
+        {
+          "title": "The Game Awards 2026",
+          "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+          "detail": "about 62,000 views",
+          "value": 62376,
+          "qid": "Q137363932"
+        },
+        {
+          "title": "2027 PDC World Darts Championship",
+          "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+          "detail": "about 60,000 views",
+          "value": 60375,
+          "qid": "Q139379985"
+        },
+        {
+          "title": "Grand Theft Auto VI",
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+          "detail": "about 60,000 views",
+          "value": 59809,
+          "qid": "Q23648408"
+        }
+      ],
+      "hiddenCount": 21,
+      "hiddenReasons": {
+        "sensitive-category": 5,
+        "sensitive-title": 3,
+        "occupation:film actor": 1,
+        "adult-or-gambling": 1,
+        "type:film": 3,
+        "occupation:pianist": 1,
+        "occupation:singer-songwriter": 2,
+        "event:murder": 1,
+        "occupation:actor": 1,
+        "list:music-or-film": 1,
+        "recent-death": 1,
+        "disambiguation": 1
+      }
+    },
+    "google-trends:BD": {
+      "key": "google-trends:BD",
+      "source": "Google Trends",
+      "label": "Trending searches in Bangladesh",
+      "scope": "country",
+      "geo": "BD",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=BD",
+      "items": [
+        {
+          "title": "copa del rey",
+          "url": "https://trends.google.com/trending?geo=BD",
+          "detail": "100+ searches",
+          "qid": "Q483794"
+        },
+        {
+          "title": "carlos espí",
+          "url": "https://trends.google.com/trending?geo=BD",
+          "detail": "200+ searches",
+          "qid": "Q124636010"
+        },
+        {
+          "title": "la liga",
+          "url": "https://trends.google.com/trending?geo=BD",
+          "detail": "500+ searches",
+          "qid": "Q324867"
+        }
+      ],
+      "hiddenCount": 7,
+      "hiddenReasons": {
+        "not-classified": 5,
+        "type:film": 1,
+        "occupation:actor": 1
+      }
+    },
+    "google-trends:IN": {
+      "key": "google-trends:IN",
+      "source": "Google Trends",
+      "label": "Trending searches in India",
+      "scope": "country",
+      "geo": "IN",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=IN",
+      "items": [],
+      "hiddenCount": 9,
+      "hiddenReasons": {
+        "not-classified": 8,
+        "minor": 1
+      }
+    },
+    "google-trends:PK": {
+      "key": "google-trends:PK",
+      "source": "Google Trends",
+      "label": "Trending searches in Pakistan",
+      "scope": "country",
+      "geo": "PK",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=PK",
+      "items": [
+        {
+          "title": "c",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "500+ searches",
+          "qid": "Q9820"
+        },
+        {
+          "title": "real madrid",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "2000+ searches",
+          "qid": "Q8682"
+        }
+      ],
+      "hiddenCount": 8,
+      "hiddenReasons": {
+        "not-classified": 7,
+        "disambiguation": 1
+      }
+    },
+    "google-trends:US": {
+      "key": "google-trends:US",
+      "source": "Google Trends",
+      "label": "Trending searches in United States",
+      "scope": "country",
+      "geo": "US",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=US",
+      "items": [
+        {
+          "title": "microsoft outage",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "1000+ searches",
+          "qid": "Q142140665"
+        },
+        {
+          "title": "christian watson",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "1000+ searches",
+          "qid": "Q110903857"
+        },
+        {
+          "title": "cryptocurrency",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "200+ searches",
+          "qid": "Q13479982"
+        },
+        {
+          "title": "duke women's soccer",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "2000+ searches",
+          "qid": "Q65090045"
+        }
+      ],
+      "hiddenCount": 6,
+      "hiddenReasons": {
+        "not-classified": 5,
+        "occupation:actor": 1
+      }
+    },
+    "google-trends:GB": {
+      "key": "google-trends:GB",
+      "source": "Google Trends",
+      "label": "Trending searches in United Kingdom",
+      "scope": "country",
+      "geo": "GB",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=GB",
+      "items": [
+        {
+          "title": "microsoft",
+          "url": "https://trends.google.com/trending?geo=GB",
+          "detail": "500+ searches",
+          "qid": "Q2283"
+        }
+      ],
+      "hiddenCount": 9,
+      "hiddenReasons": {
+        "not-classified": 5,
+        "occupation:television actor": 1,
+        "adult-or-gambling": 1,
+        "convicted": 1,
+        "occupation:actor": 1
+      }
+    },
+    "google-trends:CA": {
+      "key": "google-trends:CA",
+      "source": "Google Trends",
+      "label": "Trending searches in Canada",
+      "scope": "country",
+      "geo": "CA",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=CA",
+      "items": [
+        {
+          "title": "roman bürki",
+          "url": "https://trends.google.com/trending?geo=CA",
+          "detail": "100+ searches",
+          "qid": "Q524870"
+        },
+        {
+          "title": "auston matthews",
+          "url": "https://trends.google.com/trending?geo=CA",
+          "detail": "200+ searches",
+          "qid": "Q20090644"
+        },
+        {
+          "title": "morgan rielly",
+          "url": "https://trends.google.com/trending?geo=CA",
+          "detail": "500+ searches",
+          "qid": "Q552306"
+        },
+        {
+          "title": "leo carlsson",
+          "url": "https://trends.google.com/trending?geo=CA",
+          "detail": "500+ searches",
+          "qid": "Q115703445"
+        },
+        {
+          "title": "catherine, princess of wales",
+          "url": "https://trends.google.com/trending?geo=CA",
+          "detail": "500+ searches",
+          "qid": "Q10479"
+        }
+      ],
+      "hiddenCount": 5,
+      "hiddenReasons": {
+        "not-classified": 2,
+        "sensitive-category": 1,
+        "occupation:actor": 1,
+        "adult-or-gambling": 1
+      }
+    },
+    "google-trends:AU": {
+      "key": "google-trends:AU",
+      "source": "Google Trends",
+      "label": "Trending searches in Australia",
+      "scope": "country",
+      "geo": "AU",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=AU",
+      "items": [
+        {
+          "title": "microsoft azure",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "200+ searches",
+          "qid": "Q725967"
+        },
+        {
+          "title": "origin energy",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "200+ searches",
+          "qid": "Q847931"
+        },
+        {
+          "title": "data",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "200+ searches",
+          "qid": "Q42848"
+        },
+        {
+          "title": "tropical cyclone",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "100+ searches",
+          "qid": "Q8092"
+        }
+      ],
+      "hiddenCount": 6,
+      "hiddenReasons": {
+        "not-classified": 3,
+        "occupation:film actor": 1,
+        "occupation:actor": 2
+      }
+    },
+    "google-trends:NG": {
+      "key": "google-trends:NG",
+      "source": "Google Trends",
+      "label": "Trending searches in Nigeria",
+      "scope": "country",
+      "geo": "NG",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=NG",
+      "items": [
+        {
+          "title": "vinícius júnior",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "200+ searches",
+          "qid": "Q28973866"
+        },
+        {
+          "title": "carlos espí",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "200+ searches",
+          "qid": "Q124636010"
+        },
+        {
+          "title": "jude bellingham",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "200+ searches",
+          "qid": "Q66241169"
+        },
+        {
+          "title": "arda güler",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "200+ searches",
+          "qid": "Q108159340"
+        },
+        {
+          "title": "bernardo silva",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "200+ searches",
+          "qid": "Q15521306"
+        }
+      ],
+      "hiddenCount": 5,
+      "hiddenReasons": {
+        "not-classified": 4,
+        "disambiguation": 1
+      }
+    },
+    "google-trends:KE": {
+      "key": "google-trends:KE",
+      "source": "Google Trends",
+      "label": "Trending searches in Kenya",
+      "scope": "country",
+      "geo": "KE",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=KE",
+      "items": [
+        {
+          "title": "porto fc",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "100+ searches",
+          "qid": "Q128446"
+        },
+        {
+          "title": "real madrid",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "1000+ searches",
+          "qid": "Q8682"
+        },
+        {
+          "title": "napoli",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "500+ searches",
+          "qid": "Q2641"
+        }
+      ],
+      "hiddenCount": 7,
+      "hiddenReasons": {
+        "not-classified": 6,
+        "disambiguation": 1
+      }
+    },
+    "google-trends:ZA": {
+      "key": "google-trends:ZA",
+      "source": "Google Trends",
+      "label": "Trending searches in South Africa",
+      "scope": "country",
+      "geo": "ZA",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=ZA",
+      "items": [
+        {
+          "title": "jude bellingham",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "200+ searches",
+          "qid": "Q66241169"
+        },
+        {
+          "title": "vinícius júnior",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "200+ searches",
+          "qid": "Q28973866"
+        },
+        {
+          "title": "arda güler",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "200+ searches",
+          "qid": "Q108159340"
+        },
+        {
+          "title": "real madrid",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "5000+ searches",
+          "qid": "Q8682"
+        },
+        {
+          "title": "marcus rashford",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "200+ searches",
+          "qid": "Q22951255"
+        },
+        {
+          "title": "efl cup",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "200+ searches",
+          "qid": "Q11152"
+        }
+      ],
+      "hiddenCount": 4,
+      "hiddenReasons": {
+        "not-classified": 4
+      }
+    },
+    "google-trends:PH": {
+      "key": "google-trends:PH",
+      "source": "Google Trends",
+      "label": "Trending searches in Philippines",
+      "scope": "country",
+      "geo": "PH",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=PH",
+      "items": [
+        {
+          "title": "nic claxton",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "100+ searches",
+          "qid": "Q64010219"
+        },
+        {
+          "title": "harrison barnes",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "200+ searches",
+          "qid": "Q222851"
+        },
+        {
+          "title": "darius garland",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "200+ searches",
+          "qid": "Q53397350"
+        },
+        {
+          "title": "tobias harris",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "500+ searches",
+          "qid": "Q2481543"
+        },
+        {
+          "title": "derrick jones jr.",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "200+ searches",
+          "qid": "Q27048881"
+        },
+        {
+          "title": "andrew nembhard",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "200+ searches",
+          "qid": "Q67609172"
+        },
+        {
+          "title": "isaac okoro",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "500+ searches",
+          "qid": "Q66309754"
+        }
+      ],
+      "hiddenCount": 3,
+      "hiddenReasons": {
+        "not-classified": 2,
+        "occupation:film actor": 1
+      }
+    },
+    "google-trends:IE": {
+      "key": "google-trends:IE",
+      "source": "Google Trends",
+      "label": "Trending searches in Ireland",
+      "scope": "country",
+      "geo": "IE",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=IE",
+      "items": [
+        {
+          "title": "gary anderson",
+          "url": "https://trends.google.com/trending?geo=IE",
+          "detail": "200+ searches",
+          "qid": "Q726841"
+        },
+        {
+          "title": "thomas frank",
+          "url": "https://trends.google.com/trending?geo=IE",
+          "detail": "100+ searches",
+          "qid": "Q13469562"
+        }
+      ],
+      "hiddenCount": 8,
+      "hiddenReasons": {
+        "not-classified": 7,
+        "disambiguation": 1
+      }
+    },
+    "arxiv:cs.AI": {
+      "key": "arxiv:cs.AI",
+      "source": "arXiv",
+      "label": "New on arXiv: Artificial intelligence",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "arXiv metadata (CC0)",
+      "creditUrl": "https://arxiv.org/",
+      "sourceUrl": "https://arxiv.org/list/cs.AI/new",
+      "items": [
+        {
+          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "url": "https://arxiv.org/abs/2612.17347",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "url": "https://arxiv.org/abs/2612.17336",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "url": "https://arxiv.org/abs/2612.17333",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+          "url": "https://arxiv.org/abs/2612.17326",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+          "url": "https://arxiv.org/abs/2612.17324",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+          "url": "https://arxiv.org/abs/2612.17322",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+          "url": "https://arxiv.org/abs/2612.17319",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+          "url": "https://arxiv.org/abs/2612.17312",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+          "url": "https://arxiv.org/abs/2612.17306",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+          "url": "https://arxiv.org/abs/2612.17285",
+          "detail": "submitted 2026-12-10"
+        }
+      ]
+    },
+    "arxiv:cs.CL": {
+      "key": "arxiv:cs.CL",
+      "source": "arXiv",
+      "label": "New on arXiv: Language and computation",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "arXiv metadata (CC0)",
+      "creditUrl": "https://arxiv.org/",
+      "sourceUrl": "https://arxiv.org/list/cs.CL/new",
+      "items": [
+        {
+          "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+          "url": "https://arxiv.org/abs/2612.17319",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+          "url": "https://arxiv.org/abs/2612.17287",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Intervened partial replay for multi-turn agent trajectory repair",
+          "url": "https://arxiv.org/abs/2612.17271",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+          "url": "https://arxiv.org/abs/2612.17262",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+          "url": "https://arxiv.org/abs/2612.17256",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+          "url": "https://arxiv.org/abs/2612.17253",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering",
+          "url": "https://arxiv.org/abs/2612.17191",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+          "url": "https://arxiv.org/abs/2612.17189",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+          "url": "https://arxiv.org/abs/2612.17185",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+          "url": "https://arxiv.org/abs/2612.17171",
+          "detail": "submitted 2026-12-10"
+        }
+      ]
+    },
+    "arxiv:astro-ph": {
+      "key": "arxiv:astro-ph",
+      "source": "arXiv",
+      "label": "New on arXiv: Astrophysics",
+      "scope": "worldwide",
+      "credit": "arXiv metadata (CC0)",
+      "creditUrl": "https://arxiv.org/",
+      "sourceUrl": "https://arxiv.org/list/astro-ph/new",
+      "status": "unavailable",
+      "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph*&sortBy=submittedDate&sortOrder=descending&max_results=10",
+      "items": []
+    },
+    "arxiv:q-bio": {
+      "key": "arxiv:q-bio",
+      "source": "arXiv",
+      "label": "New on arXiv: Biology",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "arXiv metadata (CC0)",
+      "creditUrl": "https://arxiv.org/",
+      "sourceUrl": "https://arxiv.org/list/q-bio/new",
+      "items": [
+        {
+          "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+          "url": "https://arxiv.org/abs/2612.17340",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+          "url": "https://arxiv.org/abs/2612.17289",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation",
+          "url": "https://arxiv.org/abs/2612.17275",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Massively Parallel Simulation of Peptide Interactions",
+          "url": "https://arxiv.org/abs/2612.17267",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "An amodal code for occluded objects emerges in primate visual cortex",
+          "url": "https://arxiv.org/abs/2612.17160",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Mixed updating unlocks cooperation on star graphs",
+          "url": "https://arxiv.org/abs/2612.17061",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
+          "url": "https://arxiv.org/abs/2612.16931",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Memory Formation and Organization in Adaptive Mechanical Networks",
+          "url": "https://arxiv.org/abs/2612.16764",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Beyond homogeneous mixing: saturation and shielding in epidemic models",
+          "url": "https://arxiv.org/abs/2612.16652",
+          "detail": "submitted 2026-12-10"
+        },
+        {
+          "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
+          "url": "https://arxiv.org/abs/2612.16348",
+          "detail": "submitted 2026-12-10"
+        }
+      ]
+    },
+    "github:rising": {
+      "key": "github:rising",
+      "source": "GitHub",
+      "label": "Rising on GitHub (new this week)",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data: GitHub",
+      "creditUrl": "https://github.com/",
+      "sourceUrl": "https://github.com/search?q=created%3A%3E2026-12-07&s=stars&type=repositories",
+      "items": [
+        {
+          "title": "tiann/iDroid",
+          "url": "https://github.com/tiann/iDroid",
+          "detail": "11,554 stars · Open an app. You're in iOS.",
+          "value": 11554
+        },
+        {
+          "title": "51bodila/all-uncensored-ai",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "detail": "6,258 stars · Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
+          "value": 6258
+        },
+        {
+          "title": "RitOnchain/awesome-claude-trading",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading",
+          "detail": "4,514 stars · Curated list of awesome Claude trading resources.",
+          "value": 4514
+        },
+        {
+          "title": "51bodila/quant-trading-math",
+          "url": "https://github.com/51bodila/quant-trading-math",
+          "detail": "3,780 stars · The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trad",
+          "value": 3780
+        },
+        {
+          "title": "anshpay/simbox",
+          "url": "https://github.com/anshpay/simbox",
+          "detail": "3,131 stars · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators",
+          "value": 3131
+        },
+        {
+          "title": "QwenLM/Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "detail": "3,104 stars",
+          "value": 3104
+        },
+        {
+          "title": "Misakago/langcore-live2d-studio",
+          "url": "https://github.com/Misakago/langcore-live2d-studio",
+          "detail": "3,093 stars · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 priv",
+          "value": 3093
+        },
+        {
+          "title": "RitOnchain/awesome-free-ai-apis",
+          "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+          "detail": "2,728 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
+          "value": 2728
+        },
+        {
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "detail": "1,991 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
+          "value": 1991
+        },
+        {
+          "title": "anomalyco/tear",
+          "url": "https://github.com/anomalyco/tear",
+          "detail": "1,745 stars · Deterministic simulation and model-based testing. Verify your code.",
+          "value": 1745
+        }
+      ]
+    },
+    "hackernews:top": {
+      "key": "hackernews:top",
+      "source": "Hacker News",
+      "label": "Top on Hacker News",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data: Hacker News",
+      "creditUrl": "https://news.ycombinator.com/",
+      "sourceUrl": "https://news.ycombinator.com/",
+      "items": [
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "url": "https://news.ycombinator.com/item?id=50880229",
+          "detail": "343 points",
+          "value": 343
+        },
+        {
+          "title": "Why I Am Leaving Canonical",
+          "url": "https://news.ycombinator.com/item?id=50882876",
+          "detail": "81 points",
+          "value": 81
+        },
+        {
+          "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+          "url": "https://news.ycombinator.com/item?id=50883369",
+          "detail": "14 points",
+          "value": 14
+        },
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "url": "https://news.ycombinator.com/item?id=50880426",
+          "detail": "144 points",
+          "value": 144
+        },
+        {
+          "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+          "url": "https://news.ycombinator.com/item?id=50851402",
+          "detail": "76 points",
+          "value": 76
+        },
+        {
+          "title": "Native macOS on OnePlus Pad 2 Pro",
+          "url": "https://news.ycombinator.com/item?id=50881180",
+          "detail": "97 points",
+          "value": 97
+        },
+        {
+          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "url": "https://news.ycombinator.com/item?id=50839932",
+          "detail": "218 points",
+          "value": 218
+        },
+        {
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "url": "https://news.ycombinator.com/item?id=50879762",
+          "detail": "166 points",
+          "value": 166
+        },
+        {
+          "title": "MIT CADR Lisp Machine Emulator in the Browser",
+          "url": "https://news.ycombinator.com/item?id=50883325",
+          "detail": "7 points",
+          "value": 7
+        },
+        {
+          "title": "First steps on a new server",
+          "url": "https://news.ycombinator.com/item?id=50876802",
+          "detail": "393 points",
+          "value": 393
+        }
+      ]
+    },
+    "huggingface:models": {
+      "key": "huggingface:models",
+      "source": "Hugging Face",
+      "label": "Trending AI models on Hugging Face",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "credit": "Data: Hugging Face",
+      "creditUrl": "https://huggingface.co/",
+      "sourceUrl": "https://huggingface.co/models?sort=trending",
+      "items": [
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "detail": "9,295 likes · 290,818 downloads",
+          "value": 9295
+        },
+        {
+          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+          "detail": "2,085 likes · 4,099,129 downloads",
+          "value": 2085
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "detail": "3,761 likes · 28,462,711 downloads",
+          "value": 3761
+        },
+        {
+          "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+          "detail": "3,463 likes · 10,046,735 downloads",
+          "value": 3463
+        },
+        {
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "detail": "1,012 likes · 6,432 downloads",
+          "value": 1012
+        },
+        {
+          "title": "CohereLabs/cohere-transcribe-2.0",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "detail": "971 likes · 26,424 downloads",
+          "value": 971
+        },
+        {
+          "title": "Nanbeige/Nanbeige4.3-3B",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "detail": "1,372 likes · 10,420 downloads",
+          "value": 1372
+        },
+        {
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+          "detail": "605 likes · 3,428 downloads",
+          "value": 605
+        },
+        {
+          "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+          "detail": "822 likes · 267,159 downloads",
+          "value": 822
+        },
+        {
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "detail": "3,251 likes · 40,463 downloads",
+          "value": 3251
+        }
+      ]
+    }
+  }
+}
