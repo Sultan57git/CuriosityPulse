@@ -479,7 +479,7 @@ Go live (one time):
    - Build command: `npm run build`.
    - Output directory: `dist`.
    - Environment variable: `NODE_VERSION` = `24`.
-   - Environment variable: `SITE_URL` = the Pages address, for example `https://curiositypulse.pages.dev`.
+   - Environment variable: `SITE_URL` = the Pages address, for example `https://curiositypulse.sultanpharu23.workers.dev`.
 2. **GitHub repository variables** (Settings, then Secrets and variables, then Actions):
    - Variables: `SITE_URL` (same as above) and `CONTACT_URL` (the Facebook Page URL).
    - Optional secret: `HF_TOKEN`.

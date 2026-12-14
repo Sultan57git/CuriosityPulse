@@ -39,7 +39,7 @@ function layout(title: string, body: string, path: string, description = 'What t
 <main class="wrap">${body}</main>
 <footer class="wrap foot">
 <p>${SITE_NAME} shows what people are interested in, from open and official data. Every item links to its source. No music, film or celebrity gossip. No scores or fixtures.</p>
-<p><a href="/about/">About &amp; takedowns</a> · <a href="/privacy/">Privacy</a> · <a href="/status/">Pipeline status</a> · <a href="/methodology/">Methodology</a></p>
+<p><a href="https://www.facebook.com/curiositypulse24" rel="noopener"><b>Follow on Facebook</b></a> · <a href="/about/">About &amp; takedowns</a> · <a href="/privacy/">Privacy</a> · <a href="/status/">Pipeline status</a> · <a href="/methodology/">Methodology</a></p>
 </footer>
 </body>
 </html>
@@ -214,7 +214,7 @@ const about = layout(
 <div class="prose">
 <p>${SITE_NAME} is a free daily view of what the world is reading, searching, researching and building, built only from open and official data. It also posts daily lists on the ${SITE_NAME} Facebook Page.</p>
 <h2>Takedowns</h2>
-<p>If an item should not appear, send the page link and the item name through the contact address on our Facebook Page. Named items are hidden on the next update and removed from posts.</p>
+<p>If an item should not appear, send the page link and the item name through a message to our <a href="https://www.facebook.com/curiositypulse24">Facebook Page</a>. Named items are hidden on the next update and removed from posts.</p>
 </div>`,
   '/about/',
 );
