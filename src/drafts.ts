@@ -108,13 +108,12 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     return { items, keys: used };
   };
 
-  // 4. Science: top AI paper, most-cited new research, a new FDA-approved medicine, newest arXiv papers.
+  // 4. Science: top AI paper, most-cited new research, newest arXiv papers (FDA moved to Health).
   const arxivKeys = Object.keys(s).filter((k) => k.startsWith('arxiv:'));
   const arxivFirst = arxivKeys.map((k) => [k, first(k)] as [string, Item[]]);
   const science = mixed([
     ['science:hf-papers', first('science:hf-papers')],
-    ['science:openalex', first('science:openalex')],
-    ['science:fda', first('science:fda')],
+    ['science:openalex', first('science:openalex', 2)],
     ...arxivFirst,
   ]);
   if (science.items.length >= 3) {
@@ -149,6 +148,54 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     out.push(draft(today, 'space', '🛰️ Space today', space.items, `${SITE_URL}/worldwide/#space`,
       creditOf([...new Set(space.keys)], space.items), ['#Space', '#Astronomy']));
   }
+
+  // Topics added on 2026-12-14 (owner: more credible science, tech and learning topics).
+  const topic = (type: string, title: string, parts: [string, Item[]][], anchor: string, tags: string[], note = '') => {
+    const m = mixed(parts);
+    if (m.items.length < 3) return;
+    out.push(draft(today, type, title, m.items, `${SITE_URL}/worldwide/#${anchor}`, creditOf([...new Set(m.keys)], m.items) + note, tags));
+  };
+
+  // 7. Health: new medicine, outbreak news, serious recalls, a new preprint. Facts only, no advice.
+  topic('health', '🩺 Health watch', [
+    ['science:fda', first('science:fda')],
+    ['health:who', first('health:who', 2)],
+    ['health:recalls', first('health:recalls', 2)],
+    ['health:medrxiv', first('health:medrxiv')],
+  ], 'health', ['#Health', '#PublicHealth'], '\nInformation only, not medical advice.');
+
+  // 8. Earth & nature: strongest quake, storms/volcanoes/fires, image from space, wildlife.
+  topic('earth', '🌍 Earth & nature this week', [
+    ['earth:quakes', first('earth:quakes')],
+    ['earth:events', first('earth:events', 2)],
+    ['earth:image', first('earth:image')],
+    ['earth:species', first('earth:species')],
+  ], 'earth', ['#Earth', '#Nature']);
+
+  // 9. History: selected "On this day" events (violent events are left out).
+  const day = niceDate(today).replace(/\s*\d{4}$/, '');
+  topic('history', `📜 On this day, ${day}`, [['history:onthisday', first('history:onthisday', 5)]], 'history', ['#History', '#OnThisDay']);
+
+  // 10. Learn: featured article, picture of the day, artwork, researchers explain, NSF news.
+  topic('learn', '🎓 Learn something today', [
+    ['learn:featured', first('learn:featured')],
+    ['learn:conversation', first('learn:conversation')],
+    ['learn:art', first('learn:art')],
+    ['learn:picture', first('learn:picture')],
+    ['learn:nsf', first('learn:nsf')],
+  ], 'learn', ['#Learning', '#Knowledge']);
+
+  // 11. Books: free public-domain classics and today's trending books.
+  topic('books', '📚 Books people are reading', [
+    ['books:openlibrary', first('books:openlibrary', 2)],
+    ['books:gutenberg', first('books:gutenberg', 3)],
+  ], 'books', ['#Books', '#Reading']);
+
+  // 12. Developers: links picked by developers and the top programming questions.
+  topic('dev', '💻 For developers today', [
+    ['dev:lobsters', first('dev:lobsters', 3)],
+    ['dev:stackoverflow', first('dev:stackoverflow', 2)],
+  ], 'dev', ['#Programming', '#Developers']);
   return out;
 }
 

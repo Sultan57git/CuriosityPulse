@@ -1,10 +1,10 @@
 name: Facebook post
 
-# Posts one ready draft to our own Facebook Page every 3 hours.
+# Posts one ready draft to our own Facebook Page at most once an hour (one post per topic per day).
 # Runs only when the repository variable SOCIAL_POSTING_ENABLED is "true".
 on:
   schedule:
-    - cron: '40 */3 * * *'
+    - cron: '40 * * * *'
   workflow_dispatch:
 
 permissions:

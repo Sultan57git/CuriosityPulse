@@ -1,6 +1,6 @@
 // Automatic posting to our own Facebook Page through Meta's Graph API.
 // Off unless SOCIAL_POSTING_ENABLED=true and the Page ID and token are set.
-// One post per run (the workflow runs every 3 hours, so posts are at least 2 hours apart).
+// One post per run, at least 1 hour apart, one post per topic per day (12 topics).
 // On any error: record it and stop. Never retry in a loop.
 
 import { envFlag } from './config.ts';
@@ -13,8 +13,8 @@ export interface SocialLog {
 }
 
 const NO_REPEAT_DAYS = 7;
-const MIN_GAP_HOURS = 2;
-const MAX_PER_DAY = 6; // one post per topic per day
+const MIN_GAP_HOURS = 1;
+const MAX_PER_DAY = 12; // one post per topic per day
 
 /** Pick the next draft: not posted yet, no topic posted in the last 7 days, rotating types. */
 export function pickNext(drafts: Draft[], log: SocialLog, now: Date): Draft | null {

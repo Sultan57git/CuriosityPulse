@@ -9,6 +9,10 @@ import { pickNext, type SocialLog } from '../src/post-facebook.ts';
 import { isGoodMatch, parseTrendsRss } from '../src/sources/google-trends.ts';
 import { looksLikeArticle } from '../src/sources/wikipedia.ts';
 import { parseArxiv } from '../src/sources/worldwide.ts';
+import { historyEvents, parseFeed } from '../src/sources/learn.ts';
+import { recallItems } from '../src/sources/health.ts';
+import { strongestQuakes } from '../src/sources/earth.ts';
+import { authorName } from '../src/sources/books.ts';
 
 const NOW = new Date('2026-12-14T06:00:00Z');
 
@@ -90,19 +94,19 @@ test('falls back to the next country when the US list is missing, and skips rece
   assert.equal(buildDrafts(latest, '2026-12-14', recent).length, 0); // only 4 fresh items left: below 5
 });
 
-test('social: off by default, gap of 2 h, no repeat within 7 days, daily cap', () => {
+test('social: off by default, gap of 1 h, no repeat within 7 days, daily cap', () => {
   const drafts = buildDrafts({ generatedAt: '', sources: { 'wikipedia-country:US': src({ key: 'wikipedia-country:US' }) } }, '2026-12-14');
   const empty: SocialLog = { posts: [] };
   assert.equal(pickNext(drafts, empty, NOW)?.id, '2026-12-14:reading');
 
-  const justPosted: SocialLog = { posts: [{ draftId: 'x:tech', postId: '1', at: new Date(NOW.getTime() - 3_600_000).toISOString(), topics: [], text: '', link: '' }] };
+  const justPosted: SocialLog = { posts: [{ draftId: 'x:tech', postId: '1', at: new Date(NOW.getTime() - 1_800_000).toISOString(), topics: [], text: '', link: '' }] };
   assert.equal(pickNext(drafts, justPosted, NOW), null);
 
   const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
   assert.equal(pickNext(drafts, sameTopic, NOW), null);
 
-  const full: SocialLog = { posts: Array.from({ length: 6 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T0${i}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
-  assert.equal(pickNext(drafts, full, new Date('2026-12-14T09:00:00Z')), null);
+  const full: SocialLog = { posts: Array.from({ length: 12 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
+  assert.equal(pickNext(drafts, full, new Date('2026-12-14T15:00:00Z')), null);
   assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
 });
 
@@ -166,4 +170,44 @@ test('tech: growth compares the last 7 days with the 7 before', () => {
   const days = Array.from({ length: 14 }, (_, i) => ({ day: `2026-12-${String(i + 1).padStart(2, '0')}`, downloads: i < 7 ? 100 : 150 }));
   assert.equal(growth(days), 0.5);
   assert.equal(growth(days.slice(0, 10)), null);
+});
+
+test('history: violent events are left out of "On this day"', () => {
+  const page = { titles: { normalized: 'X' }, content_urls: { desktop: { page: 'https://en.wikipedia.org/wiki/X' } } };
+  const items = historyEvents([
+    { year: 2012, text: 'Twenty-eight people are killed in a school shooting.', pages: [page] },
+    { year: 2004, text: 'The Millau Viaduct, the tallest bridge in the world, is inaugurated.', pages: [page] },
+    { year: 1911, text: 'Roald Amundsen reaches the South Pole.', pages: [] },
+  ]);
+  assert.deepEqual(items.map((i) => i.title), ['2004: The Millau Viaduct, the tallest bridge in the world, is inaugurated.']);
+});
+
+test('health: only recent Class I recalls, short titles, unique links', () => {
+  const r = (n: string, date: string, product: string) => ({ recall_number: n, report_date: date, product_description: product, reason_for_recall: 'Undeclared peanuts', recalling_firm: 'Acme', kind: 'food' });
+  const items = recallItems([r('F-1', '20261201', 'Cookies, 12 oz box'), r('F-2', '20260901', 'Old cake'), r('F-3', '20261205', 'Bread (white); 1 lb')], NOW);
+  assert.deepEqual(items.map((i) => i.title), ['Serious US food recall: Bread', 'Serious US food recall: Cookies']);
+  assert.match(items[0].detail ?? '', /^Undeclared peanuts · Acme/);
+  assert.notEqual(items[0].url, items[1].url);
+});
+
+test('earth: strongest quakes first; feeds parse RSS and Atom', () => {
+  const q = (mag: number) => ({ properties: { mag, title: `M ${mag} - near X`, url: `u${mag}`, time: NOW.getTime() } });
+  assert.deepEqual(strongestQuakes([q(4.6), q(6.1), q(5)]).map((i) => i.value), [6.1, 5, 4.6]);
+  assert.equal(parseFeed('<rss><channel><item><title>A &amp; B</title><link>https://a</link></item></channel></rss>')[0].title, 'A & B');
+  assert.equal(parseFeed('<feed><entry><title>T</title><link rel="alternate" href="https://t"/></entry></feed>')[0].url, 'https://t');
+  assert.equal(authorName('Austen, Jane'), 'Jane Austen');
+  assert.ok(!safeTech('Stop the STOP CSAM Act'));
+});
+
+test('new topics: health, earth and history posts, with a medical note', () => {
+  const w = (key: string, n: number) => src({ key, scope: 'worldwide', geo: undefined, credit: `Data: ${key}`, items: Array.from({ length: n }, (_, i) => ({ title: `${key} ${i}`, url: `https://x/${key}/${i}` })) });
+  const latest: Latest = { generatedAt: '', sources: {
+    'science:fda': w('science:fda', 1), 'health:who': w('health:who', 3), 'health:recalls': w('health:recalls', 3),
+    'earth:quakes': w('earth:quakes', 2), 'earth:events': w('earth:events', 1),
+    'history:onthisday': w('history:onthisday', 6),
+  } };
+  const d = buildDrafts(latest, '2026-12-14');
+  assert.deepEqual(d.map((x) => x.type), ['health', 'history']); // earth has only 2 items: skipped
+  assert.match(d[0].text, /not medical advice/);
+  assert.match(d[1].title, /On this day, 14 Dec/);
 });

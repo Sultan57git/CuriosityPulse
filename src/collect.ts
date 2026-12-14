@@ -1,7 +1,7 @@
 // Daily collector: fetch every source, filter, keep last good data on failure,
 // write data/latest.json, a dated snapshot and a run log.
 
-import { ARXIV_CATEGORIES, COUNTRIES, LANGUAGES } from './config.ts';
+import { ARXIV_CATEGORIES, COUNTRIES, LANGUAGES, NONCOMMERCIAL_SOURCES_ENABLED } from './config.ts';
 import { onFailure } from './lib/heal.ts';
 import { isoDate, paths, readJson, writeJson } from './lib/store.ts';
 import type { SourceResult } from './lib/types.ts';
@@ -11,6 +11,11 @@ import { arxiv, githubRising, hackerNews, huggingFace } from './sources/worldwid
 import { apod, closeApproaches, exoplanets, launches, spaceWeather } from './sources/space.ts';
 import { fdaApprovals, hfPapers, openAlex } from './sources/science.ts';
 import { cisaKev, npmRising, pypiRising } from './sources/tech.ts';
+import { conversation, featuredArticle, metArtwork, nsfNews, onThisDay, pictureOfTheDay } from './sources/learn.ts';
+import { earthImage, earthquakes, naturalEvents, species } from './sources/earth.ts';
+import { medrxiv, recalls, whoOutbreaks } from './sources/health.ts';
+import { gutenberg, openLibrary } from './sources/books.ts';
+import { hfDatasets, hfSpaces, lobsters, stackOverflow } from './sources/dev.ts';
 
 // Worldwide sources added on 2026-12-14: key, label and the function that fetches them.
 const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
@@ -25,6 +30,31 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
   ['tech:security', 'Software flaws under active attack', cisaKev],
   ['tech:npm', 'Fastest-growing JavaScript packages this week', npmRising],
   ['tech:pypi', 'Fastest-growing Python packages this week', pypiRising],
+  // Added later on 2026-12-14: books, earth, health, history, learning and developer topics.
+  ['books:gutenberg', 'Most-downloaded free books (public domain)', gutenberg],
+  ['earth:quakes', 'Strongest earthquakes this week', earthquakes],
+  ['earth:events', 'Wildfires, volcanoes and storms tracked now', naturalEvents],
+  ['earth:image', 'Earth from space: image of the day', earthImage],
+  ['health:recalls', 'Serious US recalls: medicines and food', recalls],
+  ['health:medrxiv', 'New health research preprints', medrxiv],
+  ['history:onthisday', 'On this day in history', onThisDay],
+  ['learn:featured', "Today's featured article", featuredArticle],
+  ['learn:picture', 'Picture of the day', pictureOfTheDay],
+  ['learn:art', 'Artwork of the day (public domain)', metArtwork],
+  ['learn:conversation', 'Science and tech explained by researchers', conversation],
+  ['learn:nsf', 'U.S. National Science Foundation news', nsfNews],
+  ['dev:lobsters', 'Hottest on Lobsters', lobsters],
+  ['dev:hf-datasets', 'Trending open datasets on Hugging Face', hfDatasets],
+  ['dev:hf-spaces', 'Trending AI demo apps (Spaces)', hfSpaces],
+  // 🟠 Non-commercial only (owner decision): off when NONCOMMERCIAL_SOURCES_ENABLED=false.
+  ...(NONCOMMERCIAL_SOURCES_ENABLED
+    ? ([
+        ['books:openlibrary', 'Trending books on Open Library today', openLibrary],
+        ['earth:species', 'Most-observed wildlife this week', species],
+        ['health:who', 'WHO disease outbreak news', whoOutbreaks],
+        ['dev:stackoverflow', 'Top programming questions this week', stackOverflow],
+      ] as [string, string, (now: Date) => Promise<SourceResult>][])
+    : []),
 ];
 
 interface Job {

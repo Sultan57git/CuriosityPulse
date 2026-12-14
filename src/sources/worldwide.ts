@@ -9,7 +9,7 @@ import { daysAgo, isoDate } from '../lib/store.ts';
 import { adultOrGambling } from '../lib/filter/sensitive.ts';
 import type { Item, SourceResult } from '../lib/types.ts';
 
-const UNSAFE_TECH = /uncensored|abliterat|nsfw|jailbreak|\bcrack|keygen|\bwarez|\bhentai|\bnude|undress|deepnude|onlyfans/i;
+const UNSAFE_TECH = /uncensored|abliterat|nsfw|jailbreak|\bcrack|keygen|\bwarez|\bhentai|\bnude|undress|deepnude|onlyfans|csam|child abuse/i;
 
 /** Hide adult, gambling, piracy and "uncensored" projects from tech lists. */
 export function safeTech(text: string): boolean {

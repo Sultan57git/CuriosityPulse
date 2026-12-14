@@ -116,6 +116,7 @@ function worldwide(latest: Latest): string {
   const arxiv = Object.values(s).filter((x) => x.source === 'arXiv' || x.key.startsWith('science:')).map((x) => column(x)).join('');
   const space = Object.values(s).filter((x) => x.key.startsWith('space:')).map((x) => column(x)).join('');
   const techExtra = Object.values(s).filter((x) => x.key.startsWith('tech:')).map((x) => column(x)).join('');
+  const group = (prefix: string) => Object.values(s).filter((x) => x.key.startsWith(prefix)).map((x) => column(x)).join('');
   return layout(
     'Worldwide',
     `<h1>Worldwide</h1>
@@ -123,7 +124,13 @@ function worldwide(latest: Latest): string {
 <h2 id="reading">Reading worldwide</h2><div class="grid two">${langs}</div>
 <h2 id="research">Science and research</h2><div class="grid two">${arxiv}</div>
 <h2 id="building">Building</h2><div class="grid">${column(s['github:rising'])}${column(s['huggingface:models'])}${column(s['hackernews:top'])}${techExtra}</div>
-<h2 id="space">Space</h2><div class="grid two">${space}</div>`,
+<h2 id="space">Space</h2><div class="grid two">${space}</div>
+<h2 id="health">Health</h2><p class="note">Information only, not medical advice. Preprints are not yet peer-reviewed.</p><div class="grid two">${group('health:')}</div>
+<h2 id="earth">Earth and nature</h2><div class="grid two">${group('earth:')}</div>
+<h2 id="history">On this day</h2><div class="grid two">${group('history:')}</div>
+<h2 id="learn">Learn something</h2><div class="grid two">${group('learn:')}</div>
+<h2 id="books">Books</h2><div class="grid two">${group('books:')}</div>
+<h2 id="dev">For developers</h2><div class="grid two">${group('dev:')}</div>`,
     '/worldwide/',
   );
 }
