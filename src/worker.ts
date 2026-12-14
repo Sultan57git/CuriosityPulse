@@ -243,7 +243,7 @@ export default {
 
     if (url.pathname === '/admin/login' && req.method === 'POST') {
       const pw = String((await req.formData()).get('password') ?? '');
-      if (!(await same(pw, env.ADMIN_PASSWORD))) {
+      if (!(await same(pw.trim(), env.ADMIN_PASSWORD.trim()))) { // ignore spaces or a newline pasted around the password
         await new Promise((r) => setTimeout(r, 1500)); // slow down guessing
         return loginPage('Wrong password.');
       }
