@@ -117,8 +117,8 @@ function worldwide(latest: Latest): string {
   return layout(
     'Worldwide',
     `<h1>Worldwide</h1>
-<p class="lede">These lists have no country dimension. Language lists are labelled by language, never as a country.</p>
-<h2 id="reading">Reading, by language</h2><div class="grid two">${langs}</div>
+<p class="lede">These lists have no country dimension.</p>
+<h2 id="reading">Reading worldwide</h2><div class="grid two">${langs}</div>
 <h2 id="research">Researching</h2><div class="grid two">${arxiv}</div>
 <h2 id="building">Building</h2><div class="grid">${column(s['github:rising'])}${column(s['huggingface:models'])}${column(s['hackernews:top'])}</div>`,
     '/worldwide/',

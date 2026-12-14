@@ -60,7 +60,7 @@ export async function filterArticles(
     items.push({
       title: wikiTitle(c.article),
       url: `https://${c.project}.org/wiki/${encodeURIComponent(c.article)}`,
-      detail: `${about(c.views)} views` + (c.project.startsWith('en.') ? '' : ` · ${c.project}`),
+      detail: `${about(c.views)} views`,
       value: c.views,
       qid: v!.qid,
     });
@@ -90,7 +90,7 @@ export async function wikipediaCountry(country: Country, hiddenTitles: Set<strin
   try {
     const { data, date } = await latestDay<Resp>((p) => `${API}/top-per-country/${country.iso2}/all-access/${p}`, now);
     const candidates = (data.items[0]?.articles ?? [])
-      .filter((a) => a.project.endsWith('.wikipedia') && looksLikeArticle(a.article))
+      .filter((a) => a.project === 'en.wikipedia' && looksLikeArticle(a.article))
       .slice(0, 40)
       .map((a) => ({ project: a.project, article: a.article, views: a.views_ceil }));
     if (candidates.length === 0) throw new NoDataError('only non-article pages published');

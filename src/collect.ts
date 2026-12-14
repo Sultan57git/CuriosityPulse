@@ -77,7 +77,9 @@ async function main() {
   ];
 
   const only = process.argv[2]; // optional filter, e.g. "arxiv" or "wikipedia-country:GB"
-  const sources: Record<string, SourceResult> = { ...prev.sources };
+  // Keep previous data only for sources that still exist (removed sources disappear).
+  const keys = new Set(jobs.map((j) => j.key));
+  const sources: Record<string, SourceResult> = Object.fromEntries(Object.entries(prev.sources).filter(([k]) => keys.has(k)));
   const log: RunLog = { at: now.toISOString(), durationMs: 0, sources: [] };
 
   for (const job of jobs) {

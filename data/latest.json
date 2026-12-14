@@ -1,19 +1,6 @@
 {
-  "generatedAt": "2026-12-14T01:12:02.668Z",
+  "generatedAt": "2026-12-14T01:59:09.199Z",
   "sources": {
-    "wikipedia-country:BD": {
-      "key": "wikipedia-country:BD",
-      "source": "Wikipedia",
-      "label": "Most-read on Wikipedia in Bangladesh",
-      "scope": "country",
-      "geo": "BD",
-      "credit": "Data: Wikimedia (CC0)",
-      "creditUrl": "https://wikimedia.org/api/rest_v1/",
-      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
-      "status": "no-data",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
-      "items": []
-    },
     "wikipedia-country:IN": {
       "key": "wikipedia-country:IN",
       "source": "Wikipedia",
@@ -24,7 +11,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -61,11 +48,18 @@
           "detail": "about 10,000 views",
           "value": 10300,
           "qid": "Q866"
+        },
+        {
+          "title": "2027 Uttar Pradesh Legislative Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2027_Uttar_Pradesh_Legislative_Assembly_election",
+          "detail": "about 9,300 views",
+          "value": 9300,
+          "qid": "Q131939402"
         }
       ],
-      "hiddenCount": 35,
+      "hiddenCount": 34,
       "hiddenReasons": {
-        "adult-or-gambling": 5,
+        "adult-or-gambling": 4,
         "type:film": 13,
         "list:music-or-film": 2,
         "type:television series season": 2,
@@ -88,7 +82,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "no-data",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "items": []
     },
     "wikipedia-country:US": {
@@ -101,7 +95,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -175,11 +169,10 @@
           "qid": "Q108932686"
         }
       ],
-      "hiddenCount": 13,
+      "hiddenCount": 11,
       "hiddenReasons": {
         "sensitive-category": 4,
         "sensitive-title": 3,
-        "main-page": 2,
         "occupation:film actor": 1,
         "occupation:singer-songwriter": 1,
         "event:murder": 1,
@@ -196,7 +189,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -294,7 +287,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -368,11 +361,10 @@
           "qid": "Q138358320"
         }
       ],
-      "hiddenCount": 22,
+      "hiddenCount": 21,
       "hiddenReasons": {
         "sensitive-category": 5,
         "sensitive-title": 3,
-        "main-page": 1,
         "occupation:film actor": 2,
         "occupation:singer-songwriter": 1,
         "type:film": 1,
@@ -393,7 +385,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -490,7 +482,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -531,7 +523,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "no-data",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "items": []
     },
     "wikipedia-country:ZA": {
@@ -544,7 +536,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -599,7 +591,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -695,7 +687,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -762,118 +754,16 @@
           "qid": "Q26837822"
         }
       ],
-      "hiddenCount": 18,
+      "hiddenCount": 16,
       "hiddenReasons": {
         "sensitive-category": 4,
         "sensitive-title": 1,
-        "main-page": 2,
         "occupation:film actor": 1,
         "occupation:actor": 2,
         "recent-death": 1,
         "occupation:singer-songwriter": 3,
         "type:film": 2,
         "occupation:singer": 2
-      }
-    },
-    "wikipedia-language:bn": {
-      "key": "wikipedia-language:bn",
-      "source": "Wikipedia",
-      "label": "Most-read on Bangla Wikipedia",
-      "scope": "language",
-      "geo": "bn",
-      "credit": "Data: Wikimedia (CC0)",
-      "creditUrl": "https://wikimedia.org/api/rest_v1/",
-      "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=bn.wikipedia.org",
-      "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
-      "dataDate": "2026-12-12",
-      "items": [
-        {
-          "title": "বাংলাদেশ",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6",
-          "detail": "about 710 views · bn.wikipedia",
-          "value": 705,
-          "qid": "Q902"
-        },
-        {
-          "title": "গাদি আইজেনকোট",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%97%E0%A6%BE%E0%A6%A6%E0%A6%BF_%E0%A6%86%E0%A6%87%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F",
-          "detail": "about 670 views · bn.wikipedia",
-          "value": 668,
-          "qid": "Q796885"
-        },
-        {
-          "title": "ফ্যামিলি কার্ড",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AB%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%BF_%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1",
-          "detail": "about 600 views · bn.wikipedia",
-          "value": 595,
-          "qid": "Q138639183"
-        },
-        {
-          "title": "বাংলা ভাষা",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE_%E0%A6%AD%E0%A6%BE%E0%A6%B7%E0%A6%BE",
-          "detail": "about 590 views · bn.wikipedia",
-          "value": 591,
-          "qid": "Q9610"
-        },
-        {
-          "title": "মোহাম্মদ ফয়সাল বিপ্লব",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%A6_%E0%A6%AB%E0%A6%AF%E0%A6%BC%E0%A6%B8%E0%A6%BE%E0%A6%B2_%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%AC",
-          "detail": "about 440 views · bn.wikipedia",
-          "value": 442,
-          "qid": "Q124246860"
-        },
-        {
-          "title": "শেখ লুৎফুর রহমান",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A7%87%E0%A6%96_%E0%A6%B2%E0%A7%81%E0%A7%8E%E0%A6%AB%E0%A7%81%E0%A6%B0_%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8",
-          "detail": "about 430 views · bn.wikipedia",
-          "value": 431,
-          "qid": "Q39087865"
-        },
-        {
-          "title": "সায়েরা খাতুন",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B0%E0%A6%BE_%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%81%E0%A6%A8",
-          "detail": "about 390 views · bn.wikipedia",
-          "value": 390,
-          "qid": "Q43917441"
-        },
-        {
-          "title": "পশ্চিমবঙ্গ",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%AA%E0%A6%B6%E0%A7%8D%E0%A6%9A%E0%A6%BF%E0%A6%AE%E0%A6%AC%E0%A6%99%E0%A7%8D%E0%A6%97",
-          "detail": "about 330 views · bn.wikipedia",
-          "value": 330,
-          "qid": "Q1356"
-        },
-        {
-          "title": ".বিএফ",
-          "url": "https://bn.wikipedia.org/wiki/.%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%AB",
-          "detail": "about 300 views · bn.wikipedia",
-          "value": 302,
-          "qid": "Q41195"
-        },
-        {
-          "title": "রাবেয়া চৌধুরী",
-          "url": "https://bn.wikipedia.org/wiki/%E0%A6%B0%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A6%B0%E0%A7%80",
-          "detail": "about 300 views · bn.wikipedia",
-          "value": 298,
-          "qid": "Q89858189"
-        }
-      ],
-      "hiddenCount": 22,
-      "hiddenReasons": {
-        "main-page": 1,
-        "occupation:pornographic actor": 2,
-        "no-wikidata-item": 2,
-        "adult-or-gambling": 5,
-        "occupation:actor": 1,
-        "type:film": 1,
-        "sensitive-category": 4,
-        "type:album": 1,
-        "single-character": 1,
-        "not-an-article": 1,
-        "self-reference": 1,
-        "occupation:singer": 1,
-        "occupation:composer": 1
       }
     },
     "wikipedia-language:en": {
@@ -886,7 +776,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:12:02.668Z",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
       "dataDate": "2026-12-12",
       "items": [
         {
@@ -976,44 +866,6 @@
         "disambiguation": 1
       }
     },
-    "google-trends:BD": {
-      "key": "google-trends:BD",
-      "source": "Google Trends",
-      "label": "Trending searches in Bangladesh",
-      "scope": "country",
-      "geo": "BD",
-      "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
-      "credit": "Data source: Google Trends",
-      "creditUrl": "https://trends.google.com/",
-      "sourceUrl": "https://trends.google.com/trending?geo=BD",
-      "items": [
-        {
-          "title": "copa del rey",
-          "url": "https://trends.google.com/trending?geo=BD",
-          "detail": "100+ searches",
-          "qid": "Q483794"
-        },
-        {
-          "title": "carlos espí",
-          "url": "https://trends.google.com/trending?geo=BD",
-          "detail": "200+ searches",
-          "qid": "Q124636010"
-        },
-        {
-          "title": "la liga",
-          "url": "https://trends.google.com/trending?geo=BD",
-          "detail": "500+ searches",
-          "qid": "Q324867"
-        }
-      ],
-      "hiddenCount": 7,
-      "hiddenReasons": {
-        "not-classified": 5,
-        "type:film": 1,
-        "occupation:actor": 1
-      }
-    },
     "google-trends:IN": {
       "key": "google-trends:IN",
       "source": "Google Trends",
@@ -1021,15 +873,21 @@
       "scope": "country",
       "geo": "IN",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=IN",
-      "items": [],
+      "items": [
+        {
+          "title": "Women's National Cricket League",
+          "url": "https://trends.google.com/trending?geo=IN",
+          "detail": "100+ searches",
+          "qid": "Q8031007"
+        }
+      ],
       "hiddenCount": 9,
       "hiddenReasons": {
-        "not-classified": 8,
-        "minor": 1
+        "not-classified": 9
       }
     },
     "google-trends:PK": {
@@ -1039,19 +897,19 @@
       "scope": "country",
       "geo": "PK",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=PK",
       "items": [
         {
-          "title": "c",
+          "title": "Temperature",
           "url": "https://trends.google.com/trending?geo=PK",
-          "detail": "500+ searches",
-          "qid": "Q9820"
+          "detail": "100+ searches",
+          "qid": "Q11466"
         },
         {
-          "title": "real madrid",
+          "title": "Real Madrid CF",
           "url": "https://trends.google.com/trending?geo=PK",
           "detail": "2000+ searches",
           "qid": "Q8682"
@@ -1070,34 +928,34 @@
       "scope": "country",
       "geo": "US",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=US",
       "items": [
         {
-          "title": "microsoft outage",
+          "title": "Waymo",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "1000+ searches",
-          "qid": "Q142140665"
+          "qid": "Q15330"
         },
         {
-          "title": "christian watson",
+          "title": "Greg Rousseau",
           "url": "https://trends.google.com/trending?geo=US",
-          "detail": "1000+ searches",
-          "qid": "Q110903857"
+          "detail": "500+ searches",
+          "qid": "Q77631993"
         },
         {
-          "title": "cryptocurrency",
+          "title": "Kevin Zeitler",
           "url": "https://trends.google.com/trending?geo=US",
-          "detail": "200+ searches",
-          "qid": "Q13479982"
+          "detail": "500+ searches",
+          "qid": "Q3195833"
         },
         {
-          "title": "duke women's soccer",
+          "title": "Terrel Bernard",
           "url": "https://trends.google.com/trending?geo=US",
-          "detail": "2000+ searches",
-          "qid": "Q65090045"
+          "detail": "500+ searches",
+          "qid": "Q111769506"
         }
       ],
       "hiddenCount": 6,
@@ -1113,21 +971,14 @@
       "scope": "country",
       "geo": "GB",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=GB",
-      "items": [
-        {
-          "title": "microsoft",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "500+ searches",
-          "qid": "Q2283"
-        }
-      ],
-      "hiddenCount": 9,
+      "items": [],
+      "hiddenCount": 10,
       "hiddenReasons": {
-        "not-classified": 5,
+        "not-classified": 6,
         "occupation:television actor": 1,
         "adult-or-gambling": 1,
         "convicted": 1,
@@ -1141,48 +992,28 @@
       "scope": "country",
       "geo": "CA",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=CA",
       "items": [
         {
-          "title": "roman bürki",
+          "title": "Michel Drucker",
           "url": "https://trends.google.com/trending?geo=CA",
           "detail": "100+ searches",
-          "qid": "Q524870"
+          "qid": "Q933434"
         },
         {
-          "title": "auston matthews",
+          "title": "Josh Jacobs",
           "url": "https://trends.google.com/trending?geo=CA",
           "detail": "200+ searches",
-          "qid": "Q20090644"
-        },
-        {
-          "title": "morgan rielly",
-          "url": "https://trends.google.com/trending?geo=CA",
-          "detail": "500+ searches",
-          "qid": "Q552306"
-        },
-        {
-          "title": "leo carlsson",
-          "url": "https://trends.google.com/trending?geo=CA",
-          "detail": "500+ searches",
-          "qid": "Q115703445"
-        },
-        {
-          "title": "catherine, princess of wales",
-          "url": "https://trends.google.com/trending?geo=CA",
-          "detail": "500+ searches",
-          "qid": "Q10479"
+          "qid": "Q59660262"
         }
       ],
-      "hiddenCount": 5,
+      "hiddenCount": 8,
       "hiddenReasons": {
-        "not-classified": 2,
-        "sensitive-category": 1,
-        "occupation:actor": 1,
-        "adult-or-gambling": 1
+        "not-classified": 7,
+        "sensitive-category": 1
       }
     },
     "google-trends:AU": {
@@ -1192,41 +1023,47 @@
       "scope": "country",
       "geo": "AU",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=AU",
       "items": [
         {
-          "title": "microsoft azure",
+          "title": "Pat Cummins",
           "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "200+ searches",
-          "qid": "Q725967"
+          "detail": "10000+ searches",
+          "qid": "Q7143348"
         },
         {
-          "title": "origin energy",
-          "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "200+ searches",
-          "qid": "Q847931"
-        },
-        {
-          "title": "data",
-          "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "200+ searches",
-          "qid": "Q42848"
-        },
-        {
-          "title": "tropical cyclone",
+          "title": "Josh Giddey",
           "url": "https://trends.google.com/trending?geo=AU",
           "detail": "100+ searches",
-          "qid": "Q8092"
+          "qid": "Q89162230"
+        },
+        {
+          "title": "Basketball",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "200+ searches",
+          "qid": "Q5372"
+        },
+        {
+          "title": "Coles Supermarkets",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "5000+ searches",
+          "qid": "Q1108172"
+        },
+        {
+          "title": "Canada",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "200+ searches",
+          "qid": "Q16"
         }
       ],
-      "hiddenCount": 6,
+      "hiddenCount": 5,
       "hiddenReasons": {
         "not-classified": 3,
-        "occupation:film actor": 1,
-        "occupation:actor": 2
+        "occupation:actor": 1,
+        "occupation:film actor": 1
       }
     },
     "google-trends:NG": {
@@ -1236,45 +1073,39 @@
       "scope": "country",
       "geo": "NG",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=NG",
       "items": [
         {
-          "title": "vinícius júnior",
+          "title": "Vinícius Júnior",
           "url": "https://trends.google.com/trending?geo=NG",
           "detail": "200+ searches",
           "qid": "Q28973866"
         },
         {
-          "title": "carlos espí",
+          "title": "Carlos Espí",
           "url": "https://trends.google.com/trending?geo=NG",
           "detail": "200+ searches",
           "qid": "Q124636010"
         },
         {
-          "title": "jude bellingham",
+          "title": "Jude Bellingham",
           "url": "https://trends.google.com/trending?geo=NG",
           "detail": "200+ searches",
           "qid": "Q66241169"
         },
         {
-          "title": "arda güler",
+          "title": "Arda Güler",
           "url": "https://trends.google.com/trending?geo=NG",
           "detail": "200+ searches",
           "qid": "Q108159340"
-        },
-        {
-          "title": "bernardo silva",
-          "url": "https://trends.google.com/trending?geo=NG",
-          "detail": "200+ searches",
-          "qid": "Q15521306"
         }
       ],
-      "hiddenCount": 5,
+      "hiddenCount": 6,
       "hiddenReasons": {
-        "not-classified": 4,
+        "not-classified": 5,
         "disambiguation": 1
       }
     },
@@ -1285,34 +1116,33 @@
       "scope": "country",
       "geo": "KE",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=KE",
       "items": [
         {
-          "title": "porto fc",
+          "title": "FC Porto",
           "url": "https://trends.google.com/trending?geo=KE",
           "detail": "100+ searches",
           "qid": "Q128446"
         },
         {
-          "title": "real madrid",
+          "title": "Real Madrid CF",
           "url": "https://trends.google.com/trending?geo=KE",
           "detail": "1000+ searches",
           "qid": "Q8682"
         },
         {
-          "title": "napoli",
+          "title": "AFC Ajax",
           "url": "https://trends.google.com/trending?geo=KE",
-          "detail": "500+ searches",
-          "qid": "Q2641"
+          "detail": "200+ searches",
+          "qid": "Q81888"
         }
       ],
       "hiddenCount": 7,
       "hiddenReasons": {
-        "not-classified": 6,
-        "disambiguation": 1
+        "not-classified": 7
       }
     },
     "google-trends:ZA": {
@@ -1322,43 +1152,43 @@
       "scope": "country",
       "geo": "ZA",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=ZA",
       "items": [
         {
-          "title": "jude bellingham",
+          "title": "Jude Bellingham",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
           "qid": "Q66241169"
         },
         {
-          "title": "vinícius júnior",
+          "title": "Vinícius Júnior",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
           "qid": "Q28973866"
         },
         {
-          "title": "arda güler",
+          "title": "Arda Güler",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
           "qid": "Q108159340"
         },
         {
-          "title": "real madrid",
+          "title": "Real Madrid CF",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "5000+ searches",
           "qid": "Q8682"
         },
         {
-          "title": "marcus rashford",
+          "title": "Marcus Rashford",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
           "qid": "Q22951255"
         },
         {
-          "title": "efl cup",
+          "title": "EFL Cup",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
           "qid": "Q11152"
@@ -1376,52 +1206,52 @@
       "scope": "country",
       "geo": "PH",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=PH",
       "items": [
         {
-          "title": "nic claxton",
+          "title": "Tre Jones",
           "url": "https://trends.google.com/trending?geo=PH",
           "detail": "100+ searches",
+          "qid": "Q61677596"
+        },
+        {
+          "title": "Rui Hachimura",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "100+ searches",
+          "qid": "Q22959347"
+        },
+        {
+          "title": "Stephon Castle",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "100+ searches",
+          "qid": "Q116407174"
+        },
+        {
+          "title": "Josh Giddey",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "200+ searches",
+          "qid": "Q89162230"
+        },
+        {
+          "title": "Nic Claxton",
+          "url": "https://trends.google.com/trending?geo=PH",
+          "detail": "200+ searches",
           "qid": "Q64010219"
         },
         {
-          "title": "harrison barnes",
+          "title": "Harrison Barnes",
           "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "200+ searches",
+          "detail": "500+ searches",
           "qid": "Q222851"
         },
         {
-          "title": "darius garland",
+          "title": "Buddy Hield",
           "url": "https://trends.google.com/trending?geo=PH",
           "detail": "200+ searches",
-          "qid": "Q53397350"
-        },
-        {
-          "title": "tobias harris",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "500+ searches",
-          "qid": "Q2481543"
-        },
-        {
-          "title": "derrick jones jr.",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "200+ searches",
-          "qid": "Q27048881"
-        },
-        {
-          "title": "andrew nembhard",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "200+ searches",
-          "qid": "Q67609172"
-        },
-        {
-          "title": "isaac okoro",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "500+ searches",
-          "qid": "Q66309754"
+          "qid": "Q19663167"
         }
       ],
       "hiddenCount": 3,
@@ -1437,19 +1267,19 @@
       "scope": "country",
       "geo": "IE",
       "status": "ok",
-      "fetchedAt": "2026-12-14T01:07:03.840Z",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=IE",
       "items": [
         {
-          "title": "gary anderson",
+          "title": "Gary Anderson (placekicker)",
           "url": "https://trends.google.com/trending?geo=IE",
           "detail": "200+ searches",
           "qid": "Q726841"
         },
         {
-          "title": "thomas frank",
+          "title": "Thomas Frank (football manager)",
           "url": "https://trends.google.com/trending?geo=IE",
           "detail": "100+ searches",
           "qid": "Q13469562"
@@ -1457,8 +1287,7 @@
       ],
       "hiddenCount": 8,
       "hiddenReasons": {
-        "not-classified": 7,
-        "disambiguation": 1
+        "not-classified": 8
       }
     },
     "arxiv:cs.AI": {
@@ -1880,6 +1709,182 @@
           "value": 3251
         }
       ]
+    },
+    "wikipedia-country:NZ": {
+      "key": "wikipedia-country:NZ",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in New Zealand",
+      "scope": "country",
+      "geo": "NZ",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 3,200 views",
+          "value": 3200,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Martin Bakole",
+          "url": "https://en.wikipedia.org/wiki/Martin_Bakole",
+          "detail": "about 1,900 views",
+          "value": 1900,
+          "qid": "Q78170415"
+        },
+        {
+          "title": "Deontay Wilder",
+          "url": "https://en.wikipedia.org/wiki/Deontay_Wilder",
+          "detail": "about 1,600 views",
+          "value": 1600,
+          "qid": "Q933423"
+        }
+      ],
+      "hiddenCount": 3,
+      "hiddenReasons": {
+        "sensitive-category": 1,
+        "sensitive-title": 1,
+        "occupation:film actor": 1
+      }
+    },
+    "wikipedia-country:SG": {
+      "key": "wikipedia-country:SG",
+      "source": "Wikipedia",
+      "label": "Most-read on Wikipedia in Singapore",
+      "scope": "country",
+      "geo": "SG",
+      "credit": "Data: Wikimedia (CC0)",
+      "creditUrl": "https://wikimedia.org/api/rest_v1/",
+      "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:57:56.679Z",
+      "dataDate": "2026-12-12",
+      "items": [
+        {
+          "title": "Tyson Fury",
+          "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+          "detail": "about 2,000 views",
+          "value": 2000,
+          "qid": "Q1000592"
+        },
+        {
+          "title": "Wrestlepalooza (2026)",
+          "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)",
+          "detail": "about 2,000 views",
+          "value": 2000,
+          "qid": "Q141426863"
+        },
+        {
+          "title": "Gadi Eisenkot",
+          "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
+          "detail": "about 1,200 views",
+          "value": 1200,
+          "qid": "Q796885"
+        }
+      ],
+      "hiddenCount": 5,
+      "hiddenReasons": {
+        "adult-or-gambling": 1,
+        "sensitive-category": 1,
+        "sensitive-title": 1,
+        "type:television series": 1,
+        "type:film": 1
+      }
+    },
+    "google-trends:NZ": {
+      "key": "google-trends:NZ",
+      "source": "Google Trends",
+      "label": "Trending searches in New Zealand",
+      "scope": "country",
+      "geo": "NZ",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=NZ",
+      "items": [
+        {
+          "title": "Solar power",
+          "url": "https://trends.google.com/trending?geo=NZ",
+          "detail": "200+ searches",
+          "qid": "Q1483757"
+        },
+        {
+          "title": "Tesla Powerwall",
+          "url": "https://trends.google.com/trending?geo=NZ",
+          "detail": "200+ searches",
+          "qid": "Q19845823"
+        },
+        {
+          "title": "Engagement",
+          "url": "https://trends.google.com/trending?geo=NZ",
+          "detail": "500+ searches",
+          "qid": "Q157512"
+        },
+        {
+          "title": "Musician",
+          "url": "https://trends.google.com/trending?geo=NZ",
+          "detail": "1000+ searches",
+          "qid": "Q639669"
+        },
+        {
+          "title": "Russia",
+          "url": "https://trends.google.com/trending?geo=NZ",
+          "detail": "200+ searches",
+          "qid": "Q159"
+        }
+      ],
+      "hiddenCount": 5,
+      "hiddenReasons": {
+        "not-classified": 5
+      }
+    },
+    "google-trends:SG": {
+      "key": "google-trends:SG",
+      "source": "Google Trends",
+      "label": "Trending searches in Singapore",
+      "scope": "country",
+      "geo": "SG",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T01:59:09.199Z",
+      "credit": "Data source: Google Trends",
+      "creditUrl": "https://trends.google.com/",
+      "sourceUrl": "https://trends.google.com/trending?geo=SG",
+      "items": [
+        {
+          "title": "Bangkok",
+          "url": "https://trends.google.com/trending?geo=SG",
+          "detail": "100+ searches",
+          "qid": "Q1861"
+        },
+        {
+          "title": "Multiple citizenship",
+          "url": "https://trends.google.com/trending?geo=SG",
+          "detail": "100+ searches",
+          "qid": "Q756296"
+        },
+        {
+          "title": "Artificial intelligence",
+          "url": "https://trends.google.com/trending?geo=SG",
+          "detail": "200+ searches",
+          "qid": "Q11660"
+        },
+        {
+          "title": "Bank",
+          "url": "https://trends.google.com/trending?geo=SG",
+          "detail": "200+ searches",
+          "qid": "Q22687"
+        }
+      ],
+      "hiddenCount": 6,
+      "hiddenReasons": {
+        "not-classified": 6
+      }
     }
   }
 }

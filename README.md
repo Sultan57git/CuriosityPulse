@@ -10,6 +10,8 @@ Working name: CuriosityPulse.
 
 The Curiosity Pulse Facebook Page, fed by a free public website with a daily "Ready to post" page, about what people are interested in, built only from open or official data feeds. All content is in English and the audience is worldwide.
 
+**Owner decision (2026-12-14): global and English only.** No Bangladesh page and no Bangla (or any non-English) lists or posts. Country lists show only English Wikipedia articles, and trending searches are shown by their English Wikipedia title. Countries covered: India, Pakistan, United States, United Kingdom, Canada, Australia, Nigeria, Kenya, South Africa, Philippines, Ireland, New Zealand and Singapore (`src/config.ts`).
+
 Per country:
 
 - what people read (Wikipedia, by country);
@@ -163,7 +165,7 @@ YouTube rules:
 | Open social | TikTok, only through an official access route granted to us | 🟡 The Research API is for non-profit academic researchers (US, EEA, UK, Switzerland), approved per project; a general website is not eligible today | The column shows "not available" until official access exists. Never scrape TikTok or the Creative Center |
 | Apps (productivity, education) | Apple marketing-tools RSS `rss.marketingtools.apple.com/...` | 🟡 No terms page found; Apple's Performance Partners tools page says feeds can be added "to your website" | Productivity and education only; retry with backoff; link to the App Store |
 | World news interest | GDELT DOC API | 🟡 429 on our tests | Optional, phase 3; slow polling |
-| Reading (per language) | Wikimedia `metrics/pageviews/top/{lang}.wikipedia/all-access/{yyyy}/{mm}/{dd}`, e.g. `bn.wikipedia` (tested 2026-12-14: 200) | 🟢 CC0, same access policy as the per-country data | Labelled by language ("Bangla Wikipedia"), never as a country. Same filters and namespace cleanup as the country lists |
+| Reading (worldwide) | Wikimedia `metrics/pageviews/top/en.wikipedia/all-access/{yyyy}/{mm}/{dd}` (tested 2026-12-14: 200) | 🟢 CC0, same access policy as the per-country data | English Wikipedia only, labelled "worldwide". Same filters and namespace cleanup as the country lists |
 | Reading (most-edited) | Wikimedia `metrics/edited-pages/top-by-edits/{project}/…` | 🟢 CC0 | Upstream timed out on 2026-12-14 (504); retry with backoff. Shows what people are writing about |
 | Reading (images) | Wikimedia `metrics/mediarequests/top/all-referers/image/{yyyy}/{mm}/{dd}` (tested 2026-12-14: 200) | 🟢 CC0 | Drop site icons and interface files; each image needs its own Commons licence and author credit when shown |
 | Reading (featured) | Wikimedia feed `api.wikimedia.org/feed/v1/wikipedia/{lang}/featured/{yyyy}/{mm}/{dd}` (tested 2026-12-14: 200) | 🟢 Content is CC BY-SA 4.0 | Credit title, source and licence; 200 requests per minute with a proper User-Agent |

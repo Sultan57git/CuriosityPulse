@@ -17,7 +17,6 @@ export interface Country {
 
 // ISO codes (GB, not UK). Countries without Wikimedia data show "no data published".
 export const COUNTRIES: Country[] = [
-  { iso2: 'BD', name: 'Bangladesh' },
   { iso2: 'IN', name: 'India' },
   { iso2: 'PK', name: 'Pakistan' },
   { iso2: 'US', name: 'United States' },
@@ -29,11 +28,12 @@ export const COUNTRIES: Country[] = [
   { iso2: 'ZA', name: 'South Africa' },
   { iso2: 'PH', name: 'Philippines' },
   { iso2: 'IE', name: 'Ireland' },
+  { iso2: 'NZ', name: 'New Zealand' },
+  { iso2: 'SG', name: 'Singapore' },
 ];
 
-// Per-language Wikipedia lists (labelled by language, never as a country).
+// Global, English only (owner decision 2026-12-14): every list and post is in English.
 export const LANGUAGES: { code: string; name: string }[] = [
-  { code: 'bn', name: 'Bangla' },
   { code: 'en', name: 'English' },
 ];
 

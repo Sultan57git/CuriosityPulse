@@ -1121,5 +1121,246 @@
     },
     "enwiki": "EFL Cup",
     "checkedAt": "2026-12-14T01:07:03.840Z"
+  },
+  "Q131939402": {
+    "facts": {
+      "qid": "Q131939402",
+      "p31": [
+        "Q2618461"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "2027 Uttar Pradesh Legislative Assembly election",
+    "checkedAt": "2026-12-14T01:57:56.679Z"
+  },
+  "Q8031007": {
+    "facts": {
+      "qid": "Q8031007",
+      "p31": [
+        "Q623109"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Women's National Cricket League",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q11466": {
+    "facts": {
+      "qid": "Q11466",
+      "p31": [
+        "Q230937",
+        "Q110653654"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Temperature",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q15330": {
+    "facts": {
+      "qid": "Q15330",
+      "p31": [
+        "Q786820",
+        "Q27973",
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Waymo",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q5372": {
+    "facts": {
+      "qid": "Q5372",
+      "p31": [
+        "Q31629",
+        "Q212434",
+        "Q47728"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Basketball",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q1108172": {
+    "facts": {
+      "qid": "Q1108172",
+      "p31": [
+        "Q4830453",
+        "Q18043413"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Coles Supermarkets",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q16": {
+    "facts": {
+      "qid": "Q16",
+      "p31": [
+        "Q223832",
+        "Q202686",
+        "Q3624078",
+        "Q6256",
+        "Q43702"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Canada",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q81888": {
+    "facts": {
+      "qid": "Q81888",
+      "p31": [
+        "Q476028",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "AFC Ajax",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q1483757": {
+    "facts": {
+      "qid": "Q1483757",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Solar power",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q19845823": {
+    "facts": {
+      "qid": "Q19845823",
+      "p31": [
+        "Q811701"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Tesla Powerwall",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q157512": {
+    "facts": {
+      "qid": "Q157512",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Engagement",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q639669": {
+    "facts": {
+      "qid": "Q639669",
+      "p31": [
+        "Q66715801",
+        "Q12737077",
+        "Q103810966"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Musician",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q159": {
+    "facts": {
+      "qid": "Q159",
+      "p31": [
+        "Q3624078",
+        "Q859563",
+        "Q6256",
+        "Q1323642",
+        "Q127693126"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Russia",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q1861": {
+    "facts": {
+      "qid": "Q1861",
+      "p31": [
+        "Q515",
+        "Q15634695",
+        "Q10864048",
+        "Q1549591",
+        "Q174844",
+        "Q51929311",
+        "Q108178728",
+        "Q1066984"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Bangkok",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q756296": {
+    "facts": {
+      "qid": "Q756296",
+      "p31": [
+        "Q2628882"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Multiple citizenship",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q11660": {
+    "facts": {
+      "qid": "Q11660",
+      "p31": [
+        "Q112057532",
+        "Q123370638",
+        "Q125161275"
+      ],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Artificial intelligence",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
+  },
+  "Q22687": {
+    "facts": {
+      "qid": "Q22687",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "convicted": false
+    },
+    "enwiki": "Bank",
+    "checkedAt": "2026-12-14T01:59:09.199Z"
   }
 }

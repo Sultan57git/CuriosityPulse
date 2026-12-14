@@ -77,7 +77,7 @@ test('drafts use only published lists, carry credits and a link', () => {
   assert.match(d.title, /the United Kingdom/);
   assert.match(d.text, /5\. Topic 5/);
   assert.doesNotMatch(d.text, /Topic 6/);
-  assert.equal(countryPhrase('Bangladesh'), 'Bangladesh');
+  assert.equal(countryPhrase('Canada'), 'Canada');
 });
 
 test('social: off by default, gap of 2 h, no repeat within 7 days, daily cap', () => {

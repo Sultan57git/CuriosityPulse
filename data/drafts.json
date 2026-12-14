@@ -2,19 +2,6 @@
   "date": "2026-12-14",
   "drafts": [
     {
-      "id": "2026-12-14:google-trends:BD",
-      "date": "2026-12-14",
-      "type": "google-trends:BD",
-      "title": "🔎 Trending searches in Bangladesh today",
-      "text": "🔎 Trending searches in Bangladesh today\n\n1. copa del rey (100+ searches)\n2. carlos espí (200+ searches)\n3. la liga (500+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/bd/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Bangladesh",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/bd/",
-      "topics": [
-        "Q483794",
-        "Q124636010",
-        "Q324867"
-      ]
-    },
-    {
       "id": "2026-12-14:wikipedia-country:IN",
       "date": "2026-12-14",
       "type": "wikipedia-country:IN",
@@ -49,13 +36,13 @@
       "date": "2026-12-14",
       "type": "google-trends:US",
       "title": "🔎 Trending searches in the United States today",
-      "text": "🔎 Trending searches in the United States today\n\n1. microsoft outage (1000+ searches)\n2. christian watson (1000+ searches)\n3. cryptocurrency (200+ searches)\n4. duke women's soccer (2000+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/us/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #UnitedStates",
+      "text": "🔎 Trending searches in the United States today\n\n1. Waymo (1000+ searches)\n2. Greg Rousseau (500+ searches)\n3. Kevin Zeitler (500+ searches)\n4. Terrel Bernard (500+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/us/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #UnitedStates",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/c/us/",
       "topics": [
-        "Q142140665",
-        "Q110903857",
-        "Q13479982",
-        "Q65090045"
+        "Q15330",
+        "Q77631993",
+        "Q3195833",
+        "Q111769506"
       ]
     },
     {
@@ -89,21 +76,6 @@
       ]
     },
     {
-      "id": "2026-12-14:google-trends:CA",
-      "date": "2026-12-14",
-      "type": "google-trends:CA",
-      "title": "🔎 Trending searches in Canada today",
-      "text": "🔎 Trending searches in Canada today\n\n1. roman bürki (100+ searches)\n2. auston matthews (200+ searches)\n3. morgan rielly (500+ searches)\n4. leo carlsson (500+ searches)\n5. catherine, princess of wales (500+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ca/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Canada",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/ca/",
-      "topics": [
-        "Q524870",
-        "Q20090644",
-        "Q552306",
-        "Q115703445",
-        "Q10479"
-      ]
-    },
-    {
       "id": "2026-12-14:wikipedia-country:AU",
       "date": "2026-12-14",
       "type": "wikipedia-country:AU",
@@ -123,13 +95,14 @@
       "date": "2026-12-14",
       "type": "google-trends:AU",
       "title": "🔎 Trending searches in Australia today",
-      "text": "🔎 Trending searches in Australia today\n\n1. microsoft azure (200+ searches)\n2. origin energy (200+ searches)\n3. data (200+ searches)\n4. tropical cyclone (100+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/au/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Australia",
+      "text": "🔎 Trending searches in Australia today\n\n1. Pat Cummins (10000+ searches)\n2. Josh Giddey (100+ searches)\n3. Basketball (200+ searches)\n4. Coles Supermarkets (5000+ searches)\n5. Canada (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/au/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Australia",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/c/au/",
       "topics": [
-        "Q725967",
-        "Q847931",
-        "Q42848",
-        "Q8092"
+        "Q7143348",
+        "Q89162230",
+        "Q5372",
+        "Q1108172",
+        "Q16"
       ]
     },
     {
@@ -137,14 +110,13 @@
       "date": "2026-12-14",
       "type": "google-trends:NG",
       "title": "🔎 Trending searches in Nigeria today",
-      "text": "🔎 Trending searches in Nigeria today\n\n1. vinícius júnior (200+ searches)\n2. carlos espí (200+ searches)\n3. jude bellingham (200+ searches)\n4. arda güler (200+ searches)\n5. bernardo silva (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ng/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Nigeria",
+      "text": "🔎 Trending searches in Nigeria today\n\n1. Vinícius Júnior (200+ searches)\n2. Carlos Espí (200+ searches)\n3. Jude Bellingham (200+ searches)\n4. Arda Güler (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ng/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Nigeria",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/c/ng/",
       "topics": [
         "Q28973866",
         "Q124636010",
         "Q66241169",
-        "Q108159340",
-        "Q15521306"
+        "Q108159340"
       ]
     },
     {
@@ -152,12 +124,12 @@
       "date": "2026-12-14",
       "type": "google-trends:KE",
       "title": "🔎 Trending searches in Kenya today",
-      "text": "🔎 Trending searches in Kenya today\n\n1. porto fc (100+ searches)\n2. real madrid (1000+ searches)\n3. napoli (500+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ke/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Kenya",
+      "text": "🔎 Trending searches in Kenya today\n\n1. FC Porto (100+ searches)\n2. Real Madrid CF (1000+ searches)\n3. AFC Ajax (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ke/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Kenya",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/c/ke/",
       "topics": [
         "Q128446",
         "Q8682",
-        "Q2641"
+        "Q81888"
       ]
     },
     {
@@ -180,7 +152,7 @@
       "date": "2026-12-14",
       "type": "google-trends:ZA",
       "title": "🔎 Trending searches in South Africa today",
-      "text": "🔎 Trending searches in South Africa today\n\n1. jude bellingham (200+ searches)\n2. vinícius júnior (200+ searches)\n3. arda güler (200+ searches)\n4. real madrid (5000+ searches)\n5. marcus rashford (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/za/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #SouthAfrica",
+      "text": "🔎 Trending searches in South Africa today\n\n1. Jude Bellingham (200+ searches)\n2. Vinícius Júnior (200+ searches)\n3. Arda Güler (200+ searches)\n4. Real Madrid CF (5000+ searches)\n5. Marcus Rashford (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/za/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #SouthAfrica",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/c/za/",
       "topics": [
         "Q66241169",
@@ -210,14 +182,14 @@
       "date": "2026-12-14",
       "type": "google-trends:PH",
       "title": "🔎 Trending searches in the Philippines today",
-      "text": "🔎 Trending searches in the Philippines today\n\n1. nic claxton (100+ searches)\n2. harrison barnes (200+ searches)\n3. darius garland (200+ searches)\n4. tobias harris (500+ searches)\n5. derrick jones jr. (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ph/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Philippines",
+      "text": "🔎 Trending searches in the Philippines today\n\n1. Tre Jones (100+ searches)\n2. Rui Hachimura (100+ searches)\n3. Stephon Castle (100+ searches)\n4. Josh Giddey (200+ searches)\n5. Nic Claxton (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/ph/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Philippines",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/c/ph/",
       "topics": [
-        "Q64010219",
-        "Q222851",
-        "Q53397350",
-        "Q2481543",
-        "Q27048881"
+        "Q61677596",
+        "Q22959347",
+        "Q116407174",
+        "Q89162230",
+        "Q64010219"
       ]
     },
     {
@@ -236,18 +208,32 @@
       ]
     },
     {
-      "id": "2026-12-14:wikipedia-language:bn",
+      "id": "2026-12-14:google-trends:NZ",
       "date": "2026-12-14",
-      "type": "wikipedia-language:bn",
-      "title": "📚 Most-read on Bangla Wikipedia (12 Dec 2026)",
-      "text": "📚 Most-read on Bangla Wikipedia (12 Dec 2026)\n\n1. বাংলাদেশ (about 710 views)\n2. গাদি আইজেনকোট (about 670 views)\n3. ফ্যামিলি কার্ড (about 600 views)\n4. বাংলা ভাষা (about 590 views)\n5. মোহাম্মদ ফয়সাল বিপ্লব (about 440 views)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#lang-bn\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Wikipedia #Bangla",
-      "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#lang-bn",
+      "type": "google-trends:NZ",
+      "title": "🔎 Trending searches in New Zealand today",
+      "text": "🔎 Trending searches in New Zealand today\n\n1. Solar power (200+ searches)\n2. Tesla Powerwall (200+ searches)\n3. Engagement (500+ searches)\n4. Musician (1000+ searches)\n5. Russia (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/nz/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #NewZealand",
+      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/nz/",
       "topics": [
-        "Q902",
-        "Q796885",
-        "Q138639183",
-        "Q9610",
-        "Q124246860"
+        "Q1483757",
+        "Q19845823",
+        "Q157512",
+        "Q639669",
+        "Q159"
+      ]
+    },
+    {
+      "id": "2026-12-14:google-trends:SG",
+      "date": "2026-12-14",
+      "type": "google-trends:SG",
+      "title": "🔎 Trending searches in Singapore today",
+      "text": "🔎 Trending searches in Singapore today\n\n1. Bangkok (100+ searches)\n2. Multiple citizenship (100+ searches)\n3. Artificial intelligence (200+ searches)\n4. Bank (200+ searches)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/c/sg/\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Singapore",
+      "link": "https://curiositypulse.sultanpharu23.workers.dev/c/sg/",
+      "topics": [
+        "Q1861",
+        "Q756296",
+        "Q11660",
+        "Q22687"
       ]
     },
     {

@@ -89,7 +89,7 @@ export async function googleTrends(country: Country, hiddenTitles: Set<string>, 
     }
     if (items.length >= TOP_N) continue;
     items.push({
-      title: m.query,
+      title: m.title,
       url: `https://trends.google.com/trending?geo=${country.iso2}`,
       detail: m.traffic ? `${m.traffic} searches` : undefined,
       qid: v.qid,
