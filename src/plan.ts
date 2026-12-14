@@ -9,6 +9,7 @@ import { dirname } from 'node:path';
 import { SITE_URL, envNumber } from './config.ts';
 import { fetchApproval } from './lib/approvals.ts';
 import { photoFor } from './lib/photos.ts';
+import { makeStory } from './story.ts';
 import { paths, readJson, writeJson } from './lib/store.ts';
 import type { Draft, Photo } from './lib/types.ts';
 import { addDays, hhmm, nextTimes } from './schedule.ts';
@@ -20,8 +21,8 @@ const LETTERS = 'ABCDEFGH';
 
 /** How widely a topic interests people (higher first). Reviewed by the owner over time. */
 export const TOPIC_WEIGHT: Record<string, number> = {
-  reading: 10, searching: 9, sport: 9, space: 9, health: 8, research: 7, tech: 7, earth: 7, history: 7,
-  climate: 6, eu: 6, safety: 6, learn: 6, books: 5, economy: 5, travel: 5, community: 4, civic: 3, dev: 3,
+  reading: 10, searching: 9, sport: 9, space: 9, health: 8, research: 7, tech: 7, earth: 8, history: 4,
+  climate: 7, eu: 6, safety: 7, learn: 6, books: 5, economy: 5, travel: 5, community: 4, civic: 3, dev: 3,
 };
 
 export interface Candidate {
@@ -46,9 +47,9 @@ export interface Plan {
   candidates: Candidate[];
 }
 
-/** Rank drafts: topic weight, +2 with a photo, -4 if the same topic went out yesterday. */
-export function rank(drafts: Draft[], hasPhoto: (d: Draft) => boolean, yesterdayTypes: Set<string>): Draft[] {
-  const score = (d: Draft) => (TOPIC_WEIGHT[d.type] ?? 4) + (hasPhoto(d) ? 2 : 0) - (yesterdayTypes.has(d.type) ? 4 : 0);
+/** Rank drafts: topic weight, +2 with a photo, +3 when a real story was found, -4 if the same topic went out yesterday. */
+export function rank(drafts: Draft[], hasPhoto: (d: Draft) => boolean, yesterdayTypes: Set<string>, told: (d: Draft) => boolean = () => false): Draft[] {
+  const score = (d: Draft) => (TOPIC_WEIGHT[d.type] ?? 4) + (hasPhoto(d) ? 2 : 0) + (told(d) ? 3 : 0) - (yesterdayTypes.has(d.type) ? 4 : 0);
   return [...drafts].sort((a, b) => score(b) - score(a));
 }
 
@@ -108,14 +109,23 @@ async function main() {
     const approvedYesterday = await fetchApproval(addDays(date, -1));
     const yesterday = new Set((approvedYesterday?.posts ?? []).map((a) => prev?.candidates.find((c) => c.id === a.id)?.type).filter((x): x is string => !!x));
 
-    // Look up photos for the most interesting drafts first (bounded number of API calls).
+    // Look up photos and stories for the most interesting drafts first (bounded number of API calls).
+    // Each post tells one story (src/story.ts): the photo's item when there is a photo.
     const photos = new Map<string, { photo: Photo; title: string }>();
-    for (const d of rank(drafts, () => false, yesterday).slice(0, 14)) {
+    const stories = new Map<string, { text: string; told: boolean }>();
+    const pool = rank(drafts, () => false, yesterday).slice(0, 14);
+    for (const d of pool) {
       const hit = await photoFor(d.items ?? []);
       if (hit) photos.set(d.id, { photo: hit.photo, title: hit.item.title });
+      const s = await makeStory(d, hit?.item);
+      if (s.skip) continue; // nothing safe and explained to tell
+      stories.set(d.id, { text: s.text, told: s.told });
+      if (hit && s.lead !== hit.item) photos.delete(d.id); // the photo must show what the story is about
     }
     const hasPhoto = (d: Draft) => photos.has(d.id);
-    const chosen = choose(rank(drafts, hasPhoto, yesterday), hasPhoto, Math.max(MIN_PHOTO_POSTS * 2, 4));
+    const told = (d: Draft) => !!stories.get(d.id)?.told;
+    const storyDrafts = pool.filter((d) => stories.has(d.id)).map((d) => ({ ...d, text: stories.get(d.id)!.text }));
+    const chosen = choose(rank(storyDrafts, hasPhoto, yesterday, told), hasPhoto, Math.max(MIN_PHOTO_POSTS * 2, 4));
     plan = {
       date,
       createdAt: new Date().toISOString(),

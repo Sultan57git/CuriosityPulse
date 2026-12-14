@@ -61,6 +61,10 @@ export interface Draft {
   link: string;
   /** Wikidata IDs or titles shown, for the 7-day no-repeat rule. */
   topics: string[];
-  /** Items shown in the post (used to find a photo). */
+  /** Items shown in the post (used to find a photo and the story). */
   items?: Item[];
+  /** Credit line(s), including any "not advice" note. */
+  credit?: string;
+  /** Hashtags after #CuriosityPulse. */
+  tags?: string[];
 }

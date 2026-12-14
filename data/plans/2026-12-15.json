@@ -1,44 +1,21 @@
 {
   "date": "2026-12-15",
-  "createdAt": "2026-12-14T05:06:23.067Z",
+  "createdAt": "2026-12-14T06:16:40.323Z",
   "postsPerDay": 4,
   "minPhotoPosts": 2,
   "times": [
-    "04:39",
-    "14:34",
-    "19:21",
-    "21:27"
+    "04:22",
+    "14:03",
+    "19:39",
+    "21:35"
   ],
   "candidates": [
     {
       "id": "A",
-      "draftId": "2026-12-14:reading",
-      "type": "reading",
-      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
-      "text": "📖 What Canada is reading on Wikipedia (13 Dec 2026)\n\n1. Karen Velez (about 7,900 views)\n2. Sheila Martin (about 6,100 views)\n3. Jean Chrétien (about 5,500 views)\n4. Gadi Eisenkot (about 4,700 views)\n5. NXT TLC: Tables, Ladders & Chairs (2026) (about 4,400 views)\n\nRead more: https://en.wikipedia.org/wiki/Karen_Velez\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Wikipedia #Trending\n📷 Gadi Eisenkot. Photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) via Wikimedia Commons, CC BY-SA 3.0",
-      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
-      "topics": [
-        "Q3938546",
-        "Q3481745",
-        "Q128543",
-        "Q796885",
-        "Q141962469"
-      ],
-      "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "Photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) via Wikimedia Commons, CC BY-SA 3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
-        "width": 2048,
-        "height": 2728
-      },
-      "photoOf": "Gadi Eisenkot"
-    },
-    {
-      "id": "B",
       "draftId": "2026-12-14:sport",
       "type": "sport",
       "title": "⚽ Trending in sports",
-      "text": "⚽ Trending in sports\n\n1. UFC 335 (about 79,000 views)\n2. Diego Lopes (fighter) (about 73,000 views)\n3. Jeremiah Smith (American football) (about 71,000 views)\n4. Alex Pereira (about 36,000 views)\n5. Charles Oliveira (about 34,000 views)\n\nRead more: https://en.wikipedia.org/wiki/UFC_335\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Sports #Trending\n📷 Jeremiah Smith (American football). Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
+      "text": "⚽ Jeremiah Smith is one of the most-followed sports stories right now.\n\nJeremiah Javon Smith is an American college football wide receiver for the Ohio State Buckeyes.\n\n📈 About 71,000 views on Wikipedia.\n\nAlso trending:\n• Diego Lopes (fighter) (about 73,000 views)\n• Alex Pereira (about 36,000 views)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #Sports #Trending\n📷 Jeremiah Smith (American football). Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
       "link": "https://en.wikipedia.org/wiki/UFC_335",
       "topics": [
         "Q141219932",
@@ -57,40 +34,26 @@
       "photoOf": "Jeremiah Smith (American football)"
     },
     {
+      "id": "B",
+      "draftId": "2026-12-14:reading",
+      "type": "reading",
+      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
+      "text": "👀 Why is Canada reading about NXT TLC: Tables, Ladders & Chairs?\n\nThe 2026 NXT TLC: Tables, Ladders & Chairs, also promoted as NXT TLC: Tables, Ladders & Chairs Orlando, was a professional wrestling premium live event (PLE) and television special produced by WWE, held for wrestlers from the promotion's developmental brand, NXT. It was NXT's first TLC: Tables, Ladders & Chairs, and WWE's 13th…\n\n📈 Its Wikipedia page had about 4,400 views in Canada on 13 Dec 2026.\n\n🔗 Read more: https://en.wikipedia.org/wiki/NXT_TLC%3A_Tables%2C_Ladders_%26_Chairs_(2026)\n\nData: Wikimedia (CC0)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #Wikipedia #Trending",
+      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
+      "topics": [
+        "Q3938546",
+        "Q3481745",
+        "Q128543",
+        "Q796885",
+        "Q141962469"
+      ]
+    },
+    {
       "id": "C",
-      "draftId": "2026-12-14:searching",
-      "type": "searching",
-      "title": "🔎 What the United States searched on 14 Dec 2026",
-      "text": "🔎 What the United States searched on 14 Dec 2026\n\n1. Coleman Owen (200+ searches)\n2. Darius Acuff Jr. (500+ searches)\n3. Downdetector (1000+ searches)\n4. Robert Eggers (500+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Trending",
-      "link": "https://trends.google.com/trending?geo=US",
-      "topics": [
-        "Q136032715",
-        "Q130749172",
-        "Q67176535",
-        "Q20826736"
-      ]
-    },
-    {
-      "id": "D",
-      "draftId": "2026-12-14:space",
-      "type": "space",
-      "title": "🛰️ Space this week",
-      "text": "🛰️ Space this week\n\n1. Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Hera’s asteroids glimpsed in alignment (published 2026-12-11)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "topics": [
-        "geminid meteors over magic telescopes",
-        "asteroid 2026 xt4 passes earth",
-        "long march 12: satnet leo group tbd?",
-        "new planet toi-7550 b",
-        "hera’s asteroids glimpsed in alignment"
-      ]
-    },
-    {
-      "id": "E",
       "draftId": "2026-12-14:earth",
       "type": "earth",
       "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Twin Cyclones, Opposite Spin (published 2026-12-11)\n2. Earthquake M5.9 - western Indian-Antarctic Ridge (9 Dec 2026)\n3. Tropical Cyclone Bertrand (Severe Storms)\n4. Tropical Cyclone Kaani (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,766 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#CuriosityPulse #Earth #Nature\n📷 Twin Cyclones, Opposite Spin. Image: NASA Earth Observatory",
+      "text": "🌍 Earth from space: Twin Cyclones, Opposite Spin.\n\nSeparated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.\n\nAlso worth knowing:\n• A magnitude 5.9 earthquake struck the western Indian-Antarctic Ridge on 9 Dec 2026\n• Tropical Cyclone Bertrand (Severe Storms)\n\n🔗 Read more: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\nSummary: science.nasa.gov\n#CuriosityPulse #Earth #Nature\n📷 Twin Cyclones, Opposite Spin. Image: NASA Earth Observatory",
       "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
       "topics": [
         "earth from space: twin cyclones, opposite spin",
@@ -107,34 +70,25 @@
       "photoOf": "Twin Cyclones, Opposite Spin"
     },
     {
-      "id": "F",
-      "draftId": "2026-12-14:history",
-      "type": "history",
-      "title": "📜 On this day, 15 Dec",
-      "text": "📜 On this day, 15 Dec\n\n1. 2019: Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.\n2. 1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.\n3. 1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto.\n4. 1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.\n5. 1906: The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…\n\nRead more: https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests\n\nData: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay\n📷 The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…. Photo: USSR Post via Wikimedia Commons, Public domain",
-      "link": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
+      "id": "D",
+      "draftId": "2026-12-14:searching",
+      "type": "searching",
+      "title": "🔎 What the United States searched on 14 Dec 2026",
+      "text": "🔎 The United States is searching for \"Coleman Owen\". Here is why.\n\nColeman Owen is an American professional football wide receiver for the Green Bay Packers of the National Football League (NFL). He played college football for the Northern Arizona Lumberjacks and Ohio Bobcats.\n\n📈 200+ searches on Google in the United States on 14 Dec 2026.\n\nAlso trending:\n• Darius Acuff Jr. (500+ searches)\n• Downdetector (1000+ searches)\n\n🔗 Read more: https://en.wikipedia.org/wiki/Coleman_Owen\n\nData source: Google Trends (trends.google.com)\nSummary: Wikipedia (CC BY-SA)\n#CuriosityPulse #GoogleTrends #Trending",
+      "link": "https://trends.google.com/trending?geo=US",
       "topics": [
-        "2019: citizenship amendment act protests: 10 to 15 local women blockaded a major road in delhi, india, to protest the exclusion of muslims from the amended citizenship act.",
-        "1970: the soviet spacecraft venera 7 touched down on the surface of venus, making the first successful landing of a spacecraft on another planet.",
-        "1945: the us-led occupying forces ordered the government of japan to cease state support for shinto.",
-        "1939: the american historical epic film gone with the wind, adapted from margaret mitchell's pulitzer prize–winning novel of the same name, premiered in atlanta, georgia.",
-        "1906: the great northern, piccadilly and brompton railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…"
-      ],
-      "photo": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1972_CPA_4166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-        "credit": "Photo: USSR Post via Wikimedia Commons, Public domain",
-        "page": "https://commons.wikimedia.org/wiki/File:1972_CPA_4166.jpg",
-        "width": 1241,
-        "height": 886
-      },
-      "photoOf": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making…"
+        "Q136032715",
+        "Q130749172",
+        "Q67176535",
+        "Q20826736"
+      ]
     },
     {
-      "id": "G",
+      "id": "E",
       "draftId": "2026-12-14:health",
       "type": "health",
       "title": "🩺 Health watch",
-      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (WHO, 4 Dec 2026)\n3. Medicine in short supply in the US: Alglucosidase Alfa Injection (Endocrinology/Metabolism)\n4. Serious US food recall: Organic Fine Date Powder (Organic Date Powder positive for Salmonella)\n5. Serious US food recall: Lipofit Extreme Fat Burner 2.0 (Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#CuriosityPulse #Health #PublicHealth",
+      "text": "🩺 Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (WHO, 4 Dec 2026).\n\nSince the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the…\n\nAlso worth knowing:\n• New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n• Medicine in short supply in the US: Alglucosidase Alfa Injection (Endocrinology/Metabolism)\n\n🔗 Read more: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\nSummary: who.int\n#CuriosityPulse #Health #PublicHealth",
       "link": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
       "topics": [
         "new medicine approved by the fda: velexbru (tirabrutinib)",
@@ -145,18 +99,48 @@
       ]
     },
     {
+      "id": "F",
+      "draftId": "2026-12-14:safety",
+      "type": "safety",
+      "title": "🛡️ Safety recalls in the US",
+      "text": "🛡️ Oitnlaughter recalls Video Game LED Finger Lights Toys (risk of serious injury or death from battery ingestion).\n\nConsumers should stop using the recalled toys immediately, take them away from children and contact Oitnlaughter for a full refund. Consumers should then dispose of the product. Note: Button cell batteries can be hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.\n\nAlso worth knowing:\n• OLLIEGE recalls Halloween LED Finger Lights Toys (risk of serious injury or death from battery ingestion)\n• Trek Bicycle recalls Marlin Bicycles (risk of serious injury from fall hazard)\n\n🔗 Read more: https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys\n\nData: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.\nSummary: cpsc.gov\n#CuriosityPulse #Safety #Recall",
+      "link": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "topics": [
+        "oitnlaughter recalls video game led finger lights toys",
+        "olliege recalls halloween led finger lights toys",
+        "trek bicycle recalls marlin bicycles",
+        "magnicore laboratories recalls magnecron fidget magnetic jewelry",
+        "serious us food recall: once upon a farm tractor wheels strawberry"
+      ]
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-14:space",
+      "type": "space",
+      "title": "🛰️ Space this week",
+      "text": "🛰️ Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day).\n\nAlso worth knowing:\n• ☄️ Asteroid 2026 XT4 flies past Earth on 14 Dec 2026, at 0.6 times the Earth–Moon distance\n• Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n\n🔗 Read more: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "topics": [
+        "geminid meteors over magic telescopes",
+        "asteroid 2026 xt4 passes earth",
+        "long march 12: satnet leo group tbd?",
+        "new planet toi-7550 b",
+        "hera’s asteroids glimpsed in alignment"
+      ]
+    },
+    {
       "id": "H",
       "draftId": "2026-12-14:learn",
       "type": "learn",
       "title": "🎓 Learn something new",
-      "text": "🎓 Learn something new\n\n1. Word to know: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals. (Wiktionary)\n2. Art of the day: Goblet (ca. 1475–1500 (modern foot))\n3. Featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n4. Chess puzzle (rating 1864): endgame, advanced pawn (free on Lichess)\n5. Why your holiday memories keep changing – and how misremembering together can be a gift (published 2026-12-11)\n\nRead more: https://en.wiktionary.org/wiki/bestiary\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · Lichess (CC0) · The Conversation (CC BY-ND)\n#CuriosityPulse #Learning #Knowledge\n📷 Goblet. Image: The Metropolitan Museum of Art, public domain (CC0)",
+      "text": "🎓 Art of the day: Goblet, ca. 1475–1500 (modern foot).\n\nAlso worth knowing:\n• Word to know: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one…\n• Featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n\n🔗 Read more: https://www.metmuseum.org/art/collection/search/193614\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#CuriosityPulse #Learning #Knowledge\n📷 Goblet. Image: The Metropolitan Museum of Art, public domain (CC0)",
       "link": "https://en.wiktionary.org/wiki/bestiary",
       "topics": [
         "word to know: bestiary, a medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
         "art of the day: goblet",
         "featured wikipedia article: rugrats: search for reptar",
-        "chess puzzle (rating 1864): endgame, advanced pawn",
-        "why your holiday memories keep changing – and how misremembering together can be a gift"
+        "why your holiday memories keep changing – and how misremembering together can be a gift",
+        "free textbook: statistics"
       ],
       "photo": {
         "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP238557.jpg",

@@ -53,9 +53,12 @@ export async function pictureOfTheDay(now = new Date()): Promise<SourceResult> {
 
 const VIOLENT = /\b(kill|killed|killing|shoot|shooting|shot|gunman|massacre|bomb|bombing|terror|murder|assassinat|genocide|execut|suicide|hostage|rape|lynch|casualt|dead|deaths?|die[sd]?|crash|attack|war\b|invasion|coup|riot|stabb|abduct|kidnap)/i;
 
+// No politics in posts (owner decision 2026-12-14): protests, elections, laws and parties are left out.
+const POLITICAL = /\b(protest|demonstrat|election|elected|referendum|parliament|congress|senate|citizenship|political|politician|party leader|impeach|sanction|regime|dictator)/i;
+
 export function historyEvents(events: { text: string; year: number; pages?: { titles?: { normalized?: string }; content_urls?: { desktop?: { page?: string } } }[] }[]): Item[] {
   return events
-    .filter((e) => !VIOLENT.test(e.text) && !adultOrGambling(e.text) && e.pages?.[0]?.content_urls?.desktop?.page)
+    .filter((e) => !VIOLENT.test(e.text) && !POLITICAL.test(e.text) && !adultOrGambling(e.text) && e.pages?.[0]?.content_urls?.desktop?.page)
     .map((e) => ({ title: `${e.year}: ${clean(e.text).length > 170 ? clean(e.text).slice(0, 167).replace(/\s+\S*$/, '') + '…' : clean(e.text)}`, url: e.pages![0].content_urls!.desktop!.page!, value: e.year }))
     .slice(0, TOP_N);
 }

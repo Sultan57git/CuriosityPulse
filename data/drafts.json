@@ -56,6 +56,11 @@
           "qid": "Q141962469",
           "sport": false
         }
+      ],
+      "credit": "Data: Wikimedia (CC0)",
+      "tags": [
+        "#Wikipedia",
+        "#Trending"
       ]
     },
     {
@@ -100,6 +105,11 @@
           "qid": "Q20826736",
           "sport": false
         }
+      ],
+      "credit": "Data source: Google Trends (trends.google.com)",
+      "tags": [
+        "#GoogleTrends",
+        "#Trending"
       ]
     },
     {
@@ -157,6 +167,11 @@
           "qid": "Q5081361",
           "sport": true
         }
+      ],
+      "credit": "Data: Wikimedia (CC0)",
+      "tags": [
+        "#Sports",
+        "#Trending"
       ]
     },
     {
@@ -202,6 +217,11 @@
           "url": "https://arxiv.org/abs/2612.19027",
           "detail": "submitted 2026-12-11"
         }
+      ],
+      "credit": "Data: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv",
+      "tags": [
+        "#Science",
+        "#Research"
       ]
     },
     {
@@ -248,6 +268,11 @@
           "detail": "+7% downloads this week",
           "value": 0.06503144307715569
         }
+      ],
+      "credit": "Data: Hugging Face · GitHub · CISA Known Exploited Vulnerabilities (CC0) · Hacker News · npm",
+      "tags": [
+        "#Tech",
+        "#AI"
       ]
     },
     {
@@ -291,6 +316,11 @@
           "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
           "detail": "published 2026-12-11"
         }
+      ],
+      "credit": "Data: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency",
+      "tags": [
+        "#Space",
+        "#Astronomy"
       ]
     },
     {
@@ -333,6 +363,11 @@
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts#H-0228-2027",
           "detail": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets… · Ana Salazar Modela Tu Cuerpo · 2 Dec 2026"
         }
+      ],
+      "credit": "Data: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.",
+      "tags": [
+        "#Health",
+        "#PublicHealth"
       ]
     },
     {
@@ -382,6 +417,11 @@
           "detail": "1,766 sightings this week",
           "value": 1766
         }
+      ],
+      "credit": "Data: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist",
+      "tags": [
+        "#Earth",
+        "#Nature"
       ]
     },
     {
@@ -424,6 +464,11 @@
           "url": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway",
           "value": 1906
         }
+      ],
+      "credit": "Data: Wikipedia (CC BY-SA)",
+      "tags": [
+        "#History",
+        "#OnThisDay"
       ]
     },
     {
@@ -431,14 +476,14 @@
       "date": "2026-12-14",
       "type": "learn",
       "title": "🎓 Learn something new",
-      "text": "🎓 Learn something new\n\n1. Word to know: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals. (Wiktionary)\n2. Art of the day: Goblet (ca. 1475–1500 (modern foot))\n3. Featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n4. Chess puzzle (rating 1864): endgame, advanced pawn (free on Lichess)\n5. Why your holiday memories keep changing – and how misremembering together can be a gift (published 2026-12-11)\n\nRead more: https://en.wiktionary.org/wiki/bestiary\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · Lichess (CC0) · The Conversation (CC BY-ND)\n#CuriosityPulse #Learning #Knowledge",
+      "text": "🎓 Learn something new\n\n1. Word to know: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals. (Wiktionary)\n2. Art of the day: Goblet (ca. 1475–1500 (modern foot))\n3. Featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n4. Why your holiday memories keep changing – and how misremembering together can be a gift (published 2026-12-11)\n5. Free textbook: Statistics (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/bestiary\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#CuriosityPulse #Learning #Knowledge",
       "link": "https://en.wiktionary.org/wiki/bestiary",
       "topics": [
         "word to know: bestiary, a medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
         "art of the day: goblet",
         "featured wikipedia article: rugrats: search for reptar",
-        "chess puzzle (rating 1864): endgame, advanced pawn",
-        "why your holiday memories keep changing – and how misremembering together can be a gift"
+        "why your holiday memories keep changing – and how misremembering together can be a gift",
+        "free textbook: statistics"
       ],
       "items": [
         {
@@ -462,15 +507,20 @@
           "detail": "1998 video game"
         },
         {
-          "title": "Chess puzzle (rating 1864): endgame, advanced pawn",
-          "url": "https://lichess.org/training/KzuXs",
-          "detail": "free on Lichess"
-        },
-        {
           "title": "Why your holiday memories keep changing – and how misremembering together can be a gift",
           "url": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119",
           "detail": "published 2026-12-11"
+        },
+        {
+          "title": "Free textbook: Statistics",
+          "url": "https://openstax.org/details/books/statistics",
+          "detail": "OpenStax, free to read online"
         }
+      ],
+      "credit": "Data: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University",
+      "tags": [
+        "#Learning",
+        "#Knowledge"
       ]
     },
     {
@@ -516,6 +566,11 @@
           "detail": "8 votes · c++, floating-point, openmp",
           "value": 8
         }
+      ],
+      "credit": "Data: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)",
+      "tags": [
+        "#Programming",
+        "#Developers"
       ]
     },
     {
@@ -561,6 +616,11 @@
           "detail": "National Weather Service",
           "value": 26
         }
+      ],
+      "credit": "Data: NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA) · NOAA National Weather Service",
+      "tags": [
+        "#Climate",
+        "#Weather"
       ]
     },
     {
@@ -603,6 +663,11 @@
           "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts#H-0250-2027",
           "detail": "Potential choking hazard due to product formulation. · ONCE UPON A FARM PBC · 2 Dec 2026"
         }
+      ],
+      "credit": "Data: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.",
+      "tags": [
+        "#Safety",
+        "#Recall"
       ]
     },
     {
@@ -643,6 +708,11 @@
           "detail": "as of 10 Dec 2026",
           "value": 40806765587446.26
         }
+      ],
+      "credit": "Data: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.",
+      "tags": [
+        "#Economy",
+        "#Data"
       ]
     },
     {
@@ -685,6 +755,11 @@
           "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico",
           "detail": "CDC, 10 Dec 2026"
         }
+      ],
+      "credit": "Data: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.",
+      "tags": [
+        "#Travel",
+        "#TravelSafety"
       ]
     },
     {
@@ -727,6 +802,11 @@
           "url": "https://github.com/apache/fineract-backoffice-ui/issues/930",
           "detail": "good first issue · opened 11 Dec 2026"
         }
+      ],
+      "credit": "Data: Zooniverse · GitHub",
+      "tags": [
+        "#CitizenScience",
+        "#OpenSource"
       ]
     },
     {
@@ -763,6 +843,11 @@
           "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25055/work-participation-rate-calculation-changes-recalibration-of-the-caseload-reduction-credit-and",
           "detail": "published 10 Dec 2026"
         }
+      ],
+      "credit": "Data: Federal Register (federalregister.gov)",
+      "tags": [
+        "#USGov",
+        "#FederalRegister"
       ]
     },
     {
@@ -806,6 +891,11 @@
           "detail": "4.0% the month before",
           "value": 3.7
         }
+      ],
+      "credit": "Data: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.",
+      "tags": [
+        "#EU",
+        "#Europe"
       ]
     }
   ]

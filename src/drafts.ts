@@ -36,7 +36,7 @@ function draft(date: string, type: string, title: string, items: Item[], _siteLi
   const shown = items.slice(0, POST_ITEMS);
   const link = shown[0]?.url ?? '';
   const text = `${title}\n\n${list(shown)}\n\nRead more: ${link}\n\n${credit}\n${['#CuriosityPulse', ...tags].join(' ')}`;
-  return { id: `${date}:${type}`, date, type, title, text, link, topics: shown.map(topicKey), items: shown };
+  return { id: `${date}:${type}`, date, type, title, text, link, topics: shown.map(topicKey), items: shown, credit, tags };
 }
 
 /** First list in FOCUS order that has at least `min` usable items. */
@@ -185,12 +185,11 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   const day = niceDate(s['history:onthisday']?.dataDate ?? today).replace(/\s*\d{4}$/, '');
   topic('history', `📜 On this day, ${day}`, [['history:onthisday', first('history:onthisday', 5)]], 'history', ['#History', '#OnThisDay']);
 
-  // 10. Learn: featured article, picture of the day, artwork, researchers explain, NSF news.
+  // 10. Learn (no puzzles: owner wants useful stories, 2026-12-14): featured article, picture of the day, artwork, researchers explain, NSF news.
   topic('learn', '🎓 Learn something new', [
     ['learn:word', first('learn:word')],
     ['learn:art', first('learn:art')],
     ['learn:featured', first('learn:featured')],
-    ['learn:puzzle', first('learn:puzzle')],
     ['learn:conversation', first('learn:conversation')],
     ['learn:textbook', first('learn:textbook')],
     ['learn:picture', first('learn:picture')],
