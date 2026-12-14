@@ -161,7 +161,8 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   // 7. Health: new medicine, outbreak news, serious recalls, a new preprint. Facts only, no advice.
   topic('health', '🩺 Health watch', [
     ['science:fda', first('science:fda')],
-    ['health:who', first('health:who', 2)],
+    ['health:who', first('health:who')],
+    ['health:shortages', first('health:shortages')],
     ['health:recalls', first('health:recalls', 2)],
     ['health:medrxiv', first('health:medrxiv')],
   ], 'health', ['#Health', '#PublicHealth'], '\nInformation only, not medical advice.');
@@ -182,9 +183,12 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
   topic('learn', '🎓 Learn something today', [
     ['learn:word', first('learn:word')],
     ['learn:featured', first('learn:featured')],
+    ['learn:puzzle', first('learn:puzzle')],
     ['learn:conversation', first('learn:conversation')],
+    ['learn:textbook', first('learn:textbook')],
     ['learn:art', first('learn:art')],
     ['learn:picture', first('learn:picture')],
+    ['learn:xkcd', first('learn:xkcd')],
     ['learn:nsf', first('learn:nsf')],
   ], 'learn', ['#Learning', '#Knowledge']);
 
@@ -203,8 +207,11 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
 
   // 13. Climate & weather: CO₂, global temperature, US disaster declarations and warnings.
   topic('climate', '🌡️ Climate & weather', [
+    ['climate:hurricanes', first('climate:hurricanes')],
     ['climate:co2', first('climate:co2')],
     ['climate:temperature', first('climate:temperature')],
+    ['climate:drought', first('climate:drought')],
+    ['climate:volcanoes', first('climate:volcanoes')],
     ['climate:fema', first('climate:fema')],
     ['climate:warnings', first('climate:warnings', 2)],
   ], 'climate', ['#Climate', '#Weather']);
@@ -220,6 +227,21 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ['economy:bls', first('economy:bls', 3)],
     ['economy:debt', first('economy:debt')],
   ], 'economy', ['#Economy', '#Data'], '\nOfficial statistics, not financial advice.');
+
+  // 16. Travel safety: newest US travel advisories and CDC travel health notices.
+  topic('travel', '✈️ Travel safety updates', [
+    ['travel:advisories', first('travel:advisories', 3)],
+    ['travel:health', first('travel:health', 2)],
+  ], 'travel', ['#Travel', '#TravelSafety'], '\nAlways check the official page before you travel.');
+
+  // 17. Ways to help: citizen science anyone can join, and beginner-friendly open-source tasks.
+  topic('community', '🤝 Ways to help science and open source', [
+    ['community:zooniverse', first('community:zooniverse', 3)],
+    ['community:first-issues', first('community:first-issues', 2)],
+  ], 'community', ['#CitizenScience', '#OpenSource']);
+
+  // 18. New significant US federal rules (official titles only, no opinion).
+  topic('civic', '🏛️ New US federal rules', [['civic:rules', first('civic:rules', 4)]], 'civic', ['#USGov', '#FederalRegister']);
   return out;
 }
 

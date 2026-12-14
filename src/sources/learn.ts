@@ -149,3 +149,41 @@ export async function wordOfTheDay(now = new Date()): Promise<SourceResult> {
     items: parseWordOfTheDay(await getText('https://en.wiktionary.org/api/rest_v1/page/html/Wiktionary%3AWord_of_the_day')),
   };
 }
+
+// ---------- Lichess daily chess puzzle (puzzles are CC0) ----------
+
+export async function chessPuzzle(now = new Date()): Promise<SourceResult> {
+  const r = z.object({ puzzle: z.object({ id: z.string(), rating: z.number(), themes: z.array(z.string()) }) }).parse(await getJson('https://lichess.org/api/puzzle/daily'));
+  const words = (t: string) => t.replace(/([a-z])([A-Z0-9])/g, '$1 $2').toLowerCase();
+  const themes = r.puzzle.themes.filter((t) => !/^(short|long|veryLong|oneMove|crushing|advantage|equality|middlegame|opening)$/.test(t)).slice(0, 2).map(words);
+  return {
+    ...base('learn:puzzle', 'Lichess', 'Chess puzzle of the day', 'Data: Lichess (CC0)', 'https://database.lichess.org/', 'https://lichess.org/training/daily', now),
+    dataDate: isoDate(now),
+    items: [{ title: `Chess puzzle of the day (rating ${r.puzzle.rating})${themes.length ? `: ${themes.join(', ')}` : ''}`, url: `https://lichess.org/training/${r.puzzle.id}`, detail: 'free on Lichess' }],
+  };
+}
+
+// ---------- xkcd: newest comic (CC BY-NC 2.5: 🟠 non-commercial only) ----------
+
+export async function xkcd(now = new Date()): Promise<SourceResult> {
+  const r = z.object({ num: z.number(), safe_title: z.string(), year: z.string(), month: z.string(), day: z.string() }).parse(await getJson('https://xkcd.com/info.0.json'));
+  return {
+    ...base('learn:xkcd', 'xkcd', 'Newest xkcd comic (science humour)', 'xkcd by Randall Munroe (CC BY-NC 2.5)', 'https://xkcd.com/license.html', 'https://xkcd.com/', now),
+    items: [{ title: `xkcd: ${r.safe_title}`, url: `https://xkcd.com/${r.num}/`, detail: `${r.year}-${r.month.padStart(2, '0')}-${r.day.padStart(2, '0')}` }],
+  };
+}
+
+// ---------- OpenStax: a free, peer-reviewed textbook each day (CC BY) ----------
+
+export async function freeTextbook(now = new Date()): Promise<SourceResult> {
+  const r = z.object({ items: z.array(z.object({ title: z.string(), book_state: z.string().optional(), meta: z.object({ slug: z.string() }) })) }).parse(
+    await getJson('https://openstax.org/apps/cms/api/v2/pages/?type=books.Book&fields=title,book_state&limit=250'),
+  );
+  const live = r.items.filter((b) => b.book_state === 'live').sort((a, b) => a.meta.slug.localeCompare(b.meta.slug));
+  const day = Math.floor(now.getTime() / 86_400_000);
+  const picks = live.length ? [0, 1, 2].map((k) => live[(day * 3 + k) % live.length]) : [];
+  return {
+    ...base('learn:textbook', 'OpenStax', 'Free textbooks (Rice University, CC BY)', 'Data: OpenStax, Rice University', 'https://openstax.org/license', 'https://openstax.org/subjects', now),
+    items: picks.map((b) => ({ title: `Free textbook: ${b.title}`, url: `https://openstax.org/details/books/${b.meta.slug}`, detail: 'OpenStax, free to read online' })),
+  };
+}

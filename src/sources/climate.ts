@@ -120,3 +120,60 @@ export async function femaDisasters(now = new Date()): Promise<SourceResult> {
   }));
   return { ...base('climate:fema', 'FEMA', 'New US disaster declarations', 'Data: FEMA (OpenFEMA)', 'https://www.fema.gov/about/openfema/terms-conditions', 'https://www.fema.gov/disaster/declarations', now), items };
 }
+
+// ---------- US Drought Monitor: share of the lower 48 states in drought (D1 or worse) ----------
+
+export function droughtItems(csv: string): Item[] {
+  const rows = csv.trim().split('\n').slice(1).map((l) => l.split(','));
+  const [now, prev] = rows;
+  if (!now) return [];
+  const d1 = Number(now[4]);
+  const was = prev ? Number(prev[4]) : NaN;
+  return [{
+    title: `${d1.toFixed(1)}% of the lower 48 US states is in drought${Number.isFinite(was) ? ` (${was.toFixed(1)}% a week before)` : ''}`,
+    url: 'https://droughtmonitor.unl.edu/',
+    detail: `US Drought Monitor, ${niceDate(now[8])}`,
+    value: d1,
+  }];
+}
+
+export async function drought(now = new Date()): Promise<SourceResult> {
+  const d = (x: Date) => `${x.getUTCMonth() + 1}/${x.getUTCDate()}/${x.getUTCFullYear()}`;
+  const csv = await getText(`https://usdmdataservices.unl.edu/api/USStatistics/GetDroughtSeverityStatisticsByAreaPercent?aoi=us&startdate=${d(daysAgo(21, now))}&enddate=${d(now)}&statisticsType=1`, { headers: { Accept: 'text/csv' }, timeoutMs: 60_000 });
+  return { ...base('climate:drought', 'US Drought Monitor', 'Drought in the US', 'Data: U.S. Drought Monitor (NDMC, USDA, NOAA)', 'https://droughtmonitor.unl.edu/', 'https://droughtmonitor.unl.edu/', now), items: droughtItems(csv) };
+}
+
+// ---------- Smithsonian / USGS weekly volcano report: new eruptions first ----------
+
+export async function volcanoes(now = new Date()): Promise<SourceResult> {
+  const { XMLParser } = await import('fast-xml-parser');
+  const raw = new XMLParser().parse(await getText('https://volcano.si.edu/news/WeeklyVolcanoRSS.xml'))?.rss?.channel?.item;
+  const list: { title?: string; guid?: unknown; link?: string }[] = Array.isArray(raw) ? raw : raw ? [raw] : [];
+  const items = list
+    .map((i) => {
+      const [name, , status] = String(i.title ?? '').split(' - ');
+      const guid = typeof i.guid === 'string' ? i.guid : (i.guid as { '#text'?: string })?.['#text'];
+      return { name, status: status ?? '', url: guid || i.link || 'https://volcano.si.edu/reports_weekly.cfm' };
+    })
+    .filter((v) => v.name)
+    .sort((a, b) => Number(/new/i.test(b.status)) - Number(/new/i.test(a.status)))
+    .slice(0, TOP_N)
+    .map((v) => ({ title: `Volcano ${v.name}: ${v.status.toLowerCase() || 'activity report'}`, url: v.url, detail: 'Smithsonian / USGS weekly report' }));
+  return { ...base('climate:volcanoes', 'Smithsonian GVP', 'Volcanoes active this week', 'Data: Smithsonian Global Volcanism Program / USGS', 'https://volcano.si.edu/', 'https://volcano.si.edu/reports_weekly.cfm', now), items };
+}
+
+// ---------- National Hurricane Center: active tropical storms (Atlantic and East Pacific) ----------
+
+export async function hurricanes(now = new Date()): Promise<SourceResult> {
+  const S = z.object({ name: z.string(), classification: z.string().optional(), intensity: z.string().optional(), publicAdvisory: z.object({ url: z.string().optional() }).optional() });
+  const r = z.object({ activeStorms: z.array(S) }).parse(await getJson('https://www.nhc.noaa.gov/CurrentStorms.json'));
+  const kinds: Record<string, string> = { HU: 'Hurricane', TS: 'Tropical Storm', TD: 'Tropical Depression', STS: 'Subtropical Storm', PTC: 'Potential Tropical Cyclone' };
+  return {
+    ...base('climate:hurricanes', 'NHC', 'Active hurricanes and tropical storms', 'Data: NOAA National Hurricane Center', 'https://www.nhc.noaa.gov/', 'https://www.nhc.noaa.gov/', now),
+    items: r.activeStorms.map((s) => ({
+      title: `${kinds[s.classification ?? ''] ?? 'Storm'} ${s.name}${s.intensity ? `, winds ${Math.round(Number(s.intensity) * 1.852)} km/h` : ''}`,
+      url: s.publicAdvisory?.url ?? 'https://www.nhc.noaa.gov/',
+      detail: 'National Hurricane Center',
+    })),
+  };
+}

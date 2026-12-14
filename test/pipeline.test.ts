@@ -17,6 +17,8 @@ import { co2Items, globalTempItems, warningCounts } from '../src/sources/climate
 import { blsItems } from '../src/sources/economy.ts';
 import { cpscItems } from '../src/sources/safety.ts';
 import { parseWordOfTheDay } from '../src/sources/learn.ts';
+import { droughtItems } from '../src/sources/climate.ts';
+import { advisoryItems } from '../src/sources/travel.ts';
 
 const NOW = new Date('2026-12-14T06:00:00Z');
 
@@ -109,8 +111,8 @@ test('social: off by default, gap of 1 h, no repeat within 7 days, daily cap', (
   const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
   assert.equal(pickNext(drafts, sameTopic, NOW), null);
 
-  const full: SocialLog = { posts: Array.from({ length: 15 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
-  assert.equal(pickNext(drafts, full, new Date('2026-12-14T18:00:00Z')), null);
+  const full: SocialLog = { posts: Array.from({ length: 18 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T${String(i).padStart(2, '0')}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
+  assert.equal(pickNext(drafts, full, new Date('2026-12-14T21:00:00Z')), null);
   assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
 });
 
@@ -248,4 +250,11 @@ test('safety: CPSC titles are shortened, the hazard goes into the detail', () =>
 test('learn: Wiktionary word of the day is parsed', () => {
   const html = '<span id="WOTD-rss-title">bestiary</span><li id="WOTD-rss-description"> A medieval <a>treatise</a> of beasts .</li>';
   assert.equal(parseWordOfTheDay(html)[0].title, 'Word of the day: bestiary, A medieval treatise of beasts.');
+});
+
+test('drought share and travel advisories, newest first', () => {
+  const csv = 'MapDate,AreaOfInterest,None,D0,D1,D2,D3,D4,ValidStart,ValidEnd,StatisticFormatID\n20261208,CONUS,45.42,54.58,34.06,15.88,6.81,1.72,2026-12-08,2026-12-14,1\n20261201,CONUS,41.85,58.15,37.83,17.76,8.16,2.88,2026-12-01,2026-12-07,1';
+  assert.equal(droughtItems(csv)[0].title, '34.1% of the lower 48 US states is in drought (37.8% a week before)');
+  const rss = '<rss><channel><item><title>Peru - Level 2</title><link>https://a</link><pubDate>Fri, 04 Dec 2026</pubDate></item><item><title>Oman - Level 3</title><link>https://b</link><pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>';
+  assert.deepEqual(advisoryItems(rss).map((i) => i.title), ['US travel advisory: Oman - Level 3', 'US travel advisory: Peru - Level 2']);
 });

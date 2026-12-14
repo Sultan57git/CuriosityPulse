@@ -11,12 +11,15 @@ import { arxiv, githubRising, hackerNews, huggingFace } from './sources/worldwid
 import { apod, closeApproaches, exoplanets, launches, moonPhases, peopleInSpace, spaceWeather } from './sources/space.ts';
 import { fdaApprovals, hfPapers, openAlex } from './sources/science.ts';
 import { cisaKev, npmRising, pypiRising } from './sources/tech.ts';
-import { conversation, featuredArticle, metArtwork, nsfNews, onThisDay, pictureOfTheDay, wordOfTheDay } from './sources/learn.ts';
-import { co2, femaDisasters, globalTemperature, weatherWarnings } from './sources/climate.ts';
+import { chessPuzzle, conversation, featuredArticle, freeTextbook, metArtwork, nsfNews, onThisDay, pictureOfTheDay, wordOfTheDay, xkcd } from './sources/learn.ts';
+import { co2, drought, femaDisasters, globalTemperature, hurricanes, volcanoes, weatherWarnings } from './sources/climate.ts';
+import { cdcTravelNotices, travelAdvisories } from './sources/travel.ts';
+import { goodFirstIssues, zooniverse } from './sources/community.ts';
+import { federalRules } from './sources/civic.ts';
 import { bls, nationalDebt } from './sources/economy.ts';
 import { cpscRecalls } from './sources/safety.ts';
 import { earthImage, earthquakes, naturalEvents, species } from './sources/earth.ts';
-import { medrxiv, recalls, whoOutbreaks } from './sources/health.ts';
+import { drugShortages, medrxiv, recalls, whoOutbreaks } from './sources/health.ts';
 import { gutenberg, openLibrary } from './sources/books.ts';
 import { hfDatasets, hfSpaces, lobsters, softwareReleases, stackOverflow } from './sources/dev.ts';
 
@@ -60,6 +63,17 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
   ['safety:cpsc', 'US product recalls', cpscRecalls],
   ['economy:bls', 'US prices, jobs and unemployment', bls],
   ['economy:debt', 'US national debt', nationalDebt],
+  ['climate:drought', 'Drought in the US', drought],
+  ['climate:volcanoes', 'Volcanoes active this week', volcanoes],
+  ['climate:hurricanes', 'Active hurricanes and tropical storms', hurricanes],
+  ['health:shortages', 'Medicines newly in short supply (US)', drugShortages],
+  ['learn:puzzle', 'Chess puzzle of the day', chessPuzzle],
+  ['learn:textbook', 'Free textbooks (Rice University, CC BY)', freeTextbook],
+  ['travel:advisories', 'Latest US travel advisories', travelAdvisories],
+  ['travel:health', 'Travel health notices', cdcTravelNotices],
+  ['community:zooniverse', 'New citizen-science projects anyone can join', zooniverse],
+  ['community:first-issues', 'Beginner-friendly open-source tasks', goodFirstIssues],
+  ['civic:rules', 'New significant US federal rules', federalRules],
   // 🟠 Non-commercial only (owner decision): off when NONCOMMERCIAL_SOURCES_ENABLED=false.
   ...(NONCOMMERCIAL_SOURCES_ENABLED
     ? ([
@@ -67,6 +81,7 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
         ['earth:species', 'Most-observed wildlife this week', species],
         ['health:who', 'WHO disease outbreak news', whoOutbreaks],
         ['dev:stackoverflow', 'Top programming questions this week', stackOverflow],
+        ['learn:xkcd', 'Newest xkcd comic (science humour)', xkcd],
       ] as [string, string, (now: Date) => Promise<SourceResult>][])
     : []),
 ];
