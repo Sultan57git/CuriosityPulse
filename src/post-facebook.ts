@@ -14,7 +14,7 @@ export interface SocialLog {
 
 const NO_REPEAT_DAYS = 7;
 const MIN_GAP_HOURS = 2;
-const MAX_PER_DAY = 5; // one post per topic per day
+const MAX_PER_DAY = 6; // one post per topic per day
 
 /** Pick the next draft: not posted yet, no topic posted in the last 7 days, rotating types. */
 export function pickNext(drafts: Draft[], log: SocialLog, now: Date): Draft | null {

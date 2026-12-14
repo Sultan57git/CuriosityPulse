@@ -51,14 +51,14 @@
       "date": "2026-12-14",
       "type": "research",
       "title": "🔬 New in science today",
-      "text": "🔬 New in science today\n\n1. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (Artificial intelligence)\n2. Agentic Video Motion Editing with Point Tracks (Artificial intelligence)\n3. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models (Language and computation)\n4. ATLAS: Agentic ASR Tuning for Research Labor Scaling (Language and computation)\n5. Learning Electron Densities for Quantum-Informed Modeling of Biological Systems (Biology)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#research\n\narXiv metadata (CC0). Not endorsed by arXiv.\n#CuriosityPulse #Science #Research",
+      "text": "🔬 New in science today\n\n1. 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications (136 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (718 citations already)\n3. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n4. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search (submitted 2026-12-10)\n5. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models (submitted 2026-12-10)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#research\n\nData: Hugging Face Papers · OpenAlex (CC0) · U.S. Food and Drug Administration · arXiv metadata (CC0), not endorsed by arXiv\n#CuriosityPulse #Science #Research",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#research",
       "topics": [
+        "3d coding: foundations, representations, methods, benchmarks, and applications",
+        "difference-in-differences with a continuous treatment",
+        "new medicine approved by the fda: velexbru (tirabrutinib)",
         "mi-mmsearch: multi-image vision centric benchmark for multimodal agentic search",
-        "agentic video motion editing with point tracks",
-        "on-policy self distillation as automatisation: when and why thinking collapses in reasoning models",
-        "atlas: agentic asr tuning for research labor scaling",
-        "learning electron densities for quantum-informed modeling of biological systems"
+        "on-policy self distillation as automatisation: when and why thinking collapses in reasoning models"
       ]
     },
     {
@@ -66,14 +66,29 @@
       "date": "2026-12-14",
       "type": "tech",
       "title": "🚀 Tech & AI: what is rising today",
-      "text": "🚀 Tech & AI: what is rising today\n\n1. Qwen/Qwen4-35B-A3B (9,307 likes)\n2. tiann/iDroid (11,617 stars)\n3. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (343 points)\n4. ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (2,091 likes)\n5. RitOnchain/awesome-claude-trading (4,519 stars)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#building\n\nData: Hugging Face · GitHub · Hacker News\n#CuriosityPulse #Tech #AI",
+      "text": "🚀 Tech & AI: what is rising today\n\n1. Qwen/Qwen4-35B-A3B (9,307 likes)\n2. tiann/iDroid (11,617 stars)\n3. Security alert: Vite flaw under active attack (CVE-2026-140097) (added 11 Dec 2026)\n4. Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release (343 points)\n5. langchain (+7% downloads this week)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#building\n\nData: Hugging Face · GitHub · CISA Known Exploited Vulnerabilities (CC0) · Hacker News · npm\n#CuriosityPulse #Tech #AI",
       "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#building",
       "topics": [
         "qwen/qwen4-35b-a3b",
         "tiann/idroid",
+        "security alert: vite flaw under active attack (cve-2026-140097)",
         "linux for m4 macs with vulkan 1.4; m5 launch imminent; gravity linux release",
-        "ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
-        "ritonchain/awesome-claude-trading"
+        "langchain"
+      ]
+    },
+    {
+      "id": "2026-12-14:space",
+      "date": "2026-12-14",
+      "type": "space",
+      "title": "🛰️ Space today",
+      "text": "🛰️ Space today\n\n1. Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Electron: BlackSky Gen-3 6 (14 Dec 2026 12:00 UTC)\n\nFull list: https://curiositypulse.sultanpharu23.workers.dev/worldwide/#space\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC)\n#CuriosityPulse #Space #Astronomy",
+      "link": "https://curiositypulse.sultanpharu23.workers.dev/worldwide/#space",
+      "topics": [
+        "geminid meteors over magic telescopes",
+        "asteroid 2026 xt4 passes earth",
+        "long march 12: satnet leo group tbd?",
+        "new planet toi-7550 b",
+        "electron: blacksky gen-3 6"
       ]
     }
   ]

@@ -34,6 +34,9 @@ jobs:
           CONTACT_URL: ${{ vars.CONTACT_URL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
       - name: Drafts
         run: npm run drafts
         env:

@@ -8,6 +8,24 @@ import type { SourceResult } from './lib/types.ts';
 import { googleTrends } from './sources/google-trends.ts';
 import { wikipediaCountry, wikipediaLanguage } from './sources/wikipedia.ts';
 import { arxiv, githubRising, hackerNews, huggingFace } from './sources/worldwide.ts';
+import { apod, closeApproaches, exoplanets, launches, spaceWeather } from './sources/space.ts';
+import { fdaApprovals, hfPapers, openAlex } from './sources/science.ts';
+import { cisaKev, npmRising, pypiRising } from './sources/tech.ts';
+
+// Worldwide sources added on 2026-12-14: key, label and the function that fetches them.
+const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
+  ['space:apod', 'NASA Astronomy Picture of the Day', apod],
+  ['space:asteroids', 'Asteroids passing Earth this week', closeApproaches],
+  ['space:exoplanets', 'Newest planets beyond our solar system', exoplanets],
+  ['space:launches', 'Upcoming rocket launches', launches],
+  ['space:weather', 'Aurora and space weather alert', spaceWeather],
+  ['science:openalex', 'Most-cited new research this month', openAlex],
+  ['science:hf-papers', 'Most-upvoted AI papers today', hfPapers],
+  ['science:fda', 'New medicines approved in the US', fdaApprovals],
+  ['tech:security', 'Software flaws under active attack', cisaKev],
+  ['tech:npm', 'Fastest-growing JavaScript packages this week', npmRising],
+  ['tech:pypi', 'Fastest-growing Python packages this week', pypiRising],
+];
 
 interface Job {
   key: string;
@@ -74,6 +92,11 @@ async function main() {
       skeleton: skeleton('huggingface:models', 'Hugging Face', 'Trending AI models on Hugging Face', 'worldwide', 'Data: Hugging Face', 'https://huggingface.co/', 'https://huggingface.co/models?sort=trending'),
       run: () => huggingFace(now),
     },
+    ...EXTRA.map(([key, label, fn]) => ({
+      key,
+      skeleton: skeleton(key, key.split(':')[0], label, 'worldwide', '', '', ''),
+      run: () => fn(now),
+    })),
   ];
 
   const only = process.argv[2]; // optional filter, e.g. "arxiv" or "wikipedia-country:GB"

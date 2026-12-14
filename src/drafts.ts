@@ -96,25 +96,58 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
       [...credits].join(' · '), ['#Sports', '#Trending']));
   }
 
-  // 4. Research: newest arXiv papers, two per field.
-  const arxivItems = fresh(
-    Object.values(s)
-      .filter((x) => x.source === 'arXiv' && x.status === 'ok')
-      .flatMap((x) => x.items.slice(0, 2).map((it) => ({ ...it, detail: x.label.replace('New on arXiv: ', '') }))),
-  );
-  if (arxivItems.length >= 3) {
-    out.push(draft(today, 'research', '🔬 New in science today', arxivItems, `${SITE_URL}/worldwide/#research`,
-      'arXiv metadata (CC0). Not endorsed by arXiv.', ['#Science', '#Research']));
+  // Helper: first fresh item of a source (skips items posted in the last 7 days).
+  const first = (key: string, n = 1): Item[] => (ok(s[key]) ? fresh(s[key].items).slice(0, n) : []);
+  const creditOf = (keys: string[], items: Item[]) =>
+    'Data: ' +
+    [...new Set(keys.filter((k) => s[k]?.items.some((i) => items.includes(i))).map((k) => s[k].credit.replace(/^Data( provided by the| source)?:?\s*/i, '')))].join(' · ');
+  const mixed = (parts: [string, Item[]][]) => {
+    const items: Item[] = [];
+    const used: string[] = [];
+    for (const [key, list] of parts) for (const it of list) if (items.length < POST_ITEMS && !items.some((x) => x.url === it.url)) { items.push(it); used.push(key); }
+    return { items, keys: used };
+  };
+
+  // 4. Science: top AI paper, most-cited new research, a new FDA-approved medicine, newest arXiv papers.
+  const arxivKeys = Object.keys(s).filter((k) => k.startsWith('arxiv:'));
+  const arxivFirst = arxivKeys.map((k) => [k, first(k)] as [string, Item[]]);
+  const science = mixed([
+    ['science:hf-papers', first('science:hf-papers')],
+    ['science:openalex', first('science:openalex')],
+    ['science:fda', first('science:fda')],
+    ...arxivFirst,
+  ]);
+  if (science.items.length >= 3) {
+    out.push(draft(today, 'research', '🔬 New in science today', science.items, `${SITE_URL}/worldwide/#research`,
+      creditOf([...new Set(science.keys)], science.items).replace('arXiv metadata (CC0)', 'arXiv metadata (CC0), not endorsed by arXiv'), ['#Science', '#Research']));
   }
 
-  // 5. Tech & AI: top AI models, rising GitHub projects and Hacker News, mixed.
-  const hf = ok(s['huggingface:models']) ? fresh(s['huggingface:models'].items) : [];
-  const gh = ok(s['github:rising']) ? fresh(s['github:rising'].items) : [];
-  const hn = ok(s['hackernews:top']) ? fresh(s['hackernews:top'].items) : [];
-  const tech = [hf[0], gh[0], hn[0], hf[1], gh[1]].filter((x): x is Item => !!x);
-  if (tech.length >= 3) {
-    out.push(draft(today, 'tech', '🚀 Tech & AI: what is rising today', tech, `${SITE_URL}/worldwide/#building`,
-      'Data: Hugging Face · GitHub · Hacker News', ['#Tech', '#AI']));
+  // 5. Tech & AI: top AI model, rising GitHub project, security alert, Hacker News, fastest-growing package.
+  const tech = mixed([
+    ['huggingface:models', first('huggingface:models')],
+    ['github:rising', first('github:rising')],
+    ['tech:security', first('tech:security')],
+    ['hackernews:top', first('hackernews:top')],
+    ['tech:npm', first('tech:npm')],
+    ['tech:pypi', first('tech:pypi')],
+  ]);
+  if (tech.items.length >= 3) {
+    out.push(draft(today, 'tech', '🚀 Tech & AI: what is rising today', tech.items, `${SITE_URL}/worldwide/#building`,
+      creditOf([...new Set(tech.keys)], tech.items), ['#Tech', '#AI']));
+  }
+
+  // 6. Space: picture of the day, closest asteroid, next launch, newest planet, aurora alert.
+  const space = mixed([
+    ['space:weather', first('space:weather')],
+    ['space:apod', first('space:apod')],
+    ['space:asteroids', first('space:asteroids')],
+    ['space:launches', first('space:launches')],
+    ['space:exoplanets', first('space:exoplanets')],
+    ['space:launches', first('space:launches', 2).slice(1)],
+  ]);
+  if (space.items.length >= 3) {
+    out.push(draft(today, 'space', '🛰️ Space today', space.items, `${SITE_URL}/worldwide/#space`,
+      creditOf([...new Set(space.keys)], space.items), ['#Space', '#Astronomy']));
   }
   return out;
 }

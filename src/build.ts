@@ -113,14 +113,17 @@ function countryPage(latest: Latest, iso2: string, name: string): string {
 function worldwide(latest: Latest): string {
   const s = latest.sources;
   const langs = LANGUAGES.map((l) => column(s[`wikipedia-language:${l.code}`], `lang-${l.code}`)).join('');
-  const arxiv = Object.values(s).filter((x) => x.source === 'arXiv').map((x) => column(x)).join('');
+  const arxiv = Object.values(s).filter((x) => x.source === 'arXiv' || x.key.startsWith('science:')).map((x) => column(x)).join('');
+  const space = Object.values(s).filter((x) => x.key.startsWith('space:')).map((x) => column(x)).join('');
+  const techExtra = Object.values(s).filter((x) => x.key.startsWith('tech:')).map((x) => column(x)).join('');
   return layout(
     'Worldwide',
     `<h1>Worldwide</h1>
 <p class="lede">These lists have no country dimension.</p>
 <h2 id="reading">Reading worldwide</h2><div class="grid two">${langs}</div>
-<h2 id="research">Researching</h2><div class="grid two">${arxiv}</div>
-<h2 id="building">Building</h2><div class="grid">${column(s['github:rising'])}${column(s['huggingface:models'])}${column(s['hackernews:top'])}</div>`,
+<h2 id="research">Science and research</h2><div class="grid two">${arxiv}</div>
+<h2 id="building">Building</h2><div class="grid">${column(s['github:rising'])}${column(s['huggingface:models'])}${column(s['hackernews:top'])}${techExtra}</div>
+<h2 id="space">Space</h2><div class="grid two">${space}</div>`,
     '/worldwide/',
   );
 }

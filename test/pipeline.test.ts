@@ -101,7 +101,7 @@ test('social: off by default, gap of 2 h, no repeat within 7 days, daily cap', (
   const sameTopic: SocialLog = { posts: [{ draftId: '2026-12-10:reading', postId: '1', at: '2026-12-10T06:00:00Z', topics: ['Q100'], text: '', link: '' }] };
   assert.equal(pickNext(drafts, sameTopic, NOW), null);
 
-  const full: SocialLog = { posts: Array.from({ length: 5 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T0${i}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
+  const full: SocialLog = { posts: Array.from({ length: 6 }, (_, i) => ({ draftId: `d${i}:x`, postId: `${i}`, at: `2026-12-14T0${i}:00:00Z`, topics: [], text: '', link: '' })).reverse() };
   assert.equal(pickNext(drafts, full, new Date('2026-12-14T09:00:00Z')), null);
   assert.equal(process.env.SOCIAL_POSTING_ENABLED ?? 'false', 'false');
 });
@@ -133,4 +133,37 @@ test('tech lists drop uncensored, jailbreak and adult projects', () => {
   assert.ok(!safeTech('tool to jailbreak chatbots'));
   assert.ok(safeTech('Qwen/Qwen4-35B-A3B'));
   assert.ok(safeTech('tiann/iDroid'));
+});
+
+import { discoveryMethod, parseCloseApproaches, stormFromKp } from '../src/sources/space.ts';
+import { newDrugApprovals } from '../src/sources/science.ts';
+import { growth } from '../src/sources/tech.ts';
+
+test('space: close approaches in Moon distances, storm alert only from Kp 5', () => {
+  const items = parseCloseApproaches({ fields: ['des', 'cd', 'dist'], data: [['2026 XT4', '2026-Dec-14 01:00', '0.00151469']] });
+  assert.equal(items[0].title, 'Asteroid 2026 XT4 passes Earth');
+  assert.match(items[0].detail ?? '', /^0\.6 times the Moon's distance/);
+  const now = new Date('2026-12-14T00:00:00Z');
+  assert.equal(stormFromKp([{ time_tag: '2026-12-14T06:00:00', kp: 4.67, observed: 'predicted' }], now).length, 0);
+  assert.match(stormFromKp([{ time_tag: '2026-12-14T06:00:00', kp: 6.33, observed: 'predicted' }], now)[0].title, /G2/);
+  assert.equal(discoveryMethod('tran'), 'Transit');
+  assert.equal(discoveryMethod('micro'), 'Microlensing');
+});
+
+test('science: only new-molecule FDA approvals from the last 60 days', () => {
+  const now = new Date('2026-12-14T00:00:00Z');
+  const items = newDrugApprovals([
+    { application_number: 'NDA219758', products: [{ brand_name: 'VELEXBRU', active_ingredients: [{ name: 'TIRABRUTINIB' }] }], submissions: [{ submission_type: 'ORIG', submission_status: 'AP', submission_class_code: 'TYPE 1', submission_status_date: '20261203' }] },
+    { application_number: 'NDA100000', products: [{ brand_name: 'OLDDRUG' }], submissions: [{ submission_type: 'ORIG', submission_status: 'AP', submission_class_code: 'TYPE 1', submission_status_date: '20250101' }] },
+    { application_number: 'NDA100001', products: [{ brand_name: 'SUPPLEMENT' }], submissions: [{ submission_type: 'SUPPL', submission_status: 'AP', submission_class_code: 'TYPE 1', submission_status_date: '20261201' }] },
+  ], now);
+  assert.equal(items.length, 1);
+  assert.equal(items[0].title, 'New medicine approved by the FDA: Velexbru (tirabrutinib)');
+  assert.match(items[0].url, /ApplNo=219758$/);
+});
+
+test('tech: growth compares the last 7 days with the 7 before', () => {
+  const days = Array.from({ length: 14 }, (_, i) => ({ day: `2026-12-${String(i + 1).padStart(2, '0')}`, downloads: i < 7 ? 100 : 150 }));
+  assert.equal(growth(days), 0.5);
+  assert.equal(growth(days.slice(0, 10)), null);
 });

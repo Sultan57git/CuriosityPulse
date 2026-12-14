@@ -1,5 +1,125 @@
 [
   {
+    "at": "2026-12-14T02:27:42.382Z",
+    "durationMs": 360,
+    "sources": [
+      {
+        "key": "tech:security",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:27:39.720Z",
+    "durationMs": 2244,
+    "sources": [
+      {
+        "key": "space:exoplanets",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:27:38.218Z",
+    "durationMs": 1032,
+    "sources": [
+      {
+        "key": "space:launches",
+        "status": "ok",
+        "items": 9,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:26:14.802Z",
+    "durationMs": 17673,
+    "sources": [
+      {
+        "key": "tech:security",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "tech:npm",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "tech:pypi",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:26:09.563Z",
+    "durationMs": 4497,
+    "sources": [
+      {
+        "key": "science:openalex",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "science:hf-papers",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "science:fda",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T02:25:24.194Z",
+    "durationMs": 44722,
+    "sources": [
+      {
+        "key": "space:apod",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "space:asteroids",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "space:exoplanets",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "space:launches",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "space:weather",
+        "status": "ok",
+        "items": 0,
+        "hidden": 0
+      }
+    ]
+  },
+  {
     "at": "2026-12-14T02:07:24.681Z",
     "durationMs": 478,
     "sources": [

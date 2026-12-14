@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:07:24.681Z",
+  "generatedAt": "2026-12-14T02:27:42.382Z",
   "sources": {
     "wikipedia-country:IN": {
       "key": "wikipedia-country:IN",
@@ -1921,6 +1921,648 @@
       "hiddenReasons": {
         "not-classified": 6
       }
+    },
+    "space:apod": {
+      "key": "space:apod",
+      "source": "NASA",
+      "label": "NASA Astronomy Picture of the Day",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:25:24.194Z",
+      "credit": "Data: NASA",
+      "creditUrl": "https://apod.nasa.gov/",
+      "sourceUrl": "https://apod.nasa.gov/apod/astropix.html",
+      "items": [
+        {
+          "title": "Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+          "detail": "NASA Astronomy Picture of the Day"
+        }
+      ]
+    },
+    "space:asteroids": {
+      "key": "space:asteroids",
+      "source": "NASA/JPL",
+      "label": "Asteroids passing Earth this week",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:25:24.194Z",
+      "credit": "Data: NASA/JPL",
+      "creditUrl": "https://ssd-api.jpl.nasa.gov/",
+      "sourceUrl": "https://cneos.jpl.nasa.gov/ca/",
+      "items": [
+        {
+          "title": "Asteroid 2026 XT4 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XT4",
+          "detail": "0.6 times the Moon's distance · 2026-Dec-14",
+          "value": 0.5894757967660816
+        },
+        {
+          "title": "Asteroid 2026 WD5 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WD5",
+          "detail": "3.9 times the Moon's distance · 2026-Dec-14",
+          "value": 3.884498673863196
+        },
+        {
+          "title": "Asteroid 2026 XU1 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XU1",
+          "detail": "6.9 times the Moon's distance · 2026-Dec-14",
+          "value": 6.8887843744940005
+        },
+        {
+          "title": "Asteroid 2026 XY passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XY",
+          "detail": "7.7 times the Moon's distance · 2026-Dec-16",
+          "value": 7.739044696875349
+        },
+        {
+          "title": "Asteroid 2026 XE5 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XE5",
+          "detail": "9.1 times the Moon's distance · 2026-Dec-18",
+          "value": 9.076870077308708
+        },
+        {
+          "title": "Asteroid 2026 XW2 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XW2",
+          "detail": "13 times the Moon's distance · 2026-Dec-20",
+          "value": 13.245406974281451
+        },
+        {
+          "title": "Asteroid 2026 WD4 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20WD4",
+          "detail": "14 times the Moon's distance · 2026-Dec-15",
+          "value": 13.834568810875869
+        },
+        {
+          "title": "Asteroid 2026 LZ1 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20LZ1",
+          "detail": "14 times the Moon's distance · 2026-Dec-14",
+          "value": 14.439382948032344
+        },
+        {
+          "title": "Asteroid 2018 FQ4 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2018%20FQ4",
+          "detail": "17 times the Moon's distance · 2026-Dec-19",
+          "value": 16.68041861534402
+        },
+        {
+          "title": "Asteroid 2025 YN passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2025%20YN",
+          "detail": "18 times the Moon's distance · 2026-Dec-18",
+          "value": 18.248680266001166
+        }
+      ]
+    },
+    "space:exoplanets": {
+      "key": "space:exoplanets",
+      "source": "NASA Exoplanet Archive",
+      "label": "Newest planets beyond our solar system",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:27:39.720Z",
+      "credit": "Data: NASA Exoplanet Archive (Caltech/IPAC)",
+      "creditUrl": "https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html",
+      "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/",
+      "items": [
+        {
+          "title": "New planet TOI-7550 b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TOI-7550%20b",
+          "detail": "Transit · Transiting Exoplanet Survey Satellite (TESS)"
+        },
+        {
+          "title": "New planet KMT-2025-BLG-1160L b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2025-BLG-1160L%20b",
+          "detail": "Microlensing · KMTNet"
+        },
+        {
+          "title": "New planet KMT-2022-BLG-1818L c",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-1818L%20c",
+          "detail": "Microlensing · KMTNet"
+        },
+        {
+          "title": "New planet KMT-2022-BLG-2076L b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2022-BLG-2076L%20b",
+          "detail": "Microlensing · KMTNet"
+        },
+        {
+          "title": "New planet KMT-2023-BLG-0469L b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2023-BLG-0469L%20b",
+          "detail": "Microlensing · KMTNet"
+        },
+        {
+          "title": "New planet Kepler-1711 b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1711%20b",
+          "detail": "Transit · Kepler"
+        },
+        {
+          "title": "New planet KMT-2018-BLG-1743L b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/KMT-2018-BLG-1743L%20b",
+          "detail": "Microlensing · KMTNet"
+        },
+        {
+          "title": "New planet OGLE-2018-BLG-1011L c",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2018-BLG-1011L%20c",
+          "detail": "Microlensing · OGLE"
+        },
+        {
+          "title": "New planet OGLE-2016-BLG-1266L b",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2016-BLG-1266L%20b",
+          "detail": "Microlensing · OGLE"
+        },
+        {
+          "title": "New planet OGLE-2012-BLG-0026L c",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/OGLE-2012-BLG-0026L%20c",
+          "detail": "Microlensing · OGLE"
+        }
+      ]
+    },
+    "space:launches": {
+      "key": "space:launches",
+      "source": "Launch Library 2",
+      "label": "Upcoming rocket launches",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:27:38.218Z",
+      "credit": "Data: The Space Devs (Launch Library 2)",
+      "creditUrl": "https://thespacedevs.com/llapi",
+      "sourceUrl": "https://thespacedevs.com/llapi",
+      "items": [
+        {
+          "title": "Long March 12: SatNet LEO Group TBD?",
+          "url": "https://spacelaunchnow.app/launch/long-march-12-satnet-leo-group-tbd/",
+          "detail": "14 Dec 2026 07:25 UTC · Go"
+        },
+        {
+          "title": "Electron: BlackSky Gen-3 6",
+          "url": "https://spacelaunchnow.app/launch/electron-blacksky-gen-3-6/",
+          "detail": "14 Dec 2026 12:00 UTC · Go"
+        },
+        {
+          "title": "Kinetica 1: Unknown Payload",
+          "url": "https://spacelaunchnow.app/launch/kinetica-1-unknown-payload/",
+          "detail": "15 Dec 2026 03:15 UTC · Go"
+        },
+        {
+          "title": "HASTE: Blizzard",
+          "url": "https://spacelaunchnow.app/launch/haste-blizzard/",
+          "detail": "15 Dec 2026 17:30 UTC · Go"
+        },
+        {
+          "title": "Falcon 9 Block 5: USSF-491",
+          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-ussf-491/",
+          "detail": "17 Dec 2026 02:21 UTC · Go"
+        },
+        {
+          "title": "Ariane 62: Metop-SG B1",
+          "url": "https://spacelaunchnow.app/launch/ariane-62-metop-sg-b1/",
+          "detail": "18 Dec 2026 00:36 UTC · Go"
+        },
+        {
+          "title": "Falcon 9 Block 5: Amazon Leo (LF-04)",
+          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-amazon-leo-lf-04/",
+          "detail": "19 Dec 2026 08:53 UTC · Go"
+        },
+        {
+          "title": "Falcon 9 Block 5: Starlink Group 15-21",
+          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-21/",
+          "detail": "19 Dec 2026 16:35 UTC · Go"
+        },
+        {
+          "title": "Long March 8A: SatNet LEO Group TBD?",
+          "url": "https://spacelaunchnow.app/launch/long-march-8a-satnet-leo-group-tbd/",
+          "detail": "20 Dec 2026 23:00 UTC · TBC"
+        }
+      ]
+    },
+    "space:weather": {
+      "key": "space:weather",
+      "source": "NOAA SWPC",
+      "label": "Aurora and space weather alert",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:25:24.194Z",
+      "credit": "Data: NOAA Space Weather Prediction Center",
+      "creditUrl": "https://www.swpc.noaa.gov/",
+      "sourceUrl": "https://www.swpc.noaa.gov/",
+      "items": []
+    },
+    "science:openalex": {
+      "key": "science:openalex",
+      "source": "OpenAlex",
+      "label": "Most-cited new research this month",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:26:09.563Z",
+      "credit": "Data: OpenAlex (CC0)",
+      "creditUrl": "https://openalex.org/",
+      "sourceUrl": "https://openalex.org/",
+      "items": [
+        {
+          "title": "Difference-in-Differences with a Continuous Treatment",
+          "url": "https://doi.org/10.1257/aer.20240137",
+          "detail": "718 citations already",
+          "value": 718
+        },
+        {
+          "title": "VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning",
+          "url": "https://doi.org/10.1007/s11432-025-5209-1",
+          "detail": "340 citations already",
+          "value": 340
+        },
+        {
+          "title": "The mortgage credit channel of macroeconomic transmission",
+          "url": "https://doi.org/10.1016/j.jfineco.2026.104415",
+          "detail": "234 citations already",
+          "value": 234
+        },
+        {
+          "title": "A Survey on Large Language Model-Based Game Agents",
+          "url": "https://doi.org/10.1145/3863973",
+          "detail": "206 citations already",
+          "value": 206
+        },
+        {
+          "title": "AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction",
+          "url": "https://doi.org/10.1177/00811750261506352",
+          "detail": "188 citations already",
+          "value": 188
+        },
+        {
+          "title": "Studies on the Composion of Epididymal Content in Bulls and Boars",
+          "url": "https://doi.org/10.1007/bf03657733",
+          "detail": "185 citations already",
+          "value": 185
+        },
+        {
+          "title": "A Survey on Personalized Large Language Models",
+          "url": "https://doi.org/10.1145/3872265",
+          "detail": "175 citations already",
+          "value": 175
+        },
+        {
+          "title": "TrojanRAG: Retrieval-augmented generation can be a backdoor driver in large language models",
+          "url": "https://doi.org/10.1016/j.neunet.2026.109951",
+          "detail": "158 citations already",
+          "value": 158
+        },
+        {
+          "title": "Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment",
+          "url": "https://doi.org/10.1103/zh6b-1771",
+          "detail": "141 citations already",
+          "value": 141
+        },
+        {
+          "title": "A multimodal foundation model for molecular and morphologic data in oncology",
+          "url": "https://doi.org/10.1038/s43018-026-01252-w",
+          "detail": "139 citations already",
+          "value": 139
+        }
+      ]
+    },
+    "science:hf-papers": {
+      "key": "science:hf-papers",
+      "source": "Hugging Face Papers",
+      "label": "Most-upvoted AI papers today",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:26:09.563Z",
+      "credit": "Data: Hugging Face Papers",
+      "creditUrl": "https://huggingface.co/papers",
+      "sourceUrl": "https://huggingface.co/papers",
+      "items": [
+        {
+          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "url": "https://arxiv.org/abs/2612.17181",
+          "detail": "136 upvotes on Hugging Face Papers",
+          "value": 136
+        },
+        {
+          "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+          "url": "https://arxiv.org/abs/2612.17172",
+          "detail": "97 upvotes on Hugging Face Papers",
+          "value": 97
+        },
+        {
+          "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+          "url": "https://arxiv.org/abs/2612.14777",
+          "detail": "95 upvotes on Hugging Face Papers",
+          "value": 95
+        },
+        {
+          "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+          "url": "https://arxiv.org/abs/2612.17246",
+          "detail": "90 upvotes on Hugging Face Papers",
+          "value": 90
+        },
+        {
+          "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "url": "https://arxiv.org/abs/2612.15631",
+          "detail": "71 upvotes on Hugging Face Papers",
+          "value": 71
+        },
+        {
+          "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+          "url": "https://arxiv.org/abs/2612.15464",
+          "detail": "45 upvotes on Hugging Face Papers",
+          "value": 45
+        },
+        {
+          "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+          "url": "https://arxiv.org/abs/2612.15910",
+          "detail": "43 upvotes on Hugging Face Papers",
+          "value": 43
+        },
+        {
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "url": "https://arxiv.org/abs/2612.17346",
+          "detail": "40 upvotes on Hugging Face Papers",
+          "value": 40
+        },
+        {
+          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+          "url": "https://arxiv.org/abs/2612.16918",
+          "detail": "38 upvotes on Hugging Face Papers",
+          "value": 38
+        },
+        {
+          "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+          "url": "https://arxiv.org/abs/2612.15230",
+          "detail": "37 upvotes on Hugging Face Papers",
+          "value": 37
+        }
+      ]
+    },
+    "science:fda": {
+      "key": "science:fda",
+      "source": "openFDA",
+      "label": "New medicines approved in the US",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:26:09.563Z",
+      "credit": "Data provided by the U.S. Food and Drug Administration",
+      "creditUrl": "https://open.fda.gov/",
+      "sourceUrl": "https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda",
+      "items": [
+        {
+          "title": "New medicine approved by the FDA: Velexbru (tirabrutinib)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
+          "detail": "approved 3 Dec 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Ekitna (bezuclastinib)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+          "detail": "approved 24 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Welgemda (ribitol)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+          "detail": "approved 23 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Wilserdly (giredestrant)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221325",
+          "detail": "approved 23 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Infilbray (venglustat malate)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144",
+          "detail": "approved 18 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Livsayis (cemdisiran sodium)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221251",
+          "detail": "approved 18 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Nelkarmi (neladalkib)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220936",
+          "detail": "approved 17 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Lembaz (adrabetadex)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220996",
+          "detail": "approved 17 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Wilserdly (giredestrant tartrate)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220791",
+          "detail": "approved 16 Nov 2026"
+        },
+        {
+          "title": "New medicine approved by the FDA: Pimjetmi (pimicotinib hydrochloride)",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220414",
+          "detail": "approved 10 Nov 2026"
+        }
+      ]
+    },
+    "tech:security": {
+      "key": "tech:security",
+      "source": "CISA",
+      "label": "Software flaws under active attack",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:27:42.382Z",
+      "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
+      "creditUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "items": [
+        {
+          "title": "Security alert: Vite flaw under active attack (CVE-2026-140097)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "detail": "added 11 Dec 2026"
+        },
+        {
+          "title": "Security alert: JetBrains TeamCity flaw under active attack (CVE-2026-136858)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+          "detail": "added 10 Dec 2026"
+        },
+        {
+          "title": "Security alert: Fortinet FortiAnalyzer and FortiManager flaw under active attack (CVE-2026-147577)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "detail": "added 10 Dec 2026"
+        },
+        {
+          "title": "Security alert: Palo Alto Networks PAN-OS flaw under active attack (CVE-2026-0342)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+          "detail": "added 10 Dec 2026"
+        },
+        {
+          "title": "Security alert: Microsoft Windows flaw under active attack (CVE-2026-105519)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+          "detail": "added 10 Dec 2026"
+        },
+        {
+          "title": "Security alert: Meta Platforms WhatsApp flaw under active attack (CVE-2026-23871)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+          "detail": "added 9 Dec 2026"
+        },
+        {
+          "title": "Security alert: Linux Kernel flaw under active attack (CVE-2026-52910)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+          "detail": "added 9 Dec 2026"
+        },
+        {
+          "title": "Security alert: Microsoft .NET Framework flaw under active attack (CVE-2026-142748)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+          "detail": "added 9 Dec 2026 · used by ransomware"
+        },
+        {
+          "title": "Security alert: F5 BIG-IP APM flaw under active attack (CVE-2026-145717)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+          "detail": "added 9 Dec 2026"
+        },
+        {
+          "title": "Security alert: F5 AI Guardrails and Red Team flaw under active attack (CVE-2026-144435)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+          "detail": "added 9 Dec 2026"
+        }
+      ]
+    },
+    "tech:npm": {
+      "key": "tech:npm",
+      "source": "npm",
+      "label": "Fastest-growing JavaScript packages this week",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:26:14.802Z",
+      "credit": "Data: npm",
+      "creditUrl": "https://www.npmjs.com/",
+      "sourceUrl": "https://www.npmjs.com/",
+      "items": [
+        {
+          "title": "langchain",
+          "url": "https://www.npmjs.com/package/langchain",
+          "detail": "+7% downloads this week",
+          "value": 0.06503144307715569
+        },
+        {
+          "title": "@anthropic-ai/sdk",
+          "url": "https://www.npmjs.com/package/@anthropic-ai/sdk",
+          "detail": "+5% downloads this week",
+          "value": 0.05026514186468778
+        },
+        {
+          "title": "@google/genai",
+          "url": "https://www.npmjs.com/package/@google/genai",
+          "detail": "+5% downloads this week",
+          "value": 0.046840688904185024
+        },
+        {
+          "title": "@biomejs/biome",
+          "url": "https://www.npmjs.com/package/@biomejs/biome",
+          "detail": "+4% downloads this week",
+          "value": 0.04237572924044697
+        },
+        {
+          "title": "svelte",
+          "url": "https://www.npmjs.com/package/svelte",
+          "detail": "+4% downloads this week",
+          "value": 0.04100378449281794
+        },
+        {
+          "title": "drizzle-orm",
+          "url": "https://www.npmjs.com/package/drizzle-orm",
+          "detail": "+4% downloads this week",
+          "value": 0.03977818833340918
+        },
+        {
+          "title": "astro",
+          "url": "https://www.npmjs.com/package/astro",
+          "detail": "+4% downloads this week",
+          "value": 0.03792751115082549
+        },
+        {
+          "title": "@modelcontextprotocol/sdk",
+          "url": "https://www.npmjs.com/package/@modelcontextprotocol/sdk",
+          "detail": "+4% downloads this week",
+          "value": 0.035929759409560225
+        },
+        {
+          "title": "typescript",
+          "url": "https://www.npmjs.com/package/typescript",
+          "detail": "+3% downloads this week",
+          "value": 0.032726752054206276
+        },
+        {
+          "title": "playwright",
+          "url": "https://www.npmjs.com/package/playwright",
+          "detail": "+3% downloads this week",
+          "value": 0.032633096931012684
+        }
+      ]
+    },
+    "tech:pypi": {
+      "key": "tech:pypi",
+      "source": "PyPI",
+      "label": "Fastest-growing Python packages this week",
+      "scope": "worldwide",
+      "status": "ok",
+      "fetchedAt": "2026-12-14T02:26:14.802Z",
+      "credit": "Data: pypistats.org",
+      "creditUrl": "https://pypistats.org/",
+      "sourceUrl": "https://pypistats.org/",
+      "items": [
+        {
+          "title": "langchain",
+          "url": "https://pypi.org/project/langchain/",
+          "detail": "+11% vs a usual week",
+          "value": 0.11462337671851142
+        },
+        {
+          "title": "mcp",
+          "url": "https://pypi.org/project/mcp/",
+          "detail": "+11% vs a usual week",
+          "value": 0.11349728420619964
+        },
+        {
+          "title": "ruff",
+          "url": "https://pypi.org/project/ruff/",
+          "detail": "+8% vs a usual week",
+          "value": 0.08169350840704737
+        },
+        {
+          "title": "pandas",
+          "url": "https://pypi.org/project/pandas/",
+          "detail": "+8% vs a usual week",
+          "value": 0.07584552104716136
+        },
+        {
+          "title": "polars",
+          "url": "https://pypi.org/project/polars/",
+          "detail": "+8% vs a usual week",
+          "value": 0.07583977418017329
+        },
+        {
+          "title": "vllm",
+          "url": "https://pypi.org/project/vllm/",
+          "detail": "+7% vs a usual week",
+          "value": 0.06952376333216326
+        },
+        {
+          "title": "google-genai",
+          "url": "https://pypi.org/project/google-genai/",
+          "detail": "+7% vs a usual week",
+          "value": 0.06712141629663848
+        },
+        {
+          "title": "pydantic",
+          "url": "https://pypi.org/project/pydantic/",
+          "detail": "+6% vs a usual week",
+          "value": 0.06073636376318148
+        },
+        {
+          "title": "anthropic",
+          "url": "https://pypi.org/project/anthropic/",
+          "detail": "+6% vs a usual week",
+          "value": 0.059614324918108474
+        },
+        {
+          "title": "huggingface-hub",
+          "url": "https://pypi.org/project/huggingface-hub/",
+          "detail": "+6% vs a usual week",
+          "value": 0.0559562549728958
+        }
+      ]
     }
   }
 }
