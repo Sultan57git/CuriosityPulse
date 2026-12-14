@@ -135,7 +135,7 @@ details summary{cursor:pointer;color:#d9480f}input[type=password]{width:100%;pad
 
 function page(title: string, body: string): Response {
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${h(title)}</title><style>${STYLE}</style></head><body><main>${body}</main></body></html>`, {
-    headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer' },
+    headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'same-origin' },
   });
 }
 
@@ -238,7 +238,8 @@ export default {
     }
     if (!url.pathname.startsWith('/admin')) return env.ASSETS.fetch(req);
     if (!env.ADMIN_PASSWORD) return page('Admin', '<h1>One step left</h1><p>In Cloudflare: Workers &amp; Pages → curiositypulse → Settings → Variables and Secrets → Add → type <b>Secret</b>, name <b>ADMIN_PASSWORD</b>, value: your password. Then reload this page.</p>');
-    if (req.method === 'POST' && req.headers.get('Origin') !== url.origin) return new Response('Forbidden', { status: 403 });
+    // Same-site check: Origin must match, or (browsers that send Origin: null) Sec-Fetch-Site must be same-origin.
+    if (req.method === 'POST' && req.headers.get('Origin') !== url.origin && req.headers.get('Sec-Fetch-Site') !== 'same-origin') return new Response('Forbidden', { status: 403 });
 
     if (url.pathname === '/admin/login' && req.method === 'POST') {
       const pw = String((await req.formData()).get('password') ?? '');

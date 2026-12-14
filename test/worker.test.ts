@@ -60,3 +60,11 @@ test('worker: approve 4 (2+ photos) is stored in Cloudflare and shown; public AP
   assert.match(after, /approved ✓/);
   assert.match(after, /Copy text/);
 });
+
+test('worker: a same-origin form post with Origin: null (Sec-Fetch-Site) is accepted', async () => {
+  const { env } = makeEnv();
+  const ok = await worker.fetch(post('/admin/login', new URLSearchParams({ password: env.ADMIN_PASSWORD }), { Origin: 'null', 'Sec-Fetch-Site': 'same-origin' }), env);
+  assert.equal(ok.status, 303);
+  const bad = await worker.fetch(post('/admin/login', new URLSearchParams({ password: env.ADMIN_PASSWORD }), { Origin: 'null', 'Sec-Fetch-Site': 'cross-site' }), env);
+  assert.equal(bad.status, 403);
+});
