@@ -1,5 +1,77 @@
 [
   {
+    "at": "2026-12-14T05:06:00.534Z",
+    "durationMs": 11654,
+    "sources": [
+      {
+        "key": "learn:featured",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:picture",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:art",
+        "status": "ok",
+        "items": 3,
+        "hidden": 0
+      },
+      {
+        "key": "learn:conversation",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "learn:nsf",
+        "status": "ok",
+        "items": 6,
+        "hidden": 0
+      },
+      {
+        "key": "learn:word",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:puzzle",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:textbook",
+        "status": "ok",
+        "items": 3,
+        "hidden": 0
+      },
+      {
+        "key": "learn:xkcd",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      }
+    ]
+  },
+  {
+    "at": "2026-12-14T05:05:52.978Z",
+    "durationMs": 7287,
+    "sources": [
+      {
+        "key": "history:onthisday",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
     "at": "2026-12-14T04:56:57.693Z",
     "durationMs": 288596,
     "sources": [

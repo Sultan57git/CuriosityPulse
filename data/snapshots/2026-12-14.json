@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:56:57.693Z",
+  "generatedAt": "2026-12-14T05:06:00.534Z",
   "sources": {
     "wikipedia-country:IN": {
       "key": "wikipedia-country:IN",
@@ -2969,61 +2969,61 @@
       "label": "On this day in history",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:05:52.978Z",
       "credit": "Data: Wikipedia (CC BY-SA)",
       "creditUrl": "https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "items": [
         {
-          "title": "1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.",
-          "url": "https://en.wikipedia.org/wiki/Extravehicular_activity",
-          "value": 1972
+          "title": "2019: Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+          "url": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
+          "value": 2019
         },
         {
-          "title": "1960: Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in…",
-          "url": "https://en.wikipedia.org/wiki/Ian_Meckiff",
-          "value": 1960
+          "title": "1970: The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+          "url": "https://en.wikipedia.org/wiki/Venera_7",
+          "value": 1970
         },
         {
-          "title": "1948: American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
-          "url": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr.",
-          "value": 1948
+          "title": "1945: The US-led occupying forces ordered the government of Japan to cease state support for Shinto.",
+          "url": "https://en.wikipedia.org/wiki/Supreme_Commander_for_the_Allied_Powers",
+          "value": 1945
         },
         {
-          "title": "1925: Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.",
-          "url": "https://en.wikipedia.org/wiki/Wozzeck",
-          "value": 1925
+          "title": "1939: The American historical epic film Gone With the Wind, adapted from Margaret Mitchell's Pulitzer Prize–winning novel of the same name, premiered in Atlanta, Georgia.",
+          "url": "https://en.wikipedia.org/wiki/Epic_film",
+          "value": 1939
         },
         {
-          "title": "1918: Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.",
-          "url": "https://en.wikipedia.org/wiki/Giacomo_Puccini",
-          "value": 1918
+          "title": "1906: The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre-long (8.80 mi) deep-level underground tube railway connecting…",
+          "url": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway",
+          "value": 1906
         },
         {
-          "title": "1913: Haruna (pictured), the fourth and last Japanese battlecruiser of the Kongō class, was launched and went on to serve in both world wars.",
-          "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Haruna",
-          "value": 1913
+          "title": "1871: Sixteen-year-old Ella Stewart sent the first telegraphed message from Arizona Territory.",
+          "url": "https://en.wikipedia.org/wiki/Ella_Stewart_Udall",
+          "value": 1871
         },
         {
-          "title": "1911: Norwegian explorer Roald Amundsen and his team (pictured) became the first people to reach the South Pole.",
-          "url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
-          "value": 1911
+          "title": "1791: The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
+          "url": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+          "value": 1791
         },
         {
-          "title": "1650: English domestic servant Anne Greene survived being hanged for infanticide.",
-          "url": "https://en.wikipedia.org/wiki/Anne_Greene",
-          "value": 1650
+          "title": "1025: Constantine VIII (depicted) became the sole Byzantine emperor, 63 years after being crowned co-emperor.",
+          "url": "https://en.wikipedia.org/wiki/Constantine_VIII",
+          "value": 1025
         },
         {
-          "title": "2020: A total solar eclipse is visible from parts of the South Pacific Ocean, southern South America, and the South Atlantic Ocean.",
-          "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_December_14%2C_2020",
-          "value": 2020
+          "title": "687: Sergius was elected pope, ending the last disputed period of sede vacante during the Byzantine Papacy.",
+          "url": "https://en.wikipedia.org/wiki/Pope_Sergius_I",
+          "value": 687
         },
         {
-          "title": "2017: The Walt Disney Company announces that it would acquire 21st Century Fox, including the 20th Century Fox movie studio, for $52.4 billion.",
-          "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
-          "value": 2017
+          "title": "533: Byzantines led by Belisarius defeated the Vandal King Gelimer at the Battle of Tricamarum, completing the \"Reconquest of North Africa\" under Byzantine Emperor…",
+          "url": "https://en.wikipedia.org/wiki/Belisarius",
+          "value": 533
         }
       ]
     },
@@ -3033,14 +3033,14 @@
       "label": "Today's featured article",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: Wikipedia (CC BY-SA)",
       "creditUrl": "https://en.wikipedia.org/wiki/Wikipedia:Today%27s_featured_article",
       "sourceUrl": "https://en.wikipedia.org/wiki/Main_Page",
       "dataDate": "2026-12-14",
       "items": [
         {
-          "title": "Today's featured Wikipedia article: Rugrats: Search for Reptar",
+          "title": "Featured Wikipedia article: Rugrats: Search for Reptar",
           "url": "https://en.wikipedia.org/wiki/Rugrats%3A_Search_for_Reptar",
           "detail": "1998 video game"
         }
@@ -3052,14 +3052,14 @@
       "label": "Picture of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day",
       "dataDate": "2026-12-14",
       "items": [
         {
-          "title": "Picture of the day: Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres…",
+          "title": "Wikimedia picture: Corridor inside of castle Hohenwerfen, Werfen, near Salzburg, Austria. The medieval rock castle, situated on a 623 metres…",
           "url": "https://commons.wikimedia.org/wiki/File:Castillo_de_Hohenwerfen,_Werfen,_Austria,_2019-05-17,_DD_119.jpg",
           "detail": "Wikimedia Commons",
           "commonsFile": "File:Castillo de Hohenwerfen, Werfen, Austria, 2019-05-17, DD 119.jpg"
@@ -3072,7 +3072,7 @@
       "label": "Artwork of the day (public domain)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: The Metropolitan Museum of Art (Open Access, CC0)",
       "creditUrl": "https://metmuseum.github.io/",
       "sourceUrl": "https://www.metmuseum.org/art/collection",
@@ -3115,7 +3115,7 @@
       "label": "Science and tech explained by researchers",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: The Conversation (CC BY-ND)",
       "creditUrl": "https://theconversation.com/us/republishing-guidelines",
       "sourceUrl": "https://theconversation.com/us/technology",
@@ -3178,7 +3178,7 @@
       "label": "U.S. National Science Foundation news",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: U.S. National Science Foundation",
       "creditUrl": "https://www.nsf.gov/",
       "sourceUrl": "https://www.nsf.gov/news",
@@ -3503,14 +3503,14 @@
       "label": "Word of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: Wiktionary (CC BY-SA)",
       "creditUrl": "https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day",
       "sourceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day",
       "dataDate": "2026-12-14",
       "items": [
         {
-          "title": "Word of the day: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
+          "title": "Word to know: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
           "url": "https://en.wiktionary.org/wiki/bestiary",
           "detail": "Wiktionary"
         }
@@ -4011,14 +4011,14 @@
       "label": "Chess puzzle of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: Lichess (CC0)",
       "creditUrl": "https://database.lichess.org/",
       "sourceUrl": "https://lichess.org/training/daily",
       "dataDate": "2026-12-14",
       "items": [
         {
-          "title": "Chess puzzle of the day (rating 1851): endgame, advanced pawn",
+          "title": "Chess puzzle (rating 1864): endgame, advanced pawn",
           "url": "https://lichess.org/training/KzuXs",
           "detail": "free on Lichess"
         }
@@ -4030,7 +4030,7 @@
       "label": "Free textbooks (Rice University, CC BY)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "Data: OpenStax, Rice University",
       "creditUrl": "https://openstax.org/license",
       "sourceUrl": "https://openstax.org/subjects",
@@ -4989,7 +4989,7 @@
       "label": "Newest xkcd comic (science humour)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-14T04:56:57.693Z",
+      "fetchedAt": "2026-12-14T05:06:00.534Z",
       "credit": "xkcd by Randall Munroe (CC BY-NC 2.5)",
       "creditUrl": "https://xkcd.com/license.html",
       "sourceUrl": "https://xkcd.com/",
