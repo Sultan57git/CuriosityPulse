@@ -1,0 +1,9 @@
+// Cloudflare Workers static site: `npm run build` writes dist/, Cloudflare serves it.
+{
+  "name": "curiositypulse",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash"
+  }
+}
