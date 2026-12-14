@@ -27,7 +27,7 @@ export interface ApprovedPost { id: string; slot: number; time: string; at: stri
 export interface Approval { date: string; approvedAt: string; posts: ApprovedPost[] }
 
 const COOKIE = 'cp_admin';
-const SESSION_DAYS = 30;
+const SESSION_DAYS = 365; // owner decision 2026-12-14: stay logged in for a year on the same browser
 const MIN_LEAD_MS = 15 * 60_000;
 const enc = new TextEncoder();
 
