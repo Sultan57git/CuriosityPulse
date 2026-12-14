@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-15",
+  "createdAt": "2026-12-14T05:02:21.126Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:09",
+    "14:06",
+    "19:26",
+    "21:05"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-14:reading",
+      "type": "reading",
+      "title": "📖 What Canada is reading on Wikipedia (13 Dec 2026)",
+      "text": "📖 What Canada is reading on Wikipedia (13 Dec 2026)\n\n1. Karen Velez (about 7,900 views)\n2. Sheila Martin (about 6,100 views)\n3. Jean Chrétien (about 5,500 views)\n4. Gadi Eisenkot (about 4,700 views)\n5. NXT TLC: Tables, Ladders & Chairs (2026) (about 4,400 views)\n\nRead more: https://en.wikipedia.org/wiki/Karen_Velez\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Wikipedia #Trending\n📷 Gadi Eisenkot. Photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) via Wikimedia Commons, CC BY-SA 3.0",
+      "link": "https://en.wikipedia.org/wiki/Karen_Velez",
+      "topics": [
+        "Q3938546",
+        "Q3481745",
+        "Q128543",
+        "Q796885",
+        "Q141962469"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Photo: יהב טרודלר (Yahav Trudler - Yahav Studio‬‏) via Wikimedia Commons, CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+        "width": 2048,
+        "height": 2728
+      },
+      "photoOf": "Gadi Eisenkot"
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-14:sport",
+      "type": "sport",
+      "title": "⚽ What sports fans are following today",
+      "text": "⚽ What sports fans are following today\n\n1. UFC 335 (about 79,000 views)\n2. Diego Lopes (fighter) (about 73,000 views)\n3. Jeremiah Smith (American football) (about 71,000 views)\n4. Alex Pereira (about 36,000 views)\n5. Charles Oliveira (about 34,000 views)\n\nRead more: https://en.wikipedia.org/wiki/UFC_335\n\nData: Wikimedia (CC0)\n#CuriosityPulse #Sports #Trending\n📷 Jeremiah Smith (American football). Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
+      "link": "https://en.wikipedia.org/wiki/UFC_335",
+      "topics": [
+        "Q141219932",
+        "Q124217612",
+        "Q122850316",
+        "Q15987809",
+        "Q5081361"
+      ],
+      "photo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Photo: Bobak Ha'Eri via Wikimedia Commons, CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg",
+        "width": 1806,
+        "height": 1806
+      },
+      "photoOf": "Jeremiah Smith (American football)"
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-14:searching",
+      "type": "searching",
+      "title": "🔎 What the United States is searching today",
+      "text": "🔎 What the United States is searching today\n\n1. Coleman Owen (200+ searches)\n2. Darius Acuff Jr. (500+ searches)\n3. Downdetector (1000+ searches)\n4. Robert Eggers (500+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#CuriosityPulse #GoogleTrends #Trending",
+      "link": "https://trends.google.com/trending?geo=US",
+      "topics": [
+        "Q136032715",
+        "Q130749172",
+        "Q67176535",
+        "Q20826736"
+      ]
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-14:space",
+      "type": "space",
+      "title": "🛰️ Space today",
+      "text": "🛰️ Space today\n\n1. Geminid Meteors over MAGIC Telescopes (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XT4 passes Earth (0.6 times the Moon's distance)\n3. Long March 12: SatNet LEO Group TBD? (14 Dec 2026 07:25 UTC)\n4. New planet TOI-7550 b (Transit)\n5. Hera’s asteroids glimpsed in alignment (published 2026-12-11)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#CuriosityPulse #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "topics": [
+        "geminid meteors over magic telescopes",
+        "asteroid 2026 xt4 passes earth",
+        "long march 12: satnet leo group tbd?",
+        "new planet toi-7550 b",
+        "hera’s asteroids glimpsed in alignment"
+      ]
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-14:earth",
+      "type": "earth",
+      "title": "🌍 Earth & nature this week",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Twin Cyclones, Opposite Spin (published 2026-12-11)\n2. Earthquake M5.9 - western Indian-Antarctic Ridge (9 Dec 2026)\n3. Tropical Cyclone Bertrand (Severe Storms)\n4. Tropical Cyclone Kaani (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,766 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#CuriosityPulse #Earth #Nature\n📷 Twin Cyclones, Opposite Spin. Image: NASA Earth Observatory",
+      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "topics": [
+        "earth from space: twin cyclones, opposite spin",
+        "earthquake m5.9 - western indian-antarctic ridge",
+        "tropical cyclone bertrand",
+        "tropical cyclone kaani",
+        "mallard (anas platyrhynchos)"
+      ],
+      "photo": {
+        "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&h=1600&fit=clip",
+        "credit": "Image: NASA Earth Observatory",
+        "page": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+      },
+      "photoOf": "Twin Cyclones, Opposite Spin"
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-14:history",
+      "type": "history",
+      "title": "📜 On this day, 14 Dec",
+      "text": "📜 On this day, 14 Dec\n\n1. 1972: Upon completing the third extra-vehicular activity of Apollo 17, American astronaut Gene Cernan became the last person to date to walk on the Moon.\n2. 1960: Australian cricketer Ian Meckiff was run out on the last day of the first Test match between Australia and the West Indies, resulting in the first tied Test in…\n3. 1948: American physicists Thomas T. Goldsmith Jr. and Estle Ray Mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.\n4. 1925: Wozzeck (poster pictured) by composer Alban Berg, described as the first atonal opera, premiered at the Berlin State Opera.\n5. 1918: Giacomo Puccini's comic opera Gianni Schicchi premiered at the Metropolitan Opera in New York City.\n\nRead more: https://en.wikipedia.org/wiki/Extravehicular_activity\n\nData: Wikipedia (CC BY-SA)\n#CuriosityPulse #History #OnThisDay\n📷 Upon completing the third extra-vehicular activity of Apollo 17, American…. Photo: NASA via Wikimedia Commons, Public domain",
+      "link": "https://en.wikipedia.org/wiki/Extravehicular_activity",
+      "topics": [
+        "1972: upon completing the third extra-vehicular activity of apollo 17, american astronaut gene cernan became the last person to date to walk on the moon.",
+        "1960: australian cricketer ian meckiff was run out on the last day of the first test match between australia and the west indies, resulting in the first tied test in…",
+        "1948: american physicists thomas t. goldsmith jr. and estle ray mann were awarded a patent for their cathode-ray tube amusement device, the first interactive electronic game.",
+        "1925: wozzeck (poster pictured) by composer alban berg, described as the first atonal opera, premiered at the berlin state opera.",
+        "1918: giacomo puccini's comic opera gianni schicchi premiered at the metropolitan opera in new york city."
+      ],
+      "photo": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nicole_Stott_participates_in_the_STS-128_mission%27s_first_spacewalk.jpg/3840px-Nicole_Stott_participates_in_the_STS-128_mission%27s_first_spacewalk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Photo: NASA via Wikimedia Commons, Public domain",
+        "page": "https://commons.wikimedia.org/wiki/File:Nicole_Stott_participates_in_the_STS-128_mission%27s_first_spacewalk.jpg",
+        "width": 2048,
+        "height": 1360
+      },
+      "photoOf": "Upon completing the third extra-vehicular activity of Apollo 17, American…"
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-14:health",
+      "type": "health",
+      "title": "🩺 Health watch",
+      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo (WHO, 4 Dec 2026)\n3. Medicine in short supply in the US: Alglucosidase Alfa Injection (Endocrinology/Metabolism)\n4. Serious US food recall: Organic Fine Date Powder (Organic Date Powder positive for Salmonella)\n5. Serious US food recall: Lipofit Extreme Fat Burner 2.0 (Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#CuriosityPulse #Health #PublicHealth",
+      "link": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
+      "topics": [
+        "new medicine approved by the fda: velexbru (tirabrutinib)",
+        "outbreak update: ebola disease caused by bundibugyo virus- democratic republic of the congo",
+        "medicine in short supply in the us: alglucosidase alfa injection",
+        "serious us food recall: organic fine date powder",
+        "serious us food recall: lipofit extreme fat burner 2.0"
+      ]
+    },
+    {
+      "id": "H",
+      "draftId": "2026-12-14:learn",
+      "type": "learn",
+      "title": "🎓 Learn something today",
+      "text": "🎓 Learn something today\n\n1. Word of the day: bestiary, A medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals. (Wiktionary)\n2. Art of the day: Goblet (ca. 1475–1500 (modern foot))\n3. Today's featured Wikipedia article: Rugrats: Search for Reptar (1998 video game)\n4. Chess puzzle of the day (rating 1851): endgame, advanced pawn (free on Lichess)\n5. Why your holiday memories keep changing – and how misremembering together can be a gift (published 2026-12-11)\n\nRead more: https://en.wiktionary.org/wiki/bestiary\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · Lichess (CC0) · The Conversation (CC BY-ND)\n#CuriosityPulse #Learning #Knowledge\n📷 Goblet. Image: The Metropolitan Museum of Art, public domain (CC0)",
+      "link": "https://en.wiktionary.org/wiki/bestiary",
+      "topics": [
+        "word of the day: bestiary, a medieval treatise of real and/or mythical beasts or animals; specifically, one written to express some morals.",
+        "art of the day: goblet",
+        "today's featured wikipedia article: rugrats: search for reptar",
+        "chess puzzle of the day (rating 1851): endgame, advanced pawn",
+        "why your holiday memories keep changing – and how misremembering together can be a gift"
+      ],
+      "photo": {
+        "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP238557.jpg",
+        "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
+        "page": "https://www.metmuseum.org/art/collection/search/193614"
+      },
+      "photoOf": "Goblet"
+    }
+  ]
+}
