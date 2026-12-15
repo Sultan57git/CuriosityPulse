@@ -28,7 +28,7 @@ const LETTERS = 'ABCDEFGH';
 // Owner decision 2026-12-14 (later the same day): TechUpdate Daily is tech and AI only. Every other topic
 // is still collected for the private site but never offered as a post (weight 0 or missing).
 export const TOPIC_WEIGHT: Record<string, number> = {
-  ai: 10, github: 9, security: 9, hn: 8, launches: 7, packages: 6, dev: 4,
+  ai: 10, github: 9, security: 9, hn: 8, launches: 7, youtube: 7, packages: 6, dev: 4,
 };
 
 export interface Candidate {

@@ -51,3 +51,19 @@ test('GitHub and Hacker News: spam, copies, first-person titles and unexplained 
   assert.match(hn.comment, /^Source: https:\/\/example\.org\/post\nMore: https:\/\/news\.ycombinator\.com/);
   assert.equal(await techPost(draft('hn', [{ title: 'No summary', url: 'u', facts: { origin: 'https://x.org', points: '500', comments: '1' } }]), none), null);
 });
+
+test('YouTube: English tech videos with real view counts, link only in the first comment', async () => {
+  const { youtubeItems } = await import('../src/sources/trending.ts');
+  const items = youtubeItems([
+    { id: 'abc', snippet: { title: 'I tested every AI phone', channelTitle: 'TechChan', publishedAt: '2026-12-12T10:00:00Z', defaultAudioLanguage: 'en' }, statistics: { viewCount: '1234567', likeCount: '45678' } },
+    { id: 'def', snippet: { title: 'नया फोन', channelTitle: 'X', publishedAt: '2026-12-12T10:00:00Z', defaultAudioLanguage: 'hi' }, statistics: { viewCount: '9999999' } },
+    { id: 'ghi', snippet: { title: 'Small video', channelTitle: 'Y', publishedAt: '2026-12-12T10:00:00Z' }, statistics: { viewCount: '5000' } },
+  ]);
+  assert.equal(items.length, 2, 'non-English videos are dropped');
+  const p = await techPost(draft('youtube', items), none);
+  assert.ok(p);
+  assert.match(p.text, /"I tested every AI phone" from TechChan/);
+  assert.match(p.text, /1,234,500\+ views since it was posted on Dec 12/);
+  assert.doesNotMatch(p.text, /https?:\/\/|Small video/);
+  assert.equal(p.comment, 'Source: https://www.youtube.com/watch?v=abc');
+});

@@ -146,7 +146,8 @@ export function buildDrafts(latest: Latest, today: string, recentTopics: Set<str
     ['hackernews:top', first('hackernews:top', 3)],
     ['dev:lobsters', first('dev:lobsters', 2)],
   ], ['#HackerNews', '#TechNews']);
-  techPost('security', '🔐 Security alert: update now', [['tech:security', first('tech:security', 3)]], ['#CyberSecurity', '#InfoSec'], 1);
+  techPost('youtube', '🎬 Trending tech on YouTube', [['tech:youtube', first('tech:youtube', 3)]], ['#YouTube'], 1);
+  techPost('security','🔐 Security alert: update now', [['tech:security', first('tech:security', 3)]], ['#CyberSecurity', '#InfoSec'], 1);
   techPost('packages', '📦 Fastest-growing developer tools', [
     ['tech:npm', first('tech:npm', 2)],
     ['tech:pypi', first('tech:pypi', 2)],

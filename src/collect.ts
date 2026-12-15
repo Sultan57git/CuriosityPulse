@@ -23,7 +23,7 @@ import { earthImage, earthquakes, naturalEvents, species } from './sources/earth
 import { drugShortages, medrxiv, recalls, whoOutbreaks } from './sources/health.ts';
 import { gutenberg, openLibrary } from './sources/books.ts';
 import { hfDatasets, hfSpaces, lobsters, softwareReleases, stackOverflow } from './sources/dev.ts';
-import { inTheNews, productHunt, tvTonight } from './sources/trending.ts';
+import { inTheNews, productHunt, tvTonight, youtubeTech } from './sources/trending.ts';
 
 // Worldwide sources added on 2026-12-14: key, label and the function that fetches them.
 const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
@@ -95,6 +95,7 @@ const EXTRA: [string, string, (now: Date) => Promise<SourceResult>][] = [
         ['dev:stackoverflow', 'Top programming questions this week', stackOverflow],
         ['learn:xkcd', 'Newest xkcd comic (science humour)', xkcd],
         ['tech:producthunt', 'New tech products on Product Hunt (terms: non-commercial)', productHunt],
+        ...(process.env.YOUTUBE_API_KEY ? [['tech:youtube', 'Trending tech videos on YouTube (US)', youtubeTech]] : []),
       ] as [string, string, (now: Date) => Promise<SourceResult>][])
     : []),
 ];

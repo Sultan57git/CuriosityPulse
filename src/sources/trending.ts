@@ -117,3 +117,41 @@ export async function productHunt(now = new Date()): Promise<SourceResult> {
     items: productHuntItems(await getText('https://www.producthunt.com/feed')),
   };
 }
+
+// ---------- YouTube (owner decision 2026-12-15: tech videos trending in the US) ----------
+// 🟠 YouTube Developer Policies limit showing API data off YouTube; off with NONCOMMERCIAL_SOURCES_ENABLED.
+// Needs the YOUTUBE_API_KEY secret (set by the owner). 1 quota unit per day. Names, counts and links only.
+
+const Video = z.object({
+  id: z.string(),
+  snippet: z.object({ title: z.string(), channelTitle: z.string(), publishedAt: z.string(), description: z.string().optional(), defaultAudioLanguage: z.string().optional() }),
+  statistics: z.object({ viewCount: z.string().optional(), likeCount: z.string().optional() }).optional(),
+});
+type YtVideo = z.infer<typeof Video>;
+const latinText = (s: string) => (s.match(/[A-Za-z]/g)?.length ?? 0) >= s.replace(/\s/g, '').length * 0.6;
+
+/** Most popular Science & Technology videos → items (English titles, nothing adult or gambling). */
+export function youtubeItems(videos: YtVideo[]): Item[] {
+  return videos.flatMap((v) => {
+    const s = v.snippet;
+    const lang = s.defaultAudioLanguage ?? 'en';
+    if (!/^en/.test(lang) || !latinText(s.title) || adultOrGambling(`${s.title} ${s.channelTitle}`)) return [];
+    const views = Number(v.statistics?.viewCount ?? 0);
+    return [{
+      title: clean(s.title), url: `https://www.youtube.com/watch?v=${v.id}`, value: views,
+      detail: `${s.channelTitle} · ${views.toLocaleString('en-US')} views`,
+      facts: { channel: s.channelTitle, views: String(views), likes: v.statistics?.likeCount ?? '', published: s.publishedAt.slice(0, 10) },
+    }];
+  }).slice(0, TOP_N);
+}
+
+export async function youtubeTech(now = new Date()): Promise<SourceResult> {
+  const key = process.env.YOUTUBE_API_KEY;
+  if (!key) throw new Error('YOUTUBE_API_KEY is not set');
+  const r = z.object({ items: z.array(Video) }).parse(await getJson(
+    `https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics&chart=mostPopular&regionCode=US&videoCategoryId=28&maxResults=25&key=${encodeURIComponent(key)}`));
+  return {
+    ...base('tech:youtube', 'YouTube', 'Trending tech videos on YouTube (US)', 'Data: YouTube', 'https://www.youtube.com/t/terms', 'https://www.youtube.com/', now),
+    items: youtubeItems(r.items),
+  };
+}

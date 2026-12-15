@@ -206,6 +206,21 @@ async function releasePost(d: Draft, f: Fetchers): Promise<TechPost | null> {
   return { text, comment, link: lead.url, lead, card: { kind: 'New release', headline: what, sub: notes ?? undefined, stat: date ? `Released ${shortDate(date)}` : undefined, source: vendor || 'vendor', also } };
 }
 
+async function youtubePost(d: Draft): Promise<TechPost | null> {
+  const vids = (d.items ?? []).filter((i) => i.facts?.channel && Number(i.facts.views) >= 100_000 && !POLITICAL.test(i.title));
+  const lead = vids[0];
+  if (!lead) return null;
+  const f = lead.facts!;
+  const hook = `🎬 ${pick(d.date + 'yt', ['Trending on YouTube in the US right now:', 'One of the most popular tech videos on YouTube today:', 'Tech video people are watching today:'])} "${lead.title}" from ${f.channel}.`;
+  const body = [
+    `${roundDown(Number(f.views))} views since it was posted on ${shortDate(f.published)}${Number(f.likes) ? `, and ${roundDown(Number(f.likes))} likes` : ''}.`,
+    "It is in YouTube's most popular Science & Technology videos in the US today.",
+  ];
+  const also = vids.filter((x) => x !== lead).slice(0, 2).map((x) => `"${x.title}" from ${x.facts!.channel}`);
+  const { text, comment } = assemble(d, d.date + 'yt', { hook, body, also, source: 'YouTube', tags: ['#YouTube', '#Tech'], links: [lead.url] });
+  return { text, comment, link: lead.url, lead, card: { kind: 'Trending on YouTube', headline: lead.title, sub: `From ${f.channel}`, stat: `${roundDown(Number(f.views))} views`, source: 'YouTube', also: vids.filter((x) => x !== lead).slice(0, 2).map((x) => x.title) } };
+}
+
 /** Build the post for a tech draft, or null when nothing in it passes the notability and credibility gates. */
 export async function techPost(d: Draft, f: Fetchers = live, skip = 0): Promise<TechPost | null> {
   switch (d.type) {
@@ -216,6 +231,7 @@ export async function techPost(d: Draft, f: Fetchers = live, skip = 0): Promise<
     case 'security': return securityPost(d);
     case 'packages': return packagesPost(d);
     case 'dev': return releasePost(d, f);
+    case 'youtube': return youtubePost(d);
     default: return null;
   }
 }
