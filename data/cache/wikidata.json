@@ -2255,5 +2255,638 @@
     },
     "enwiki": "Ang Mo Kio",
     "checkedAt": "2026-12-14T20:59:56.216Z"
+  },
+  "Q30641014": {
+    "facts": {
+      "qid": "Q30641014",
+      "p31": [
+        "Q89290172"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "TamilRockers",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q5260477": {
+    "facts": {
+      "qid": "Q5260477",
+      "p31": [
+        "Q327333",
+        "Q7681280"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Department of Rural Development and Panchayat Raj (Tamil Nadu)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q283799": {
+    "facts": {
+      "qid": "Q283799",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XXX (2002 film)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q137189479": {
+    "facts": {
+      "qid": "Q137189479",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Tamil films of 2026",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q16148930": {
+    "facts": {
+      "qid": "Q16148930",
+      "p31": [
+        "Q13406463",
+        "Q24856"
+      ],
+      "p106": [],
+      "p360": [
+        "Q11424"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Marvel Cinematic Universe films",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q25396610": {
+    "facts": {
+      "qid": "Q25396610",
+      "p31": [
+        "Q7889"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XXX (video game)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q125858982": {
+    "facts": {
+      "qid": "Q125858982",
+      "p31": [
+        "Q18011172"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Lord of the Rings: The Hunt for Gollum",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q200572": {
+    "facts": {
+      "qid": "Q200572",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "I, Robot (film)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q48816554": {
+    "facts": {
+      "qid": "Q48816554",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Gilded Age (TV series)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q131853471": {
+    "facts": {
+      "qid": "Q131853471",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Werwulf",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q16049593": {
+    "facts": {
+      "qid": "Q16049593",
+      "p31": [
+        "Q29380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": ".xyz",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q130222666": {
+    "facts": {
+      "qid": "Q130222666",
+      "p31": [
+        "Q49958"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Opinion polling for the next United Kingdom general election",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q927338": {
+    "facts": {
+      "qid": "Q927338",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q5"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of prime ministers of Canada",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q136595417": {
+    "facts": {
+      "qid": "Q136595417",
+      "p31": [
+        "Q26805735"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2026 G20 Miami summit",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q320423": {
+    "facts": {
+      "qid": "Q320423",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Spy Who Loved Me (film)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q134608071": {
+    "facts": {
+      "qid": "Q134608071",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Opinion polling for the next Australian federal election",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q2357517": {
+    "facts": {
+      "qid": "Q2357517",
+      "p31": [
+        "Q21480300",
+        "Q750215",
+        "Q327541"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Port Arthur massacre",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q11895": {
+    "facts": {
+      "qid": "Q11895",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Guns N' Roses",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q122203155": {
+    "facts": {
+      "qid": "Q122203155",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Maria (2024 film)",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q3585951": {
+    "facts": {
+      "qid": "Q3585951",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "24 Oras",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q115564437": {
+    "facts": {
+      "qid": "Q115564437",
+      "p31": [
+        "Q133284163",
+        "Q116777014",
+        "Q115305900",
+        "Q19967801",
+        "Q35127",
+        "Q870780",
+        "Q117246174"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "ChatGPT",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q180816": {
+    "facts": {
+      "qid": "Q180816",
+      "p31": [
+        "Q223371"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dow Jones Industrial Average",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q221395": {
+    "facts": {
+      "qid": "Q221395",
+      "p31": [
+        "Q96758092"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Air traffic control",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q286449": {
+    "facts": {
+      "qid": "Q286449",
+      "p31": [
+        "Q2304081",
+        "Q13108106",
+        "Q115859704"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Esquire",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q150248": {
+    "facts": {
+      "qid": "Q150248",
+      "p31": [
+        "Q3491832",
+        "Q59825643",
+        "Q1340449",
+        "Q55341040"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Metacritic",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q207708": {
+    "facts": {
+      "qid": "Q207708",
+      "p31": [
+        "Q72398691",
+        "Q4830453",
+        "Q1153191",
+        "Q130735522"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "IGN",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q152098": {
+    "facts": {
+      "qid": "Q152098",
+      "p31": [
+        "Q15720567",
+        "Q14623646",
+        "Q104758299",
+        "Q29428373"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Fantastic Four",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q501121": {
+    "facts": {
+      "qid": "Q501121",
+      "p31": [
+        "Q559618",
+        "Q100706037"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Narnia",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q4825086": {
+    "facts": {
+      "qid": "Q4825086",
+      "p31": [
+        "Q37654"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Australian property market",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q7802": {
+    "facts": {
+      "qid": "Q7802",
+      "p31": [
+        "Q19861951"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bread",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q247731": {
+    "facts": {
+      "qid": "Q247731",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Kaizer Chiefs F.C.",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q48946": {
+    "facts": {
+      "qid": "Q48946",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Oxford United F.C.",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q48948": {
+    "facts": {
+      "qid": "Q48948",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Port Vale F.C.",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q622508": {
+    "facts": {
+      "qid": "Q622508",
+      "p31": [
+        "Q717040"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Christmas card",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q161376": {
+    "facts": {
+      "qid": "Q161376",
+      "p31": [
+        "Q2658935",
+        "Q43229",
+        "Q618779",
+        "Q58863414"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Miss Universe",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q131364": {
+    "facts": {
+      "qid": "Q131364",
+      "p31": [
+        "Q13393265"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "New York Knicks",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q47488": {
+    "facts": {
+      "qid": "Q47488",
+      "p31": [
+        "Q1262438",
+        "Q245065"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "International Criminal Court",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q928629": {
+    "facts": {
+      "qid": "Q928629",
+      "p31": [
+        "Q1550225"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pike River Mine disaster",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q693464": {
+    "facts": {
+      "qid": "Q693464",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cash",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q55801": {
+    "facts": {
+      "qid": "Q55801",
+      "p31": [
+        "Q58840819"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5849"
+      ],
+      "convicted": false
+    },
+    "enwiki": "New Zealand national rugby union team",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q11660": {
+    "facts": {
+      "qid": "Q11660",
+      "p31": [
+        "Q112057532",
+        "Q123370638",
+        "Q125161275"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Artificial intelligence",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q18656": {
+    "facts": {
+      "qid": "Q18656",
+      "p31": [
+        "Q476028",
+        "Q4830453",
+        "Q103229495",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Manchester United F.C.",
+    "checkedAt": "2026-12-16T00:27:38.588Z"
   }
 }
