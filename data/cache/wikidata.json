@@ -2888,5 +2888,649 @@
     },
     "enwiki": "Manchester United F.C.",
     "checkedAt": "2026-12-16T00:27:38.588Z"
+  },
+  "Q1168": {
+    "facts": {
+      "qid": "Q1168",
+      "p31": [
+        "Q12443800"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Chhattisgarh",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q29831618": {
+    "facts": {
+      "qid": "Q29831618",
+      "p31": [
+        "Q105543609"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XXX (Kendrick Lamar song)",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q12052688": {
+    "facts": {
+      "qid": "Q12052688",
+      "p31": [
+        "Q1140371",
+        "Q116687357"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Aadhaar",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q142577342": {
+    "facts": {
+      "qid": "Q142577342",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Idupu Kayitham",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q3520161": {
+    "facts": {
+      "qid": "Q3520161",
+      "p31": [
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Employees' Provident Fund Organisation",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q5094831": {
+    "facts": {
+      "qid": "Q5094831",
+      "p31": [
+        "Q3091020"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Chhattisgarh Legislative Assembly",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q394352": {
+    "facts": {
+      "qid": "Q394352",
+      "p31": [
+        "Q223557",
+        "Q241284"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Earth's inner core",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q906933": {
+    "facts": {
+      "qid": "Q906933",
+      "p31": [
+        "Q473853",
+        "Q21480300",
+        "Q1136456",
+        "Q3307578",
+        "Q13587273"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sandy Hook Elementary School shooting",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q87389": {
+    "facts": {
+      "qid": "Q87389",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lip plate",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q113244842": {
+    "facts": {
+      "qid": "Q113244842",
+      "p31": [
+        "Q18011172"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Avengers: Secret Wars",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q140816719": {
+    "facts": {
+      "qid": "Q140816719",
+      "p31": [
+        "Q3464665"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Voice (American TV series) season 30",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q334780": {
+    "facts": {
+      "qid": "Q334780",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Moonraker (film)",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q60834962": {
+    "facts": {
+      "qid": "Q60834962",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dune (2021 film)",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q109228991": {
+    "facts": {
+      "qid": "Q109228991",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dune: Part Two",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q5242947": {
+    "facts": {
+      "qid": "Q5242947",
+      "p31": [
+        "Q1197685"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Day of Reconciliation",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q6591087": {
+    "facts": {
+      "qid": "Q6591087",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q5"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of NCAA Philippines basketball champions",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q114414771": {
+    "facts": {
+      "qid": "Q114414771",
+      "p31": [
+        "Q13393265"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "JRU Heavy Bombers basketball",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q1025481": {
+    "facts": {
+      "qid": "Q1025481",
+      "p31": [
+        "Q1445650",
+        "Q133250"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Simbang Gabi",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q133871351": {
+    "facts": {
+      "qid": "Q133871351",
+      "p31": [
+        "Q18011172"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Last Resort (2027 film)",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q4264181": {
+    "facts": {
+      "qid": "Q4264181",
+      "p31": [
+        "Q26401003",
+        "Q57812611"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "dob": "+1962-00-00T00:00:00Z",
+      "dod": "+2008-02-08T00:00:00Z",
+      "convicted": false
+    },
+    "enwiki": "Ah Meng",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q34505": {
+    "facts": {
+      "qid": "Q34505",
+      "p31": [
+        "Q16521"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Hippopotamus",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q131995260": {
+    "facts": {
+      "qid": "Q131995260",
+      "p31": [
+        "Q2401749"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Brightspeed",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q3084134": {
+    "facts": {
+      "qid": "Q3084134",
+      "p31": [
+        "Q11287",
+        "Q631425",
+        "Q125498109"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "CRIME",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q794": {
+    "facts": {
+      "qid": "Q794",
+      "p31": [
+        "Q3624078",
+        "Q6256",
+        "Q127693126"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Iran",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q9531": {
+    "facts": {
+      "qid": "Q9531",
+      "p31": [
+        "Q1126006",
+        "Q141255352"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "BBC",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q189471": {
+    "facts": {
+      "qid": "Q189471",
+      "p31": [
+        "Q13218357"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cupertino, California",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q19809": {
+    "facts": {
+      "qid": "Q19809",
+      "p31": [
+        "Q60075825",
+        "Q1197685",
+        "Q5440532"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Christmas",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q4905035": {
+    "facts": {
+      "qid": "Q4905035",
+      "p31": [
+        "Q623109"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375",
+        "Q868200"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Big Bash League",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q607939": {
+    "facts": {
+      "qid": "Q607939",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Orlando Pirates F.C.",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q29412": {
+    "facts": {
+      "qid": "Q29412",
+      "p31": [
+        "Q43197"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Niger Delta",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q11379": {
+    "facts": {
+      "qid": "Q11379",
+      "p31": [
+        "Q107715",
+        "Q1554231"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Energy",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q190679": {
+    "facts": {
+      "qid": "Q190679",
+      "p31": [
+        "Q14831768"
+      ],
+      "p106": [
+        "Q47064"
+      ],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Captain America",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q312370": {
+    "facts": {
+      "qid": "Q312370",
+      "p31": [
+        "Q15991303",
+        "Q18608583"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "League of Ireland",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q9616": {
+    "facts": {
+      "qid": "Q9616",
+      "p31": [
+        "Q103229495"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Chelsea F.C.",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q35872": {
+    "facts": {
+      "qid": "Q35872",
+      "p31": [
+        "Q16335899",
+        "Q16103215"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Boat",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q8030826": {
+    "facts": {
+      "qid": "Q8030826",
+      "p31": [
+        "Q26857732"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q50776"
+      ],
+      "convicted": false
+    },
+    "enwiki": "AFL Women's",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q1527264": {
+    "facts": {
+      "qid": "Q1527264",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Income",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q48802040": {
+    "facts": {
+      "qid": "Q48802040",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Love Island Australia",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q22907849": {
+    "facts": {
+      "qid": "Q22907849",
+      "p31": [
+        "Q15614021",
+        "Q218616",
+        "Q620615",
+        "Q1668024",
+        "Q35127",
+        "Q40056",
+        "Q3220391",
+        "Q6576792",
+        "Q2462003",
+        "Q28051323",
+        "Q287198"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Discord",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q3319493": {
+    "facts": {
+      "qid": "Q3319493",
+      "p31": [
+        "Q3497326"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Molesworth Station",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q13580495": {
+    "facts": {
+      "qid": "Q13580495",
+      "p31": [
+        "Q216337",
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "BTS",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q5375": {
+    "facts": {
+      "qid": "Q5375",
+      "p31": [
+        "Q31629"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cricket",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q467": {
+    "facts": {
+      "qid": "Q467",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Woman",
+    "checkedAt": "2026-12-16T15:26:56.038Z"
   }
 }

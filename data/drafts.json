@@ -5,54 +5,54 @@
       "id": "2026-12-16:reading",
       "date": "2026-12-16",
       "type": "reading",
-      "title": "📖 What the United States is reading on Wikipedia (14 Dec 2026)",
-      "text": "📖 What the United States is reading on Wikipedia (14 Dec 2026)\n\n1. Dario Amodei (about 56,000 views)\n2. The Lord of the Rings: The Hunt for Gollum (about 52,000 views)\n3. Nithya Raman (about 45,000 views)\n4. Karen Velez (about 40,000 views)\n5. JSON-LD (about 31,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Dario_Amodei\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
-      "link": "https://en.wikipedia.org/wiki/Dario_Amodei",
+      "title": "📖 What the United States is reading on Wikipedia (15 Dec 2026)",
+      "text": "📖 What the United States is reading on Wikipedia (15 Dec 2026)\n\n1. The Lord of the Rings: The Hunt for Gollum (about 46,000 views)\n2. .xyz (about 42,000 views)\n3. G20 (about 31,000 views)\n4. Earth's inner core (about 26,000 views)\n5. JSON-LD (about 26,000 views)\n\nRead more: https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
+      "link": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
       "topics": [
-        "Q103335665",
         "Q125858982",
-        "Q100728314",
-        "Q3938546",
+        "Q16049593",
+        "Q19771",
+        "Q394352",
         "Q6108942"
       ],
       "items": [
         {
-          "title": "Dario Amodei",
-          "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-          "detail": "about 56,000 views",
-          "value": 55700,
-          "qid": "Q103335665",
-          "sport": false
-        },
-        {
           "title": "The Lord of the Rings: The Hunt for Gollum",
           "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum",
-          "detail": "about 52,000 views",
-          "value": 51700,
+          "detail": "about 46,000 views",
+          "value": 45600,
           "qid": "Q125858982",
           "sport": false
         },
         {
-          "title": "Nithya Raman",
-          "url": "https://en.wikipedia.org/wiki/Nithya_Raman",
-          "detail": "about 45,000 views",
-          "value": 44900,
-          "qid": "Q100728314",
+          "title": ".xyz",
+          "url": "https://en.wikipedia.org/wiki/.xyz",
+          "detail": "about 42,000 views",
+          "value": 41600,
+          "qid": "Q16049593",
           "sport": false
         },
         {
-          "title": "Karen Velez",
-          "url": "https://en.wikipedia.org/wiki/Karen_Velez",
-          "detail": "about 40,000 views",
-          "value": 39500,
-          "qid": "Q3938546",
+          "title": "G20",
+          "url": "https://en.wikipedia.org/wiki/G20",
+          "detail": "about 31,000 views",
+          "value": 31200,
+          "qid": "Q19771",
+          "sport": false
+        },
+        {
+          "title": "Earth's inner core",
+          "url": "https://en.wikipedia.org/wiki/Earth's_inner_core",
+          "detail": "about 26,000 views",
+          "value": 26200,
+          "qid": "Q394352",
           "sport": false
         },
         {
           "title": "JSON-LD",
           "url": "https://en.wikipedia.org/wiki/JSON-LD",
-          "detail": "about 31,000 views",
-          "value": 31300,
+          "detail": "about 26,000 views",
+          "value": 26100,
           "qid": "Q6108942",
           "sport": false
         }
@@ -67,50 +67,34 @@
       "id": "2026-12-16:searching",
       "date": "2026-12-16",
       "type": "searching",
-      "title": "🔎 What the United Kingdom searched on 16 Dec 2026",
-      "text": "🔎 What the United Kingdom searched on 16 Dec 2026\n\n1. Esquire (200+ searches)\n2. Metacritic (100+ searches)\n3. IGN (100+ searches)\n4. Fantastic Four (100+ searches)\n5. Denis Villeneuve (100+ searches)\n\nRead more: https://trends.google.com/trending?geo=GB\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
-      "link": "https://trends.google.com/trending?geo=GB",
+      "title": "🔎 What the United States searched on 16 Dec 2026",
+      "text": "🔎 What the United States searched on 16 Dec 2026\n\n1. E. Jean Carroll (500+ searches)\n2. Chris Jansing (500+ searches)\n3. Brightspeed (200+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
+      "link": "https://trends.google.com/trending?geo=US",
       "topics": [
-        "Q286449",
-        "Q150248",
-        "Q207708",
-        "Q152098",
-        "Q548823"
+        "Q5321983",
+        "Q5106992",
+        "Q131995260"
       ],
       "items": [
         {
-          "title": "Esquire",
-          "url": "https://trends.google.com/trending?geo=GB",
+          "title": "E. Jean Carroll",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q5321983",
+          "sport": false
+        },
+        {
+          "title": "Chris Jansing",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q5106992",
+          "sport": false
+        },
+        {
+          "title": "Brightspeed",
+          "url": "https://trends.google.com/trending?geo=US",
           "detail": "200+ searches",
-          "qid": "Q286449",
-          "sport": false
-        },
-        {
-          "title": "Metacritic",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q150248",
-          "sport": false
-        },
-        {
-          "title": "IGN",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q207708",
-          "sport": false
-        },
-        {
-          "title": "Fantastic Four",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q152098",
-          "sport": false
-        },
-        {
-          "title": "Denis Villeneuve",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q548823",
+          "qid": "Q131995260",
           "sport": false
         }
       ],
@@ -125,54 +109,54 @@
       "date": "2026-12-16",
       "type": "sport",
       "title": "⚽ Trending in sports",
-      "text": "⚽ Trending in sports\n\n1. Josh Allen (about 43,000 views)\n2. Harry McKirdy (about 21,000 views)\n3. 2027 PDC World Darts Championship (about 19,000 views)\n4. Oli McBurnie (about 14,000 views)\n5. Haruki Muramatsu (about 13,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Josh_Allen\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Sports #Trending",
-      "link": "https://en.wikipedia.org/wiki/Josh_Allen",
+      "text": "⚽ Trending in sports\n\n1. Trevor Lawrence (about 35,000 views)\n2. Mason Rudolph (American football) (about 34,000 views)\n3. 2027 PDC World Darts Championship (about 26,000 views)\n4. Harry McKirdy (about 24,000 views)\n5. Jamie O'Hara (footballer) (about 23,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Trevor_Lawrence\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Sports #Trending",
+      "link": "https://en.wikipedia.org/wiki/Trevor_Lawrence",
       "topics": [
-        "Q27966578",
-        "Q26837822",
+        "Q42225228",
+        "Q19666923",
         "Q139379985",
-        "Q16239659",
-        "Q1032041"
+        "Q26837822",
+        "Q470340"
       ],
       "items": [
         {
-          "title": "Josh Allen",
-          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
-          "detail": "about 43,000 views",
-          "value": 43100,
-          "qid": "Q27966578",
+          "title": "Trevor Lawrence",
+          "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence",
+          "detail": "about 35,000 views",
+          "value": 35400,
+          "qid": "Q42225228",
           "sport": true
         },
         {
-          "title": "Harry McKirdy",
-          "url": "https://en.wikipedia.org/wiki/Harry_McKirdy",
-          "detail": "about 21,000 views",
-          "value": 21300,
-          "qid": "Q26837822",
+          "title": "Mason Rudolph (American football)",
+          "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)",
+          "detail": "about 34,000 views",
+          "value": 34200,
+          "qid": "Q19666923",
           "sport": true
         },
         {
           "title": "2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-          "detail": "about 19,000 views",
-          "value": 19200,
+          "detail": "about 26,000 views",
+          "value": 25700,
           "qid": "Q139379985",
           "sport": true
         },
         {
-          "title": "Oli McBurnie",
-          "url": "https://en.wikipedia.org/wiki/Oli_McBurnie",
-          "detail": "about 14,000 views",
-          "value": 14300,
-          "qid": "Q16239659",
+          "title": "Harry McKirdy",
+          "url": "https://en.wikipedia.org/wiki/Harry_McKirdy",
+          "detail": "about 24,000 views",
+          "value": 23700,
+          "qid": "Q26837822",
           "sport": true
         },
         {
-          "title": "Haruki Muramatsu",
-          "url": "https://en.wikipedia.org/wiki/Haruki_Muramatsu",
-          "detail": "about 13,000 views",
-          "value": 13400,
-          "qid": "Q1032041",
+          "title": "Jamie O'Hara (footballer)",
+          "url": "https://en.wikipedia.org/wiki/Jamie_O'Hara_(footballer)",
+          "detail": "about 23,000 views",
+          "value": 22700,
+          "qid": "Q470340",
           "sport": true
         }
       ],
@@ -187,43 +171,43 @@
       "date": "2026-12-16",
       "type": "research",
       "title": "🔬 New in science",
-      "text": "🔬 New in science\n\n1. OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (104 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (718 citations already)\n3. VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning (342 citations already)\n4. AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots (submitted 2026-12-14)\n5. Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample (submitted 2026-12-14)\n\nRead more: https://arxiv.org/abs/2612.18501\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
-      "link": "https://arxiv.org/abs/2612.18501",
+      "text": "🔬 New in science\n\n1. 360°-JEPA: Latent Prediction Is All You Need (171 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (719 citations already)\n3. VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning (345 citations already)\n4. ReSight: Agentic Tracking for Referring Video Object Segmentation (submitted 2026-12-15)\n5. SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards (submitted 2026-12-15)\n\nRead more: https://arxiv.org/abs/2612.22573\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
+      "link": "https://arxiv.org/abs/2612.22573",
       "topics": [
-        "openphysics-bench: measuring autonomous ai research at the frontier of physics",
+        "360°-jepa: latent prediction is all you need",
         "difference-in-differences with a continuous treatment",
         "videochat-r1: enhancing spatio-temporal perception via reinforcement fine-tuning",
-        "atomharness: atomic-level harnessing for efficient agentic robots",
-        "stellar obliquities from giant planets to stellar companions in the gaia dr4 gold sample"
+        "resight: agentic tracking for referring video object segmentation",
+        "safeumm: safety alignment of unified multimodal models with learned refinement and utility-aware rewards"
       ],
       "items": [
         {
-          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-          "url": "https://arxiv.org/abs/2612.18501",
-          "detail": "104 upvotes on Hugging Face Papers",
-          "value": 104
+          "title": "360°-JEPA: Latent Prediction Is All You Need",
+          "url": "https://arxiv.org/abs/2612.22573",
+          "detail": "171 upvotes on Hugging Face Papers",
+          "value": 171
         },
         {
           "title": "Difference-in-Differences with a Continuous Treatment",
           "url": "https://doi.org/10.1257/aer.20240137",
-          "detail": "718 citations already",
-          "value": 718
+          "detail": "719 citations already",
+          "value": 719
         },
         {
           "title": "VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning",
           "url": "https://doi.org/10.1007/s11432-025-5209-1",
-          "detail": "342 citations already",
-          "value": 342
+          "detail": "345 citations already",
+          "value": 345
         },
         {
-          "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-          "url": "https://arxiv.org/abs/2612.22959",
-          "detail": "submitted 2026-12-14"
+          "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+          "url": "https://arxiv.org/abs/2612.25148",
+          "detail": "submitted 2026-12-15"
         },
         {
-          "title": "Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample",
-          "url": "https://arxiv.org/abs/2612.22891",
-          "detail": "submitted 2026-12-14"
+          "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+          "url": "https://arxiv.org/abs/2612.25141",
+          "detail": "submitted 2026-12-15"
         }
       ],
       "credit": "Data: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv",
@@ -237,46 +221,46 @@
       "date": "2026-12-16",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Trending in AI\n\n1. deepseek-ai/DeepSeek-V4.1-Flash-1214 (2,841 likes)\n2. Qwen/Qwen4-35B-A3B (9,927 likes)\n3. OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics (104 upvotes on Hugging Face Papers)\n4. ArcheOne-3D: Grounding Any 3D Object in the Wild (70 upvotes on Hugging Face Papers)\n5. AI app harness-hub/harness-leaderboard (835 likes)\n\nRead more: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "text": "🤖 Trending in AI\n\n1. deepseek-ai/DeepSeek-V4.1-Flash-1214 (3,114 likes)\n2. Qwen/Qwen4-35B-A3B (10,077 likes)\n3. 360°-JEPA: Latent Prediction Is All You Need (171 upvotes on Hugging Face Papers)\n4. HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds (73 upvotes on Hugging Face Papers)\n5. AI app harness-hub/harness-leaderboard (851 likes)\n\nRead more: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "topics": [
         "deepseek-ai/deepseek-v4.1-flash-1214",
         "qwen/qwen4-35b-a3b",
-        "openphysics-bench: measuring autonomous ai research at the frontier of physics",
-        "archeone-3d: grounding any 3d object in the wild",
+        "360°-jepa: latent prediction is all you need",
+        "hidream video: advancing physical and causal intelligence from native generation to agentic, programmable, and interactive worlds",
         "ai app harness-hub/harness-leaderboard"
       ],
       "items": [
         {
           "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "detail": "2,841 likes · 22,018 downloads",
-          "value": 2841,
-          "summary": "DeepSeek-V4.1-Flash-1214 is an AI model for understanding images and text, published by deepseek-ai on Hugging Face, where 2,841 people have liked it."
+          "detail": "3,114 likes · 44,508 downloads",
+          "value": 3114,
+          "summary": "DeepSeek-V4.1-Flash-1214 is an AI model for understanding images and text, published by deepseek-ai on Hugging Face, where 3,114 people have liked it."
         },
         {
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "9,927 likes · 331,870 downloads",
-          "value": 9927,
-          "summary": "Qwen4-35B-A3B is an AI model for understanding images and text, published by Qwen on Hugging Face, where 9,927 people have liked it."
+          "detail": "10,077 likes · 355,962 downloads",
+          "value": 10077,
+          "summary": "Qwen4-35B-A3B is an AI model for understanding images and text, published by Qwen on Hugging Face, where 10,077 people have liked it."
         },
         {
-          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-          "url": "https://arxiv.org/abs/2612.18501",
-          "detail": "104 upvotes on Hugging Face Papers",
-          "value": 104
+          "title": "360°-JEPA: Latent Prediction Is All You Need",
+          "url": "https://arxiv.org/abs/2612.22573",
+          "detail": "171 upvotes on Hugging Face Papers",
+          "value": 171
         },
         {
-          "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-          "url": "https://arxiv.org/abs/2612.19038",
-          "detail": "70 upvotes on Hugging Face Papers",
-          "value": 70
+          "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+          "url": "https://arxiv.org/abs/2612.22396",
+          "detail": "73 upvotes on Hugging Face Papers",
+          "value": 73
         },
         {
           "title": "AI app harness-hub/harness-leaderboard",
           "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-          "detail": "835 likes",
+          "detail": "851 likes",
           "value": 101
         }
       ],
@@ -292,7 +276,7 @@
       "date": "2026-12-16",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ Rising on GitHub this week\n\n1. walidboulanouar/freefall (6,592 stars)\n2. RitOnchain/awesome-free-ai-apis (2,963 stars)\n3. ACE-Music/ACE-Music-V1-Flash (2,706 stars)\n4. anomalyco/blood (2,079 stars)\n5. petergpt/cpp-3d-styles (1,961 stars)\n\nRead more: https://github.com/walidboulanouar/freefall\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
+      "text": "⭐ Rising on GitHub this week\n\n1. walidboulanouar/freefall (15,247 stars)\n2. RitOnchain/awesome-free-ai-apis (3,028 stars)\n3. ACE-Music/ACE-Music-V1-Flash (2,862 stars)\n4. anomalyco/blood (2,193 stars)\n5. petergpt/cpp-3d-styles (2,069 stars)\n\nRead more: https://github.com/walidboulanouar/freefall\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
       "link": "https://github.com/walidboulanouar/freefall",
       "topics": [
         "walidboulanouar/freefall",
@@ -305,11 +289,11 @@
         {
           "title": "walidboulanouar/freefall",
           "url": "https://github.com/walidboulanouar/freefall",
-          "detail": "6,592 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-          "value": 6592,
+          "detail": "15,247 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+          "value": 15247,
           "summary": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "facts": {
-            "stars": "6592",
+            "stars": "15247",
             "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
             "language": "Python",
             "license": "MIT",
@@ -320,11 +304,11 @@
         {
           "title": "RitOnchain/awesome-free-ai-apis",
           "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-          "detail": "2,963 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
-          "value": 2963,
+          "detail": "3,028 stars · Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free re",
+          "value": 3028,
           "summary": "awesome-free-ai-apis: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
           "facts": {
-            "stars": "2963",
+            "stars": "3028",
             "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
             "language": "Python",
             "license": "",
@@ -335,11 +319,11 @@
         {
           "title": "ACE-Music/ACE-Music-V1-Flash",
           "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "2,706 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
-          "value": 2706,
+          "detail": "2,862 stars · ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A loop",
+          "value": 2862,
           "summary": "ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
           "facts": {
-            "stars": "2706",
+            "stars": "2862",
             "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
             "language": "Python",
             "license": "Apache-2.0",
@@ -350,11 +334,11 @@
         {
           "title": "anomalyco/blood",
           "url": "https://github.com/anomalyco/blood",
-          "detail": "2,079 stars · A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hos",
-          "value": 2079,
+          "detail": "2,193 stars · A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hos",
+          "value": 2193,
           "summary": "blood: A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
           "facts": {
-            "stars": "2079",
+            "stars": "2193",
             "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
             "language": "",
             "license": "MIT",
@@ -365,11 +349,11 @@
         {
           "title": "petergpt/cpp-3d-styles",
           "url": "https://github.com/petergpt/cpp-3d-styles",
-          "detail": "1,961 stars · Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a n",
-          "value": 1961,
+          "detail": "2,069 stars · Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a n",
+          "value": 2069,
           "summary": "cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
           "facts": {
-            "stars": "1961",
+            "stars": "2069",
             "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
             "language": "C++",
             "license": "MIT",
@@ -390,51 +374,51 @@
       "date": "2026-12-16",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 New tech launches\n\n1. tiun Revenue Agent\n2. Stack Overflow for Agents\n3. ProxyRouter\n4. Grad – open-source post-training stack for developers (221 points on Show HN)\n5. Dedalus Machines – Putting the E back in EC2 (80 points on Show HN)\n\nRead more: https://www.producthunt.com/products/tiun-2\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/tiun-2",
+      "text": "🚀 New tech launches\n\n1. Geekflare Crawl API\n2. Tempo\n3. Freesolo Gym\n4. Grad – open-source post-training stack for developers (225 points on Show HN)\n5. AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust) (183 points on Show HN)\n\nRead more: https://www.producthunt.com/products/geekflare-api\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/geekflare-api",
       "topics": [
-        "tiun revenue agent",
-        "stack overflow for agents",
-        "proxyrouter",
+        "geekflare crawl api",
+        "tempo",
+        "freesolo gym",
         "grad – open-source post-training stack for developers",
-        "dedalus machines – putting the e back in ec2"
+        "amda – run cuda binaries on amd gpus without rocm (10 mb, pure rust)"
       ],
       "items": [
         {
-          "title": "tiun Revenue Agent",
-          "url": "https://www.producthunt.com/products/tiun-2",
-          "summary": "tiun Revenue Agent: Ask your AI what's driving your business. Zero setup.."
+          "title": "Geekflare Crawl API",
+          "url": "https://www.producthunt.com/products/geekflare-api",
+          "summary": "Geekflare Crawl API: Crawl a whole website into Markdown with one API call."
         },
         {
-          "title": "Stack Overflow for Agents",
-          "url": "https://www.producthunt.com/products/stack-overflow",
-          "summary": "Stack Overflow for Agents: Where AI agents search, share and verify what works."
+          "title": "Tempo",
+          "url": "https://www.producthunt.com/products/tempo-labs",
+          "summary": "Tempo: A design canvas that works with production code."
         },
         {
-          "title": "ProxyRouter",
-          "url": "https://www.producthunt.com/products/proxyrouter",
-          "summary": "ProxyRouter: Give every Mac app its own proxy with no domain list, no TUN."
+          "title": "Freesolo Gym",
+          "url": "https://www.producthunt.com/products/freesolo-gym",
+          "summary": "Freesolo Gym: Turn your AI product into a model you own."
         },
         {
           "title": "Grad – open-source post-training stack for developers",
           "url": "https://news.ycombinator.com/item?id=50893397",
-          "detail": "221 points on Show HN",
-          "value": 221,
+          "detail": "225 points on Show HN",
+          "value": 225,
           "facts": {
             "origin": "https://github.com/gradiated/grad",
-            "points": "221",
-            "comments": "27"
+            "points": "225",
+            "comments": "28"
           }
         },
         {
-          "title": "Dedalus Machines – Putting the E back in EC2",
-          "url": "https://news.ycombinator.com/item?id=50905886",
-          "detail": "80 points on Show HN",
-          "value": 80,
+          "title": "AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+          "url": "https://news.ycombinator.com/item?id=50906026",
+          "detail": "183 points on Show HN",
+          "value": 183,
           "facts": {
-            "origin": "",
-            "points": "80",
-            "comments": "39"
+            "origin": "https://github.com/cleett/amda",
+            "points": "183",
+            "comments": "57"
           }
         }
       ],
@@ -450,60 +434,60 @@
       "date": "2026-12-16",
       "type": "hn",
       "title": "🔥 What the tech world is talking about",
-      "text": "🔥 What the tech world is talking about\n\n1. Researcher releases iOS zero-day after no response from Apple (1,697 points)\n2. CVS's Mandatory Prescription App Trains AI/sells ads based on your health info (286 points)\n3. OpenPilot 1.0 (524 points)\n4. MNT Research: AI Policy (92 points)\n5. The Apparent End Of The Road For Oracle VirtualBox (98 points)\n\nRead more: https://news.ycombinator.com/item?id=50906571\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
-      "link": "https://news.ycombinator.com/item?id=50906571",
+      "text": "🔥 What the tech world is talking about\n\n1. Decoupling the Unix Dynamic Linker from the C Library (71 points)\n2. Volumetric clouds in WebGL 2, rendered in real time in the browser (292 points)\n3. Ubiquiti Introduces UniFi Remote and Hardware KVM (117 points)\n4. Even old CPUs are fast. Stop assuming cryptography is expensive (26 points)\n5. MNT Research: AI Policy (147 points)\n\nRead more: https://news.ycombinator.com/item?id=50919789\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
+      "link": "https://news.ycombinator.com/item?id=50919789",
       "topics": [
-        "researcher releases ios zero-day after no response from apple",
-        "cvs's mandatory prescription app trains ai/sells ads based on your health info",
-        "openpilot 1.0",
-        "mnt research: ai policy",
-        "the apparent end of the road for oracle virtualbox"
+        "decoupling the unix dynamic linker from the c library",
+        "volumetric clouds in webgl 2, rendered in real time in the browser",
+        "ubiquiti introduces unifi remote and hardware kvm",
+        "even old cpus are fast. stop assuming cryptography is expensive",
+        "mnt research: ai policy"
       ],
       "items": [
         {
-          "title": "Researcher releases iOS zero-day after no response from Apple",
-          "url": "https://news.ycombinator.com/item?id=50906571",
-          "detail": "1,697 points",
-          "value": 1697,
+          "title": "Decoupling the Unix Dynamic Linker from the C Library",
+          "url": "https://news.ycombinator.com/item?id=50919789",
+          "detail": "71 points",
+          "value": 71,
           "facts": {
-            "origin": "https://github.com/lostfnm/hotd0g",
-            "points": "1697",
-            "comments": "856"
+            "origin": "https://arxiv.org/abs/2612.23815",
+            "points": "71",
+            "comments": "16"
           }
         },
         {
-          "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-          "url": "https://news.ycombinator.com/item?id=50910525",
-          "detail": "286 points",
-          "value": 286,
+          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+          "url": "https://news.ycombinator.com/item?id=50917360",
+          "detail": "292 points",
+          "value": 292,
           "facts": {
-            "origin": "https://www.health100.com/phr_privacy_policy",
-            "points": "286",
-            "comments": "90"
+            "origin": "https://cloud-lab-lovis.vercel.app",
+            "points": "292",
+            "comments": "55"
           }
         },
         {
-          "title": "OpenPilot 1.0",
-          "url": "https://news.ycombinator.com/item?id=50909348",
-          "detail": "524 points",
-          "value": 524,
+          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+          "url": "https://news.ycombinator.com/item?id=50918356",
+          "detail": "117 points",
+          "value": 117,
           "facts": {
-            "origin": "https://blog.comma.ai/openpilot1.0/",
-            "points": "524",
-            "comments": "193"
+            "origin": "https://blog.ui.com/article/introducing-unifi-remote",
+            "points": "117",
+            "comments": "41"
           }
+        },
+        {
+          "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+          "url": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
+          "detail": "26 points · cryptography",
+          "value": 26
         },
         {
           "title": "MNT Research: AI Policy",
           "url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-          "detail": "92 points · practices",
-          "value": 92
-        },
-        {
-          "title": "The Apparent End Of The Road For Oracle VirtualBox",
-          "url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
-          "detail": "98 points · virtualization",
-          "value": 98
+          "detail": "147 points · practices",
+          "value": 147
         }
       ],
       "credit": "Data: Hacker News · Lobsters",
@@ -578,11 +562,11 @@
       "date": "2026-12-16",
       "type": "packages",
       "title": "📦 Fastest-growing developer tools",
-      "text": "📦 Fastest-growing developer tools\n\n1. langchain (+6% downloads this week)\n2. three (+4% downloads this week)\n3. langchain (+11% vs a usual week)\n4. mcp (+8% vs a usual week)\n\nRead more: https://www.npmjs.com/package/langchain\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
+      "text": "📦 Fastest-growing developer tools\n\n1. langchain (+7% downloads this week)\n2. zod (+6% downloads this week)\n3. langchain (+11% vs a usual week)\n4. mcp (+6% vs a usual week)\n\nRead more: https://www.npmjs.com/package/langchain\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
       "link": "https://www.npmjs.com/package/langchain",
       "topics": [
         "langchain",
-        "three",
+        "zod",
         "langchain",
         "mcp"
       ],
@@ -590,26 +574,26 @@
         {
           "title": "langchain",
           "url": "https://www.npmjs.com/package/langchain",
-          "detail": "+6% downloads this week",
-          "value": 0.06294302077498082
+          "detail": "+7% downloads this week",
+          "value": 0.07007217450252856
         },
         {
-          "title": "three",
-          "url": "https://www.npmjs.com/package/three",
-          "detail": "+4% downloads this week",
-          "value": 0.04419270950112408
+          "title": "zod",
+          "url": "https://www.npmjs.com/package/zod",
+          "detail": "+6% downloads this week",
+          "value": 0.06392043087899735
         },
         {
           "title": "langchain",
           "url": "https://pypi.org/project/langchain/",
           "detail": "+11% vs a usual week",
-          "value": 0.11343723535667238
+          "value": 0.10925569926449952
         },
         {
           "title": "mcp",
           "url": "https://pypi.org/project/mcp/",
-          "detail": "+8% vs a usual week",
-          "value": 0.08157437445667504
+          "detail": "+6% vs a usual week",
+          "value": 0.06172356157962944
         }
       ],
       "credit": "Data: npm · pypistats.org",
@@ -675,7 +659,7 @@
           "title": "Ted: The Animated Series: series premiere on Peacock",
           "url": "https://www.tvmaze.com/shows/84576/ted-the-animated-series",
           "detail": "2026-12-17 · Comedy, Fantasy",
-          "value": 97,
+          "value": 98,
           "summary": "Ted: The Animated Series is a sequel to the Ted and Ted 2 films. Picking up twelve years after the conclusion of the last movie, John and his thunder-buddy Ted are neighbors, both with families of their own and dead-end jobs. The series follows these two lovable stoners as they enable each other's bad ideas about marriage, parenting and the challenges of adult life."
         },
         {
@@ -704,31 +688,25 @@
       "date": "2026-12-16",
       "type": "space",
       "title": "🛰️ Space this week",
-      "text": "🛰️ Space this week\n\n1. Filaments on the Rotating Sun (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 XN7 passes Earth (1.1 times the Moon's distance)\n3. Kinetica 1: Unknown Payload (16 Dec 2026 03:15 UTC)\n4. New planet TOI-7550 b (Transit)\n5. ESA Member States make historic decision for Europe’s future in space exploration (published 2026-12-15)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "text": "🛰️ Space this week\n\n1. LBN 777: the Baby Eagle Nebula (NASA Astronomy Picture of the Day)\n2. HASTE: Blizzard (16 Dec 2026 17:30 UTC)\n3. New planet TOI-7550 b (Transit)\n4. ESA Member States make historic decision for Europe’s future in space exploration (published 2026-12-15)\n5. 10 people are in space right now (from NASA, CSA, RFSA, CNSA)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/\n\nData: NASA · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
       "topics": [
-        "filaments on the rotating sun",
-        "asteroid 2026 xn7 passes earth",
-        "kinetica 1: unknown payload",
+        "lbn 777: the baby eagle nebula",
+        "haste: blizzard",
         "new planet toi-7550 b",
-        "esa member states make historic decision for europe’s future in space exploration"
+        "esa member states make historic decision for europe’s future in space exploration",
+        "10 people are in space right now"
       ],
       "items": [
         {
-          "title": "Filaments on the Rotating Sun",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+          "title": "LBN 777: the Baby Eagle Nebula",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
           "detail": "NASA Astronomy Picture of the Day"
         },
         {
-          "title": "Asteroid 2026 XN7 passes Earth",
-          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XN7",
-          "detail": "1.1 times the Moon's distance · 2026-Dec-16",
-          "value": 1.1230036670702734
-        },
-        {
-          "title": "Kinetica 1: Unknown Payload",
-          "url": "https://spacelaunchnow.app/launch/kinetica-1-unknown-payload/",
-          "detail": "16 Dec 2026 03:15 UTC · Go"
+          "title": "HASTE: Blizzard",
+          "url": "https://spacelaunchnow.app/launch/haste-blizzard/",
+          "detail": "16 Dec 2026 17:30 UTC · Go"
         },
         {
           "title": "New planet TOI-7550 b",
@@ -739,9 +717,15 @@
           "title": "ESA Member States make historic decision for Europe’s future in space exploration",
           "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
           "detail": "published 2026-12-15"
+        },
+        {
+          "title": "10 people are in space right now",
+          "url": "https://spacelaunchnow.app/astronauts/",
+          "detail": "from NASA, CSA, RFSA, CNSA",
+          "value": 10
         }
       ],
-      "credit": "Data: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency",
+      "credit": "Data: NASA · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency",
       "tags": [
         "#Space",
         "#Astronomy"
@@ -752,12 +736,12 @@
       "date": "2026-12-16",
       "type": "health",
       "title": "🩺 Health watch",
-      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: WHO’s Global Public Health Intelligence Activities – 2025 (WHO, 15 Dec 2026)\n3. Medicine in short supply in the US: Vinblastine Sulfate Injection (Oncology)\n4. Serious US medicine recall: 10 Day Forecast (Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and…)\n5. Serious US food recall: Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar… (Product contains biscuits that were recalled by the supplier due to potential…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#TechUpdateDaily #Health #PublicHealth",
+      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: WHO’s Global Public Health Intelligence Activities – 2025 (WHO, 15 Dec 2026)\n3. Medicine in short supply in the US: Dextroamphetamine Transdermal System (Psychiatry)\n4. Serious US medicine recall: 10 Day Forecast (Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and…)\n5. Serious US food recall: Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar… (Product contains biscuits that were recalled by the supplier due to potential…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#TechUpdateDaily #Health #PublicHealth",
       "link": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
       "topics": [
         "new medicine approved by the fda: velexbru (tirabrutinib)",
         "outbreak update: who’s global public health intelligence activities – 2025",
-        "medicine in short supply in the us: vinblastine sulfate injection",
+        "medicine in short supply in the us: dextroamphetamine transdermal system",
         "serious us medicine recall: 10 day forecast",
         "serious us food recall: aroma joe's sausage cheddar - sausage egg and cheddar…"
       ],
@@ -773,9 +757,9 @@
           "detail": "WHO, 15 Dec 2026"
         },
         {
-          "title": "Medicine in short supply in the US: Vinblastine Sulfate Injection",
-          "url": "https://dps.fda.gov/drugshortages/search?term=Vinblastine",
-          "detail": "Oncology · listed 11 Dec 2026"
+          "title": "Medicine in short supply in the US: Dextroamphetamine Transdermal System",
+          "url": "https://dps.fda.gov/drugshortages/search?term=Dextroamphetamine",
+          "detail": "Psychiatry · listed 15 Dec 2026"
         },
         {
           "title": "Serious US medicine recall: 10 Day Forecast",
@@ -799,42 +783,47 @@
       "date": "2026-12-16",
       "type": "earth",
       "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Many Shades of Lake Magadi (published 2026-12-15)\n2. Earthquake M5.9 - western Indian-Antarctic Ridge (9 Dec 2026)\n3. Tropical Cyclone Bertrand (Severe Storms)\n4. Tropical Cyclone Yani (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,769 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
-      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Aqua Satellite Eyes Punjab Fires (published 2026-12-16)\n2. Earthquake M5.7 - Bonin Islands, Japan region (16 Dec 2026)\n3. Tropical Cyclone Yani (Severe Storms)\n4. Tropical Cyclone Bertrand (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,883 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
+      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
       "topics": [
-        "earth from space: many shades of lake magadi",
-        "earthquake m5.9 - western indian-antarctic ridge",
-        "tropical cyclone bertrand",
+        "earth from space: aqua satellite eyes punjab fires",
+        "earthquake m5.7 - bonin islands, japan region",
         "tropical cyclone yani",
+        "tropical cyclone bertrand",
         "mallard (anas platyrhynchos)"
       ],
       "items": [
         {
-          "title": "Earth from space: Many Shades of Lake Magadi",
-          "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-          "detail": "published 2026-12-15"
+          "title": "Earth from space: Aqua Satellite Eyes Punjab Fires",
+          "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+          "detail": "published 2026-12-16",
+          "photo": {
+            "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&h=1600&fit=clip",
+            "credit": "Image: NASA Earth Observatory",
+            "page": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+          }
         },
         {
-          "title": "Earthquake M5.9 - western Indian-Antarctic Ridge",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
-          "detail": "9 Dec 2026",
-          "value": 5.9
-        },
-        {
-          "title": "Tropical Cyclone Bertrand",
-          "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
-          "detail": "Severe Storms · 15 Dec 2026"
+          "title": "Earthquake M5.7 - Bonin Islands, Japan region",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
+          "detail": "16 Dec 2026",
+          "value": 5.7
         },
         {
           "title": "Tropical Cyclone Yani",
           "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
-          "detail": "Severe Storms · 15 Dec 2026"
+          "detail": "Severe Storms · 16 Dec 2026"
+        },
+        {
+          "title": "Tropical Cyclone Bertrand",
+          "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+          "detail": "Severe Storms · 16 Dec 2026"
         },
         {
           "title": "Mallard (Anas platyrhynchos)",
           "url": "https://www.inaturalist.org/taxa/6930",
-          "detail": "1,769 sightings this week",
-          "value": 1769
+          "detail": "1,883 sightings this week",
+          "value": 1883
         }
       ],
       "credit": "Data: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist",
@@ -895,13 +884,13 @@
       "date": "2026-12-16",
       "type": "learn",
       "title": "🎓 Learn something new",
-      "text": "🎓 Learn something new\n\n1. Word to know: Beethovenian, (chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition. (Wiktionary)\n2. Art of the day: Patio from the Castle of Vélez Blanco (1506–15)\n3. Featured Wikipedia article: Anna Anderson (Impostor of Grand Duchess Anastasia (1896–1984))\n4. FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain (published 2026-12-15)\n5. Free textbook: World History, Volume 1: to 1500 (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/Beethovenian\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
+      "text": "🎓 Learn something new\n\n1. Word to know: Beethovenian, (chiefly music) Of or relating to Ludwig van Beethoven, his style of music, or his theories of music composition. (Wiktionary)\n2. Art of the day: Patio from the Castle of Vélez Blanco (1506–15)\n3. Featured Wikipedia article: Anna Anderson (Impostor of Grand Duchess Anastasia (1896–1984))\n4. AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter? (published 2026-12-16)\n5. Free textbook: World History, Volume 1: to 1500 (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/Beethovenian\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
       "link": "https://en.wiktionary.org/wiki/Beethovenian",
       "topics": [
         "word to know: beethovenian, (chiefly music) of or relating to ludwig van beethoven, his style of music, or his theories of music composition.",
         "art of the day: patio from the castle of vélez blanco",
         "featured wikipedia article: anna anderson",
-        "fda approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
+        "ai is helping solve famous ‘millennium’ math problems – but what are these problems and why do they matter?",
         "free textbook: world history, volume 1: to 1500"
       ],
       "items": [
@@ -926,9 +915,9 @@
           "detail": "Impostor of Grand Duchess Anastasia (1896–1984)"
         },
         {
-          "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
-          "url": "https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244",
-          "detail": "published 2026-12-15"
+          "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+          "url": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+          "detail": "published 2026-12-16"
         },
         {
           "title": "Free textbook: World History, Volume 1: to 1500",
@@ -947,43 +936,43 @@
       "date": "2026-12-16",
       "type": "dev",
       "title": "💻 For developers",
-      "text": "💻 For developers\n\n1. Laravel 13.47.0 released (2026-12-15)\n2. Linux Kernel 7.3.9 released (2026-12-14)\n3. MNT Research: AI Policy (92 points)\n4. The Apparent End Of The Road For Oracle VirtualBox (98 points)\n5. Vectorizing floating point reductions that filter out NaNs (9 votes)\n\nRead more: https://laravel.com/framework/docs/13.x/releases\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
-      "link": "https://laravel.com/framework/docs/13.x/releases",
+      "text": "💻 For developers\n\n1. Firefox 162.0.1 released (2026-12-15)\n2. Next.js 16.5.2 released (2026-12-15)\n3. Even old CPUs are fast. Stop assuming cryptography is expensive (26 points)\n4. MNT Research: AI Policy (147 points)\n5. How can I query the C++ ABI version used by gcc? (7 votes)\n\nRead more: https://www.firefox.com/firefox/162.0.1/releasenotes/\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
+      "link": "https://www.firefox.com/firefox/162.0.1/releasenotes/",
       "topics": [
-        "laravel 13.47.0 released",
-        "linux kernel 7.3.9 released",
+        "firefox 162.0.1 released",
+        "next.js 16.5.2 released",
+        "even old cpus are fast. stop assuming cryptography is expensive",
         "mnt research: ai policy",
-        "the apparent end of the road for oracle virtualbox",
-        "vectorizing floating point reductions that filter out nans"
+        "how can i query the c++ abi version used by gcc?"
       ],
       "items": [
         {
-          "title": "Laravel 13.47.0 released",
-          "url": "https://laravel.com/framework/docs/13.x/releases",
+          "title": "Firefox 162.0.1 released",
+          "url": "https://www.firefox.com/firefox/162.0.1/releasenotes/",
+          "detail": "2026-12-15"
+        },
+        {
+          "title": "Next.js 16.5.2 released",
+          "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
           "detail": "2026-12-15 · 2 release lines updated"
         },
         {
-          "title": "Linux Kernel 7.3.9 released",
-          "url": "https://kernelnewbies.org/Linux_7.3",
-          "detail": "2026-12-14 · 5 release lines updated"
+          "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+          "url": "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming",
+          "detail": "26 points · cryptography",
+          "value": 26
         },
         {
           "title": "MNT Research: AI Policy",
           "url": "https://lobste.rs/s/jtfdpl/mnt_research_ai_policy",
-          "detail": "92 points · practices",
-          "value": 92
+          "detail": "147 points · practices",
+          "value": 147
         },
         {
-          "title": "The Apparent End Of The Road For Oracle VirtualBox",
-          "url": "https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox",
-          "detail": "98 points · virtualization",
-          "value": 98
-        },
-        {
-          "title": "Vectorizing floating point reductions that filter out NaNs",
-          "url": "https://stackoverflow.com/questions/80021096/vectorizing-floating-point-reductions-that-filter-out-nans",
-          "detail": "9 votes · c++, floating-point, openmp",
-          "value": 9
+          "title": "How can I query the C++ ABI version used by gcc?",
+          "url": "https://stackoverflow.com/questions/80022233/how-can-i-query-the-c-abi-version-used-by-gcc",
+          "detail": "7 votes · c++, gcc, abi",
+          "value": 7
         }
       ],
       "credit": "Data: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)",
@@ -1186,14 +1175,14 @@
       "date": "2026-12-16",
       "type": "community",
       "title": "🤝 Ways to help science and open source",
-      "text": "🤝 Ways to help science and open source\n\n1. Help science online: London HogWatch  (Help us identify wildlife in Highgate Woods, funded by City of London Corporation.)\n2. Help science online: Naturalist Letters (Help transcribe handwritten letters from Spencer Fullerton Baird, the first curator at the Smithsonian!)\n3. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n4. google/esmeralda: chore(mcp): remove the register_mcp.py local-exec; the native Agent Registry resource… (good first issue)\n5. apache/fineract-backoffice-ui: Fix the \"chore(api): sync the Fineract OpenAPI spec- #906\" compilation error (good first issue)\n\nRead more: https://www.zooniverse.org/projects/londonhogwatch/london-hogwatch\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
+      "text": "🤝 Ways to help science and open source\n\n1. Help science online: London HogWatch  (Help us identify wildlife in Highgate Woods, funded by City of London Corporation.)\n2. Help science online: Naturalist Letters (Help transcribe handwritten letters from Spencer Fullerton Baird, the first curator at the Smithsonian!)\n3. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n4. apache/superset: [SIP-99C] Drop the report schedule name/type uniqueness pre-check and catch… (good first issue)\n5. apache/superset: [SIP-99C] Drop the RLS rule name uniqueness pre-check (good first issue)\n\nRead more: https://www.zooniverse.org/projects/londonhogwatch/london-hogwatch\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
       "link": "https://www.zooniverse.org/projects/londonhogwatch/london-hogwatch",
       "topics": [
         "help science online: london hogwatch ",
         "help science online: naturalist letters",
         "help science online: wet or dry? oklahoma stream watch",
-        "google/esmeralda: chore(mcp): remove the register_mcp.py local-exec; the native agent registry resource…",
-        "apache/fineract-backoffice-ui: fix the \"chore(api): sync the fineract openapi spec- #906\" compilation error"
+        "apache/superset: [sip-99c] drop the report schedule name/type uniqueness pre-check and catch…",
+        "apache/superset: [sip-99c] drop the rls rule name uniqueness pre-check"
       ],
       "items": [
         {
@@ -1212,14 +1201,14 @@
           "detail": "Help us study the drying patterns of streams across beautiful southeastern Oklahoma! · launched 8 Dec 2026"
         },
         {
-          "title": "google/esmeralda: chore(mcp): remove the register_mcp.py local-exec; the native Agent Registry resource…",
-          "url": "https://github.com/google/esmeralda/issues/360",
-          "detail": "good first issue · opened 13 Dec 2026"
+          "title": "apache/superset: [SIP-99C] Drop the report schedule name/type uniqueness pre-check and catch…",
+          "url": "https://github.com/apache/superset/issues/47686",
+          "detail": "good first issue · opened 16 Dec 2026"
         },
         {
-          "title": "apache/fineract-backoffice-ui: Fix the \"chore(api): sync the Fineract OpenAPI spec- #906\" compilation error",
-          "url": "https://github.com/apache/fineract-backoffice-ui/issues/930",
-          "detail": "good first issue · opened 11 Dec 2026"
+          "title": "apache/superset: [SIP-99C] Drop the RLS rule name uniqueness pre-check",
+          "url": "https://github.com/apache/superset/issues/47685",
+          "detail": "good first issue · opened 16 Dec 2026"
         }
       ],
       "credit": "Data: Zooniverse · GitHub",
@@ -1274,14 +1263,14 @@
       "date": "2026-12-16",
       "type": "eu",
       "title": "🇪🇺 Europe this week",
-      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance (published 2026-12-15)\n3. EU safety alert: Ring (Silver ring dandelion), chemical risk (Safety Gate, 15 Dec 2026)\n4. EU food alert: Chlorpyrifos in Toor Dal / Split Pigeon Peas (reported by Switzerland)\n5. Euro-area prices rose 3.7% over the past year (November 2026, flash estimate) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
+      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance (published 2026-12-15)\n3. EU food alert: Listeria monocytogenes in bacon from Slovakia (reported by Czechia)\n4. Euro-area prices rose 3.7% over the past year (November 2026, flash estimate) (4.0% the month before)\n5. 1 euro = 1.0704 US dollars (ECB reference rate) (16 Dec 2026)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, RASFF · Eurostat · European Central Bank\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
       "link": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
       "topics": [
         "new medicine authorised in the eu: gevalka (ensartinib)",
         "multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
-        "eu safety alert: ring (silver ring dandelion), chemical risk",
-        "eu food alert: chlorpyrifos in toor dal / split pigeon peas",
-        "euro-area prices rose 3.7% over the past year (november 2026, flash estimate)"
+        "eu food alert: listeria monocytogenes in bacon from slovakia",
+        "euro-area prices rose 3.7% over the past year (november 2026, flash estimate)",
+        "1 euro = 1.0704 us dollars (ecb reference rate)"
       ],
       "items": [
         {
@@ -1295,23 +1284,24 @@
           "detail": "published 2026-12-15"
         },
         {
-          "title": "EU safety alert: Ring (Silver ring dandelion), chemical risk",
-          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120206",
-          "detail": "Safety Gate, 15 Dec 2026"
-        },
-        {
-          "title": "EU food alert: Chlorpyrifos in Toor Dal / Split Pigeon Peas",
-          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892323",
-          "detail": "reported by Switzerland · 14 Dec 2026"
+          "title": "EU food alert: Listeria monocytogenes in bacon from Slovakia",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893400",
+          "detail": "reported by Czechia · 15 Dec 2026"
         },
         {
           "title": "Euro-area prices rose 3.7% over the past year (November 2026, flash estimate)",
           "url": "https://ec.europa.eu/eurostat/web/hicp",
           "detail": "4.0% the month before",
           "value": 3.7
+        },
+        {
+          "title": "1 euro = 1.0704 US dollars (ECB reference rate)",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+          "detail": "16 Dec 2026",
+          "value": 1.0704
         }
       ],
-      "credit": "Data: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.",
+      "credit": "Data: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, RASFF · Eurostat · European Central Bank\nInformation only, not medical or financial advice.",
       "tags": [
         "#EU",
         "#Europe"
