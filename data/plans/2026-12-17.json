@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-17",
+  "createdAt": "2026-12-16T05:40:33.025Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:57",
+    "14:27",
+    "19:13",
+    "21:02"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-16:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 DeepSeek-V4.1-Flash-1214, a new open AI model from deepseek-ai, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n2,933 likes · 22,018 downloads in the last month · released Dec 12\nWhy it matters: anyone can download it, and its MIT licence allows commercial use.\n\nAlso trending:\n• Qwen4-35B-A3B from Qwen (9,927 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "topics": [
+        "deepseek-ai/deepseek-v4.1-flash-1214"
+      ],
+      "comment": "Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-16:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 Qwen4-35B-A3B, a new open AI model from Qwen, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n9,981 likes · 331,870 downloads in the last month · released Dec 3\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nAlso on the radar:\n• DeepSeek-V4.1-Flash-1214 from deepseek-ai (2,841 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "topics": [
+        "qwen/qwen4-35b-a3b"
+      ],
+      "comment": "Source: https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-16:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ freefall by walidboulanouar got 6,592 stars on GitHub in its first week.\n\nWhat it is: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\nTopics: ai agent, claude, computer use, gemini.\nWritten in Python · Licence: MIT · created Dec 15\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nMore today:\n• ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed… (2,706 stars)\n• blood: A safe systems programming language with zero unsafe, typed effects, v… (2,079 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/walidboulanouar/freefall",
+      "topics": [
+        "walidboulanouar/freefall"
+      ],
+      "comment": "Source: https://github.com/walidboulanouar/freefall",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-16:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use ONLYOFFICE Workspace, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-142119 · on CISA's list of actively exploited flaws since Dec 15.\n\nAlso on CISA's list this week:\n• Broadcom VMware vCenter Server (CVE-2026-123903)\n• Vite (CVE-2026-140097)\n\nSource: the ONLYOFFICE security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9",
+      "topics": [
+        "security alert: onlyoffice workspace flaw under active attack (cve-2026-142119)"
+      ],
+      "comment": "Source: https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-16:hn",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 Developers are talking about this: CVS's Mandatory Prescription App Trains AI/sells ads based on your health info\n\nFrom health100.com: \"Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.\"\n250+ points and 90 comments on Hacker News.\n\nAlso on the radar:\n• Researcher releases iOS zero-day after no response from Apple (1,600+ points)\n• OpenPilot 1.0 (500+ points)\n\nSource: health100.com (link in the first comment)\n\n#TechUpdateDaily #Tech #Programming",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "topics": [
+        "cvs's mandatory prescription app trains ai/sells ads based on your health info"
+      ],
+      "comment": "Source: https://www.health100.com/phr_privacy_policy\nMore: https://news.ycombinator.com/item?id=50910525",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-16:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New project: Grad – open-source post-training stack for developers\n\nFrom github.com: \"Open-source post-training stack for developers. Train, evaluate and ship task-specific models. - Gradiated/grad\"\n200+ points and 27 comments on Hacker News (Show HN, where people share what they built).\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Tech #IndieDev",
+      "link": "https://github.com/gradiated/grad",
+      "topics": [
+        "grad – open-source post-training stack for developers"
+      ],
+      "comment": "Source: https://github.com/gradiated/grad\nMore: https://news.ycombinator.com/item?id=50893397",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-16:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Laravel 13.47.0 is out (Dec 15).\n\nFrom the release notes: \"Laravel is a framework for building modern web apps and AI agents. Expressive syntax, built-in tools, and everything you need to ship fast.\"\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nAlso on the radar:\n• Linux Kernel 7.3.9 (Dec 14)\n\nSource: laravel.com (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://laravel.com/framework/docs/13.x/releases",
+      "topics": [
+        "laravel 13.47.0 released"
+      ],
+      "comment": "Source: https://laravel.com/framework/docs/13.x/releases",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-17-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
