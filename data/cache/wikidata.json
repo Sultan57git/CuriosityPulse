@@ -3532,5 +3532,816 @@
     },
     "enwiki": "Woman",
     "checkedAt": "2026-12-16T15:26:56.038Z"
+  },
+  "Q140794295": {
+    "facts": {
+      "qid": "Q140794295",
+      "p31": [
+        "Q482994"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XXXXX (album)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q27480769": {
+    "facts": {
+      "qid": "Q27480769",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lady Bird (film)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q51585429": {
+    "facts": {
+      "qid": "Q51585429",
+      "p31": [
+        "Q24871403"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Humboldt Broncos bus crash",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q105424624": {
+    "facts": {
+      "qid": "Q105424624",
+      "p31": [
+        "Q15773347",
+        "Q1094617"
+      ],
+      "p106": [
+        "Q1251441",
+        "Q87285943",
+        "Q12414919",
+        "Q188784"
+      ],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Magneto (film character)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q3395309": {
+    "facts": {
+      "qid": "Q3395309",
+      "p31": [
+        "Q721368"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Poll tax (Great Britain)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q466514": {
+    "facts": {
+      "qid": "Q466514",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Duchess (film)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q135466850": {
+    "facts": {
+      "qid": "Q135466850",
+      "p31": [
+        "Q686822"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lawful Access Act",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q332330": {
+    "facts": {
+      "qid": "Q332330",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "For Your Eyes Only (film)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q66712802": {
+    "facts": {
+      "qid": "Q66712802",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Babyteeth (film)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q437383": {
+    "facts": {
+      "qid": "Q437383",
+      "p31": [
+        "Q7725634"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dune Messiah",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q472166": {
+    "facts": {
+      "qid": "Q472166",
+      "p31": [
+        "Q3297186"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Secret Wars",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q141831093": {
+    "facts": {
+      "qid": "Q141831093",
+      "p31": [
+        "Q3464665"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Love Island Australia season 8",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q3046950": {
+    "facts": {
+      "qid": "Q3046950",
+      "p31": [
+        "Q1445650",
+        "Q1197685"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Day of the Vow",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q116796566": {
+    "facts": {
+      "qid": "Q116796566",
+      "p31": [
+        "Q1478437"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "FIFA Intercontinental Cup",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q1392699": {
+    "facts": {
+      "qid": "Q1392699",
+      "p31": [
+        "Q178561"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Battle of Blood River",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q140522774": {
+    "facts": {
+      "qid": "Q140522774",
+      "p31": [
+        "Q62391930"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Miss Earth 2026",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q133843678": {
+    "facts": {
+      "qid": "Q133843678",
+      "p31": [
+        "Q62391930"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Miss Earth 2025",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q4205794": {
+    "facts": {
+      "qid": "Q4205794",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q5"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Miss Earth titleholders",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q238317": {
+    "facts": {
+      "qid": "Q238317",
+      "p31": [
+        "Q58863414"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Miss Earth",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q430178": {
+    "facts": {
+      "qid": "Q430178",
+      "p31": [
+        "Q15632617",
+        "Q1114461",
+        "Q15773347",
+        "Q1569167",
+        "Q15711870",
+        "Q17624054"
+      ],
+      "p106": [
+        "Q1097498",
+        "Q2873500",
+        "Q148401"
+      ],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Doctor Doom",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q140562115": {
+    "facts": {
+      "qid": "Q140562115",
+      "p31": [
+        "Q106677651"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Impeachment trial of Sara Duterte",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q113281347": {
+    "facts": {
+      "qid": "Q113281347",
+      "p31": [
+        "Q24856",
+        "Q431289"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Marvel Cinematic Universe: Phase Six",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q60464931": {
+    "facts": {
+      "qid": "Q60464931",
+      "p31": [
+        "Q15773347",
+        "Q15632617",
+        "Q1569167",
+        "Q14831768"
+      ],
+      "p106": [
+        "Q33231",
+        "Q15360275",
+        "Q315247",
+        "Q3190387"
+      ],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Peter Parker (2002 film series character)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q112122181": {
+    "facts": {
+      "qid": "Q112122181",
+      "p31": [
+        "Q63032896"
+      ],
+      "p106": [],
+      "p360": [
+        "Q95074"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Characters of the Marvel Cinematic Universe: M–Z",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q112975801": {
+    "facts": {
+      "qid": "Q112975801",
+      "p31": [
+        "Q559618"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Multiverse (Marvel Cinematic Universe)",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q66789485": {
+    "facts": {
+      "qid": "Q66789485",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of towns and villages in County Mayo",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q7193601": {
+    "facts": {
+      "qid": "Q7193601",
+      "p31": [
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pike River Coal",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q4071928": {
+    "facts": {
+      "qid": "Q4071928",
+      "p31": [
+        "Q130583773"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cyberattack",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q241": {
+    "facts": {
+      "qid": "Q241",
+      "p31": [
+        "Q112099",
+        "Q3624078",
+        "Q179164",
+        "Q849866",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cuba",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q7952054": {
+    "facts": {
+      "qid": "Q7952054",
+      "p31": [
+        "Q1616075"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "WKYT-TV",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q6820586": {
+    "facts": {
+      "qid": "Q6820586",
+      "p31": [
+        "Q3907564"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Merseyside Police",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q183231": {
+    "facts": {
+      "qid": "Q183231",
+      "p31": [
+        "Q66344",
+        "Q4830453",
+        "Q6500733"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bank of England",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q2876720": {
+    "facts": {
+      "qid": "Q2876720",
+      "p31": [
+        "Q5398426",
+        "Q1358344"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "BBC Breakfast",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q1174892": {
+    "facts": {
+      "qid": "Q1174892",
+      "p31": [
+        "Q13393265"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Sydney Kings",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q25052365": {
+    "facts": {
+      "qid": "Q25052365",
+      "p31": [
+        "Q34442",
+        "Q269949"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lagos–Ibadan Expressway",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q6055890": {
+    "facts": {
+      "qid": "Q6055890",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Funding",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q462058": {
+    "facts": {
+      "qid": "Q462058",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Student loan",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q4783149": {
+    "facts": {
+      "qid": "Q4783149",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q730038"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bank ABC",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q41171": {
+    "facts": {
+      "qid": "Q41171",
+      "p31": [
+        "Q11424100",
+        "Q24034076"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Unemployment",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q19317": {
+    "facts": {
+      "qid": "Q19317",
+      "p31": [
+        "Q34542827"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "FIFA World Cup",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q47913": {
+    "facts": {
+      "qid": "Q47913",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Intelligence agency",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q148": {
+    "facts": {
+      "qid": "Q148",
+      "p31": [
+        "Q3624078",
+        "Q842112",
+        "Q859563",
+        "Q1520223",
+        "Q465613",
+        "Q118365",
+        "Q849866",
+        "Q6256",
+        "Q185145",
+        "Q10711424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "China",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q97368680": {
+    "facts": {
+      "qid": "Q97368680",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Police raid",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q6685052": {
+    "facts": {
+      "qid": "Q6685052",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lotto Max",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q16874635": {
+    "facts": {
+      "qid": "Q16874635",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Traffic police",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q14903716": {
+    "facts": {
+      "qid": "Q14903716",
+      "p31": [
+        "Q1331793",
+        "Q17232649",
+        "Q95155801",
+        "Q35127"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Rappler",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q3961717": {
+    "facts": {
+      "qid": "Q3961717",
+      "p31": [
+        "Q3062294"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Adjournment sine die",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q560319": {
+    "facts": {
+      "qid": "Q560319",
+      "p31": [
+        "Q15056995"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Chengdu J-20",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q76382": {
+    "facts": {
+      "qid": "Q76382",
+      "p31": [
+        "Q7278"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sinn Féin",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q116758847": {
+    "facts": {
+      "qid": "Q116758847",
+      "p31": [
+        "Q4830453",
+        "Q18388277",
+        "Q4887441"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Anthropic",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q120192": {
+    "facts": {
+      "qid": "Q120192",
+      "p31": [
+        "Q269949"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Stuart Highway",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q897": {
+    "facts": {
+      "qid": "Q897",
+      "p31": [
+        "Q11344",
+        "Q1924900",
+        "Q271449"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Gold",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q2609162": {
+    "facts": {
+      "qid": "Q2609162",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q7243180",
+        "Q891723",
+        "Q19967801"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ticketmaster",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q8053845": {
+    "facts": {
+      "qid": "Q8053845",
+      "p31": [
+        "Q104527265",
+        "Q7016510"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Yishun",
+    "checkedAt": "2026-12-17T11:00:24.713Z"
   }
 }
