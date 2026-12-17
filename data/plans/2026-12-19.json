@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-19",
+  "createdAt": "2026-12-17T18:35:42.937Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:43",
+    "14:24",
+    "19:25",
+    "21:06"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-17:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 DeepSeek-V4.1-Flash-1214, a new open AI model from deepseek-ai, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n3,514 likes · 66,827 downloads in the last month · released Dec 12\nWhy it matters: anyone can download it, and its MIT licence allows commercial use.\n\nAlso on the radar:\n• Qwen4-35B-A3B from Qwen (10,271 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "topics": [
+        "deepseek-ai/deepseek-v4.1-flash-1214"
+      ],
+      "comment": "Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-17:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 Qwen4-35B-A3B, a new open AI model from Qwen, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n10,346 likes · 378,565 downloads in the last month · released Dec 3\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nMore today:\n• DeepSeek-V4.1-Flash-1214 from deepseek-ai (3,404 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "topics": [
+        "qwen/qwen4-35b-a3b"
+      ],
+      "comment": "Source: https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-17:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ freefall by walidboulanouar got 22,558 stars on GitHub in its first week.\n\nWhat it is: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\nTopics: ai agent, claude, computer use, desktop agent.\nWritten in Python · Licence: MIT · created Dec 15\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso trending:\n• opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows… (4,011 stars)\n• ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed… (3,666 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/walidboulanouar/freefall",
+      "topics": [
+        "walidboulanouar/freefall"
+      ],
+      "comment": "Source: https://github.com/walidboulanouar/freefall",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-17:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Apple Multiple Products, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nApple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2022-32793 · on CISA's list of actively exploited flaws since Dec 16.\n\nAlso on CISA's list this week:\n• Apple Multiple Products (CVE-2022-26771)\n• Google Chromium (CVE-2024-3157)\n\nSource: the Apple security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://support.apple.com/en-us/HT213345",
+      "topics": [
+        "security alert: apple multiple products flaw under active attack (cve-2022-32793)"
+      ],
+      "comment": "Source: https://support.apple.com/en-us/HT213345\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-17:github:2",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ opensky by saadkamal got 4,011 stars on GitHub in its first week.\n\nWhat it is: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.\nTopics: ai agent, chatgpt, codex, computer use.\nWritten in JavaScript · Licence: MIT · created Dec 14\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso on the radar:\n• freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi… (22,558 stars)\n• ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your own computer, streamed… (3,666 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/saadkamal/opensky",
+      "topics": [
+        "saadkamal/opensky"
+      ],
+      "comment": "Source: https://github.com/saadkamal/opensky",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-17:hn",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 Developers are talking about this: Own Your Phone\n\nFrom ownyourphone.org: \"Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone\"\n1,200+ points and 300+ comments on Hacker News.\n\nMore today:\n• Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving (1,600+ points)\n• The end of Anna's Archive (3,300+ points)\n\nSource: ownyourphone.org (link in the first comment)\n\n#TechUpdateDaily #Tech #Programming",
+      "link": "https://www.ownyourphone.org/",
+      "topics": [
+        "own your phone"
+      ],
+      "comment": "Source: https://www.ownyourphone.org/\nMore: https://news.ycombinator.com/item?id=50925154",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-17:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Next.js 16.5.3 is out (Dec 17).\n\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nMore today:\n• Electron 45.8.1 (Dec 17)\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "topics": [
+        "next.js 16.5.3 released"
+      ],
+      "comment": "Source: https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-19-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
