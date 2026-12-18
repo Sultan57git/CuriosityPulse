@@ -4343,5 +4343,929 @@
     },
     "enwiki": "Yishun",
     "checkedAt": "2026-12-17T11:00:24.713Z"
+  },
+  "Q137571681": {
+    "facts": {
+      "qid": "Q137571681",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Blue Film (2025 film)",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q142116389": {
+    "facts": {
+      "qid": "Q142116389",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "ENE Repeat",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q137441670": {
+    "facts": {
+      "qid": "Q137441670",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Telugu films of 2026",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q23781155": {
+    "facts": {
+      "qid": "Q23781155",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Avengers: Endgame",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q642878": {
+    "facts": {
+      "qid": "Q642878",
+      "p31": [
+        "Q196600",
+        "Q3275581",
+        "Q130371093"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Marvel Cinematic Universe",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q139888204": {
+    "facts": {
+      "qid": "Q139888204",
+      "p31": [
+        "Q3464665"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Survivor 51",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q117476494": {
+    "facts": {
+      "qid": "Q117476494",
+      "p31": [
+        "Q185451",
+        "Q19845316"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Harvest now, decrypt later",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q22017206": {
+    "facts": {
+      "qid": "Q22017206",
+      "p31": [
+        "Q19541",
+        "Q21040941",
+        "Q35127",
+        "Q8513"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Library Genesis",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q136787512": {
+    "facts": {
+      "qid": "Q136787512",
+      "p31": [
+        "Q476068"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Epstein Files Transparency Act",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q11007": {
+    "facts": {
+      "qid": "Q11007",
+      "p31": [
+        "Q110315866"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "House of Lords",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q140736382": {
+    "facts": {
+      "qid": "Q140736382",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Give Me Some Sugah",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q48941": {
+    "facts": {
+      "qid": "Q48941",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Fleetwood Town F.C.",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q172975": {
+    "facts": {
+      "qid": "Q172975",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Departed",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q117662601": {
+    "facts": {
+      "qid": "Q117662601",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Harry Potter (TV series)",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q104863992": {
+    "facts": {
+      "qid": "Q104863992",
+      "p31": [
+        "Q35127",
+        "Q21040941"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Z-Library",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q180279": {
+    "facts": {
+      "qid": "Q180279",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Never Say Never Again",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q14369911": {
+    "facts": {
+      "qid": "Q14369911",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Maps to the Stars",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q2723485": {
+    "facts": {
+      "qid": "Q2723485",
+      "p31": [
+        "Q4164871",
+        "Q17279032"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Vice President of the Philippines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q134786482": {
+    "facts": {
+      "qid": "Q134786482",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of current senators of the Philippines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q928": {
+    "facts": {
+      "qid": "Q928",
+      "p31": [
+        "Q3624078",
+        "Q11815167",
+        "Q6256",
+        "Q112099"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Philippines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q138573253": {
+    "facts": {
+      "qid": "Q138573253",
+      "p31": [
+        "Q480498"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Second impeachment of Sara Duterte",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q1418426": {
+    "facts": {
+      "qid": "Q1418426",
+      "p31": [
+        "Q2570643",
+        "Q110315658"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Senate of the Philippines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q3409759": {
+    "facts": {
+      "qid": "Q3409759",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q5"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of vice presidents of the Philippines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q142706555": {
+    "facts": {
+      "qid": "Q142706555",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2026 Philippine vice presidential confirmation",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q111974081": {
+    "facts": {
+      "qid": "Q111974081",
+      "p31": [
+        "Q7185370",
+        "Q114775014"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2028 Philippine presidential election",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q25045352": {
+    "facts": {
+      "qid": "Q25045352",
+      "p31": [
+        "Q11572907"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Philippine presidential line of succession",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q12969031": {
+    "facts": {
+      "qid": "Q12969031",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Impeachment of Renato Corona",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q138565734": {
+    "facts": {
+      "qid": "Q138565734",
+      "p31": [
+        "Q60589804"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sara Duterte 2028 presidential campaign",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q55629870": {
+    "facts": {
+      "qid": "Q55629870",
+      "p31": [
+        "Q7185370"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2022 Philippine presidential election",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q17003182": {
+    "facts": {
+      "qid": "Q17003182",
+      "p31": [
+        "Q74817647"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Impeachment in the Philippines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q112659489": {
+    "facts": {
+      "qid": "Q112659489",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of senators elected in the 2022 Philippine Senate election",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q6560960": {
+    "facts": {
+      "qid": "Q6560960",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q204632"
+      ],
+      "convicted": false
+    },
+    "enwiki": "List of All-Ireland Senior Football Championship winning captains",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q211165": {
+    "facts": {
+      "qid": "Q211165",
+      "p31": [
+        "Q46970",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Asiana Airlines",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q694489": {
+    "facts": {
+      "qid": "Q694489",
+      "p31": [
+        "Q11424100",
+        "Q101244",
+        "Q130989"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "NEET",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q194166": {
+    "facts": {
+      "qid": "Q194166",
+      "p31": [
+        "Q10541491"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Consortium",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q7283": {
+    "facts": {
+      "qid": "Q7283",
+      "p31": [
+        "Q466439",
+        "Q130583773"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Terrorism",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q25821": {
+    "facts": {
+      "qid": "Q25821",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Television licence",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q6658415": {
+    "facts": {
+      "qid": "Q6658415",
+      "p31": [
+        "Q1110794"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Liverpool Echo",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q48929": {
+    "facts": {
+      "qid": "Q48929",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Burton Albion F.C.",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q2090356": {
+    "facts": {
+      "qid": "Q2090356",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Canada Pension Plan",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q283469": {
+    "facts": {
+      "qid": "Q283469",
+      "p31": [
+        "Q914359",
+        "Q166142",
+        "Q4379965",
+        "Q167270",
+        "Q1343205"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "ICloud",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q886837": {
+    "facts": {
+      "qid": "Q886837",
+      "p31": [
+        "Q55215251"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Blood test",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q133147": {
+    "facts": {
+      "qid": "Q133147",
+      "p31": [
+        "Q16513881",
+        "Q1133563",
+        "Q131743524"
+      ],
+      "p106": [
+        "Q849424"
+      ],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Loki",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q852033": {
+    "facts": {
+      "qid": "Q852033",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Perth Glory FC",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q1165897": {
+    "facts": {
+      "qid": "Q1165897",
+      "p31": [
+        "Q62024532"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "You",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q141781287": {
+    "facts": {
+      "qid": "Q141781287",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Udta Teer",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q62955": {
+    "facts": {
+      "qid": "Q62955",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Import",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q18161750": {
+    "facts": {
+      "qid": "Q18161750",
+      "p31": [
+        "Q46970"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Air Peace",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q34754": {
+    "facts": {
+      "qid": "Q34754",
+      "p31": [
+        "Q10711424",
+        "Q7270",
+        "Q6256",
+        "Q1179466"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Somaliland",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q37726": {
+    "facts": {
+      "qid": "Q37726",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Army",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q618520": {
+    "facts": {
+      "qid": "Q618520",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "FC Midtjylland",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q81888": {
+    "facts": {
+      "qid": "Q81888",
+      "p31": [
+        "Q476028",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "AFC Ajax",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q192641": {
+    "facts": {
+      "qid": "Q192641",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Trabzonspor",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q4035606": {
+    "facts": {
+      "qid": "Q4035606",
+      "p31": [
+        "Q46970"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "CemAir",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q330143": {
+    "facts": {
+      "qid": "Q330143",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Sydney FC",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q1576076": {
+    "facts": {
+      "qid": "Q1576076",
+      "p31": [
+        "Q3957"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kempton Park, Gauteng",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q34442": {
+    "facts": {
+      "qid": "Q34442",
+      "p31": [
+        "Q123035442"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Road",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q1420": {
+    "facts": {
+      "qid": "Q1420",
+      "p31": [
+        "Q140172580",
+        "Q140424465"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Car",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q42501": {
+    "facts": {
+      "qid": "Q42501",
+      "p31": [
+        "Q112234259",
+        "Q137424905",
+        "Q135412187"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Fuel",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q2652980": {
+    "facts": {
+      "qid": "Q2652980",
+      "p31": [
+        "Q537127",
+        "Q1210334",
+        "Q6752690",
+        "Q65045238"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Crimean Bridge",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q39804": {
+    "facts": {
+      "qid": "Q39804",
+      "p31": [
+        "Q2235308"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cruise ship",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q1595242": {
+    "facts": {
+      "qid": "Q1595242",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Car chase",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q3510521": {
+    "facts": {
+      "qid": "Q3510521",
+      "p31": [
+        "Q268592",
+        "Q11862829",
+        "Q96264607",
+        "Q3958441"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Computer security",
+    "checkedAt": "2026-12-18T10:37:20.848Z"
   }
 }
