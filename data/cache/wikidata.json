@@ -5267,5 +5267,543 @@
     },
     "enwiki": "Computer security",
     "checkedAt": "2026-12-18T10:37:20.848Z"
+  },
+  "Q141986171": {
+    "facts": {
+      "qid": "Q141986171",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Golmaal 5",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q392108": {
+    "facts": {
+      "qid": "Q392108",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q11424"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of highest-grossing films",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q6974841": {
+    "facts": {
+      "qid": "Q6974841",
+      "p31": [
+        "Q4830453",
+        "Q6881511"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "National Payments Corporation of India",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q7894536": {
+    "facts": {
+      "qid": "Q7894536",
+      "p31": [
+        "Q3918",
+        "Q23002052"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "University Canada West",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q313874": {
+    "facts": {
+      "qid": "Q313874",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Black Dahlia (film)",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q204398": {
+    "facts": {
+      "qid": "Q204398",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Octopussy",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q126722991": {
+    "facts": {
+      "qid": "Q126722991",
+      "p31": [
+        "Q202866"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ray Gunn",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q124848369": {
+    "facts": {
+      "qid": "Q124848369",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Accountant 2",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q60520993": {
+    "facts": {
+      "qid": "Q60520993",
+      "p31": [
+        "Q1254874"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Star Sports (India)",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q44167": {
+    "facts": {
+      "qid": "Q44167",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Engine",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q89": {
+    "facts": {
+      "qid": "Q89",
+      "p31": [
+        "Q140646522"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Apple",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q19798734": {
+    "facts": {
+      "qid": "Q19798734",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Stranger Things",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q98168667": {
+    "facts": {
+      "qid": "Q98168667",
+      "p31": [
+        "Q22999537"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "SpaceX launch vehicles",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q193701": {
+    "facts": {
+      "qid": "Q193701",
+      "p31": [
+        "Q936518",
+        "Q11753232",
+        "Q4830453",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "SpaceX",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q254650": {
+    "facts": {
+      "qid": "Q254650",
+      "p31": [
+        "Q18674739",
+        "Q77115",
+        "Q1076486",
+        "Q511355",
+        "Q24354"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q7291",
+        "Q192431",
+        "Q131471"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Alexandra Palace",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q929872": {
+    "facts": {
+      "qid": "Q929872",
+      "p31": [
+        "Q946499"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Royal Caribbean International",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q43015": {
+    "facts": {
+      "qid": "Q43015",
+      "p31": [
+        "Q11862829",
+        "Q4671286",
+        "Q1474521",
+        "Q1047113",
+        "Q2267705",
+        "Q627436"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Finance",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q2118845": {
+    "facts": {
+      "qid": "Q2118845",
+      "p31": [
+        "Q29043181",
+        "Q13136",
+        "Q39835986"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Cricinfo",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q1877236": {
+    "facts": {
+      "qid": "Q1877236",
+      "p31": [
+        "Q1002697"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "News Today",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q577305": {
+    "facts": {
+      "qid": "Q577305",
+      "p31": [
+        "Q163740"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Opération Nez rouge",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q3567556": {
+    "facts": {
+      "qid": "Q3567556",
+      "p31": [
+        "Q15221215"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q10962"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Wests Tigers",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q4951733": {
+    "facts": {
+      "qid": "Q4951733",
+      "p31": [
+        "Q114608872"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Boxing Day Test",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q64584978": {
+    "facts": {
+      "qid": "Q64584978",
+      "p31": [
+        "Q5398426",
+        "Q526877"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Emily in Paris",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q13479982": {
+    "facts": {
+      "qid": "Q13479982",
+      "p31": [
+        "Q137552198"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cryptocurrency",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q1166": {
+    "facts": {
+      "qid": "Q1166",
+      "p31": [
+        "Q35657"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Michigan",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q329777": {
+    "facts": {
+      "qid": "Q329777",
+      "p31": [
+        "Q2135465"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Appeal",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q244156": {
+    "facts": {
+      "qid": "Q244156",
+      "p31": [
+        "Q813912"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Traffic congestion",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q3887": {
+    "facts": {
+      "qid": "Q3887",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Solar eclipse",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q1147899": {
+    "facts": {
+      "qid": "Q1147899",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Road safety",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q7250572": {
+    "facts": {
+      "qid": "Q7250572",
+      "p31": [
+        "Q4164871"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Prosecutor of the International Criminal Court",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q865": {
+    "facts": {
+      "qid": "Q865",
+      "p31": [
+        "Q112099",
+        "Q6501447",
+        "Q3624078",
+        "Q10711424",
+        "Q16562419",
+        "Q25449457"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Taiwan",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q4040441": {
+    "facts": {
+      "qid": "Q4040441",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Harvey Norman",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q1394865": {
+    "facts": {
+      "qid": "Q1394865",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Wrong-way driving",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q151472": {
+    "facts": {
+      "qid": "Q151472",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q11424"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of James Bond films",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q2113897": {
+    "facts": {
+      "qid": "Q2113897",
+      "p31": [
+        "Q15303456",
+        "Q1154710",
+        "Q483110"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5849"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Forsyth Barr Stadium",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q139939406": {
+    "facts": {
+      "qid": "Q139939406",
+      "p31": [
+        "Q16155280"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Infinity Vision",
+    "checkedAt": "2026-12-19T10:07:01.789Z"
   }
 }
