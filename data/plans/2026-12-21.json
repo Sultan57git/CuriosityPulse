@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-21",
+  "createdAt": "2026-12-20T16:58:41.860Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:35",
+    "14:12",
+    "19:30",
+    "21:14"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-20:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 DeepSeek-V4.1-Flash-1214, a new open AI model from deepseek-ai, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n4,228 likes · 121,760 downloads in the last month · released Dec 12\nWhy it matters: anyone can download it, and its MIT licence allows commercial use.\n\nAlso on the radar:\n• NemoChonk-Nano-95B-A7B-Preview from mistralai (1,831 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "topics": [
+        "deepseek-ai/deepseek-v4.1-flash-1214"
+      ],
+      "comment": "Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-21-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-20:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 NemoChonk-Nano-95B-A7B-Preview, a new AI model from mistralai, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n1,892 likes · 20,465 downloads in the last month · released Dec 16\nLicence: other. Check its terms before using it in a product.\n\nMore today:\n• DeepSeek-V4.1-Flash-1214 from deepseek-ai (4,163 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "topics": [
+        "mistralai/nemochonk-nano-95b-a7b-preview"
+      ],
+      "comment": "Source: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-21-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-20:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ freefall by walidboulanouar got 34,839 stars on GitHub in its first week.\n\nWhat it is: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\nTopics: ai agent, claude, computer use, desktop agent.\nWritten in Python · Licence: MIT · created Dec 15\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso trending:\n• NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio beco… (6,478 stars)\n• opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows… (6,358 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/walidboulanouar/freefall",
+      "topics": [
+        "walidboulanouar/freefall"
+      ],
+      "comment": "Source: https://github.com/walidboulanouar/freefall",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-21-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-20:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Acronis Backup, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nAcronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-152070 · on CISA's list of actively exploited flaws since Dec 18.\n\nAlso on CISA's list this week:\n• Acronis Backup (CVE-2026-152079)\n• Mitel MiCollab (CVE-2026-146888)\n\nSource: the Acronis security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://security-advisory.acronis.com/advisories/SEC-12765",
+      "topics": [
+        "security alert: acronis backup flaw under active attack (cve-2026-152070)"
+      ],
+      "comment": "Source: https://security-advisory.acronis.com/advisories/SEC-12765\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-21-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-20:github:2",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ NoModem by jonathanmuller got 6,478 stars on GitHub in its first week.\n\nWhat it is: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.\nWritten in C · Licence: AGPL-3.0 · created Dec 17\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso on the radar:\n• freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi… (34,839 stars)\n• opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows… (6,358 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "topics": [
+        "jonathanmuller/nomodem"
+      ],
+      "comment": "Source: https://github.com/jonathanmuller/NoModem",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-21-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-20:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Linux Kernel 7.3.10 is out (Dec 19).\n\nFrom the release notes: \"Summary of the changes and new features merged in the Linux kernel during the 7.3 development cycle\"\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nMore today:\n• Vue 3.5.48 (Dec 18)\n\nSource: kernelnewbies.org (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://kernelnewbies.org/Linux_7.3",
+      "topics": [
+        "linux kernel 7.3.10 released"
+      ],
+      "comment": "Source: https://kernelnewbies.org/Linux_7.3",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-21-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
