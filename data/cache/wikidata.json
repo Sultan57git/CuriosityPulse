@@ -5805,5 +5805,660 @@
     },
     "enwiki": "Infinity Vision",
     "checkedAt": "2026-12-19T10:07:01.789Z"
+  },
+  "Q142785496": {
+    "facts": {
+      "qid": "Q142785496",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Love Bite (2026 film)",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q140451360": {
+    "facts": {
+      "qid": "Q140451360",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sathyavan Savithiri",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q5577884": {
+    "facts": {
+      "qid": "Q5577884",
+      "p31": [
+        "Q184511"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Going postal",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q3632326": {
+    "facts": {
+      "qid": "Q3632326",
+      "p31": [
+        "Q17156793",
+        "Q18558301"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41323"
+      ],
+      "convicted": false
+    },
+    "enwiki": "BYU Cougars football",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q8070684": {
+    "facts": {
+      "qid": "Q8070684",
+      "p31": [
+        "Q5398426",
+        "Q15416"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Strictly Come Dancing",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q6578292": {
+    "facts": {
+      "qid": "Q6578292",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "List of players who have scored 10,000 or more runs in Test cricket",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q196107": {
+    "facts": {
+      "qid": "Q196107",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Vancouver Whitecaps FC",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q577698": {
+    "facts": {
+      "qid": "Q577698",
+      "p31": [
+        "Q500834",
+        "Q18608583"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "MLS Cup",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q18543": {
+    "facts": {
+      "qid": "Q18543",
+      "p31": [
+        "Q15991303",
+        "Q4830453",
+        "Q15991290"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Major League Soccer",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q6577307": {
+    "facts": {
+      "qid": "Q6577307",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q12166442"
+      ],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "List of MLS Cup finals",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q309095": {
+    "facts": {
+      "qid": "Q309095",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "New England Revolution",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q332368": {
+    "facts": {
+      "qid": "Q332368",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "A View to a Kill",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q1409039": {
+    "facts": {
+      "qid": "Q1409039",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Wiggles",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q117085614": {
+    "facts": {
+      "qid": "Q117085614",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "One Battle After Another",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q776302": {
+    "facts": {
+      "qid": "Q776302",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sister Act",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q7863619": {
+    "facts": {
+      "qid": "Q7863619",
+      "p31": [
+        "Q623109"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "UAAP basketball championships",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q122973689": {
+    "facts": {
+      "qid": "Q122973689",
+      "p31": [
+        "Q18558301"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "UP Fighting Maroons men's basketball",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q140662157": {
+    "facts": {
+      "qid": "Q140662157",
+      "p31": [
+        "Q27020041"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "UAAP Season 89 basketball tournaments",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q113244935": {
+    "facts": {
+      "qid": "Q113244935",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Spider-Man: Brand New Day",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q11317814": {
+    "facts": {
+      "qid": "Q11317814",
+      "p31": [
+        "Q3001412",
+        "Q18608583"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cheltenham Gold Cup",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q2507750": {
+    "facts": {
+      "qid": "Q2507750",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Weather warning",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q104835861": {
+    "facts": {
+      "qid": "Q104835861",
+      "p31": [
+        "Q618779"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Earthshot Prize",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q22687": {
+    "facts": {
+      "qid": "Q22687",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bank",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q5887360": {
+    "facts": {
+      "qid": "Q5887360",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Guardians of the Galaxy (film)",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q235113": {
+    "facts": {
+      "qid": "Q235113",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Angel",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q9030478": {
+    "facts": {
+      "qid": "Q9030478",
+      "p31": [
+        "Q15416"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "La Voix",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q87816991": {
+    "facts": {
+      "qid": "Q87816991",
+      "p31": [
+        "Q196600"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mission: Impossible",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q40357": {
+    "facts": {
+      "qid": "Q40357",
+      "p31": [
+        "Q137863866"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Prison",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q732929": {
+    "facts": {
+      "qid": "Q732929",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Newcastle Jets FC",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q30684088": {
+    "facts": {
+      "qid": "Q30684088",
+      "p31": [
+        "Q196600"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Jumanji",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q801": {
+    "facts": {
+      "qid": "Q801",
+      "p31": [
+        "Q51576574",
+        "Q6256",
+        "Q82794",
+        "Q3624078",
+        "Q10711424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Israel",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q3741338": {
+    "facts": {
+      "qid": "Q3741338",
+      "p31": [
+        "Q58973026"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5849"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Kenya Rugby Union",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q65080072": {
+    "facts": {
+      "qid": "Q65080072",
+      "p31": [
+        "Q486972"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mau Summit",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q30061488": {
+    "facts": {
+      "qid": "Q30061488",
+      "p31": [
+        "Q34493"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Boda boda",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q131288": {
+    "facts": {
+      "qid": "Q131288",
+      "p31": [
+        "Q1914636"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Immigration",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q12725": {
+    "facts": {
+      "qid": "Q12725",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Electricity",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q131327": {
+    "facts": {
+      "qid": "Q131327",
+      "p31": [
+        "Q11424100",
+        "Q24034076"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Homelessness",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q847": {
+    "facts": {
+      "qid": "Q847",
+      "p31": [
+        "Q31629",
+        "Q47728"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Tennis",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q2429503": {
+    "facts": {
+      "qid": "Q2429503",
+      "p31": [
+        "Q4438121"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q204632",
+        "Q213711"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Cork GAA",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q2380335": {
+    "facts": {
+      "qid": "Q2380335",
+      "p31": [
+        "Q11613868",
+        "Q125092269"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Airstrike",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q580750": {
+    "facts": {
+      "qid": "Q580750",
+      "p31": [
+        "Q1188986",
+        "Q1914636"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Conscription",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q179057": {
+    "facts": {
+      "qid": "Q179057",
+      "p31": [
+        "Q1931388",
+        "Q171558",
+        "Q2245405"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Explosion",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q7561": {
+    "facts": {
+      "qid": "Q7561",
+      "p31": [
+        "Q118733587"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Snow",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
+  },
+  "Q1197548": {
+    "facts": {
+      "qid": "Q1197548",
+      "p31": [
+        "Q4830453",
+        "Q1389311",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Micron Technology",
+    "checkedAt": "2026-12-20T10:12:41.096Z"
   }
 }

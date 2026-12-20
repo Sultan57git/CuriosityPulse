@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "drafts": [
     {
-      "id": "2026-12-19:reading",
-      "date": "2026-12-19",
+      "id": "2026-12-20:reading",
+      "date": "2026-12-20",
       "type": "reading",
-      "title": "📖 What the United States is reading on Wikipedia (18 Dec 2026)",
-      "text": "📖 What the United States is reading on Wikipedia (18 Dec 2026)\n\n1. Avengers: Secret Wars (about 100,000 views)\n2. Harvest now, decrypt later (about 67,000 views)\n3. Howard Lutnick (about 66,000 views)\n4. Ah Meng (about 47,000 views)\n5. Secret Wars (about 31,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
-      "link": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
+      "title": "📖 What the United Kingdom is reading on Wikipedia (19 Dec 2026)",
+      "text": "📖 What the United Kingdom is reading on Wikipedia (19 Dec 2026)\n\n1. Mark Karmalita (about 72,000 views)\n2. John Nellis (about 65,000 views)\n3. Katya Jones (about 54,000 views)\n4. Kai Widdrington (about 39,000 views)\n5. Chris Smith, Baron Smith of Finsbury (about 24,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Mark_Karmalita\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
+      "link": "https://en.wikipedia.org/wiki/Mark_Karmalita",
       "topics": [
-        "Q113244842",
-        "Q117476494",
-        "Q16194176",
-        "Q4264181",
-        "Q472166"
+        "Q140919713",
+        "Q141045174",
+        "Q26923537",
+        "Q60048851",
+        "Q333264"
       ],
       "items": [
         {
-          "title": "Avengers: Secret Wars",
-          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-          "detail": "about 100,000 views",
-          "value": 101200,
-          "qid": "Q113244842",
+          "title": "Mark Karmalita",
+          "url": "https://en.wikipedia.org/wiki/Mark_Karmalita",
+          "detail": "about 72,000 views",
+          "value": 71600,
+          "qid": "Q140919713",
           "sport": false
         },
         {
-          "title": "Harvest now, decrypt later",
-          "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
-          "detail": "about 67,000 views",
-          "value": 66500,
-          "qid": "Q117476494",
+          "title": "John Nellis",
+          "url": "https://en.wikipedia.org/wiki/John_Nellis",
+          "detail": "about 65,000 views",
+          "value": 65100,
+          "qid": "Q141045174",
           "sport": false
         },
         {
-          "title": "Howard Lutnick",
-          "url": "https://en.wikipedia.org/wiki/Howard_Lutnick",
-          "detail": "about 66,000 views",
-          "value": 66400,
-          "qid": "Q16194176",
+          "title": "Katya Jones",
+          "url": "https://en.wikipedia.org/wiki/Katya_Jones",
+          "detail": "about 54,000 views",
+          "value": 53900,
+          "qid": "Q26923537",
           "sport": false
         },
         {
-          "title": "Ah Meng",
-          "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-          "detail": "about 47,000 views",
-          "value": 46700,
-          "qid": "Q4264181",
+          "title": "Kai Widdrington",
+          "url": "https://en.wikipedia.org/wiki/Kai_Widdrington",
+          "detail": "about 39,000 views",
+          "value": 39400,
+          "qid": "Q60048851",
           "sport": false
         },
         {
-          "title": "Secret Wars",
-          "url": "https://en.wikipedia.org/wiki/Secret_Wars",
-          "detail": "about 31,000 views",
-          "value": 30700,
-          "qid": "Q472166",
+          "title": "Chris Smith, Baron Smith of Finsbury",
+          "url": "https://en.wikipedia.org/wiki/Chris_Smith%2C_Baron_Smith_of_Finsbury",
+          "detail": "about 24,000 views",
+          "value": 24400,
+          "qid": "Q333264",
           "sport": false
         }
       ],
@@ -64,54 +64,46 @@
       ]
     },
     {
-      "id": "2026-12-19:searching",
-      "date": "2026-12-19",
+      "id": "2026-12-20:searching",
+      "date": "2026-12-20",
       "type": "searching",
-      "title": "🔎 What the United Kingdom searched on 19 Dec 2026",
-      "text": "🔎 What the United Kingdom searched on 19 Dec 2026\n\n1. Kusal Mendis (100+ searches)\n2. Alexandra Palace (100+ searches)\n3. Royal Caribbean International (100+ searches)\n4. Finance (200+ searches)\n5. Princess Eugenie (100+ searches)\n\nRead more: https://trends.google.com/trending?geo=GB\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
+      "title": "🔎 What the United Kingdom searched on 20 Dec 2026",
+      "text": "🔎 What the United Kingdom searched on 20 Dec 2026\n\n1. Haissem Hassan (100+ searches)\n2. Jofra Archer (200+ searches)\n3. Howard Webb (200+ searches)\n4. Sonny Baker (5000+ searches)\n\nRead more: https://trends.google.com/trending?geo=GB\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
       "link": "https://trends.google.com/trending?geo=GB",
       "topics": [
-        "Q20745045",
-        "Q254650",
-        "Q929872",
-        "Q43015",
-        "Q165709"
+        "Q58303188",
+        "Q25714029",
+        "Q187480",
+        "Q107641119"
       ],
       "items": [
         {
-          "title": "Kusal Mendis",
+          "title": "Haissem Hassan",
           "url": "https://trends.google.com/trending?geo=GB",
           "detail": "100+ searches",
-          "qid": "Q20745045",
+          "qid": "Q58303188",
           "sport": true
         },
         {
-          "title": "Alexandra Palace",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q254650",
-          "sport": true
-        },
-        {
-          "title": "Royal Caribbean International",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q929872",
-          "sport": false
-        },
-        {
-          "title": "Finance",
+          "title": "Jofra Archer",
           "url": "https://trends.google.com/trending?geo=GB",
           "detail": "200+ searches",
-          "qid": "Q43015",
-          "sport": false
+          "qid": "Q25714029",
+          "sport": true
         },
         {
-          "title": "Princess Eugenie",
+          "title": "Howard Webb",
           "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q165709",
-          "sport": false
+          "detail": "200+ searches",
+          "qid": "Q187480",
+          "sport": true
+        },
+        {
+          "title": "Sonny Baker",
+          "url": "https://trends.google.com/trending?geo=GB",
+          "detail": "5000+ searches",
+          "qid": "Q107641119",
+          "sport": true
         }
       ],
       "credit": "Data source: Google Trends (trends.google.com)",
@@ -121,58 +113,58 @@
       ]
     },
     {
-      "id": "2026-12-19:sport",
-      "date": "2026-12-19",
+      "id": "2026-12-20:sport",
+      "date": "2026-12-20",
       "type": "sport",
       "title": "⚽ Trending in sports",
-      "text": "⚽ Trending in sports\n\n1. Roberto Martínez (about 45,000 views)\n2. Tommy Tuberville (about 45,000 views)\n3. Brock Purdy (about 31,000 views)\n4. Tommy Castellanos (about 29,000 views)\n5. Ranulph Fiennes (about 30,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Sports #Trending",
-      "link": "https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez",
+      "text": "⚽ Trending in sports\n\n1. Bear Bachmeier (about 93,000 views)\n2. Kirk Ferentz (about 78,000 views)\n3. Kalani Sitake (about 73,000 views)\n4. Josh Heupel (about 35,000 views)\n5. John McEntee (political aide) (about 34,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Bear_Bachmeier\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Sports #Trending",
+      "link": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
       "topics": [
-        "Q357994",
-        "Q7819948",
-        "Q71605297",
-        "Q122636578",
-        "Q1331624"
+        "Q135230942",
+        "Q6415427",
+        "Q6350585",
+        "Q6288980",
+        "Q28741861"
       ],
       "items": [
         {
-          "title": "Roberto Martínez",
-          "url": "https://en.wikipedia.org/wiki/Roberto_Mart%C3%ADnez",
-          "detail": "about 45,000 views",
-          "value": 45200,
-          "qid": "Q357994",
+          "title": "Bear Bachmeier",
+          "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
+          "detail": "about 93,000 views",
+          "value": 92800,
+          "qid": "Q135230942",
           "sport": true
         },
         {
-          "title": "Tommy Tuberville",
-          "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville",
-          "detail": "about 45,000 views",
-          "value": 44800,
-          "qid": "Q7819948",
+          "title": "Kirk Ferentz",
+          "url": "https://en.wikipedia.org/wiki/Kirk_Ferentz",
+          "detail": "about 78,000 views",
+          "value": 77900,
+          "qid": "Q6415427",
           "sport": true
         },
         {
-          "title": "Brock Purdy",
-          "url": "https://en.wikipedia.org/wiki/Brock_Purdy",
-          "detail": "about 31,000 views",
-          "value": 31200,
-          "qid": "Q71605297",
+          "title": "Kalani Sitake",
+          "url": "https://en.wikipedia.org/wiki/Kalani_Sitake",
+          "detail": "about 73,000 views",
+          "value": 73000,
+          "qid": "Q6350585",
           "sport": true
         },
         {
-          "title": "Tommy Castellanos",
-          "url": "https://en.wikipedia.org/wiki/Tommy_Castellanos",
-          "detail": "about 29,000 views",
-          "value": 28900,
-          "qid": "Q122636578",
+          "title": "Josh Heupel",
+          "url": "https://en.wikipedia.org/wiki/Josh_Heupel",
+          "detail": "about 35,000 views",
+          "value": 35000,
+          "qid": "Q6288980",
           "sport": true
         },
         {
-          "title": "Ranulph Fiennes",
-          "url": "https://en.wikipedia.org/wiki/Ranulph_Fiennes",
-          "detail": "about 30,000 views",
-          "value": 30300,
-          "qid": "Q1331624",
+          "title": "John McEntee (political aide)",
+          "url": "https://en.wikipedia.org/wiki/John_McEntee_(political_aide)",
+          "detail": "about 34,000 views",
+          "value": 33600,
+          "qid": "Q28741861",
           "sport": true
         }
       ],
@@ -183,14 +175,14 @@
       ]
     },
     {
-      "id": "2026-12-19:research",
-      "date": "2026-12-19",
+      "id": "2026-12-20:research",
+      "date": "2026-12-20",
       "type": "research",
       "title": "🔬 New in science",
-      "text": "🔬 New in science\n\n1. AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks (342 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (730 citations already)\n3. Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation (637 citations already)\n4. Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring (submitted 2026-12-17)\n5. On Post-Hoc Dimensionality Reduction of Text Embeddings (submitted 2026-12-17)\n\nRead more: https://arxiv.org/abs/2612.23279\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
-      "link": "https://arxiv.org/abs/2612.23279",
+      "text": "🔬 New in science\n\n1. ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments (83 upvotes on Hugging Face Papers)\n2. Difference-in-Differences with a Continuous Treatment (731 citations already)\n3. Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation (638 citations already)\n4. Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring (submitted 2026-12-17)\n5. On Post-Hoc Dimensionality Reduction of Text Embeddings (submitted 2026-12-17)\n\nRead more: https://arxiv.org/abs/2612.28817\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
+      "link": "https://arxiv.org/abs/2612.28817",
       "topics": [
-        "aasist4: a large-scale study of speech deepfake detection across foundation models, data and benchmarks",
+        "arc-agi-3d: benchmarking task execution from abstract goals in simulated 3d environments",
         "difference-in-differences with a continuous treatment",
         "automated machine learning: from model-centric optimization to ai workflow automation",
         "accelerating video world models at the edge via defect-adaptive reanchoring",
@@ -198,22 +190,22 @@
       ],
       "items": [
         {
-          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-          "url": "https://arxiv.org/abs/2612.23279",
-          "detail": "342 upvotes on Hugging Face Papers",
-          "value": 342
+          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "url": "https://arxiv.org/abs/2612.28817",
+          "detail": "83 upvotes on Hugging Face Papers",
+          "value": 83
         },
         {
           "title": "Difference-in-Differences with a Continuous Treatment",
           "url": "https://doi.org/10.1257/aer.20240137",
-          "detail": "730 citations already",
-          "value": 730
+          "detail": "731 citations already",
+          "value": 731
         },
         {
           "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
           "url": "https://doi.org/10.1145/3874850",
-          "detail": "637 citations already",
-          "value": 637
+          "detail": "638 citations already",
+          "value": 638
         },
         {
           "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
@@ -233,51 +225,51 @@
       ]
     },
     {
-      "id": "2026-12-19:ai",
-      "date": "2026-12-19",
+      "id": "2026-12-20:ai",
+      "date": "2026-12-20",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Trending in AI\n\n1. deepseek-ai/DeepSeek-V4.1-Flash-1214 (3,913 likes)\n2. mistralai/NemoChonk-Nano-95B-A7B-Preview (1,558 likes)\n3. AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks (342 upvotes on Hugging Face Papers)\n4. ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments (75 upvotes on Hugging Face Papers)\n5. AI app harness-hub/harness-leaderboard (921 likes)\n\nRead more: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "text": "🤖 Trending in AI\n\n1. deepseek-ai/DeepSeek-V4.1-Flash-1214 (4,163 likes)\n2. mistralai/NemoChonk-Nano-95B-A7B-Preview (1,831 likes)\n3. ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments (83 upvotes on Hugging Face Papers)\n4. AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks (81 upvotes on Hugging Face Papers)\n5. AI app harness-hub/harness-leaderboard (930 likes)\n\nRead more: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "topics": [
         "deepseek-ai/deepseek-v4.1-flash-1214",
         "mistralai/nemochonk-nano-95b-a7b-preview",
-        "aasist4: a large-scale study of speech deepfake detection across foundation models, data and benchmarks",
         "arc-agi-3d: benchmarking task execution from abstract goals in simulated 3d environments",
+        "aasist4: a large-scale study of speech deepfake detection across foundation models, data and benchmarks",
         "ai app harness-hub/harness-leaderboard"
       ],
       "items": [
         {
           "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "detail": "3,913 likes · 90,338 downloads",
-          "value": 3913,
-          "summary": "DeepSeek-V4.1-Flash-1214 is an AI model for understanding images and text, published by deepseek-ai on Hugging Face, where 3,913 people have liked it."
+          "detail": "4,163 likes · 110,420 downloads",
+          "value": 4163,
+          "summary": "DeepSeek-V4.1-Flash-1214 is an AI model for understanding images and text, published by deepseek-ai on Hugging Face, where 4,163 people have liked it."
         },
         {
           "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
           "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-          "detail": "1,558 likes · 6,081 downloads",
-          "value": 1558,
-          "summary": "NemoChonk-Nano-95B-A7B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 1,558 people have liked it."
-        },
-        {
-          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-          "url": "https://arxiv.org/abs/2612.23279",
-          "detail": "342 upvotes on Hugging Face Papers",
-          "value": 342
+          "detail": "1,831 likes · 15,516 downloads",
+          "value": 1831,
+          "summary": "NemoChonk-Nano-95B-A7B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 1,831 people have liked it."
         },
         {
           "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
           "url": "https://arxiv.org/abs/2612.28817",
-          "detail": "75 upvotes on Hugging Face Papers",
-          "value": 75
+          "detail": "83 upvotes on Hugging Face Papers",
+          "value": 83
+        },
+        {
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "url": "https://arxiv.org/abs/2612.23279",
+          "detail": "81 upvotes on Hugging Face Papers",
+          "value": 81
         },
         {
           "title": "AI app harness-hub/harness-leaderboard",
           "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-          "detail": "921 likes",
-          "value": 127
+          "detail": "930 likes",
+          "value": 135
         }
       ],
       "credit": "Data: Hugging Face · Hugging Face Papers",
@@ -288,28 +280,28 @@
       ]
     },
     {
-      "id": "2026-12-19:github",
-      "date": "2026-12-19",
+      "id": "2026-12-20:github",
+      "date": "2026-12-20",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ Rising on GitHub this week\n\n1. walidboulanouar/freefall (31,977 stars)\n2. anthropics/rattle (14,459 stars)\n3. saadkamal/opensky (5,913 stars)\n4. lymvista/DeskDive (3,680 stars)\n5. jonathanmuller/NoModem (3,443 stars)\n\nRead more: https://github.com/walidboulanouar/freefall\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
+      "text": "⭐ Rising on GitHub this week\n\n1. walidboulanouar/freefall (34,839 stars)\n2. anthropics/rattle (22,871 stars)\n3. jonathanmuller/NoModem (6,478 stars)\n4. saadkamal/opensky (6,358 stars)\n5. the-shop/mitnc (5,938 stars)\n\nRead more: https://github.com/walidboulanouar/freefall\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
       "link": "https://github.com/walidboulanouar/freefall",
       "topics": [
         "walidboulanouar/freefall",
         "anthropics/rattle",
+        "jonathanmuller/nomodem",
         "saadkamal/opensky",
-        "lymvista/deskdive",
-        "jonathanmuller/nomodem"
+        "the-shop/mitnc"
       ],
       "items": [
         {
           "title": "walidboulanouar/freefall",
           "url": "https://github.com/walidboulanouar/freefall",
-          "detail": "31,977 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-          "value": 31977,
+          "detail": "34,839 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+          "value": 34839,
           "summary": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "facts": {
-            "stars": "31977",
+            "stars": "34839",
             "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
             "language": "Python",
             "license": "MIT",
@@ -320,10 +312,10 @@
         {
           "title": "anthropics/rattle",
           "url": "https://github.com/anthropics/rattle",
-          "detail": "14,459 stars",
-          "value": 14459,
+          "detail": "22,871 stars",
+          "value": 22871,
           "facts": {
-            "stars": "14459",
+            "stars": "22871",
             "description": "",
             "language": "Rust",
             "license": "Apache-2.0",
@@ -332,13 +324,28 @@
           }
         },
         {
+          "title": "jonathanmuller/NoModem",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "detail": "6,478 stars · LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho",
+          "value": 6478,
+          "summary": "NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+          "facts": {
+            "stars": "6478",
+            "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+            "language": "C",
+            "license": "AGPL-3.0",
+            "created": "2026-12-17T08:51:46Z",
+            "topics": ""
+          }
+        },
+        {
           "title": "saadkamal/opensky",
           "url": "https://github.com/saadkamal/opensky",
-          "detail": "5,913 stars · The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto",
-          "value": 5913,
+          "detail": "6,358 stars · The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto",
+          "value": 6358,
           "summary": "opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "facts": {
-            "stars": "5913",
+            "stars": "6358",
             "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
             "language": "JavaScript",
             "license": "MIT",
@@ -347,32 +354,17 @@
           }
         },
         {
-          "title": "lymvista/DeskDive",
-          "url": "https://github.com/lymvista/DeskDive",
-          "detail": "3,680 stars · Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, Dee",
-          "value": 3680,
-          "summary": "DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+          "title": "the-shop/mitnc",
+          "url": "https://github.com/the-shop/mitnc",
+          "detail": "5,938 stars · MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "value": 5938,
+          "summary": "mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC.",
           "facts": {
-            "stars": "3680",
-            "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-            "language": "Rust",
-            "license": "Apache-2.0",
-            "created": "2026-12-15T09:45:49Z",
-            "topics": "codex,computer-use,computer-use-agent,deepseek,desktop-agent,desktop-automation,gemini-live,gui-agent,linux,macos,mcp,ollama,openai-skydive,rust,skydive,skydive-alternative,voice-control,windows"
-          }
-        },
-        {
-          "title": "jonathanmuller/NoModem",
-          "url": "https://github.com/jonathanmuller/NoModem",
-          "detail": "3,443 stars · LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho",
-          "value": 3443,
-          "summary": "NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-          "facts": {
-            "stars": "3443",
-            "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-            "language": "C",
-            "license": "AGPL-3.0",
-            "created": "2026-12-17T08:51:46Z",
+            "stars": "5938",
+            "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+            "language": "",
+            "license": "",
+            "created": "2026-12-19T13:24:49Z",
             "topics": ""
           }
         }
@@ -385,55 +377,55 @@
       ]
     },
     {
-      "id": "2026-12-19:launches",
-      "date": "2026-12-19",
+      "id": "2026-12-20:launches",
+      "date": "2026-12-20",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 New tech launches\n\n1. Ginnel\n2. Once UI 3.x\n3. NeedleVox\n4. 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (305 points on Show HN)\n5. My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows (81 points on Show HN)\n\nRead more: https://www.producthunt.com/products/ginnel\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/ginnel",
+      "text": "🚀 New tech launches\n\n1. Tarry\n2. Perch\n3. NotchOne\n4. 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (414 points on Show HN)\n5. ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip (87 points on Show HN)\n\nRead more: https://www.producthunt.com/products/tarry\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/tarry",
       "topics": [
-        "ginnel",
-        "once ui 3.x",
-        "needlevox",
+        "tarry",
+        "perch",
+        "notchone",
         "107.9 tok/s on one rtx 3090 with mistral 5 nano (95b)",
-        "my deepseek harness plugins: kanban, handoff, sidecar, yaml workflows"
+        "esp-dect, a dect base station on a $5 esp32-s3, no dect chip"
       ],
       "items": [
         {
-          "title": "Ginnel",
-          "url": "https://www.producthunt.com/products/ginnel",
-          "summary": "Ginnel: A taskbar, Start menu and PC keys for your Mac."
+          "title": "Tarry",
+          "url": "https://www.producthunt.com/products/tarry",
+          "summary": "Tarry: A personal assistant that runs the AI on your own PC."
         },
         {
-          "title": "Once UI 3.x",
-          "url": "https://www.producthunt.com/products/once-ui-for-figma",
-          "summary": "Once UI 3.x: The design system your AI agent writes, checks and runs."
+          "title": "Perch",
+          "url": "https://www.producthunt.com/products/perch-15",
+          "summary": "Perch: Your AI coding agents, in the Mac notch."
         },
         {
-          "title": "NeedleVox",
-          "url": "https://www.producthunt.com/products/needlevox",
-          "summary": "NeedleVox: 4 MB offline Mac voice input for Vibe Coding."
+          "title": "NotchOne",
+          "url": "https://www.producthunt.com/products/notchone",
+          "summary": "NotchOne: Your Mac's notch, for coding agents and everyday tools."
         },
         {
           "title": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "detail": "305 points on Show HN",
-          "value": 305,
+          "detail": "414 points on Show HN",
+          "value": 414,
           "facts": {
             "origin": "https://github.com/V3sr/chonk.cpp",
-            "points": "305",
-            "comments": "93"
+            "points": "414",
+            "comments": "116"
           }
         },
         {
-          "title": "My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-          "url": "https://news.ycombinator.com/item?id=50943885",
-          "detail": "81 points on Show HN",
-          "value": 81,
+          "title": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "url": "https://news.ycombinator.com/item?id=50972864",
+          "detail": "87 points on Show HN",
+          "value": 87,
           "facts": {
-            "origin": "https://lukstei.com/dsh-plugins/",
-            "points": "81",
-            "comments": "15"
+            "origin": "https://github.com/gianklug/esp-dect",
+            "points": "87",
+            "comments": "26"
           }
         }
       ],
@@ -445,64 +437,64 @@
       ]
     },
     {
-      "id": "2026-12-19:hn",
-      "date": "2026-12-19",
+      "id": "2026-12-20:hn",
+      "date": "2026-12-20",
       "type": "hn",
       "title": "🔥 What the tech world is talking about",
-      "text": "🔥 What the tech world is talking about\n\n1. Muse Glimmer 1.5 (540 points)\n2. Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook (235 points)\n3. Gemini Helium (697 points)\n4. Three bugs in Anthropic's verified Rattle parser (46 points)\n5. The irony behind Anna's Archive shutdown (162 points)\n\nRead more: https://news.ycombinator.com/item?id=50957517\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
-      "link": "https://news.ycombinator.com/item?id=50957517",
+      "text": "🔥 What the tech world is talking about\n\n1. TypeScript's new Content Mapper API is a big deal (119 points)\n2. The reconstructed Simula 1986 standard is now available (68 points)\n3. Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code (1,475 points)\n4. Adobe Must Die (27 points)\n5. Are we over Electron yet? (34 points)\n\nRead more: https://news.ycombinator.com/item?id=50974454\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
+      "link": "https://news.ycombinator.com/item?id=50974454",
       "topics": [
-        "muse glimmer 1.5",
-        "cyberpunk 2077 playable at 70fps on linux on m5 max macbook",
-        "gemini helium",
-        "three bugs in anthropic's verified rattle parser",
-        "the irony behind anna's archive shutdown"
+        "typescript's new content mapper api is a big deal",
+        "the reconstructed simula 1986 standard is now available",
+        "tell hn: opus 5.5 refuses to work on any “biology-adjacent” code",
+        "adobe must die",
+        "are we over electron yet?"
       ],
       "items": [
         {
-          "title": "Muse Glimmer 1.5",
-          "url": "https://news.ycombinator.com/item?id=50957517",
-          "detail": "540 points",
-          "value": 540,
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://news.ycombinator.com/item?id=50974454",
+          "detail": "119 points",
+          "value": 119,
           "facts": {
-            "origin": "https://dev.meta.ai/models/muse-glimmer",
-            "points": "540",
-            "comments": "167"
+            "origin": "https://colinhacks.com/essays/typescript-content-mappers",
+            "points": "119",
+            "comments": "18"
           }
         },
         {
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "url": "https://news.ycombinator.com/item?id=50960211",
-          "detail": "235 points",
-          "value": 235,
+          "title": "The reconstructed Simula 1986 standard is now available",
+          "url": "https://news.ycombinator.com/item?id=50929628",
+          "detail": "68 points",
+          "value": 68,
           "facts": {
-            "origin": "https://weirdware.io/aurora/cyberpunk-performance.html",
-            "points": "235",
-            "comments": "131"
+            "origin": "",
+            "points": "68",
+            "comments": "1"
           }
         },
         {
-          "title": "Gemini Helium",
-          "url": "https://news.ycombinator.com/item?id=50953587",
-          "detail": "697 points",
-          "value": 697,
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "detail": "1,475 points",
+          "value": 1475,
           "facts": {
-            "origin": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-            "points": "697",
-            "comments": "575"
+            "origin": "",
+            "points": "1475",
+            "comments": "465"
           }
         },
         {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
-          "detail": "46 points · compilers, formalmethods",
-          "value": 46
+          "title": "Adobe Must Die",
+          "url": "https://lobste.rs/s/r0swnt/adobe_must_die",
+          "detail": "27 points · finance, law, video",
+          "value": 27
         },
         {
-          "title": "The irony behind Anna's Archive shutdown",
-          "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-          "detail": "162 points · culture",
-          "value": 162
+          "title": "Are we over Electron yet?",
+          "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+          "detail": "34 points · javascript, web",
+          "value": 34
         }
       ],
       "credit": "Data: Hacker News · Lobsters",
@@ -513,8 +505,8 @@
       ]
     },
     {
-      "id": "2026-12-19:security",
-      "date": "2026-12-19",
+      "id": "2026-12-20:security",
+      "date": "2026-12-20",
       "type": "security",
       "title": "🔐 Security alert: update now",
       "text": "🔐 Security alert: update now\n\n1. Security alert: Acronis Backup flaw under active attack (CVE-2026-152070) (added 18 Dec 2026)\n2. Security alert: Acronis Backup flaw under active attack (CVE-2026-152079) (added 18 Dec 2026)\n3. Security alert: Mitel MiCollab flaw under active attack (CVE-2026-146888) (added 18 Dec 2026)\n\nRead more: https://security-advisory.acronis.com/advisories/SEC-12765\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
@@ -573,11 +565,11 @@
       ]
     },
     {
-      "id": "2026-12-19:packages",
-      "date": "2026-12-19",
+      "id": "2026-12-20:packages",
+      "date": "2026-12-20",
       "type": "packages",
       "title": "📦 Fastest-growing developer tools",
-      "text": "📦 Fastest-growing developer tools\n\n1. zod (+10% downloads this week)\n2. three (+8% downloads this week)\n3. langchain (+9% vs a usual week)\n4. ruff (+6% vs a usual week)\n\nRead more: https://www.npmjs.com/package/zod\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
+      "text": "📦 Fastest-growing developer tools\n\n1. zod (+9% downloads this week)\n2. three (+6% downloads this week)\n3. langchain (+9% vs a usual week)\n4. ruff (+7% vs a usual week)\n\nRead more: https://www.npmjs.com/package/zod\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
       "link": "https://www.npmjs.com/package/zod",
       "topics": [
         "zod",
@@ -589,26 +581,26 @@
         {
           "title": "zod",
           "url": "https://www.npmjs.com/package/zod",
-          "detail": "+10% downloads this week",
-          "value": 0.10471093171027812
+          "detail": "+9% downloads this week",
+          "value": 0.08998459146085303
         },
         {
           "title": "three",
           "url": "https://www.npmjs.com/package/three",
-          "detail": "+8% downloads this week",
-          "value": 0.07876228023805476
+          "detail": "+6% downloads this week",
+          "value": 0.0580190154749014
         },
         {
           "title": "langchain",
           "url": "https://pypi.org/project/langchain/",
           "detail": "+9% vs a usual week",
-          "value": 0.08881083821053037
+          "value": 0.08947598474415108
         },
         {
           "title": "ruff",
           "url": "https://pypi.org/project/ruff/",
-          "detail": "+6% vs a usual week",
-          "value": 0.05735013459456617
+          "detail": "+7% vs a usual week",
+          "value": 0.07215412487328243
         }
       ],
       "credit": "Data: npm · pypistats.org",
@@ -619,8 +611,8 @@
       ]
     },
     {
-      "id": "2026-12-19:news",
-      "date": "2026-12-19",
+      "id": "2026-12-20:news",
+      "date": "2026-12-20",
       "type": "news",
       "title": "📰 In the news",
       "text": "📰 In the news\n\n1. The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis.\n\nRead more: https://en.wikipedia.org/wiki/Cho_Hee-dae\n\nData: Wikipedia, In the news (CC BY-SA)\n#TechUpdateDaily #News",
@@ -640,46 +632,46 @@
       ]
     },
     {
-      "id": "2026-12-19:tv",
-      "date": "2026-12-19",
+      "id": "2026-12-20:tv",
+      "date": "2026-12-20",
       "type": "tv",
       "title": "📺 New on TV and streaming",
-      "text": "📺 New on TV and streaming\n\n1. The Simpsons: new episode on FOX (2026-12-20)\n2. The Institute: new episode on MGM+ (2026-12-20)\n3. The Gilded Age: new episode on HBO (2026-12-20)\n4. Animal Control: new episode on FOX (2026-12-20)\n\nRead more: https://www.tvmaze.com/shows/83/the-simpsons\n\nData: TVmaze (CC BY-SA)\n#TechUpdateDaily #TV #Streaming",
-      "link": "https://www.tvmaze.com/shows/83/the-simpsons",
+      "text": "📺 New on TV and streaming\n\n1. Anne Rice's Mayfair Witches: season 3 premiere on AMC+ (2026-12-21)\n2. St. Denis Medical: new episode on NBC (2026-12-21)\n3. Below Deck: new episode on Bravo (2026-12-21)\n4. The Fall and Rise of Reggie Dinkins: new episode on NBC (2026-12-21)\n\nRead more: https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches\n\nData: TVmaze (CC BY-SA)\n#TechUpdateDaily #TV #Streaming",
+      "link": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
       "topics": [
-        "the simpsons: new episode on fox",
-        "the institute: new episode on mgm+",
-        "the gilded age: new episode on hbo",
-        "animal control: new episode on fox"
+        "anne rice's mayfair witches: season 3 premiere on amc+",
+        "st. denis medical: new episode on nbc",
+        "below deck: new episode on bravo",
+        "the fall and rise of reggie dinkins: new episode on nbc"
       ],
       "items": [
         {
-          "title": "The Simpsons: new episode on FOX",
-          "url": "https://www.tvmaze.com/shows/83/the-simpsons",
-          "detail": "2026-12-20 · Comedy, Family",
+          "title": "Anne Rice's Mayfair Witches: season 3 premiere on AMC+",
+          "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
+          "detail": "2026-12-21 · Drama, Fantasy",
           "value": 100,
-          "summary": "The Simpsons is the longest running scripted show in US television history. It captures the adventures of Homer, Marge, Maggie, Bart and Lisa who are living in a fictional town called Springfield."
+          "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
         },
         {
-          "title": "The Institute: new episode on MGM+",
-          "url": "https://www.tvmaze.com/shows/77778/the-institute",
-          "detail": "2026-12-20 · Horror, Science-Fiction",
-          "value": 100,
-          "summary": "When 12-year-old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won't last, as his story and Luke's are destined to collide."
-        },
-        {
-          "title": "The Gilded Age: new episode on HBO",
-          "url": "https://www.tvmaze.com/shows/34685/the-gilded-age",
-          "detail": "2026-12-20 · Drama, History",
-          "value": 100,
-          "summary": "The American Gilded Age was a period of immense economic change, of huge fortunes made and lost, and the rise of disparity between old money and new.Against this backdrop of change, the story begins in 1882 — introducing young Marian Brook, the orphaned daughter of a Union general, who moves into the New York City home of her thoroughly old money aunts Agnes van Rhijn and Ada Brook. Accompanied by Peggy Scott, an accomplished African-American woman, Marian inadvertently becomes enmeshed in a social war between one of her aunts, a scion of the old money set, and her stupendously rich neighbors, a ruthless railroad tycoon and his ambitious wife, George and Bertha Russell.In this exciting new world that is on the brink of the modern age, will Marian follow the established rules of society, or forge her own path?"
-        },
-        {
-          "title": "Animal Control: new episode on FOX",
-          "url": "https://www.tvmaze.com/shows/63266/animal-control",
-          "detail": "2026-12-20 · Comedy",
+          "title": "St. Denis Medical: new episode on NBC",
+          "url": "https://www.tvmaze.com/shows/63498/st-denis-medical",
+          "detail": "2026-12-21 · Comedy, Medical",
           "value": 99,
-          "summary": "Animal Control is a workplace comedy following a group of Animal Control workers whose lives are complicated by the fact that animals are simple, but humans are not."
+          "summary": "St. Denis Medical is a mockumentary about an underfunded, understaffed Oregon hospital where the dedicated doctors and nurses try their best to treat patients while maintaining their own sanity."
+        },
+        {
+          "title": "Below Deck: new episode on Bravo",
+          "url": "https://www.tvmaze.com/shows/2900/below-deck",
+          "detail": "2026-12-21 · Drama, Travel",
+          "value": 99,
+          "summary": "The upstairs and downstairs worlds collide when this young and single crew of \"yachties\" live, love and work together on board a luxurious mega yacht while tending to the ever-changing needs of their wealthy, demanding charter guests on Below Deck."
+        },
+        {
+          "title": "The Fall and Rise of Reggie Dinkins: new episode on NBC",
+          "url": "https://www.tvmaze.com/shows/84605/the-fall-and-rise-of-reggie-dinkins",
+          "detail": "2026-12-21 · Comedy",
+          "value": 99,
+          "summary": "The Fall and Rise of Reggie Dinkins focuses on a disgraced former football player, who is on a mission to rehabilitate his image."
         }
       ],
       "credit": "Data: TVmaze (CC BY-SA)",
@@ -689,64 +681,63 @@
       ]
     },
     {
-      "id": "2026-12-19:space",
-      "date": "2026-12-19",
+      "id": "2026-12-20:space",
+      "date": "2026-12-20",
       "type": "space",
       "title": "🛰️ Space this week",
-      "text": "🛰️ Space this week\n\n1. Geomagnetic storm (G1) forecast: auroras may be visible further from the poles (Kp 5 expected around 2026-12-20 21:00 UTC)\n2. Pinhole Panorama Solargraph (NASA Astronomy Picture of the Day)\n3. Asteroid 2026 YV passes Earth (2.7 times the Moon's distance)\n4. Falcon 9 Block 5: Amazon Leo (LF-04) (19 Dec 2026 10:52 UTC)\n5. New planet HD 120056 b (Astrometry)\n\nRead more: https://www.swpc.noaa.gov/products/aurora-30-minute-forecast\n\nData: NOAA Space Weather Prediction Center · NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC)\n#TechUpdateDaily #Space #Astronomy",
-      "link": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
+      "text": "🛰️ Space this week\n\n1. Solstice: A Year of California Sunsets (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 YO1 passes Earth (2.5 times the Moon's distance)\n3. Falcon 9 Block 5: Starlink Group 15-21 (20 Dec 2026 20:59 UTC)\n4. New planet HD 120056 b (Astrometry)\n5. Watch live: MetOp-SG-B1 launch on Ariane 6 (published 2026-12-19)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
       "topics": [
-        "geomagnetic storm (g1) forecast: auroras may be visible further from the poles",
-        "pinhole panorama solargraph",
-        "asteroid 2026 yv passes earth",
-        "falcon 9 block 5: amazon leo (lf-04)",
-        "new planet hd 120056 b"
+        "solstice: a year of california sunsets",
+        "asteroid 2026 yo1 passes earth",
+        "falcon 9 block 5: starlink group 15-21",
+        "new planet hd 120056 b",
+        "watch live: metop-sg-b1 launch on ariane 6"
       ],
       "items": [
         {
-          "title": "Geomagnetic storm (G1) forecast: auroras may be visible further from the poles",
-          "url": "https://www.swpc.noaa.gov/products/aurora-30-minute-forecast",
-          "detail": "Kp 5 expected around 2026-12-20 21:00 UTC",
-          "value": 5
-        },
-        {
-          "title": "Pinhole Panorama Solargraph",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "title": "Solstice: A Year of California Sunsets",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
           "detail": "NASA Astronomy Picture of the Day"
         },
         {
-          "title": "Asteroid 2026 YV passes Earth",
-          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YV",
-          "detail": "2.7 times the Moon's distance · 2026-Dec-21",
-          "value": 2.657754004481507
+          "title": "Asteroid 2026 YO1 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YO1",
+          "detail": "2.5 times the Moon's distance · 2026-Dec-23",
+          "value": 2.4930600402497003
         },
         {
-          "title": "Falcon 9 Block 5: Amazon Leo (LF-04)",
-          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-amazon-leo-lf-04/",
-          "detail": "19 Dec 2026 10:52 UTC · Go"
+          "title": "Falcon 9 Block 5: Starlink Group 15-21",
+          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-21/",
+          "detail": "20 Dec 2026 20:59 UTC · Go"
         },
         {
           "title": "New planet HD 120056 b",
           "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20120056%20b",
           "detail": "Astrometry · European Space Agency (ESA) Gaia Satellite"
+        },
+        {
+          "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+          "detail": "published 2026-12-19"
         }
       ],
-      "credit": "Data: NOAA Space Weather Prediction Center · NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC)",
+      "credit": "Data: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency",
       "tags": [
         "#Space",
         "#Astronomy"
       ]
     },
     {
-      "id": "2026-12-19:health",
-      "date": "2026-12-19",
+      "id": "2026-12-20:health",
+      "date": "2026-12-20",
       "type": "health",
       "title": "🩺 Health watch",
-      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: Mpox clade Ia, Germany (WHO, 18 Dec 2026)\n3. Medicine in short supply in the US: Dextroamphetamine Transdermal System (Psychiatry)\n4. Serious US medicine recall: 10 Day Forecast (Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and…)\n5. Serious US food recall: Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar… (Product contains biscuits that were recalled by the supplier due to potential…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#TechUpdateDaily #Health #PublicHealth",
+      "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Velexbru (tirabrutinib) (approved 3 Dec 2026)\n2. Outbreak update: Nipah virus infection-India (WHO, 19 Dec 2026)\n3. Medicine in short supply in the US: Dextroamphetamine Transdermal System (Psychiatry)\n4. Serious US medicine recall: 10 Day Forecast (Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and…)\n5. Serious US food recall: Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar… (Product contains biscuits that were recalled by the supplier due to potential…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#TechUpdateDaily #Health #PublicHealth",
       "link": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219758",
       "topics": [
         "new medicine approved by the fda: velexbru (tirabrutinib)",
-        "outbreak update: mpox clade ia, germany",
+        "outbreak update: nipah virus infection-india",
         "medicine in short supply in the us: dextroamphetamine transdermal system",
         "serious us medicine recall: 10 day forecast",
         "serious us food recall: aroma joe's sausage cheddar - sausage egg and cheddar…"
@@ -758,9 +749,9 @@
           "detail": "approved 3 Dec 2026"
         },
         {
-          "title": "Outbreak update: Mpox clade Ia, Germany",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
-          "detail": "WHO, 18 Dec 2026"
+          "title": "Outbreak update: Nipah virus infection-India",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+          "detail": "WHO, 19 Dec 2026"
         },
         {
           "title": "Medicine in short supply in the US: Dextroamphetamine Transdermal System",
@@ -785,11 +776,11 @@
       ]
     },
     {
-      "id": "2026-12-19:earth",
-      "date": "2026-12-19",
+      "id": "2026-12-20:earth",
+      "date": "2026-12-20",
       "type": "earth",
       "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth & nature this week\n\n1. Earth from space: A Gold View of the Blue Planet (published 2026-12-18)\n2. Earthquake M7.1 - East of Hokkaido, Japan (18 Dec 2026)\n3. Tropical Cyclone Yani (Severe Storms)\n4. Tropical Cyclone Bertrand (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,859 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: A Gold View of the Blue Planet (published 2026-12-18)\n2. Earthquake M7.1 - East of Hokkaido, Japan (18 Dec 2026)\n3. Tropical Cyclone Yani (Severe Storms)\n4. Tropical Cyclone Bertrand (Severe Storms)\n5. Mallard (Anas platyrhynchos) (1,716 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
       "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
       "topics": [
         "earth from space: a gold view of the blue planet",
@@ -828,8 +819,8 @@
         {
           "title": "Mallard (Anas platyrhynchos)",
           "url": "https://www.inaturalist.org/taxa/6930",
-          "detail": "1,859 sightings this week",
-          "value": 1859
+          "detail": "1,716 sightings this week",
+          "value": 1716
         }
       ],
       "credit": "Data: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist",
@@ -839,44 +830,44 @@
       ]
     },
     {
-      "id": "2026-12-19:history",
-      "date": "2026-12-19",
+      "id": "2026-12-20:history",
+      "date": "2026-12-20",
       "type": "history",
-      "title": "📜 On this day, 20 Dec",
-      "text": "📜 On this day, 20 Dec\n\n1. 2007: Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.\n2. 2004: £26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.\n3. 1999: Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.\n4. 1984: Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.\n5. 1980: NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.\n\nRead more: https://en.wikipedia.org/wiki/Pablo_Picasso\n\nData: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay",
-      "link": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+      "title": "📜 On this day, 21 Dec",
+      "text": "📜 On this day, 21 Dec\n\n1. 2018: Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.\n2. 2012: Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.\n3. 1995: In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.\n4. 1994: Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.\n5. 1988: The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.\n\nRead more: https://en.wikipedia.org/wiki/Special_Boat_Service\n\nData: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay",
+      "link": "https://en.wikipedia.org/wiki/Special_Boat_Service",
       "topics": [
-        "2007: pablo picasso's portrait of suzanne bloch was stolen from the são paulo museum of art before being recovered about three weeks later.",
-        "2004: £26.5 million in cash was stolen from the headquarters of northern bank in belfast, northern ireland, in one of the largest bank robberies in british history.",
-        "1999: portugal transferred the sovereignty over macau, which it had administered since the mid–16th century, to china.",
-        "1984: twelve-year-old jonelle matthews disappeared from her home in greeley, colorado; her body was not discovered until 2019.",
-        "1980: nbc aired the american football match between the new york jets and the miami dolphins without announcers."
+        "2018: operatives of the british special boat service boarded the container ship grande tema in the thames estuary to detain four stowaways who had threatened the crew.",
+        "2012: countries that were part of the maya civilization celebrated the end-date of a 5,126-year-long cycle in the mesoamerican long count calendar.",
+        "1995: in accordance with the oslo ii accord, israeli troops withdrew from bethlehem in preparation for the transfer of control to the palestinian national authority.",
+        "1994: mexico's popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+        "1988: the world's heaviest aircraft, the antonov an-225 mriya, made its first flight."
       ],
       "items": [
         {
-          "title": "2007: Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
-          "url": "https://en.wikipedia.org/wiki/Pablo_Picasso",
-          "value": 2007
+          "title": "2018: Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+          "url": "https://en.wikipedia.org/wiki/Special_Boat_Service",
+          "value": 2018
         },
         {
-          "title": "2004: £26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
-          "url": "https://en.wikipedia.org/wiki/Northern_Bank_robbery",
-          "value": 2004
+          "title": "2012: Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+          "url": "https://en.wikipedia.org/wiki/Maya_civilization",
+          "value": 2012
         },
         {
-          "title": "1999: Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
-          "url": "https://en.wikipedia.org/wiki/Handover_of_Macau",
-          "value": 1999
+          "title": "1995: In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
+          "url": "https://en.wikipedia.org/wiki/Oslo_II_Accord",
+          "value": 1995
         },
         {
-          "title": "1984: Twelve-year-old Jonelle Matthews disappeared from her home in Greeley, Colorado; her body was not discovered until 2019.",
-          "url": "https://en.wikipedia.org/wiki/Murder_of_Jonelle_Matthews",
-          "value": 1984
+          "title": "1994: Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+          "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
+          "value": 1994
         },
         {
-          "title": "1980: NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.",
-          "url": "https://en.wikipedia.org/wiki/NBC",
-          "value": 1980
+          "title": "1988: The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.",
+          "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya",
+          "value": 1988
         }
       ],
       "credit": "Data: Wikipedia (CC BY-SA)",
@@ -886,34 +877,39 @@
       ]
     },
     {
-      "id": "2026-12-19:learn",
-      "date": "2026-12-19",
+      "id": "2026-12-20:learn",
+      "date": "2026-12-20",
       "type": "learn",
       "title": "🎓 Learn something new",
-      "text": "🎓 Learn something new\n\n1. Word to know: tarnish, (transitive) To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull. (specifically) To cause (a metal… (Wiktionary)\n2. Art of the day: Bowl and Stand, by Marie Zimmermann (ca. 1922)\n3. Featured Wikipedia article: Martinique macaw (Extinct species of bird)\n4. 2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why (published 2026-12-18)\n5. Free textbook: Biology 2e (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/tarnish\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
-      "link": "https://en.wiktionary.org/wiki/tarnish",
+      "text": "🎓 Learn something new\n\n1. Word to know: palfrey, (equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for… (Wiktionary)\n2. Art of the day: Teakettle, lamp, and table, by Simon Pantin I (1724–25)\n3. Featured Wikipedia article: In Memory of Theo Faiss (1921 reliefs by Edith Maryon)\n4. 2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why (published 2026-12-18)\n5. Free textbook: Business Law I Essentials 2e (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/palfrey\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
+      "link": "https://en.wiktionary.org/wiki/palfrey",
       "topics": [
-        "word to know: tarnish, (transitive) to cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull. (specifically) to cause (a metal…",
-        "art of the day: bowl and stand, by marie zimmermann",
-        "featured wikipedia article: martinique macaw",
+        "word to know: palfrey, (equestrianism, historical) a small horse with a smooth, ambling gait, popular in the middle ages with nobles and (especially) women for…",
+        "art of the day: teakettle, lamp, and table, by simon pantin i",
+        "featured wikipedia article: in memory of theo faiss",
         "2026 was a landmark year for nasa’s return to the moon – 5 essential reads on why",
-        "free textbook: biology 2e"
+        "free textbook: business law i essentials 2e"
       ],
       "items": [
         {
-          "title": "Word to know: tarnish, (transitive) To cause (something) to become dull (“not shiny”) or to discolour; to discolour, to dull. (specifically) To cause (a metal…",
-          "url": "https://en.wiktionary.org/wiki/tarnish",
+          "title": "Word to know: palfrey, (equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for…",
+          "url": "https://en.wiktionary.org/wiki/palfrey",
           "detail": "Wiktionary"
         },
         {
-          "title": "Art of the day: Bowl and Stand, by Marie Zimmermann",
-          "url": "https://www.metmuseum.org/art/collection/search/20325",
-          "detail": "ca. 1922 · The Met, public domain"
+          "title": "Art of the day: Teakettle, lamp, and table, by Simon Pantin I",
+          "url": "https://www.metmuseum.org/art/collection/search/204896",
+          "detail": "1724–25 · The Met, public domain",
+          "photo": {
+            "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP270231.jpg",
+            "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
+            "page": "https://www.metmuseum.org/art/collection/search/204896"
+          }
         },
         {
-          "title": "Featured Wikipedia article: Martinique macaw",
-          "url": "https://en.wikipedia.org/wiki/Martinique_macaw",
-          "detail": "Extinct species of bird"
+          "title": "Featured Wikipedia article: In Memory of Theo Faiss",
+          "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss",
+          "detail": "1921 reliefs by Edith Maryon"
         },
         {
           "title": "2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why",
@@ -921,8 +917,8 @@
           "detail": "published 2026-12-18"
         },
         {
-          "title": "Free textbook: Biology 2e",
-          "url": "https://openstax.org/details/books/biology-2e",
+          "title": "Free textbook: Business Law I Essentials 2e",
+          "url": "https://openstax.org/details/books/business-law-i-essentials-2e",
           "detail": "OpenStax, free to read online"
         }
       ],
@@ -933,64 +929,57 @@
       ]
     },
     {
-      "id": "2026-12-19:dev",
-      "date": "2026-12-19",
+      "id": "2026-12-20:dev",
+      "date": "2026-12-20",
       "type": "dev",
       "title": "💻 For developers",
-      "text": "💻 For developers\n\n1. Vue 3.5.48 released (2026-12-18)\n2. Electron 45.8.2 released (2026-12-18)\n3. Three bugs in Anthropic's verified Rattle parser (46 points)\n4. The irony behind Anna's Archive shutdown (162 points)\n5. Compiletime vs. runtime evaluation for (non-)constexpr variables (9 votes)\n\nRead more: https://github.com/vuejs/core/releases/tag/v3.5.48\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
-      "link": "https://github.com/vuejs/core/releases/tag/v3.5.48",
+      "text": "💻 For developers\n\n1. Linux Kernel 7.3.10 released (2026-12-19)\n2. Vue 3.5.48 released (2026-12-18)\n3. Adobe Must Die (27 points)\n4. Are we over Electron yet? (34 points)\n\nRead more: https://kernelnewbies.org/Linux_7.3\n\nData: endoflife.date (MIT) · Lobsters\n#TechUpdateDaily #Programming #Developers",
+      "link": "https://kernelnewbies.org/Linux_7.3",
       "topics": [
+        "linux kernel 7.3.10 released",
         "vue 3.5.48 released",
-        "electron 45.8.2 released",
-        "three bugs in anthropic's verified rattle parser",
-        "the irony behind anna's archive shutdown",
-        "compiletime vs. runtime evaluation for (non-)constexpr variables"
+        "adobe must die",
+        "are we over electron yet?"
       ],
       "items": [
+        {
+          "title": "Linux Kernel 7.3.10 released",
+          "url": "https://kernelnewbies.org/Linux_7.3",
+          "detail": "2026-12-19 · 5 release lines updated"
+        },
         {
           "title": "Vue 3.5.48 released",
           "url": "https://github.com/vuejs/core/releases/tag/v3.5.48",
           "detail": "2026-12-18"
         },
         {
-          "title": "Electron 45.8.2 released",
-          "url": "https://releases.electronjs.org/release/v45.8.2",
-          "detail": "2026-12-18 · 3 release lines updated"
+          "title": "Adobe Must Die",
+          "url": "https://lobste.rs/s/r0swnt/adobe_must_die",
+          "detail": "27 points · finance, law, video",
+          "value": 27
         },
         {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
-          "detail": "46 points · compilers, formalmethods",
-          "value": 46
-        },
-        {
-          "title": "The irony behind Anna's Archive shutdown",
-          "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-          "detail": "162 points · culture",
-          "value": 162
-        },
-        {
-          "title": "Compiletime vs. runtime evaluation for (non-)constexpr variables",
-          "url": "https://stackoverflow.com/questions/80023324/compiletime-vs-runtime-evaluation-for-non-constexpr-variables",
-          "detail": "9 votes · c++, c++11, compiler-optimization",
-          "value": 9
+          "title": "Are we over Electron yet?",
+          "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+          "detail": "34 points · javascript, web",
+          "value": 34
         }
       ],
-      "credit": "Data: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)",
+      "credit": "Data: endoflife.date (MIT) · Lobsters",
       "tags": [
         "#Programming",
         "#Developers"
       ]
     },
     {
-      "id": "2026-12-19:climate",
-      "date": "2026-12-19",
+      "id": "2026-12-20:climate",
+      "date": "2026-12-20",
       "type": "climate",
       "title": "🌡️ Climate & weather",
-      "text": "🌡️ Climate & weather\n\n1. CO₂ in the air at Mauna Loa: 430.1 ppm (+2.8 ppm in a year) (week starting 6 Dec 2026)\n2. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n3. 32.7% of the lower 48 US states is in drought (34.1% a week before) (US Drought Monitor, 15 Dec 2026)\n4. Volcano Pelorus Reef (Tonga): new eruptive activity (Smithsonian / USGS weekly report)\n5. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n\nRead more: https://gml.noaa.gov/ccgg/trends/weekly.html\n\nData: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)\n#TechUpdateDaily #Climate #Weather",
+      "text": "🌡️ Climate & weather\n\n1. CO₂ in the air at Mauna Loa: 430.6 ppm (+3.4 ppm in a year) (week starting 13 Dec 2026)\n2. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n3. 32.7% of the lower 48 US states is in drought (34.1% a week before) (US Drought Monitor, 15 Dec 2026)\n4. Volcano Pelorus Reef (Tonga): new eruptive activity (Smithsonian / USGS weekly report)\n5. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n\nRead more: https://gml.noaa.gov/ccgg/trends/weekly.html\n\nData: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)\n#TechUpdateDaily #Climate #Weather",
       "link": "https://gml.noaa.gov/ccgg/trends/weekly.html",
       "topics": [
-        "co₂ in the air at mauna loa: 430.1 ppm (+2.8 ppm in a year)",
+        "co₂ in the air at mauna loa: 430.6 ppm (+3.4 ppm in a year)",
         "global temperature in november 2026: +1.63 °c above the 20th-century average",
         "32.7% of the lower 48 us states is in drought (34.1% a week before)",
         "volcano pelorus reef (tonga): new eruptive activity",
@@ -998,10 +987,10 @@
       ],
       "items": [
         {
-          "title": "CO₂ in the air at Mauna Loa: 430.1 ppm (+2.8 ppm in a year)",
+          "title": "CO₂ in the air at Mauna Loa: 430.6 ppm (+3.4 ppm in a year)",
           "url": "https://gml.noaa.gov/ccgg/trends/weekly.html",
-          "detail": "week starting 6 Dec 2026",
-          "value": 430.05
+          "detail": "week starting 13 Dec 2026",
+          "value": 430.64
         },
         {
           "title": "Global temperature in November 2026: +1.63 °C above the 20th-century average",
@@ -1033,8 +1022,8 @@
       ]
     },
     {
-      "id": "2026-12-19:safety",
-      "date": "2026-12-19",
+      "id": "2026-12-20:safety",
+      "date": "2026-12-20",
       "type": "safety",
       "title": "🛡️ Safety recalls in the US",
       "text": "🛡️ Safety recalls in the US\n\n1. Propain recalls Spindrift 5 AL Mountain Bicycles (risk of serious injury or death from fall hazard)\n2. Right Way Light recalls Funride Youth All-Terrain Vehicles (ATVs) (risk of serious injury or death from crash hazard)\n3. Black & Decker recalls Over One Million of Certain DEWALT 10” Circular Saw Blades (risk of serious injury from puncture and laceration hazards)\n4. ZZZTLI recalls IMSGVIFO Roll-Up Bamboo Blinds (risk of serious injury or death from strangulation and entanglement hazards)\n5. Serious US food recall: 120/2.5 OZ SYS RDY SPLT BTRMLK BISC Baker's Source (Potential to be contaminated with Listeria monocytogenes)\n\nRead more: https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF\n\nData: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.\n#TechUpdateDaily #Safety #Recall",
@@ -1080,8 +1069,8 @@
       ]
     },
     {
-      "id": "2026-12-19:economy",
-      "date": "2026-12-19",
+      "id": "2026-12-20:economy",
+      "date": "2026-12-20",
       "type": "economy",
       "title": "📊 The US economy in numbers",
       "text": "📊 The US economy in numbers\n\n1. US prices rose 3.7% over the past year (November 2026) (Consumer Price Index, all items)\n2. US unemployment rate: 4.0% in November 2026 (4.1% the month before) (seasonally adjusted)\n3. US employers cut 6,000 jobs in November 2026 (nonfarm payrolls, seasonally adjusted)\n4. US national debt: $40.86 trillion (as of 17 Dec 2026)\n\nRead more: https://www.bls.gov/cpi/\n\nData: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.\n#TechUpdateDaily #Economy #Data",
@@ -1125,8 +1114,8 @@
       ]
     },
     {
-      "id": "2026-12-19:travel",
-      "date": "2026-12-19",
+      "id": "2026-12-20:travel",
+      "date": "2026-12-20",
       "type": "travel",
       "title": "✈️ Travel safety updates",
       "text": "✈️ Travel safety updates\n\n1. US travel advisory: Trinidad and Tobago - Level 2: Exercise Increased Caution (updated 18 Dec 2026)\n2. US travel advisory: Oman - Level 3: Reconsider Travel (updated 11 Dec 2026)\n3. US travel advisory: Barbados - Level 2: Exercise Increased Caution (updated 11 Dec 2026)\n4. Travel health notice: Level 1 - Nipah Virus in India (CDC, 16 Dec 2026)\n5. Travel health notice: Level 1 - Global Dengue (CDC, 16 Dec 2026)\n\nRead more: https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html\n\nData: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.\n#TechUpdateDaily #Travel #TravelSafety",
@@ -1172,25 +1161,20 @@
       ]
     },
     {
-      "id": "2026-12-19:community",
-      "date": "2026-12-19",
+      "id": "2026-12-20:community",
+      "date": "2026-12-20",
       "type": "community",
       "title": "🤝 Ways to help science and open source",
-      "text": "🤝 Ways to help science and open source\n\n1. Help science online: Naturalist Letters (Help transcribe handwritten letters from Spencer Fullerton Baird, the first curator at the Smithsonian!)\n2. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n3. Help science online: Galaxy Zoo: What the Shell? (Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter!)\n4. apache/opennlp: Add Arabic sentence-ending punctuation to the default scanner (good first issue)\n5. microsoft/PyRIT: DOC: Scorer reference table omits CanaryLeakageScorer and UnicodeObfuscationScorer (good first issue)\n\nRead more: https://www.zooniverse.org/projects/citizenarchives/naturalist-letters\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
-      "link": "https://www.zooniverse.org/projects/citizenarchives/naturalist-letters",
+      "text": "🤝 Ways to help science and open source\n\n1. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n2. Help science online: Galaxy Zoo: What the Shell? (Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter!)\n3. Help science online: Notes from Nature - Putting Biodiversity on the Map (Help georeference museum specimen records by matching locality descriptions to places on a map. Your contributions will help create high-quality geographic data that support biodiversity research, conservation planning, ecological modeling, and our understanding of life on Earth.)\n4. apache/opennlp: Detect Japanese sentence boundaries without a following space (good first issue)\n5. apache/airflow: Document using Unity Ontology tools from Airflow agents with DatabricksUnityMCPToolset (good first issue)\n\nRead more: https://www.zooniverse.org/projects/akpiper11/the-lessons-of-stories\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
+      "link": "https://www.zooniverse.org/projects/akpiper11/the-lessons-of-stories",
       "topics": [
-        "help science online: naturalist letters",
         "help science online: the lessons of stories",
         "help science online: galaxy zoo: what the shell?",
-        "apache/opennlp: add arabic sentence-ending punctuation to the default scanner",
-        "microsoft/pyrit: doc: scorer reference table omits canaryleakagescorer and unicodeobfuscationscorer"
+        "help science online: notes from nature - putting biodiversity on the map",
+        "apache/opennlp: detect japanese sentence boundaries without a following space",
+        "apache/airflow: document using unity ontology tools from airflow agents with databricksunitymcptoolset"
       ],
       "items": [
-        {
-          "title": "Help science online: Naturalist Letters",
-          "url": "https://www.zooniverse.org/projects/citizenarchives/naturalist-letters",
-          "detail": "Help transcribe handwritten letters from Spencer Fullerton Baird, the first curator at the Smithsonian! · launched 15 Dec 2026"
-        },
         {
           "title": "Help science online: The Lessons of Stories",
           "url": "https://www.zooniverse.org/projects/akpiper11/the-lessons-of-stories",
@@ -1202,14 +1186,19 @@
           "detail": "Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter! · launched 27 Oct 2026"
         },
         {
-          "title": "apache/opennlp: Add Arabic sentence-ending punctuation to the default scanner",
-          "url": "https://github.com/apache/opennlp/issues/1777",
-          "detail": "good first issue · opened 19 Dec 2026"
+          "title": "Help science online: Notes from Nature - Putting Biodiversity on the Map",
+          "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-putting-biodiversity-on-the-map",
+          "detail": "Help georeference museum specimen records by matching locality descriptions to places on a map. Your contributions will help create high-quality geographic data that support biodiversity research, conservation planning, ecological modeling, and our understanding of life on Earth. · launched 6 Oct 2026"
         },
         {
-          "title": "microsoft/PyRIT: DOC: Scorer reference table omits CanaryLeakageScorer and UnicodeObfuscationScorer",
-          "url": "https://github.com/microsoft/PyRIT/issues/5327",
-          "detail": "good first issue · opened 18 Dec 2026"
+          "title": "apache/opennlp: Detect Japanese sentence boundaries without a following space",
+          "url": "https://github.com/apache/opennlp/issues/1785",
+          "detail": "good first issue · opened 20 Dec 2026"
+        },
+        {
+          "title": "apache/airflow: Document using Unity Ontology tools from Airflow agents with DatabricksUnityMCPToolset",
+          "url": "https://github.com/apache/airflow/issues/79263",
+          "detail": "good first issue · opened 17 Dec 2026"
         }
       ],
       "credit": "Data: Zooniverse · GitHub",
@@ -1219,8 +1208,8 @@
       ]
     },
     {
-      "id": "2026-12-19:civic",
-      "date": "2026-12-19",
+      "id": "2026-12-20:civic",
+      "date": "2026-12-20",
       "type": "civic",
       "title": "🏛️ New US federal rules",
       "text": "🏛️ New US federal rules\n\n1. New federal rule (Interior Department): Regulations for Grazing Administration, Exclusive of Alaska (published 21 Dec 2026)\n2. New federal rule (Commerce Department): Export Administration Regulations: Combined Space Reform (CSR) (published 21 Dec 2026)\n3. New federal rule (State Department): International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (published 21 Dec 2026)\n4. New federal rule (Environmental Protection Agency): Interstate Transport Plan Review for the 2015 Ozone NAAQS (published 18 Dec 2026)\n\nRead more: https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska\n\nData: Federal Register (federalregister.gov)\n#TechUpdateDaily #USGov #FederalRegister",
@@ -1260,17 +1249,17 @@
       ]
     },
     {
-      "id": "2026-12-19:eu",
-      "date": "2026-12-19",
+      "id": "2026-12-20:eu",
+      "date": "2026-12-20",
       "type": "eu",
       "title": "🇪🇺 Europe this week",
-      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Risk to general population remains low following Shamonda virus antibody detections in blood donations (published 2026-12-16)\n3. EU safety alert: Keyring with soft toy (Piper K), choking risk (Safety Gate, 18 Dec 2026)\n4. EU food alert: MOAH in Bread-crumbs from The Netherlands (reported by Netherlands)\n5. Euro-area prices rose 3.7% over the past year (November 2026) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
+      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Risk to general population remains low following Shamonda virus antibody detections in blood donations (published 2026-12-16)\n3. EU safety alert: Keyring with soft toy (Piper K), choking risk (Safety Gate, 18 Dec 2026)\n4. EU food alert: Undeclared allergen peanut in hazelnut cream from Türkiye (reported by Germany)\n5. Euro-area prices rose 3.7% over the past year (November 2026) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
       "link": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
       "topics": [
         "new medicine authorised in the eu: gevalka (ensartinib)",
         "risk to general population remains low following shamonda virus antibody detections in blood donations",
         "eu safety alert: keyring with soft toy (piper k), choking risk",
-        "eu food alert: moah in bread-crumbs from the netherlands",
+        "eu food alert: undeclared allergen peanut in hazelnut cream from türkiye",
         "euro-area prices rose 3.7% over the past year (november 2026)"
       ],
       "items": [
@@ -1290,9 +1279,9 @@
           "detail": "Safety Gate, 18 Dec 2026"
         },
         {
-          "title": "EU food alert: MOAH in Bread-crumbs from The Netherlands",
-          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894115",
-          "detail": "reported by Netherlands · 17 Dec 2026"
+          "title": "EU food alert: Undeclared allergen peanut in hazelnut cream from Türkiye",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894323",
+          "detail": "reported by Germany · 18 Dec 2026"
         },
         {
           "title": "Euro-area prices rose 3.7% over the past year (November 2026)",
