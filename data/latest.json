@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:12:41.096Z",
+  "generatedAt": "2026-12-21T11:55:32.471Z",
   "sources": {
     "wikipedia-country:IN": {
       "key": "wikipedia-country:IN",
@@ -11,7 +11,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -115,7 +115,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "no-data",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "items": []
     },
     "wikipedia-country:US": {
@@ -128,7 +128,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -237,7 +237,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -340,7 +340,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -449,7 +449,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -563,7 +563,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [],
       "hiddenCount": 2,
@@ -581,7 +581,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [],
       "hiddenCount": 1,
@@ -599,7 +599,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -635,7 +635,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -740,7 +740,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -843,7 +843,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -949,29 +949,43 @@
       "scope": "country",
       "geo": "IN",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=IN",
       "items": [
         {
-          "title": "Lhuan-dre Pretorius",
+          "title": "Rinku Singh (cricketer)",
           "url": "https://trends.google.com/trending?geo=IN",
-          "detail": "2000+ searches",
-          "qid": "Q131807343",
+          "detail": "1000+ searches",
+          "qid": "Q24005099",
           "sport": true
         },
         {
-          "title": "Weather warning",
+          "title": "Priyansh Arya",
+          "url": "https://trends.google.com/trending?geo=IN",
+          "detail": "500+ searches",
+          "qid": "Q131324669",
+          "sport": true
+        },
+        {
+          "title": "Fraud",
+          "url": "https://trends.google.com/trending?geo=IN",
+          "detail": "5000+ searches",
+          "qid": "Q28813",
+          "sport": false
+        },
+        {
+          "title": "Harmeet Singh Sandhu",
           "url": "https://trends.google.com/trending?geo=IN",
           "detail": "200+ searches",
-          "qid": "Q2507750",
+          "qid": "Q17017303",
           "sport": false
         }
       ],
-      "hiddenCount": 8,
+      "hiddenCount": 6,
       "hiddenReasons": {
-        "not-classified": 8
+        "not-classified": 6
       }
     },
     "google-trends:PK": {
@@ -981,57 +995,65 @@
       "scope": "country",
       "geo": "PK",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=PK",
       "items": [
         {
-          "title": "Lhuan-dre Pretorius",
-          "url": "https://trends.google.com/trending?geo=PK",
-          "detail": "500+ searches",
-          "qid": "Q131807343",
-          "sport": true
-        },
-        {
-          "title": "Wiaan Mulder",
-          "url": "https://trends.google.com/trending?geo=PK",
-          "detail": "500+ searches",
-          "qid": "Q27107148",
-          "sport": true
-        },
-        {
-          "title": "Earthshot Prize",
-          "url": "https://trends.google.com/trending?geo=PK",
-          "detail": "200+ searches",
-          "qid": "Q104835861",
-          "sport": false
-        },
-        {
-          "title": "Apple",
-          "url": "https://trends.google.com/trending?geo=PK",
-          "detail": "200+ searches",
-          "qid": "Q89",
-          "sport": false
-        },
-        {
-          "title": "Bank",
-          "url": "https://trends.google.com/trending?geo=PK",
-          "detail": "200+ searches",
-          "qid": "Q22687",
-          "sport": false
-        },
-        {
-          "title": "Lamine Yamal",
+          "title": "MERS",
           "url": "https://trends.google.com/trending?geo=PK",
           "detail": "100+ searches",
-          "qid": "Q113704154",
+          "qid": "Q16654806",
+          "sport": false
+        },
+        {
+          "title": "Usman Khawaja",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "200+ searches",
+          "qid": "Q3524804",
+          "sport": true
+        },
+        {
+          "title": "Glenn Maxwell",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "100+ searches",
+          "qid": "Q4272108",
+          "sport": true
+        },
+        {
+          "title": "Wu Yize",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "200+ searches",
+          "qid": "Q55756426",
+          "sport": true
+        },
+        {
+          "title": "Mohammad Hafeez",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "500+ searches",
+          "qid": "Q3535271",
+          "sport": true
+        },
+        {
+          "title": "Peter Siddle",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "500+ searches",
+          "qid": "Q7176933",
+          "sport": true
+        },
+        {
+          "title": "Pakistan national cricket team",
+          "url": "https://trends.google.com/trending?geo=PK",
+          "detail": "1000+ searches",
+          "qid": "Q182538",
           "sport": true
         }
       ],
-      "hiddenCount": 4,
+      "hiddenCount": 3,
       "hiddenReasons": {
-        "not-classified": 4
+        "not-classified": 2,
+        "occupation:television actor": 1
       }
     },
     "google-trends:US": {
@@ -1041,26 +1063,36 @@
       "scope": "country",
       "geo": "US",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=US",
       "items": [
         {
-          "title": "Angel",
+          "title": "Indiana Fever",
           "url": "https://trends.google.com/trending?geo=US",
-          "detail": "100+ searches",
-          "qid": "Q235113",
+          "detail": "200+ searches",
+          "qid": "Q1631017",
+          "sport": true
+        },
+        {
+          "title": "Kim Mulkey",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "20000+ searches",
+          "qid": "Q2475545",
+          "sport": true
+        },
+        {
+          "title": "Ukraine News Today",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "200+ searches",
+          "qid": "Q17584319",
           "sport": false
         }
       ],
-      "hiddenCount": 9,
+      "hiddenCount": 7,
       "hiddenReasons": {
-        "not-classified": 4,
-        "type:film": 1,
-        "disambiguation": 1,
-        "occupation:actor": 2,
-        "adult-or-gambling": 1
+        "not-classified": 7
       }
     },
     "google-trends:GB": {
@@ -1070,45 +1102,30 @@
       "scope": "country",
       "geo": "GB",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=GB",
       "items": [
         {
-          "title": "Haissem Hassan",
+          "title": "Fire",
           "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q58303188",
-          "sport": true
+          "detail": "500+ searches",
+          "qid": "Q3196",
+          "sport": false
         },
         {
-          "title": "Jofra Archer",
+          "title": "ITV News",
           "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "200+ searches",
-          "qid": "Q25714029",
-          "sport": true
-        },
-        {
-          "title": "Howard Webb",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "200+ searches",
-          "qid": "Q187480",
-          "sport": true
-        },
-        {
-          "title": "Sonny Baker",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "5000+ searches",
-          "qid": "Q107641119",
-          "sport": true
+          "detail": "500+ searches",
+          "qid": "Q4189762",
+          "sport": false
         }
       ],
-      "hiddenCount": 6,
+      "hiddenCount": 8,
       "hiddenReasons": {
-        "not-classified": 4,
-        "disambiguation": 1,
-        "type:television program": 1
+        "not-classified": 7,
+        "disambiguation": 1
       }
     },
     "google-trends:CA": {
@@ -1118,38 +1135,31 @@
       "scope": "country",
       "geo": "CA",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=CA",
       "items": [
         {
-          "title": "Antti Niemi (footballer)",
+          "title": "Lottery",
           "url": "https://trends.google.com/trending?geo=CA",
           "detail": "500+ searches",
-          "qid": "Q351254",
-          "sport": true
+          "qid": "Q189409",
+          "sport": false
         },
         {
-          "title": "Logan Cooley",
+          "title": "VOCM-FM",
           "url": "https://trends.google.com/trending?geo=CA",
-          "detail": "100+ searches",
-          "qid": "Q112967578",
-          "sport": true
-        },
-        {
-          "title": "Jacob Quillan",
-          "url": "https://trends.google.com/trending?geo=CA",
-          "detail": "100+ searches",
-          "qid": "Q117475069",
-          "sport": true
+          "detail": "2000+ searches",
+          "qid": "Q7907364",
+          "sport": false
         }
       ],
-      "hiddenCount": 7,
+      "hiddenCount": 8,
       "hiddenReasons": {
-        "not-classified": 4,
-        "occupation:actor": 2,
-        "occupation:disc jockey": 1
+        "not-classified": 6,
+        "type:television series": 1,
+        "occupation:actor": 1
       }
     },
     "google-trends:AU": {
@@ -1159,59 +1169,45 @@
       "scope": "country",
       "geo": "AU",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=AU",
       "items": [
         {
-          "title": "Mission: Impossible",
+          "title": "NextDC",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "500+ searches",
+          "qid": "Q55696290",
+          "sport": false
+        },
+        {
+          "title": "Brittany Bell",
+          "url": "https://trends.google.com/trending?geo=AU",
+          "detail": "100+ searches",
+          "qid": "Q4971582",
+          "sport": false
+        },
+        {
+          "title": "Usman Khawaja",
           "url": "https://trends.google.com/trending?geo=AU",
           "detail": "200+ searches",
-          "qid": "Q87816991",
-          "sport": false
-        },
-        {
-          "title": "Prison",
-          "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "100+ searches",
-          "qid": "Q40357",
-          "sport": false
-        },
-        {
-          "title": "Newcastle Jets FC",
-          "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "100+ searches",
-          "qid": "Q732929",
+          "qid": "Q3524804",
           "sport": true
         },
         {
-          "title": "Jumanji",
+          "title": "Peter Siddle",
           "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "200+ searches",
-          "qid": "Q30684088",
-          "sport": false
-        },
-        {
-          "title": "Mahli Beardman",
-          "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "500+ searches",
-          "qid": "Q124540932",
-          "sport": true
-        },
-        {
-          "title": "Shai Hope",
-          "url": "https://trends.google.com/trending?geo=AU",
-          "detail": "500+ searches",
-          "qid": "Q19787242",
+          "detail": "2000+ searches",
+          "qid": "Q7176933",
           "sport": true
         }
       ],
-      "hiddenCount": 4,
+      "hiddenCount": 6,
       "hiddenReasons": {
-        "not-classified": 2,
-        "occupation:television actor": 1,
-        "occupation:film actor": 1
+        "not-classified": 4,
+        "occupation:actor": 1,
+        "disambiguation": 1
       }
     },
     "google-trends:NG": {
@@ -1221,50 +1217,64 @@
       "scope": "country",
       "geo": "NG",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=NG",
       "items": [
         {
-          "title": "Siminalayi Fubara",
+          "title": "Nigerian naira",
           "url": "https://trends.google.com/trending?geo=NG",
-          "detail": "100+ searches",
-          "qid": "Q115680348",
+          "detail": "200+ searches",
+          "qid": "Q203567",
           "sport": false
         },
         {
-          "title": "Kai Havertz",
+          "title": "MERS",
           "url": "https://trends.google.com/trending?geo=NG",
           "detail": "100+ searches",
-          "qid": "Q27310755",
+          "qid": "Q16654806",
+          "sport": false
+        },
+        {
+          "title": "Fuel",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "200+ searches",
+          "qid": "Q42501",
+          "sport": false
+        },
+        {
+          "title": "Fraud",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "1000+ searches",
+          "qid": "Q28813",
+          "sport": false
+        },
+        {
+          "title": "Ogun State",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "500+ searches",
+          "qid": "Q836657",
+          "sport": false
+        },
+        {
+          "title": "Macarthur FC",
+          "url": "https://trends.google.com/trending?geo=NG",
+          "detail": "100+ searches",
+          "qid": "Q59773416",
           "sport": true
         },
         {
-          "title": "Iran",
+          "title": "Alejandro Garnacho",
           "url": "https://trends.google.com/trending?geo=NG",
           "detail": "200+ searches",
-          "qid": "Q794",
-          "sport": false
-        },
-        {
-          "title": "Adebayo Adelabu",
-          "url": "https://trends.google.com/trending?geo=NG",
-          "detail": "200+ searches",
-          "qid": "Q52714560",
-          "sport": false
-        },
-        {
-          "title": "Israel",
-          "url": "https://trends.google.com/trending?geo=NG",
-          "detail": "500+ searches",
-          "qid": "Q801",
-          "sport": false
+          "qid": "Q111366053",
+          "sport": true
         }
       ],
-      "hiddenCount": 5,
+      "hiddenCount": 3,
       "hiddenReasons": {
-        "not-classified": 5
+        "not-classified": 3
       }
     },
     "google-trends:KE": {
@@ -1274,44 +1284,84 @@
       "scope": "country",
       "geo": "KE",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=KE",
       "items": [
         {
-          "title": "Kenya Rugby Union",
+          "title": "MERS",
           "url": "https://trends.google.com/trending?geo=KE",
           "detail": "100+ searches",
-          "qid": "Q3741338",
-          "sport": true
-        },
-        {
-          "title": "Mau Summit",
-          "url": "https://trends.google.com/trending?geo=KE",
-          "detail": "500+ searches",
-          "qid": "Q65080072",
+          "qid": "Q16654806",
           "sport": false
         },
         {
-          "title": "Kai Havertz",
+          "title": "Alejandro Garnacho",
           "url": "https://trends.google.com/trending?geo=KE",
-          "detail": "200+ searches",
-          "qid": "Q27310755",
+          "detail": "100+ searches",
+          "qid": "Q111366053",
           "sport": true
         },
         {
-          "title": "Boda boda",
+          "title": "Nairobi",
           "url": "https://trends.google.com/trending?geo=KE",
-          "detail": "100+ searches",
-          "qid": "Q30061488",
+          "detail": "500+ searches",
+          "qid": "Q3870",
+          "sport": false
+        },
+        {
+          "title": "Equatorial Guinea",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "1000+ searches",
+          "qid": "Q983",
+          "sport": false
+        },
+        {
+          "title": "Kenya Army",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "500+ searches",
+          "qid": "Q17069134",
+          "sport": false
+        },
+        {
+          "title": "Vinícius Júnior",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "500+ searches",
+          "qid": "Q28973866",
+          "sport": true
+        },
+        {
+          "title": "OpenAI",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "200+ searches",
+          "qid": "Q21708200",
+          "sport": false
+        },
+        {
+          "title": "Myles Lewis-Skelly",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "500+ searches",
+          "qid": "Q118571844",
+          "sport": true
+        },
+        {
+          "title": "Tanzania",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "200+ searches",
+          "qid": "Q924",
+          "sport": false
+        },
+        {
+          "title": "Edwin Sifuna",
+          "url": "https://trends.google.com/trending?geo=KE",
+          "detail": "2000+ searches",
+          "qid": "Q114753735",
           "sport": false
         }
       ],
-      "hiddenCount": 6,
-      "hiddenReasons": {
-        "not-classified": 6
-      }
+      "hiddenCount": 0,
+      "hiddenReasons": {}
     },
     "google-trends:ZA": {
       "key": "google-trends:ZA",
@@ -1320,64 +1370,57 @@
       "scope": "country",
       "geo": "ZA",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=ZA",
       "items": [
         {
-          "title": "Immigration",
+          "title": "Fernando Da Cruz",
           "url": "https://trends.google.com/trending?geo=ZA",
-          "detail": "100+ searches",
-          "qid": "Q131288",
+          "detail": "1000+ searches",
+          "qid": "Q19544240",
+          "sport": true
+        },
+        {
+          "title": "Funding",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "2000+ searches",
+          "qid": "Q6055890",
           "sport": false
         },
         {
-          "title": "Wiaan Mulder",
+          "title": "Jozi FM",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "100+ searches",
-          "qid": "Q27107148",
-          "sport": true
+          "qid": "Q6297960",
+          "sport": false
         },
         {
-          "title": "Aiden Markram",
-          "url": "https://trends.google.com/trending?geo=ZA",
-          "detail": "500+ searches",
-          "qid": "Q16236328",
-          "sport": true
-        },
-        {
-          "title": "Lamine Yamal",
+          "title": "Mitchell Starc",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
-          "qid": "Q113704154",
+          "qid": "Q6881406",
           "sport": true
         },
         {
-          "title": "Electricity",
-          "url": "https://trends.google.com/trending?geo=ZA",
-          "detail": "200000+ searches",
-          "qid": "Q12725",
-          "sport": false
-        },
-        {
-          "title": "Homelessness",
-          "url": "https://trends.google.com/trending?geo=ZA",
-          "detail": "100+ searches",
-          "qid": "Q131327",
-          "sport": false
-        },
-        {
-          "title": "Khamzat Chimaev",
+          "title": "Macarthur FC",
           "url": "https://trends.google.com/trending?geo=ZA",
           "detail": "200+ searches",
-          "qid": "Q76476288",
+          "qid": "Q59773416",
           "sport": true
+        },
+        {
+          "title": "Equatorial Guinea",
+          "url": "https://trends.google.com/trending?geo=ZA",
+          "detail": "1000+ searches",
+          "qid": "Q983",
+          "sport": false
         }
       ],
-      "hiddenCount": 3,
+      "hiddenCount": 4,
       "hiddenReasons": {
-        "not-classified": 3
+        "not-classified": 4
       }
     },
     "google-trends:PH": {
@@ -1387,44 +1430,25 @@
       "scope": "country",
       "geo": "PH",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=PH",
       "items": [
         {
-          "title": "Tennis",
+          "title": "IPhone",
           "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "100+ searches",
-          "qid": "Q847",
-          "sport": false
-        },
-        {
-          "title": "Elena Rybakina",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "500+ searches",
-          "qid": "Q42055714",
-          "sport": true
-        },
-        {
-          "title": "Devin Haney",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "200+ searches",
-          "qid": "Q64009596",
-          "sport": true
-        },
-        {
-          "title": "Enrique K. Razon",
-          "url": "https://trends.google.com/trending?geo=PH",
-          "detail": "200+ searches",
-          "qid": "Q5379738",
+          "detail": "1000+ searches",
+          "qid": "Q2766",
           "sport": false
         }
       ],
-      "hiddenCount": 6,
+      "hiddenCount": 9,
       "hiddenReasons": {
-        "not-classified": 4,
-        "disambiguation": 2
+        "not-classified": 6,
+        "occupation:actor": 1,
+        "disambiguation": 1,
+        "occupation:singer": 1
       }
     },
     "google-trends:IE": {
@@ -1434,36 +1458,50 @@
       "scope": "country",
       "geo": "IE",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=IE",
       "items": [
         {
-          "title": "Kobbie Mainoo",
+          "title": "Ballygunner GAA",
           "url": "https://trends.google.com/trending?geo=IE",
-          "detail": "200+ searches",
-          "qid": "Q114703020",
-          "sport": true
-        },
-        {
-          "title": "Cork GAA",
-          "url": "https://trends.google.com/trending?geo=IE",
-          "detail": "200+ searches",
-          "qid": "Q2429503",
+          "detail": "2000+ searches",
+          "qid": "Q4852154",
           "sport": true
         },
         {
           "title": "Real Madrid CF",
           "url": "https://trends.google.com/trending?geo=IE",
-          "detail": "1000+ searches",
+          "detail": "5000+ searches",
           "qid": "Q8682",
           "sport": true
+        },
+        {
+          "title": "Tony Davies",
+          "url": "https://trends.google.com/trending?geo=IE",
+          "detail": "500+ searches",
+          "qid": "Q16018098",
+          "sport": true
+        },
+        {
+          "title": "Secretary-General of the United Nations",
+          "url": "https://trends.google.com/trending?geo=IE",
+          "detail": "200+ searches",
+          "qid": "Q81066",
+          "sport": false
+        },
+        {
+          "title": "Traffic enforcement camera",
+          "url": "https://trends.google.com/trending?geo=IE",
+          "detail": "1000+ searches",
+          "qid": "Q2450622",
+          "sport": false
         }
       ],
-      "hiddenCount": 7,
+      "hiddenCount": 5,
       "hiddenReasons": {
-        "not-classified": 7
+        "not-classified": 5
       }
     },
     "arxiv:cs.AI": {
@@ -1472,60 +1510,60 @@
       "label": "New on arXiv: Artificial intelligence",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "arXiv metadata (CC0)",
       "creditUrl": "https://arxiv.org/",
       "sourceUrl": "https://arxiv.org/list/cs.AI/new",
       "items": [
         {
-          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "url": "https://arxiv.org/abs/2612.29444",
-          "detail": "submitted 2026-12-17"
+          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+          "url": "https://arxiv.org/abs/2612.31345",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Joint Discrete Diffusion",
-          "url": "https://arxiv.org/abs/2612.29437",
-          "detail": "submitted 2026-12-17"
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "url": "https://arxiv.org/abs/2612.31328",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-          "url": "https://arxiv.org/abs/2612.29424",
-          "detail": "submitted 2026-12-17"
+          "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+          "url": "https://arxiv.org/abs/2612.31313",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-          "url": "https://arxiv.org/abs/2612.29421",
-          "detail": "submitted 2026-12-17"
+          "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+          "url": "https://arxiv.org/abs/2612.31309",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Executable annotations of SAE features",
-          "url": "https://arxiv.org/abs/2612.29416",
-          "detail": "submitted 2026-12-17"
+          "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+          "url": "https://arxiv.org/abs/2612.31275",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-          "url": "https://arxiv.org/abs/2612.29411",
-          "detail": "submitted 2026-12-17"
+          "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+          "url": "https://arxiv.org/abs/2612.31265",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-          "url": "https://arxiv.org/abs/2612.29410",
-          "detail": "submitted 2026-12-17"
+          "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+          "url": "https://arxiv.org/abs/2612.31262",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
-          "url": "https://arxiv.org/abs/2612.29405",
-          "detail": "submitted 2026-12-17"
+          "title": "Discovery of Adversarial Endgame Chess Positions",
+          "url": "https://arxiv.org/abs/2612.31237",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-          "url": "https://arxiv.org/abs/2612.29403",
-          "detail": "submitted 2026-12-17"
+          "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+          "url": "https://arxiv.org/abs/2612.31206",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-          "url": "https://arxiv.org/abs/2612.29399",
-          "detail": "submitted 2026-12-17"
+          "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+          "url": "https://arxiv.org/abs/2612.31191",
+          "detail": "submitted 2026-12-18"
         }
       ]
     },
@@ -1535,60 +1573,60 @@
       "label": "New on arXiv: Language and computation",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "arXiv metadata (CC0)",
       "creditUrl": "https://arxiv.org/",
       "sourceUrl": "https://arxiv.org/list/cs.CL/new",
       "items": [
         {
-          "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-          "url": "https://arxiv.org/abs/2612.29450",
-          "detail": "submitted 2026-12-17"
+          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+          "url": "https://arxiv.org/abs/2612.31328",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Joint Discrete Diffusion",
-          "url": "https://arxiv.org/abs/2612.29437",
-          "detail": "submitted 2026-12-17"
+          "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+          "url": "https://arxiv.org/abs/2612.31244",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-          "url": "https://arxiv.org/abs/2612.29421",
-          "detail": "submitted 2026-12-17"
+          "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+          "url": "https://arxiv.org/abs/2612.31243",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Executable annotations of SAE features",
-          "url": "https://arxiv.org/abs/2612.29416",
-          "detail": "submitted 2026-12-17"
+          "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+          "url": "https://arxiv.org/abs/2612.31221",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-          "url": "https://arxiv.org/abs/2612.29415",
-          "detail": "submitted 2026-12-17"
+          "title": "Easy Scaling with Batched Transformers",
+          "url": "https://arxiv.org/abs/2612.31170",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-          "url": "https://arxiv.org/abs/2612.29410",
-          "detail": "submitted 2026-12-17"
+          "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+          "url": "https://arxiv.org/abs/2612.31152",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-          "url": "https://arxiv.org/abs/2612.29399",
-          "detail": "submitted 2026-12-17"
+          "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+          "url": "https://arxiv.org/abs/2612.31142",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-          "url": "https://arxiv.org/abs/2612.29372",
-          "detail": "submitted 2026-12-17"
+          "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+          "url": "https://arxiv.org/abs/2612.31139",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
-          "url": "https://arxiv.org/abs/2612.29360",
-          "detail": "submitted 2026-12-17"
+          "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+          "url": "https://arxiv.org/abs/2612.31127",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
-          "url": "https://arxiv.org/abs/2612.29329",
-          "detail": "submitted 2026-12-17"
+          "title": "Pólya Grammars",
+          "url": "https://arxiv.org/abs/2612.31121",
+          "detail": "submitted 2026-12-18"
         }
       ]
     },
@@ -1598,60 +1636,60 @@
       "label": "New on arXiv: Astrophysics",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "arXiv metadata (CC0)",
       "creditUrl": "https://arxiv.org/",
       "sourceUrl": "https://arxiv.org/list/astro-ph/new",
       "items": [
         {
-          "title": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
-          "url": "https://arxiv.org/abs/2612.29439",
-          "detail": "submitted 2026-12-17"
+          "title": "Stasis in the string landscape",
+          "url": "https://arxiv.org/abs/2612.31355",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
-          "url": "https://arxiv.org/abs/2612.29438",
-          "detail": "submitted 2026-12-17"
+          "title": "Primordial Non-Gaussianity from the Open EFT of Inflation: from Theory to Observations",
+          "url": "https://arxiv.org/abs/2612.31351",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
-          "url": "https://arxiv.org/abs/2612.29432",
-          "detail": "submitted 2026-12-17"
+          "title": "Determination of Bubble Wall Velocity from Entropy Production",
+          "url": "https://arxiv.org/abs/2612.31337",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Secular Parallax beyond the Local Group from Resolved Stars in Gaia DR4",
-          "url": "https://arxiv.org/abs/2612.29414",
-          "detail": "submitted 2026-12-17"
+          "title": "The Milky Way circular velocity curve traced by classical Cepheids in Gaia DR4",
+          "url": "https://arxiv.org/abs/2612.31334",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
-          "url": "https://arxiv.org/abs/2612.29401",
-          "detail": "submitted 2026-12-17"
+          "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+          "url": "https://arxiv.org/abs/2612.31329",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints",
-          "url": "https://arxiv.org/abs/2612.29400",
-          "detail": "submitted 2026-12-17"
+          "title": "Efficient and Accurate Galaxy Catalogs with Massless Aggregation Particles (MAPs)",
+          "url": "https://arxiv.org/abs/2612.31326",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "From renormalization group flows to inflation in quadratic gravity",
-          "url": "https://arxiv.org/abs/2612.29383",
-          "detail": "submitted 2026-12-17"
+          "title": "Halo dynamics around umbilic filaments: dependence on filament size and formation time",
+          "url": "https://arxiv.org/abs/2612.31253",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "New highly plausible black holes with luminous companions in Gaia DR4",
-          "url": "https://arxiv.org/abs/2612.29369",
-          "detail": "submitted 2026-12-17"
+          "title": "Fundamental Scaling Laws Between Convection Zone and Coronal Currents in Solar Active Regions",
+          "url": "https://arxiv.org/abs/2612.31251",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Investigating the Relationship Between Supernovae Types and Host Galaxy Morphology using Galaxy Zoo",
-          "url": "https://arxiv.org/abs/2612.29352",
-          "detail": "submitted 2026-12-17"
+          "title": "A practical approach to power-law elliptical multipole perturbations in strong gravitational lensing",
+          "url": "https://arxiv.org/abs/2612.31250",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "A Higher Precision Distance to a z>2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization",
-          "url": "https://arxiv.org/abs/2612.29326",
-          "detail": "submitted 2026-12-17"
+          "title": "Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B",
+          "url": "https://arxiv.org/abs/2612.31240",
+          "detail": "submitted 2026-12-18"
         }
       ]
     },
@@ -1661,60 +1699,60 @@
       "label": "New on arXiv: Biology",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "arXiv metadata (CC0)",
       "creditUrl": "https://arxiv.org/",
       "sourceUrl": "https://arxiv.org/list/q-bio/new",
       "items": [
         {
-          "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
-          "url": "https://arxiv.org/abs/2612.29391",
-          "detail": "submitted 2026-12-17"
+          "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+          "url": "https://arxiv.org/abs/2612.31348",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-          "url": "https://arxiv.org/abs/2612.29308",
-          "detail": "submitted 2026-12-17"
+          "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+          "url": "https://arxiv.org/abs/2612.31335",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
-          "url": "https://arxiv.org/abs/2612.29218",
-          "detail": "submitted 2026-12-17"
+          "title": "Pairwise encounter rates between range-resident animals with interdependent movement",
+          "url": "https://arxiv.org/abs/2612.31318",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
-          "url": "https://arxiv.org/abs/2612.29045",
-          "detail": "submitted 2026-12-17"
+          "title": "Topology of spatiotemporal trajectories",
+          "url": "https://arxiv.org/abs/2612.31211",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
-          "url": "https://arxiv.org/abs/2612.28900",
-          "detail": "submitted 2026-12-17"
+          "title": "A random matrix theory of cellular memory",
+          "url": "https://arxiv.org/abs/2612.31184",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "More molecules, less information?",
-          "url": "https://arxiv.org/abs/2612.28643",
-          "detail": "submitted 2026-12-17"
+          "title": "A four-branch contrastive learning framework for metabolite identification from tandem mass spectra",
+          "url": "https://arxiv.org/abs/2612.30890",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Intracranial recordings from different subjects as a geometry prior for reading natural sounds from human fMRI",
-          "url": "https://arxiv.org/abs/2612.28496",
-          "detail": "submitted 2026-12-17"
+          "title": "Assessing Predictive Reliability and Biological Consistency of Gene Imputation Methods in Spatial Transcriptomics",
+          "url": "https://arxiv.org/abs/2612.30660",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
-          "url": "https://arxiv.org/abs/2612.28415",
-          "detail": "submitted 2026-12-17"
+          "title": "pyVARUS: fast sampling of RNA-Seq reads from the Sequence Read Archive for genome annotation",
+          "url": "https://arxiv.org/abs/2612.30653",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
-          "url": "https://arxiv.org/abs/2612.28320",
-          "detail": "submitted 2026-12-17"
+          "title": "Decision making in cancer treatment: from optimal control to reinforcement learning",
+          "url": "https://arxiv.org/abs/2612.30557",
+          "detail": "submitted 2026-12-18"
         },
         {
-          "title": "Mechanism or Memorisation? Stress-Testing Relational Generalisation in Drug-Target Interaction Prediction",
-          "url": "https://arxiv.org/abs/2612.28193",
-          "detail": "submitted 2026-12-17"
+          "title": "Does Claude possess a conscious global workspace? A commentary on \"Verbalizable Representations Form a Global Workspace in Language Models\" (Gurnee et al., Anthropic)",
+          "url": "https://arxiv.org/abs/2612.30393",
+          "detail": "submitted 2026-12-18"
         }
       ]
     },
@@ -1724,19 +1762,19 @@
       "label": "Rising on GitHub (new this week)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: GitHub",
       "creditUrl": "https://github.com/",
-      "sourceUrl": "https://github.com/search?q=created%3A%3E2026-12-13&s=stars&type=repositories",
+      "sourceUrl": "https://github.com/search?q=created%3A%3E2026-12-14&s=stars&type=repositories",
       "items": [
         {
           "title": "walidboulanouar/freefall",
           "url": "https://github.com/walidboulanouar/freefall",
-          "detail": "34,839 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
-          "value": 34839,
+          "detail": "37,493 stars · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+          "value": 37493,
           "summary": "freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "facts": {
-            "stars": "34839",
+            "stars": "37493",
             "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
             "language": "Python",
             "license": "MIT",
@@ -1747,10 +1785,10 @@
         {
           "title": "anthropics/rattle",
           "url": "https://github.com/anthropics/rattle",
-          "detail": "22,871 stars",
-          "value": 22871,
+          "detail": "27,892 stars",
+          "value": 27892,
           "facts": {
-            "stars": "22871",
+            "stars": "27892",
             "description": "",
             "language": "Rust",
             "license": "Apache-2.0",
@@ -1759,43 +1797,13 @@
           }
         },
         {
-          "title": "jonathanmuller/NoModem",
-          "url": "https://github.com/jonathanmuller/NoModem",
-          "detail": "6,478 stars · LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho",
-          "value": 6478,
-          "summary": "NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-          "facts": {
-            "stars": "6478",
-            "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-            "language": "C",
-            "license": "AGPL-3.0",
-            "created": "2026-12-17T08:51:46Z",
-            "topics": ""
-          }
-        },
-        {
-          "title": "saadkamal/opensky",
-          "url": "https://github.com/saadkamal/opensky",
-          "detail": "6,358 stars · The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your deskto",
-          "value": 6358,
-          "summary": "opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-          "facts": {
-            "stars": "6358",
-            "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-            "language": "JavaScript",
-            "license": "MIT",
-            "created": "2026-12-14T22:23:08Z",
-            "topics": "ai-agent,chatgpt,codex,computer-use,desktop-agent,desktop-automation,electron,gemini-live,hyprland,linux,macos,ollama,omarchy,openai-skydive,openrouter,skydive,skydive-alternative,voice-assistant,voice-control,windows"
-          }
-        },
-        {
           "title": "the-shop/mitnc",
           "url": "https://github.com/the-shop/mitnc",
-          "detail": "5,938 stars · MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 5938,
+          "detail": "17,523 stars · MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "value": 17523,
           "summary": "mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC.",
           "facts": {
-            "stars": "5938",
+            "stars": "17523",
             "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
             "language": "",
             "license": "",
@@ -1804,13 +1812,28 @@
           }
         },
         {
+          "title": "jonathanmuller/NoModem",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "detail": "8,601 stars · LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho",
+          "value": 8601,
+          "summary": "NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+          "facts": {
+            "stars": "8601",
+            "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+            "language": "C",
+            "license": "AGPL-3.0",
+            "created": "2026-12-17T08:51:46Z",
+            "topics": ""
+          }
+        },
+        {
           "title": "azakhary/humanoit",
           "url": "https://github.com/azakhary/humanoit",
-          "detail": "4,732 stars · Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment des",
-          "value": 4732,
+          "detail": "5,880 stars · Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment des",
+          "value": 5880,
           "summary": "humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
           "facts": {
-            "stars": "4732",
+            "stars": "5880",
             "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
             "language": "JavaScript",
             "license": "MIT",
@@ -1821,11 +1844,11 @@
         {
           "title": "lymvista/DeskDive",
           "url": "https://github.com/lymvista/DeskDive",
-          "detail": "4,210 stars · Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, ",
-          "value": 4210,
+          "detail": "4,739 stars · Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, ",
+          "value": 4739,
           "summary": "DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "facts": {
-            "stars": "4210",
+            "stars": "4739",
             "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
             "language": "Rust",
             "license": "Apache-2.0",
@@ -1834,13 +1857,28 @@
           }
         },
         {
+          "title": "Bndrwe/bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "detail": "2,634 stars · 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+          "value": 2634,
+          "summary": "bob: 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+          "facts": {
+            "stars": "2634",
+            "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+            "language": "Python",
+            "license": "MIT",
+            "created": "2026-12-18T20:56:48Z",
+            "topics": "3d,agents,ai-agents,cad,llm-tools,mcp,path-tracing,rattle,render,rendering"
+          }
+        },
+        {
           "title": "SirilLM/siri-llm",
           "url": "https://github.com/SirilLM/siri-llm",
-          "detail": "2,328 stars · Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-          "value": 2328,
+          "detail": "2,456 stars · Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+          "value": 2456,
           "summary": "siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型.",
           "facts": {
-            "stars": "2328",
+            "stars": "2456",
             "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
             "language": "JavaScript",
             "license": "MIT",
@@ -1849,33 +1887,18 @@
           }
         },
         {
-          "title": "Bndrwe/bob",
-          "url": "https://github.com/Bndrwe/bob",
-          "detail": "1,837 stars · 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-          "value": 1837,
-          "summary": "bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+          "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "detail": "2,075 stars · Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, b",
+          "value": 2075,
+          "summary": "OPPO-Pad-Mini-macOS-Release: Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides.",
           "facts": {
-            "stars": "1837",
-            "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-            "language": "Python",
-            "license": "MIT",
-            "created": "2026-12-18T20:56:48Z",
-            "topics": "3d,agents,ai-agents,cad,llm-tools,mcp,path-tracing,rattle,render,rendering"
-          }
-        },
-        {
-          "title": "nexu-io/opentv",
-          "url": "https://github.com/nexu-io/opentv",
-          "detail": "1,672 stars · 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with",
-          "value": 1672,
-          "summary": "opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-          "facts": {
-            "stars": "1672",
-            "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-            "language": "TypeScript",
-            "license": "Apache-2.0",
-            "created": "2026-12-14T16:35:31Z",
-            "topics": "agent-skills,ai-agents,ai-video,claude-code,codex,deepseek,deepseek-harness,dramabox,dsh,dsh-plugin,ffmpeg,higgsfield-alternative,libtv-alternative,local-first,mcp,minimax,motion-comic,reelshort,short-drama,video-generation"
+            "stars": "2075",
+            "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+            "language": "C++",
+            "license": "",
+            "created": "2026-12-16T14:12:21Z",
+            "topics": ""
           }
         }
       ]
@@ -1886,119 +1909,119 @@
       "label": "Top on Hacker News",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Hacker News",
       "creditUrl": "https://news.ycombinator.com/",
       "sourceUrl": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://news.ycombinator.com/item?id=50974454",
-          "detail": "119 points",
-          "value": 119,
+          "title": "Working on Servo and improving the web platform for everyone",
+          "url": "https://news.ycombinator.com/item?id=50988234",
+          "detail": "129 points",
+          "value": 129,
           "facts": {
-            "origin": "https://colinhacks.com/essays/typescript-content-mappers",
-            "points": "119",
-            "comments": "18"
+            "origin": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+            "points": "129",
+            "comments": "27"
           }
         },
         {
-          "title": "The reconstructed Simula 1986 standard is now available",
-          "url": "https://news.ycombinator.com/item?id=50929628",
-          "detail": "68 points",
-          "value": 68,
+          "title": "Formal Methods Theater",
+          "url": "https://news.ycombinator.com/item?id=50952351",
+          "detail": "158 points",
+          "value": 158,
+          "facts": {
+            "origin": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+            "points": "158",
+            "comments": "57"
+          }
+        },
+        {
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://news.ycombinator.com/item?id=50988103",
+          "detail": "301 points",
+          "value": 301,
+          "facts": {
+            "origin": "https://twitter.com/arthurmensch/status/2134902728568774739",
+            "points": "301",
+            "comments": "122"
+          }
+        },
+        {
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "url": "https://news.ycombinator.com/item?id=50983461",
+          "detail": "221 points",
+          "value": 221,
+          "facts": {
+            "origin": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+            "points": "221",
+            "comments": "87"
+          }
+        },
+        {
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": "https://news.ycombinator.com/item?id=50977627",
+          "detail": "633 points",
+          "value": 633,
           "facts": {
             "origin": "",
-            "points": "68",
-            "comments": "1"
+            "points": "633",
+            "comments": "1292"
           }
         },
         {
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "url": "https://news.ycombinator.com/item?id=50968353",
-          "detail": "1,475 points",
-          "value": 1475,
+          "title": "Unexpected goal drift during use of an internal model",
+          "url": "https://news.ycombinator.com/item?id=50982847",
+          "detail": "370 points",
+          "value": 370,
           "facts": {
-            "origin": "",
-            "points": "1475",
-            "comments": "465"
+            "origin": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+            "points": "370",
+            "comments": "390"
           }
         },
         {
-          "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-          "url": "https://news.ycombinator.com/item?id=50950997",
-          "detail": "20 points",
-          "value": 20,
+          "title": "Mistral 5 Architecture Notes",
+          "url": "https://news.ycombinator.com/item?id=50952276",
+          "detail": "505 points",
+          "value": 505,
           "facts": {
-            "origin": "https://github.com/jordanful/supergif",
-            "points": "20",
-            "comments": "5"
+            "origin": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+            "points": "505",
+            "comments": "55"
           }
         },
         {
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "url": "https://news.ycombinator.com/item?id=50972208",
-          "detail": "267 points",
-          "value": 267,
+          "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+          "url": "https://news.ycombinator.com/item?id=50984249",
+          "detail": "97 points",
+          "value": 97,
           "facts": {
-            "origin": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-            "points": "267",
-            "comments": "221"
+            "origin": "https://words.filippo.io/yubikey-agent-pqc/",
+            "points": "97",
+            "comments": "25"
           }
         },
         {
-          "title": "Don't pay Claude API rates",
-          "url": "https://news.ycombinator.com/item?id=50971112",
-          "detail": "773 points",
-          "value": 773,
+          "title": "It took me 13 years to build a successor to Excel VBA",
+          "url": "https://news.ycombinator.com/item?id=50950956",
+          "detail": "144 points",
+          "value": 144,
           "facts": {
-            "origin": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-            "points": "773",
-            "comments": "358"
+            "origin": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+            "points": "144",
+            "comments": "47"
           }
         },
         {
-          "title": "What code looks like when you're blind",
-          "url": "https://news.ycombinator.com/item?id=50965110",
-          "detail": "369 points",
-          "value": 369,
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://news.ycombinator.com/item?id=50982646",
+          "detail": "127 points",
+          "value": 127,
           "facts": {
-            "origin": "https://quin.fyi/posts/what-code-looks-like.html",
-            "points": "369",
-            "comments": "42"
-          }
-        },
-        {
-          "title": "AMD's Venice SoC: Navigating the Data Canals",
-          "url": "https://news.ycombinator.com/item?id=50973175",
-          "detail": "63 points",
-          "value": 63,
-          "facts": {
-            "origin": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-            "points": "63",
-            "comments": "11"
-          }
-        },
-        {
-          "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-          "url": "https://news.ycombinator.com/item?id=50961166",
-          "detail": "335 points",
-          "value": 335,
-          "facts": {
-            "origin": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-            "points": "335",
-            "comments": "168"
-          }
-        },
-        {
-          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "url": "https://news.ycombinator.com/item?id=50972864",
-          "detail": "87 points",
-          "value": 87,
-          "facts": {
-            "origin": "https://github.com/gianklug/esp-dect",
-            "points": "87",
-            "comments": "26"
+            "origin": "https://arxiv.org/abs/2611.34923",
+            "points": "127",
+            "comments": "6"
           }
         }
       ]
@@ -2009,7 +2032,7 @@
       "label": "Trending AI models on Hugging Face",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Hugging Face",
       "creditUrl": "https://huggingface.co/",
       "sourceUrl": "https://huggingface.co/models?sort=trending",
@@ -2017,72 +2040,72 @@
         {
           "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "detail": "4,163 likes · 110,420 downloads",
-          "value": 4163,
-          "summary": "DeepSeek-V4.1-Flash-1214 is an AI model for understanding images and text, published by deepseek-ai on Hugging Face, where 4,163 people have liked it."
+          "detail": "4,417 likes · 134,345 downloads",
+          "value": 4417,
+          "summary": "DeepSeek-V4.1-Flash-1214 is an AI model for understanding images and text, published by deepseek-ai on Hugging Face, where 4,417 people have liked it."
         },
         {
           "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
           "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-          "detail": "1,831 likes · 15,516 downloads",
-          "value": 1831,
-          "summary": "NemoChonk-Nano-95B-A7B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 1,831 people have liked it."
-        },
-        {
-          "title": "Qwen/Qwen4-35B-A3B",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "detail": "10,809 likes · 423,983 downloads",
-          "value": 10809,
-          "summary": "Qwen4-35B-A3B is an AI model for understanding images and text, published by Qwen on Hugging Face, where 10,809 people have liked it."
+          "detail": "2,080 likes · 24,547 downloads",
+          "value": 2080,
+          "summary": "NemoChonk-Nano-95B-A7B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 2,080 people have liked it."
         },
         {
           "title": "meta-models/Muse-Glimmer-1.5-30B",
           "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-          "detail": "901 likes · 4,645 downloads",
-          "value": 901,
-          "summary": "Muse-Glimmer-1.5-30B is an AI model for understanding images and text, published by meta-models on Hugging Face, where 901 people have liked it."
+          "detail": "1,199 likes · 24,309 downloads",
+          "value": 1199,
+          "summary": "Muse-Glimmer-1.5-30B is an AI model for understanding images and text, published by meta-models on Hugging Face, where 1,199 people have liked it."
+        },
+        {
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "detail": "10,999 likes · 455,790 downloads",
+          "value": 10999,
+          "summary": "Qwen4-35B-A3B is an AI model for understanding images and text, published by Qwen on Hugging Face, where 10,999 people have liked it."
         },
         {
           "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
           "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-          "detail": "679 likes · 4,434 downloads",
-          "value": 679,
-          "summary": "NemoChonk-Flash-422B-A24B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 679 people have liked it."
-        },
-        {
-          "title": "ACE-Music/ACE-Music-V1-Flash",
-          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "1,231 likes · 10,868 downloads",
-          "value": 1231,
-          "summary": "ACE-Music-V1-Flash is an AI model for creating audio and music, published by ACE-Music on Hugging Face, where 1,231 people have liked it."
-        },
-        {
-          "title": "unsloth/Qwen4-35B-A3B-GGUF",
-          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-          "detail": "4,424 likes · 37,639,329 downloads",
-          "value": 4424,
-          "summary": "Qwen4-35B-A3B-GGUF is an AI model for understanding images and text, published by unsloth on Hugging Face, where 4,424 people have liked it."
+          "detail": "769 likes · 6,537 downloads",
+          "value": 769,
+          "summary": "NemoChonk-Flash-422B-A24B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 769 people have liked it."
         },
         {
           "title": "apple/FLiTo",
           "url": "https://huggingface.co/apple/FLiTo",
-          "detail": "563 likes · 0 downloads",
-          "value": 563,
-          "summary": "FLiTo is an AI model for image to 3d, published by apple on Hugging Face, where 563 people have liked it."
+          "detail": "678 likes · 0 downloads",
+          "value": 678,
+          "summary": "FLiTo is an AI model for image to 3d, published by apple on Hugging Face, where 678 people have liked it."
         },
         {
           "title": "LoyalAI/loyal-6gb",
           "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-          "detail": "588 likes · 219,511 downloads",
-          "value": 588,
-          "summary": "loyal-6gb is an AI model for writing and chatting, published by LoyalAI on Hugging Face, where 588 people have liked it."
+          "detail": "670 likes · 302,373 downloads",
+          "value": 670,
+          "summary": "loyal-6gb is an AI model for writing and chatting, published by LoyalAI on Hugging Face, where 670 people have liked it."
         },
         {
-          "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-          "detail": "2,520 likes · 6,040,017 downloads",
-          "value": 2520,
-          "summary": "Qwen4-35B-A3B-GSQ-RCO-GGUF is an AI model for understanding images and text, published by ISTA-DASLab on Hugging Face, where 2,520 people have liked it."
+          "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+          "detail": "570 likes · 7,907 downloads",
+          "value": 570,
+          "summary": "Nemotron-Labs-Cascade-3-30B-A3B is an AI model for writing and chatting, published by nvidia on Hugging Face, where 570 people have liked it."
+        },
+        {
+          "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+          "detail": "536 likes · 1,540,448 downloads",
+          "value": 536,
+          "summary": "Muse-Glimmer-1.5-30B-GGUF is an AI model for understanding images and text, published by unsloth on Hugging Face, where 536 people have liked it."
+        },
+        {
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "detail": "4,492 likes · 40,032,138 downloads",
+          "value": 4492,
+          "summary": "Qwen4-35B-A3B-GGUF is an AI model for understanding images and text, published by unsloth on Hugging Face, where 4,492 people have liked it."
         }
       ]
     },
@@ -2096,7 +2119,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [],
       "hiddenCount": 3,
@@ -2115,7 +2138,7 @@
       "creditUrl": "https://wikimedia.org/api/rest_v1/",
       "sourceUrl": "https://pageviews.wmcloud.org/topviews/",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "dataDate": "2026-12-19",
       "items": [
         {
@@ -2177,58 +2200,30 @@
       "scope": "country",
       "geo": "NZ",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=NZ",
       "items": [
         {
-          "title": "Airstrike",
+          "title": "Ian Smith",
           "url": "https://trends.google.com/trending?geo=NZ",
           "detail": "200+ searches",
-          "qid": "Q2380335",
+          "qid": "Q313424",
           "sport": false
         },
         {
-          "title": "Glenn Phillips (cricketer)",
+          "title": "Mitchell Swepson",
           "url": "https://trends.google.com/trending?geo=NZ",
           "detail": "200+ searches",
-          "qid": "Q22007419",
+          "qid": "Q21623009",
           "sport": true
-        },
-        {
-          "title": "Conscription",
-          "url": "https://trends.google.com/trending?geo=NZ",
-          "detail": "100+ searches",
-          "qid": "Q580750",
-          "sport": false
-        },
-        {
-          "title": "Nathan Smith (New Zealand cricketer)",
-          "url": "https://trends.google.com/trending?geo=NZ",
-          "detail": "500+ searches",
-          "qid": "Q24005445",
-          "sport": true
-        },
-        {
-          "title": "Princess Eugenie",
-          "url": "https://trends.google.com/trending?geo=NZ",
-          "detail": "200+ searches",
-          "qid": "Q165709",
-          "sport": false
-        },
-        {
-          "title": "Explosion",
-          "url": "https://trends.google.com/trending?geo=NZ",
-          "detail": "100+ searches",
-          "qid": "Q179057",
-          "sport": false
         }
       ],
-      "hiddenCount": 4,
+      "hiddenCount": 8,
       "hiddenReasons": {
-        "not-classified": 3,
-        "occupation:television actor": 1
+        "not-classified": 6,
+        "disambiguation": 2
       }
     },
     "google-trends:SG": {
@@ -2238,44 +2233,31 @@
       "scope": "country",
       "geo": "SG",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data source: Google Trends",
       "creditUrl": "https://trends.google.com/",
       "sourceUrl": "https://trends.google.com/trending?geo=SG",
       "items": [
         {
-          "title": "Snow",
-          "url": "https://trends.google.com/trending?geo=SG",
-          "detail": "200+ searches",
-          "qid": "Q7561",
-          "sport": false
-        },
-        {
-          "title": "Ticketmaster",
-          "url": "https://trends.google.com/trending?geo=SG",
-          "detail": "200+ searches",
-          "qid": "Q2609162",
-          "sport": false
-        },
-        {
-          "title": "Endrick",
+          "title": "Mohamed Khaled Nordin",
           "url": "https://trends.google.com/trending?geo=SG",
           "detail": "1000+ searches",
-          "qid": "Q110644260",
-          "sport": true
+          "qid": "Q6891328",
+          "sport": false
         },
         {
-          "title": "Micron Technology",
+          "title": "Airport",
           "url": "https://trends.google.com/trending?geo=SG",
-          "detail": "500+ searches",
-          "qid": "Q1197548",
+          "detail": "100+ searches",
+          "qid": "Q1248784",
           "sport": false
         }
       ],
-      "hiddenCount": 6,
+      "hiddenCount": 8,
       "hiddenReasons": {
-        "not-classified": 5,
-        "occupation:actor": 1
+        "not-classified": 6,
+        "occupation:actor": 1,
+        "occupation:television actor": 1
       }
     },
     "space:apod": {
@@ -2284,14 +2266,14 @@
       "label": "NASA Astronomy Picture of the Day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NASA",
       "creditUrl": "https://apod.nasa.gov/",
       "sourceUrl": "https://apod.nasa.gov/apod/astropix.html",
       "items": [
         {
-          "title": "Solstice: A Year of California Sunsets",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "title": "NGC 1365: The Great Barred Spiral Galaxy",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
           "detail": "NASA Astronomy Picture of the Day"
         }
       ]
@@ -2302,22 +2284,28 @@
       "label": "Asteroids passing Earth this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NASA/JPL",
       "creditUrl": "https://ssd-api.jpl.nasa.gov/",
       "sourceUrl": "https://cneos.jpl.nasa.gov/ca/",
       "items": [
         {
+          "title": "Asteroid 2026 YP passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YP",
+          "detail": "1.4 times the Moon's distance · 2026-Dec-27",
+          "value": 1.4131971122165696
+        },
+        {
           "title": "Asteroid 2026 YO1 passes Earth",
           "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YO1",
           "detail": "2.5 times the Moon's distance · 2026-Dec-23",
-          "value": 2.4930600402497003
+          "value": 2.4933703724398666
         },
         {
           "title": "Asteroid 2026 YV passes Earth",
           "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YV",
           "detail": "2.7 times the Moon's distance · 2026-Dec-21",
-          "value": 2.6569051452506205
+          "value": 2.6535174046967365
         },
         {
           "title": "Asteroid 2026 YG passes Earth",
@@ -2329,25 +2317,19 @@
           "title": "Asteroid 2026 YF passes Earth",
           "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YF",
           "detail": "8.3 times the Moon's distance · 2026-Dec-21",
-          "value": 8.34877045756657
-        },
-        {
-          "title": "Asteroid 2026 YX passes Earth",
-          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YX",
-          "detail": "12 times the Moon's distance · 2026-Dec-20",
-          "value": 12.078077998675289
+          "value": 8.345836602317789
         },
         {
           "title": "Asteroid 2026 XT6 passes Earth",
           "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XT6",
           "detail": "13 times the Moon's distance · 2026-Dec-23",
-          "value": 13.303654687369814
+          "value": 13.291992709990957
         },
         {
-          "title": "Asteroid 2026 XW2 passes Earth",
-          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20XW2",
-          "detail": "13 times the Moon's distance · 2026-Dec-20",
-          "value": 13.36674666391004
+          "title": "Asteroid 2026 YD passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YD",
+          "detail": "14 times the Moon's distance · 2026-Dec-27",
+          "value": 13.60067021664387
         },
         {
           "title": "Asteroid 2026 XF3 passes Earth",
@@ -2399,7 +2381,7 @@
       "label": "Newest planets beyond our solar system",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NASA Exoplanet Archive (Caltech/IPAC)",
       "creditUrl": "https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html",
       "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/",
@@ -2462,30 +2444,20 @@
       "label": "Upcoming rocket launches",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: The Space Devs (Launch Library 2)",
       "creditUrl": "https://thespacedevs.com/llapi",
       "sourceUrl": "https://thespacedevs.com/llapi",
       "items": [
         {
-          "title": "Falcon 9 Block 5: Starlink Group 15-21",
-          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-21/",
-          "detail": "20 Dec 2026 20:59 UTC · Go"
+          "title": "Kuaizhou 11: Unknown Payload",
+          "url": "https://spacelaunchnow.app/launch/kuaizhou-11-unknown-payload/",
+          "detail": "21 Dec 2026 18:35 UTC · Go"
         },
         {
           "title": "Starship: Starlink Group 31-3 (Starship Flight 16)",
           "url": "https://spacelaunchnow.app/launch/starship-starlink-group-31-3-starship-flight-16/",
-          "detail": "20 Dec 2026 21:00 UTC · Go"
-        },
-        {
-          "title": "Long March 8A: SatNet LEO Group TBD?",
-          "url": "https://spacelaunchnow.app/launch/long-march-8a-satnet-leo-group-tbd/",
-          "detail": "21 Dec 2026 00:40 UTC · Go"
-        },
-        {
-          "title": "Kuaizhou 11: Unknown Payload",
-          "url": "https://spacelaunchnow.app/launch/kuaizhou-11-unknown-payload/",
-          "detail": "21 Dec 2026 18:35 UTC · Go"
+          "detail": "21 Dec 2026 21:00 UTC · Go"
         },
         {
           "title": "Ariane 62: Metop-SG B1",
@@ -2495,7 +2467,7 @@
         {
           "title": "Electron: LOX'd & Loaded (LOXSAT 1)",
           "url": "https://spacelaunchnow.app/launch/electron-loxd-loaded-loxsat-1/",
-          "detail": "22 Dec 2026 01:45 UTC · Go"
+          "detail": "23 Dec 2026 01:45 UTC · Go"
         },
         {
           "title": "Vega-C: IRIDE 1",
@@ -2503,14 +2475,24 @@
           "detail": "23 Dec 2026 09:44 UTC · Go"
         },
         {
-          "title": "Falcon 9 Block 5: Starlink Group 15-19",
-          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-19/",
+          "title": "Falcon 9 Block 5: Starlink Group 15-21",
+          "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-starlink-group-15-21/",
           "detail": "23 Dec 2026 20:02 UTC · Go"
         },
         {
           "title": "Long March 2C: Unknown Payload",
           "url": "https://spacelaunchnow.app/launch/long-march-2c-unknown-payload/",
           "detail": "24 Dec 2026 14:25 UTC · Go"
+        },
+        {
+          "title": "Long March 4B: Unknown Payload",
+          "url": "https://spacelaunchnow.app/launch/long-march-4b-unknown-payload/",
+          "detail": "26 Dec 2026 11:40 UTC · Go"
+        },
+        {
+          "title": "Smart Dragon 3: Unknown Payload",
+          "url": "https://spacelaunchnow.app/launch/smart-dragon-3-unknown-payload/",
+          "detail": "27 Dec 2026 00:00 UTC · TBC"
         }
       ]
     },
@@ -2520,7 +2502,7 @@
       "label": "Aurora and space weather alert",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NOAA Space Weather Prediction Center",
       "creditUrl": "https://www.swpc.noaa.gov/",
       "sourceUrl": "https://www.swpc.noaa.gov/",
@@ -2532,7 +2514,7 @@
       "label": "Most-cited new research this month",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: OpenAlex (CC0)",
       "creditUrl": "https://openalex.org/",
       "sourceUrl": "https://openalex.org/",
@@ -2540,8 +2522,8 @@
         {
           "title": "Difference-in-Differences with a Continuous Treatment",
           "url": "https://doi.org/10.1257/aer.20240137",
-          "detail": "731 citations already",
-          "value": 731
+          "detail": "732 citations already",
+          "value": 732
         },
         {
           "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
@@ -2558,14 +2540,14 @@
         {
           "title": "VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning",
           "url": "https://doi.org/10.1007/s11432-025-5209-1",
-          "detail": "350 citations already",
-          "value": 350
+          "detail": "356 citations already",
+          "value": 356
         },
         {
           "title": "Gaia Data Release 4. Content and properties",
           "url": "https://doi.org/10.1051/0004-6361/202663679",
-          "detail": "292 citations already",
-          "value": 292
+          "detail": "312 citations already",
+          "value": 312
         },
         {
           "title": "The mortgage credit channel of macroeconomic transmission",
@@ -2592,10 +2574,10 @@
           "value": 194
         },
         {
-          "title": "Studies on the Composion of Epididymal Content in Bulls and Boars",
-          "url": "https://doi.org/10.1007/bf03657733",
-          "detail": "185 citations already",
-          "value": 185
+          "title": "Search for dark matter particle interactions in an extended nuclear recoil energy window with the LUX-ZEPLIN (LZ) experiment",
+          "url": "https://doi.org/10.1103/zh6b-1771",
+          "detail": "184 citations already",
+          "value": 184
         }
       ]
     },
@@ -2605,70 +2587,70 @@
       "label": "Most-upvoted AI papers today",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Hugging Face Papers",
       "creditUrl": "https://huggingface.co/papers",
       "sourceUrl": "https://huggingface.co/papers",
       "items": [
         {
-          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-          "url": "https://arxiv.org/abs/2612.28817",
-          "detail": "83 upvotes on Hugging Face Papers",
-          "value": 83
-        },
-        {
           "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
           "url": "https://arxiv.org/abs/2612.23279",
-          "detail": "81 upvotes on Hugging Face Papers",
-          "value": 81
+          "detail": "108 upvotes on Hugging Face Papers",
+          "value": 108
         },
         {
-          "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-          "url": "https://arxiv.org/abs/2612.29160",
-          "detail": "67 upvotes on Hugging Face Papers",
-          "value": 67
+          "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+          "url": "https://arxiv.org/abs/2612.28817",
+          "detail": "89 upvotes on Hugging Face Papers",
+          "value": 89
         },
         {
-          "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-          "url": "https://arxiv.org/abs/2612.29238",
-          "detail": "58 upvotes on Hugging Face Papers",
-          "value": 58
+          "title": "Demystifying Thinking With Images",
+          "url": "https://arxiv.org/abs/2612.12272",
+          "detail": "62 upvotes on Hugging Face Papers",
+          "value": 62
         },
         {
           "title": "FEAL: The First Exam for Agentic Laboratories",
           "url": "https://arxiv.org/abs/2612.25628",
-          "detail": "52 upvotes on Hugging Face Papers",
-          "value": 52
+          "detail": "54 upvotes on Hugging Face Papers",
+          "value": 54
         },
         {
-          "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-          "url": "https://arxiv.org/abs/2612.29132",
-          "detail": "51 upvotes on Hugging Face Papers",
-          "value": 51
+          "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+          "url": "https://arxiv.org/abs/2612.31363",
+          "detail": "46 upvotes on Hugging Face Papers",
+          "value": 46
         },
         {
-          "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-          "url": "https://arxiv.org/abs/2612.29408",
-          "detail": "47 upvotes on Hugging Face Papers",
-          "value": 47
+          "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+          "url": "https://arxiv.org/abs/2612.10994",
+          "detail": "41 upvotes on Hugging Face Papers",
+          "value": 41
         },
         {
-          "title": "PEAR-Go: Learning to Use Robots Efficiently",
-          "url": "https://arxiv.org/abs/2612.29072",
-          "detail": "47 upvotes on Hugging Face Papers",
-          "value": 47
+          "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+          "url": "https://arxiv.org/abs/2612.28863",
+          "detail": "31 upvotes on Hugging Face Papers",
+          "value": 31
         },
         {
-          "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-          "url": "https://arxiv.org/abs/2612.29005",
-          "detail": "42 upvotes on Hugging Face Papers",
-          "value": 42
+          "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+          "url": "https://arxiv.org/abs/2612.31262",
+          "detail": "29 upvotes on Hugging Face Papers",
+          "value": 29
         },
         {
-          "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-          "url": "https://arxiv.org/abs/2612.29130",
-          "detail": "23 upvotes on Hugging Face Papers",
-          "value": 23
+          "title": "Can Video Generation Models Really Learn to Reason?",
+          "url": "https://arxiv.org/abs/2612.19990",
+          "detail": "26 upvotes on Hugging Face Papers",
+          "value": 26
+        },
+        {
+          "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "detail": "26 upvotes on Hugging Face Papers",
+          "value": 26
         }
       ]
     },
@@ -2678,7 +2660,7 @@
       "label": "New medicines approved in the US",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data provided by the U.S. Food and Drug Administration",
       "creditUrl": "https://open.fda.gov/",
       "sourceUrl": "https://www.fda.gov/drugs/development-approval-process-drugs/novel-drug-approvals-fda",
@@ -2741,7 +2723,7 @@
       "label": "Software flaws under active attack",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
       "creditUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2884,7 +2866,7 @@
       "label": "Fastest-growing JavaScript packages this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: npm",
       "creditUrl": "https://www.npmjs.com/",
       "sourceUrl": "https://www.npmjs.com/",
@@ -2892,62 +2874,62 @@
         {
           "title": "zod",
           "url": "https://www.npmjs.com/package/zod",
-          "detail": "+9% downloads this week",
-          "value": 0.08998459146085303
+          "detail": "+8% downloads this week",
+          "value": 0.08316789921290235
         },
         {
           "title": "three",
           "url": "https://www.npmjs.com/package/three",
-          "detail": "+6% downloads this week",
-          "value": 0.0580190154749014
+          "detail": "+4% downloads this week",
+          "value": 0.044352646541086393
+        },
+        {
+          "title": "vue",
+          "url": "https://www.npmjs.com/package/vue",
+          "detail": "+4% downloads this week",
+          "value": 0.03793073975697303
+        },
+        {
+          "title": "ai",
+          "url": "https://www.npmjs.com/package/ai",
+          "detail": "+3% downloads this week",
+          "value": 0.03375259135437525
         },
         {
           "title": "astro",
           "url": "https://www.npmjs.com/package/astro",
           "detail": "+3% downloads this week",
-          "value": 0.03000613179583156
+          "value": 0.03022276501481147
         },
         {
-          "title": "ai",
-          "url": "https://www.npmjs.com/package/ai",
-          "detail": "+2% downloads this week",
-          "value": 0.024607905290989995
+          "title": "svelte",
+          "url": "https://www.npmjs.com/package/svelte",
+          "detail": "+3% downloads this week",
+          "value": 0.026555579614746527
         },
         {
           "title": "vite",
           "url": "https://www.npmjs.com/package/vite",
           "detail": "+2% downloads this week",
-          "value": 0.024216274318869635
+          "value": 0.020242691433142834
         },
         {
           "title": "drizzle-orm",
           "url": "https://www.npmjs.com/package/drizzle-orm",
           "detail": "+2% downloads this week",
-          "value": 0.021812899217062087
-        },
-        {
-          "title": "svelte",
-          "url": "https://www.npmjs.com/package/svelte",
-          "detail": "+2% downloads this week",
-          "value": 0.021165972714163095
-        },
-        {
-          "title": "vue",
-          "url": "https://www.npmjs.com/package/vue",
-          "detail": "+2% downloads this week",
-          "value": 0.0206427662647779
-        },
-        {
-          "title": "react",
-          "url": "https://www.npmjs.com/package/react",
-          "detail": "+2% downloads this week",
-          "value": 0.01644886514806676
+          "value": 0.016604991070954034
         },
         {
           "title": "@biomejs/biome",
           "url": "https://www.npmjs.com/package/@biomejs/biome",
           "detail": "+2% downloads this week",
-          "value": 0.0160870795080299
+          "value": 0.016458811818543584
+        },
+        {
+          "title": "next",
+          "url": "https://www.npmjs.com/package/next",
+          "detail": "+1% downloads this week",
+          "value": 0.01178283600355634
         }
       ]
     },
@@ -2957,7 +2939,7 @@
       "label": "Fastest-growing Python packages this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: pypistats.org",
       "creditUrl": "https://pypistats.org/",
       "sourceUrl": "https://pypistats.org/",
@@ -2966,61 +2948,61 @@
           "title": "langchain",
           "url": "https://pypi.org/project/langchain/",
           "detail": "+9% vs a usual week",
-          "value": 0.08947598474415108
-        },
-        {
-          "title": "ruff",
-          "url": "https://pypi.org/project/ruff/",
-          "detail": "+7% vs a usual week",
-          "value": 0.07215412487328243
-        },
-        {
-          "title": "mcp",
-          "url": "https://pypi.org/project/mcp/",
-          "detail": "+6% vs a usual week",
-          "value": 0.06451798445226631
+          "value": 0.08693252890031333
         },
         {
           "title": "uv",
           "url": "https://pypi.org/project/uv/",
+          "detail": "+8% vs a usual week",
+          "value": 0.0847300387497052
+        },
+        {
+          "title": "ruff",
+          "url": "https://pypi.org/project/ruff/",
+          "detail": "+8% vs a usual week",
+          "value": 0.08392103438041376
+        },
+        {
+          "title": "mcp",
+          "url": "https://pypi.org/project/mcp/",
+          "detail": "+7% vs a usual week",
+          "value": 0.0728227809345301
+        },
+        {
+          "title": "google-genai",
+          "url": "https://pypi.org/project/google-genai/",
           "detail": "+6% vs a usual week",
-          "value": 0.05944891863600632
+          "value": 0.05596183753784123
+        },
+        {
+          "title": "fastapi",
+          "url": "https://pypi.org/project/fastapi/",
+          "detail": "+5% vs a usual week",
+          "value": 0.053584646070858
+        },
+        {
+          "title": "huggingface-hub",
+          "url": "https://pypi.org/project/huggingface-hub/",
+          "detail": "+5% vs a usual week",
+          "value": 0.05355047202699481
         },
         {
           "title": "polars",
           "url": "https://pypi.org/project/polars/",
           "detail": "+5% vs a usual week",
-          "value": 0.053676741536428985
-        },
-        {
-          "title": "google-genai",
-          "url": "https://pypi.org/project/google-genai/",
-          "detail": "+5% vs a usual week",
-          "value": 0.04908990468457097
-        },
-        {
-          "title": "huggingface-hub",
-          "url": "https://pypi.org/project/huggingface-hub/",
-          "detail": "+4% vs a usual week",
-          "value": 0.04328166896127872
-        },
-        {
-          "title": "fastapi",
-          "url": "https://pypi.org/project/fastapi/",
-          "detail": "+4% vs a usual week",
-          "value": 0.04113745151151327
+          "value": 0.052032209747402414
         },
         {
           "title": "torch",
           "url": "https://pypi.org/project/torch/",
-          "detail": "+4% vs a usual week",
-          "value": 0.037420673718108644
+          "detail": "+5% vs a usual week",
+          "value": 0.05106016248017675
         },
         {
           "title": "anthropic",
           "url": "https://pypi.org/project/anthropic/",
-          "detail": "+4% vs a usual week",
-          "value": 0.03738584089136565
+          "detail": "+5% vs a usual week",
+          "value": 0.047233868245667665
         }
       ]
     },
@@ -3042,7 +3024,7 @@
       "label": "Strongest earthquakes this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Geological Survey",
       "creditUrl": "https://earthquake.usgs.gov/",
       "sourceUrl": "https://earthquake.usgs.gov/earthquakes/map/",
@@ -3090,12 +3072,6 @@
           "value": 5.7
         },
         {
-          "title": "Earthquake M5.7 - 46 km ENE of Ossora, Russia",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
-          "detail": "14 Dec 2026",
-          "value": 5.7
-        },
-        {
           "title": "Earthquake M5.6 - 244 km N of Saipan, Northern Mariana Islands",
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
           "detail": "18 Dec 2026",
@@ -3106,6 +3082,12 @@
           "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
           "detail": "19 Dec 2026",
           "value": 5.5
+        },
+        {
+          "title": "Earthquake M5.5 - central Mid-Atlantic Ridge",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e",
+          "detail": "18 Dec 2026",
+          "value": 5.5
         }
       ]
     },
@@ -3115,7 +3097,7 @@
       "label": "Wildfires, volcanoes and storms tracked now",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NASA EONET",
       "creditUrl": "https://eonet.gsfc.nasa.gov/",
       "sourceUrl": "https://eonet.gsfc.nasa.gov/",
@@ -3143,7 +3125,7 @@
       "label": "Earth from space: image of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NASA Earth Observatory",
       "creditUrl": "https://science.nasa.gov/earth/earth-observatory/",
       "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/",
@@ -3221,7 +3203,7 @@
       "label": "Serious US recalls: medicines and food",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data provided by the U.S. Food and Drug Administration",
       "creditUrl": "https://open.fda.gov/",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
@@ -3284,60 +3266,55 @@
       "label": "New health research preprints",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: medRxiv (preprints, not peer-reviewed)",
       "creditUrl": "https://www.medrxiv.org/",
       "sourceUrl": "https://www.medrxiv.org/",
       "items": [
         {
-          "title": "Development and Pilot Implementation of a Classification for Hemodialysis Cannulation Infiltrations: A Single-Center Quality Improvement Study",
-          "url": "https://doi.org/10.64898/2026.11.26.26368860",
-          "detail": "preprint, not yet peer-reviewed · nephrology"
+          "title": "Intense TP53 pathway selection drives clonal evolution from bone marrow failure to leukemia in ERCC6L2 disease",
+          "url": "https://doi.org/10.64898/2026.09.16.26363199",
+          "detail": "preprint, not yet peer-reviewed · hematology"
         },
         {
-          "title": "Cognitive Effects of a Web-Based Conversational Intervention across Plasma Neurofilament Light Chain Levels in Older Adults: A Randomized Controlled Trial",
-          "url": "https://doi.org/10.64898/2026.12.12.26370327",
-          "detail": "preprint, not yet peer-reviewed · geriatric medicine"
-        },
-        {
-          "title": "Risk-Stratified Cost-Effectiveness of Surveillance and Prevention Strategies Across the Barrett's Esophagus Dysplasia Spectrum",
-          "url": "https://doi.org/10.64898/2026.06.12.26355512",
-          "detail": "preprint, not yet peer-reviewed · health economics"
-        },
-        {
-          "title": "The impact of Nutri-Score labels on the nutritional quality of out-of-home food selection in a delivery platform setting: An online Randomised Controlled Trial.",
-          "url": "https://doi.org/10.64898/2026.10.23.26366099",
-          "detail": "preprint, not yet peer-reviewed · health policy"
-        },
-        {
-          "title": "Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease",
-          "url": "https://doi.org/10.64898/2026.12.09.26370035",
-          "detail": "preprint, not yet peer-reviewed · epidemiology"
-        },
-        {
-          "title": "Spectral power and functional connectivity of resting EEG in people exposed to armed conflict and controls",
-          "url": "https://doi.org/10.64898/2026.10.15.26365676",
-          "detail": "preprint, not yet peer-reviewed · psychiatry and clinical psychology"
-        },
-        {
-          "title": "Consistent associations between rare exonic variant burden and child development and cognition in African and European populations",
-          "url": "https://doi.org/10.64898/2026.12.15.26370563",
-          "detail": "preprint, not yet peer-reviewed · genetic and genomic medicine"
-        },
-        {
-          "title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
-          "url": "https://doi.org/10.64898/2026.12.16.26369860",
+          "title": "Multimodal Ultrasound and Clinical Data for Pediatric Appendicitis: Evaluating Label-Construction Circularity in the Regensburg Benchmark",
+          "url": "https://doi.org/10.64898/2026.09.30.26364432",
           "detail": "preprint, not yet peer-reviewed · health informatics"
         },
         {
-          "title": "Evaluating gaps in biobanking consent and specimen collection in gynecologic cancer research",
-          "url": "https://doi.org/10.64898/2026.12.16.26370684",
-          "detail": "preprint, not yet peer-reviewed · health systems and quality improvement"
+          "title": "Dynamic Clinical States and Transitions During the First 72 Hours of Intensive Care After Acute Stroke: A Retrospective Cohort Study",
+          "url": "https://doi.org/10.64898/2026.08.30.26361738",
+          "detail": "preprint, not yet peer-reviewed · intensive care and critical care medicine"
         },
         {
-          "title": "Shared Decision-Making to Improve Cardiovascular Preventive Care: Results of a Stepped-Wedge, Cluster-Randomized Pragmatic Trial",
-          "url": "https://doi.org/10.64898/2026.12.16.26370705",
-          "detail": "preprint, not yet peer-reviewed · cardiovascular medicine"
+          "title": "Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study",
+          "url": "https://doi.org/10.64898/2026.08.12.26360276",
+          "detail": "preprint, not yet peer-reviewed · health informatics"
+        },
+        {
+          "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
+          "url": "https://doi.org/10.64898/2026.12.04.26369635",
+          "detail": "preprint, not yet peer-reviewed · epidemiology"
+        },
+        {
+          "title": "Methylphenidate Effects on Alcohol Craving in Comorbid Alcohol Use and Attention-Deficit/Hyperactivity Disorders: A Resting-State fMRI-EEG Study",
+          "url": "https://doi.org/10.64898/2026.12.11.26370265",
+          "detail": "preprint, not yet peer-reviewed · psychiatry and clinical psychology"
+        },
+        {
+          "title": "Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts",
+          "url": "https://doi.org/10.64898/2026.11.26.26368944",
+          "detail": "preprint, not yet peer-reviewed · primary care research"
+        },
+        {
+          "title": "Neural responsiveness in cochlear implantees determined by focused perceptual thresholds, electrically-evoked compound action potentials (ECAP), and the Failure Index",
+          "url": "https://doi.org/10.1101/2025.10.30.25338964",
+          "detail": "preprint, not yet peer-reviewed · otolaryngology"
+        },
+        {
+          "title": "Preserving a decade of machine-learning validity across a ground-up: a five-tier automated validation of RCT-Reviewer, an independent modernization of RobotReviewer",
+          "url": "https://doi.org/10.64898/2026.09.08.26362546",
+          "detail": "preprint, not yet peer-reviewed · health informatics"
         }
       ]
     },
@@ -3347,61 +3324,61 @@
       "label": "On this day in history",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Wikipedia (CC BY-SA)",
       "creditUrl": "https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries",
       "sourceUrl": "https://en.wikipedia.org/wiki/Wikipedia:Selected_anniversaries",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "items": [
         {
-          "title": "2018: Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
-          "url": "https://en.wikipedia.org/wiki/Special_Boat_Service",
-          "value": 2018
+          "title": "2014: The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the…",
+          "url": "https://en.wikipedia.org/wiki/United_States_Copyright_Office",
+          "value": 2014
         },
         {
-          "title": "2012: Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
-          "url": "https://en.wikipedia.org/wiki/Maya_civilization",
-          "value": 2012
+          "title": "2010: The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
+          "url": "https://en.wikipedia.org/wiki/Don't_Ask%2C_Don't_Tell_Repeal_Act_of_2010",
+          "value": 2010
         },
         {
-          "title": "1995: In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
-          "url": "https://en.wikipedia.org/wiki/Oslo_II_Accord",
-          "value": 1995
+          "title": "2008: A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry…",
+          "url": "https://en.wikipedia.org/wiki/Kingston_Fossil_Plant_coal_fly_ash_slurry_spill",
+          "value": 2008
         },
         {
-          "title": "1994: Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
-          "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
-          "value": 1994
+          "title": "2001: Burhanuddin Rabbani of the Northern Alliance handed over power in Afghanistan to the interim government headed by Hamid Karzai.",
+          "url": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani",
+          "value": 2001
         },
         {
-          "title": "1988: The world's heaviest aircraft, the Antonov An-225 Mriya, made its first flight.",
-          "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya",
-          "value": 1988
+          "title": "1997: Hussein Farrah Aidid relinquished the disputed title of President of Somalia.",
+          "url": "https://en.wikipedia.org/wiki/Hussein_Farrah_Aidid",
+          "value": 1997
         },
         {
-          "title": "1968: Apollo 8 launched from Kennedy Space Center in Florida on a trajectory to the Moon; its crew (pictured) became the first humans to visit another celestial body.",
-          "url": "https://en.wikipedia.org/wiki/Apollo_8",
-          "value": 1968
+          "title": "1948: Chaired by Sjafruddin Prawiranegara, the Emergency Government of the Republic of Indonesia was established to counter Dutch attempts to re-assert colonial control.",
+          "url": "https://en.wikipedia.org/wiki/Sjafruddin_Prawiranegara",
+          "value": 1948
         },
         {
-          "title": "1965: The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.",
-          "url": "https://en.wikipedia.org/wiki/United_Nations",
-          "value": 1965
-        },
-        {
-          "title": "1937: Snow White and the Seven Dwarfs, the first full-length cel-animated feature in film history, premiered at the Carthay Circle Theatre in Los Angeles.",
-          "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)",
+          "title": "1937: The Lincoln Tunnel, connecting New York City to Weehawken, New Jersey, opened.",
+          "url": "https://en.wikipedia.org/wiki/Lincoln_Tunnel",
           "value": 1937
         },
         {
-          "title": "1934: Lieutenant Kijé, the first film composition by Sergei Prokofiev (pictured), premiered.",
-          "url": "https://en.wikipedia.org/wiki/Lieutenant_Kij%C3%A9_(Prokofiev)",
-          "value": 1934
+          "title": "1885: Itō Hirobumi, a samurai from Chōshū, became the first prime minister of Japan.",
+          "url": "https://en.wikipedia.org/wiki/It%C5%8D_Hirobumi",
+          "value": 1885
         },
         {
-          "title": "1923: Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
-          "url": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923",
-          "value": 1923
+          "title": "401: Pope Innocent I began his papacy, succeeding Anastasius I.",
+          "url": "https://en.wikipedia.org/wiki/Pope_Innocent_I",
+          "value": 401
+        },
+        {
+          "title": "2018: The 2018–2019 United States federal government shutdown, the second-longest shutdown of the U.S. federal government in history, begins.",
+          "url": "https://en.wikipedia.org/wiki/2018%E2%80%932019_United_States_federal_government_shutdown",
+          "value": 2018
         }
       ]
     },
@@ -3411,16 +3388,16 @@
       "label": "Today's featured article",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Wikipedia (CC BY-SA)",
       "creditUrl": "https://en.wikipedia.org/wiki/Wikipedia:Today%27s_featured_article",
       "sourceUrl": "https://en.wikipedia.org/wiki/Main_Page",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-21",
       "items": [
         {
-          "title": "Featured Wikipedia article: In Memory of Theo Faiss",
-          "url": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss",
-          "detail": "1921 reliefs by Edith Maryon"
+          "title": "Featured Wikipedia article: Fredonian Rebellion",
+          "url": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
+          "detail": "1826–27 secession attempt in Mexican Texas"
         }
       ]
     },
@@ -3430,17 +3407,17 @@
       "label": "Picture of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day",
       "sourceUrl": "https://commons.wikimedia.org/wiki/Commons:Picture_of_the_day",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-21",
       "items": [
         {
-          "title": "Wikimedia picture: Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
-          "url": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
+          "title": "Wikimedia picture: Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France",
+          "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg",
           "detail": "Wikimedia Commons",
-          "commonsFile": "File:Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg"
+          "commonsFile": "File:Château de Brissac - Sud Est.jpg"
         }
       ]
     },
@@ -3450,40 +3427,35 @@
       "label": "Artwork of the day (public domain)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: The Metropolitan Museum of Art (Open Access, CC0)",
       "creditUrl": "https://metmuseum.github.io/",
       "sourceUrl": "https://www.metmuseum.org/art/collection",
       "items": [
         {
-          "title": "Art of the day: Teakettle, lamp, and table, by Simon Pantin I",
-          "url": "https://www.metmuseum.org/art/collection/search/204896",
-          "detail": "1724–25 · The Met, public domain",
+          "title": "Art of the day: Sampler, by Julia Ann Fitch",
+          "url": "https://www.metmuseum.org/art/collection/search/20615",
+          "detail": "1807 · The Met, public domain",
           "photo": {
-            "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP270231.jpg",
+            "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP245089.jpg",
             "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
-            "page": "https://www.metmuseum.org/art/collection/search/204896"
+            "page": "https://www.metmuseum.org/art/collection/search/20615"
           }
         },
         {
-          "title": "Art of the day: Marble grave stele with a family group",
-          "url": "https://www.metmuseum.org/art/collection/search/248483",
-          "detail": "ca. 360 BCE · The Met, public domain",
+          "title": "Art of the day: Gold rosette with the head of a griffin",
+          "url": "https://www.metmuseum.org/art/collection/search/248696",
+          "detail": "ca. 630–620 BCE · The Met, public domain",
           "photo": {
-            "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DT281.jpg",
+            "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP116916.jpg",
             "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
-            "page": "https://www.metmuseum.org/art/collection/search/248483"
+            "page": "https://www.metmuseum.org/art/collection/search/248696"
           }
         },
         {
-          "title": "Art of the day: Glass oinochoe",
-          "url": "https://www.metmuseum.org/art/collection/search/257880",
-          "detail": "mid-4th–early 3rd century BCE · The Met, public domain",
-          "photo": {
-            "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP286321.jpg",
-            "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
-            "page": "https://www.metmuseum.org/art/collection/search/257880"
-          }
+          "title": "Art of the day: [Mondrian's Studio], by André Kertész",
+          "url": "https://www.metmuseum.org/art/collection/search/265047",
+          "detail": "1926 · The Met, public domain"
         }
       ]
     },
@@ -3493,7 +3465,7 @@
       "label": "Science and tech explained by researchers",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: The Conversation (CC BY-ND)",
       "creditUrl": "https://theconversation.com/us/republishing-guidelines",
       "sourceUrl": "https://theconversation.com/us/technology",
@@ -3556,7 +3528,7 @@
       "label": "U.S. National Science Foundation news",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. National Science Foundation",
       "creditUrl": "https://www.nsf.gov/",
       "sourceUrl": "https://www.nsf.gov/news",
@@ -3599,70 +3571,70 @@
       "label": "Hottest on Lobsters (tech links picked by developers)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Lobsters",
       "creditUrl": "https://lobste.rs/about",
       "sourceUrl": "https://lobste.rs/",
       "items": [
         {
+          "title": "We have protobuf at home",
+          "url": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
+          "detail": "41 points · c, programming",
+          "value": 41
+        },
+        {
+          "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+          "url": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+          "detail": "26 points · release, security",
+          "value": 26
+        },
+        {
+          "title": "I want to write good documentation, how do I become a better technical writer?",
+          "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+          "detail": "6 points · ask, practices",
+          "value": 6
+        },
+        {
+          "title": "The idea was so cool, I just had to try it",
+          "url": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
+          "detail": "68 points · design, historical",
+          "value": 68
+        },
+        {
+          "title": "Working on Servo and improving the web platform for everyone",
+          "url": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
+          "detail": "9 points · browsers",
+          "value": 9
+        },
+        {
           "title": "Adobe Must Die",
           "url": "https://lobste.rs/s/r0swnt/adobe_must_die",
-          "detail": "27 points · finance, law, video",
-          "value": 27
+          "detail": "112 points · finance, law, video",
+          "value": 112
         },
         {
-          "title": "Are we over Electron yet?",
-          "url": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
-          "detail": "34 points · javascript, web",
-          "value": 34
+          "title": "A 17 year old macOS bug",
+          "url": "https://lobste.rs/s/prxzq7/17_year_old_macos_bug",
+          "detail": "21 points · c, osdev",
+          "value": 21
         },
         {
-          "title": "What code looks like when you're blind",
-          "url": "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind",
-          "detail": "175 points · a11y",
-          "value": 175
+          "title": "What are you doing this week?",
+          "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+          "detail": "5 points · ask, programming",
+          "value": 5
         },
         {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle",
-          "detail": "95 points · compilers, formalmethods",
-          "value": 95
+          "title": "Pattern Matching for C++29",
+          "url": "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29",
+          "detail": "9 points · c++",
+          "value": 9
         },
         {
-          "title": "Brilliant Computer Chip Diné Weaving",
-          "url": "https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving",
-          "detail": "17 points · art, hardware, historical",
-          "value": 17
-        },
-        {
-          "title": "Nitrokey is now  FIDO Level 2 certified",
-          "url": "https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified",
-          "detail": "20 points · cryptography, hardware, security",
-          "value": 20
-        },
-        {
-          "title": "Is this a pigeon? (×300)",
-          "url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
-          "detail": "10 points · ai, mobile",
+          "title": "How I made a custom game engine and released my first indie game",
+          "url": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
+          "detail": "10 points · c++, games, graphics, video",
           "value": 10
-        },
-        {
-          "title": "Now you can change GNOME default terminal",
-          "url": "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal",
-          "detail": "30 points · linux",
-          "value": 30
-        },
-        {
-          "title": "Semantic Versioning is Dead",
-          "url": "https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead",
-          "detail": "13 points · programming, vcs",
-          "value": 13
-        },
-        {
-          "title": "The irony behind Anna's Archive shutdown",
-          "url": "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown",
-          "detail": "194 points · culture",
-          "value": 194
         }
       ]
     },
@@ -3672,7 +3644,7 @@
       "label": "Trending open datasets on Hugging Face",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Hugging Face",
       "creditUrl": "https://huggingface.co/",
       "sourceUrl": "https://huggingface.co/datasets?sort=trending",
@@ -3680,62 +3652,62 @@
         {
           "title": "Dataset google/physical-engineerings-last-exam",
           "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
-          "detail": "960 likes",
-          "value": 97
+          "detail": "1,014 likes",
+          "value": 107
         },
         {
           "title": "Dataset harness-hub/UltraTerminal",
           "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
-          "detail": "767 likes",
-          "value": 89
-        },
-        {
-          "title": "Dataset DSFFGFG456/fable-5-coding-and-debugging-traces",
-          "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces",
-          "detail": "263 likes",
-          "value": 53
+          "detail": "805 likes",
+          "value": 93
         },
         {
           "title": "Dataset cyberplayground-bench/cyberplayground",
           "url": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground",
-          "detail": "123 likes",
-          "value": 46
+          "detail": "166 likes",
+          "value": 60
+        },
+        {
+          "title": "Dataset DSFFGFG456/fable-5-coding-and-debugging-traces",
+          "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces",
+          "detail": "309 likes",
+          "value": 54
         },
         {
           "title": "Dataset r3nzsec/air-ds-2026-001-artex-mizan-chain",
           "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
-          "detail": "531 likes",
-          "value": 34
-        },
-        {
-          "title": "Dataset RPGForgeAI/librivox-character-voices",
-          "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
-          "detail": "579 likes",
-          "value": 30
+          "detail": "575 likes",
+          "value": 33
         },
         {
           "title": "Dataset ernie-research/Unlimited-SVG-Bench",
           "url": "https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench",
-          "detail": "138 likes",
-          "value": 26
+          "detail": "172 likes",
+          "value": 29
+        },
+        {
+          "title": "Dataset RPGForgeAI/librivox-character-voices",
+          "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
+          "detail": "598 likes",
+          "value": 24
         },
         {
           "title": "Dataset nvidia/simready-assets",
           "url": "https://huggingface.co/datasets/nvidia/simready-assets",
-          "detail": "2,474 likes",
-          "value": 24
+          "detail": "2,508 likes",
+          "value": 23
         },
         {
           "title": "Dataset baselabs/nibbling-environments",
           "url": "https://huggingface.co/datasets/baselabs/nibbling-environments",
-          "detail": "138 likes",
-          "value": 21
+          "detail": "171 likes",
+          "value": 23
         },
         {
-          "title": "Dataset gaia-benchmark/GAIA",
-          "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
-          "detail": "1,416 likes",
-          "value": 18
+          "title": "Dataset Spawning/PD12M",
+          "url": "https://huggingface.co/datasets/Spawning/PD12M",
+          "detail": "368 likes",
+          "value": 20
         }
       ]
     },
@@ -3745,7 +3717,7 @@
       "label": "Trending AI demo apps (Spaces)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Hugging Face",
       "creditUrl": "https://huggingface.co/",
       "sourceUrl": "https://huggingface.co/spaces",
@@ -3753,62 +3725,62 @@
         {
           "title": "AI app harness-hub/harness-leaderboard",
           "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-          "detail": "930 likes",
-          "value": 135
+          "detail": "957 likes",
+          "value": 150
         },
         {
           "title": "AI app hugging-apps/bfs-best-face-swap",
           "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-          "detail": "1,432 likes",
-          "value": 87
+          "detail": "1,458 likes",
+          "value": 86
         },
         {
-          "title": "AI app MiniMaxAI/minimax-h3-image",
-          "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-          "detail": "700 likes",
-          "value": 72
+          "title": "AI app Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+          "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+          "detail": "129 likes",
+          "value": 70
+        },
+        {
+          "title": "AI app ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+          "detail": "129 likes",
+          "value": 69
         },
         {
           "title": "AI app Lakonik/pi-H3",
           "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
           "detail": "556 likes",
-          "value": 71
+          "value": 68
         },
         {
-          "title": "AI app ACE-Music/ACE-Music-V1-Flash",
-          "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
-          "detail": "120 likes",
-          "value": 71
-        },
-        {
-          "title": "AI app Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-          "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
-          "detail": "114 likes",
-          "value": 67
+          "title": "AI app MiniMaxAI/minimax-h3-image",
+          "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+          "detail": "714 likes",
+          "value": 68
         },
         {
           "title": "AI app Poij3012/Myspace",
           "url": "https://huggingface.co/spaces/Poij3012/Myspace",
-          "detail": "70 likes",
-          "value": 51
+          "detail": "90 likes",
+          "value": 61
         },
         {
           "title": "AI app Amazon-FAR/Ora",
           "url": "https://huggingface.co/spaces/Amazon-FAR/Ora",
-          "detail": "47 likes",
-          "value": 47
+          "detail": "56 likes",
+          "value": 54
         },
         {
           "title": "AI app HuggingFaceTB/smol-training-playbook",
           "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
-          "detail": "3,484 likes",
+          "detail": "3,489 likes",
           "value": 44
         },
         {
-          "title": "AI app ideogram-ai/ideogram-4.6",
-          "url": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
-          "detail": "114 likes",
-          "value": 41
+          "title": "AI app webgpu-kernels/diffusers.js",
+          "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+          "detail": "44 likes",
+          "value": 42
         }
       ]
     },
@@ -3818,7 +3790,7 @@
       "label": "New versions of popular software this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: endoflife.date (MIT)",
       "creditUrl": "https://endoflife.date/",
       "sourceUrl": "https://endoflife.date/",
@@ -3881,15 +3853,15 @@
       "label": "Word of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Wiktionary (CC BY-SA)",
       "creditUrl": "https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day",
       "sourceUrl": "https://en.wiktionary.org/wiki/Wiktionary:Word_of_the_day",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-21",
       "items": [
         {
-          "title": "Word to know: palfrey, (equestrianism, historical) A small horse with a smooth, ambling gait, popular in the Middle Ages with nobles and (especially) women for…",
-          "url": "https://en.wiktionary.org/wiki/palfrey",
+          "title": "Word to know: incessant, Not ceasing or ending; without pause or stop, especially to the point of annoyance; ceaseless, unceasing.",
+          "url": "https://en.wiktionary.org/wiki/incessant",
           "detail": "Wiktionary"
         }
       ]
@@ -3900,7 +3872,7 @@
       "label": "Moon phases ahead",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Naval Observatory",
       "creditUrl": "https://aa.usno.navy.mil/data/api",
       "sourceUrl": "https://aa.usno.navy.mil/data/MoonPhases",
@@ -3933,7 +3905,7 @@
       "label": "People in space right now",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: The Space Devs (Launch Library 2)",
       "creditUrl": "https://thespacedevs.com/llapi",
       "sourceUrl": "https://thespacedevs.com/llapi",
@@ -3952,7 +3924,7 @@
       "label": "Carbon dioxide in the air (Mauna Loa)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NOAA Global Monitoring Laboratory",
       "creditUrl": "https://gml.noaa.gov/ccgg/trends/data.html",
       "sourceUrl": "https://gml.noaa.gov/ccgg/trends/",
@@ -3961,7 +3933,7 @@
           "title": "CO₂ in the air at Mauna Loa: 430.6 ppm (+3.4 ppm in a year)",
           "url": "https://gml.noaa.gov/ccgg/trends/weekly.html",
           "detail": "week starting 13 Dec 2026",
-          "value": 430.64
+          "value": 430.63
         }
       ]
     },
@@ -3971,7 +3943,7 @@
       "label": "Global temperature, latest month",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NOAA National Centers for Environmental Information",
       "creditUrl": "https://www.ncei.noaa.gov/",
       "sourceUrl": "https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/",
@@ -3990,70 +3962,70 @@
       "label": "US weather warnings right now",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NOAA National Weather Service",
       "creditUrl": "https://www.weather.gov/",
       "sourceUrl": "https://alerts.weather.gov/",
       "items": [
         {
-          "title": "Winter Storm Warning: 52 active in the US",
+          "title": "Winter Storm Warning: 41 active in the US",
           "url": "https://alerts.weather.gov/#Winter%20Storm%20Warning",
           "detail": "National Weather Service",
-          "value": 52
+          "value": 41
         },
         {
-          "title": "High Wind Warning: 25 active in the US",
+          "title": "High Wind Warning: 36 active in the US",
           "url": "https://alerts.weather.gov/#High%20Wind%20Warning",
           "detail": "National Weather Service",
-          "value": 25
+          "value": 36
         },
         {
-          "title": "Flood Warning: 18 active in the US",
+          "title": "Freeze Watch: 34 active in the US",
+          "url": "https://alerts.weather.gov/#Freeze%20Watch",
+          "detail": "National Weather Service",
+          "value": 34
+        },
+        {
+          "title": "Flood Warning: 17 active in the US",
           "url": "https://alerts.weather.gov/#Flood%20Warning",
           "detail": "National Weather Service",
-          "value": 18
+          "value": 17
         },
         {
-          "title": "Storm Warning: 12 active in the US",
+          "title": "Storm Warning: 16 active in the US",
           "url": "https://alerts.weather.gov/#Storm%20Warning",
+          "detail": "National Weather Service",
+          "value": 16
+        },
+        {
+          "title": "Winter Storm Watch: 12 active in the US",
+          "url": "https://alerts.weather.gov/#Winter%20Storm%20Watch",
           "detail": "National Weather Service",
           "value": 12
         },
         {
-          "title": "Heavy Freezing Spray Warning: 9 active in the US",
-          "url": "https://alerts.weather.gov/#Heavy%20Freezing%20Spray%20Warning",
-          "detail": "National Weather Service",
-          "value": 9
-        },
-        {
-          "title": "High Wind Watch: 8 active in the US",
+          "title": "High Wind Watch: 12 active in the US",
           "url": "https://alerts.weather.gov/#High%20Wind%20Watch",
           "detail": "National Weather Service",
-          "value": 8
+          "value": 12
         },
         {
-          "title": "Winter Storm Watch: 5 active in the US",
-          "url": "https://alerts.weather.gov/#Winter%20Storm%20Watch",
+          "title": "Heavy Freezing Spray Warning: 6 active in the US",
+          "url": "https://alerts.weather.gov/#Heavy%20Freezing%20Spray%20Warning",
+          "detail": "National Weather Service",
+          "value": 6
+        },
+        {
+          "title": "Blizzard Warning: 5 active in the US",
+          "url": "https://alerts.weather.gov/#Blizzard%20Warning",
           "detail": "National Weather Service",
           "value": 5
         },
         {
-          "title": "Fire Weather Watch: 3 active in the US",
-          "url": "https://alerts.weather.gov/#Fire%20Weather%20Watch",
-          "detail": "National Weather Service",
-          "value": 3
-        },
-        {
-          "title": "Freeze Warning: 3 active in the US",
-          "url": "https://alerts.weather.gov/#Freeze%20Warning",
-          "detail": "National Weather Service",
-          "value": 3
-        },
-        {
-          "title": "Red Flag Warning: 2 active in the US",
+          "title": "Red Flag Warning: 4 active in the US",
           "url": "https://alerts.weather.gov/#Red%20Flag%20Warning",
           "detail": "National Weather Service",
-          "value": 2
+          "value": 4
         }
       ]
     },
@@ -4063,7 +4035,7 @@
       "label": "New US disaster declarations",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: FEMA (OpenFEMA)",
       "creditUrl": "https://www.fema.gov/about/openfema/terms-conditions",
       "sourceUrl": "https://www.fema.gov/disaster/declarations",
@@ -4126,7 +4098,7 @@
       "label": "US product recalls",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Consumer Product Safety Commission",
       "creditUrl": "https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information",
       "sourceUrl": "https://www.cpsc.gov/Recalls",
@@ -4189,7 +4161,7 @@
       "label": "US prices, jobs and unemployment",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Bureau of Labor Statistics",
       "creditUrl": "https://www.bls.gov/bls/linksite.htm",
       "sourceUrl": "https://www.bls.gov/",
@@ -4220,7 +4192,7 @@
       "label": "US national debt",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Treasury, Fiscal Data",
       "creditUrl": "https://fiscaldata.treasury.gov/",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
@@ -4239,7 +4211,7 @@
       "label": "Drought in the US",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Drought Monitor (NDMC, USDA, NOAA)",
       "creditUrl": "https://droughtmonitor.unl.edu/",
       "sourceUrl": "https://droughtmonitor.unl.edu/",
@@ -4258,7 +4230,7 @@
       "label": "Volcanoes active this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Smithsonian Global Volcanism Program / USGS",
       "creditUrl": "https://volcano.si.edu/",
       "sourceUrl": "https://volcano.si.edu/reports_weekly.cfm",
@@ -4321,7 +4293,7 @@
       "label": "Active hurricanes and tropical storms",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: NOAA National Hurricane Center",
       "creditUrl": "https://www.nhc.noaa.gov/",
       "sourceUrl": "https://www.nhc.noaa.gov/",
@@ -4333,7 +4305,7 @@
       "label": "Medicines newly in short supply (US)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data provided by the U.S. Food and Drug Administration",
       "creditUrl": "https://open.fda.gov/",
       "sourceUrl": "https://dps.fda.gov/drugshortages",
@@ -4396,15 +4368,15 @@
       "label": "Chess puzzle of the day",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Lichess (CC0)",
       "creditUrl": "https://database.lichess.org/",
       "sourceUrl": "https://lichess.org/training/daily",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-21",
       "items": [
         {
-          "title": "Chess puzzle (rating 2009): pin",
-          "url": "https://lichess.org/training/3XuAm",
+          "title": "Chess puzzle (rating 1667): discovered check, corner mate",
+          "url": "https://lichess.org/training/aRsBu",
           "detail": "free on Lichess"
         }
       ]
@@ -4415,24 +4387,24 @@
       "label": "Free textbooks (Rice University, CC BY)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: OpenStax, Rice University",
       "creditUrl": "https://openstax.org/license",
       "sourceUrl": "https://openstax.org/subjects",
       "items": [
         {
-          "title": "Free textbook: Business Law I Essentials 2e",
-          "url": "https://openstax.org/details/books/business-law-i-essentials-2e",
+          "title": "Free textbook: Cálculo volumen 3",
+          "url": "https://openstax.org/details/books/cálculo-volumen-3",
           "detail": "OpenStax, free to read online"
         },
         {
-          "title": "Free textbook: Cálculo volumen 1",
-          "url": "https://openstax.org/details/books/cálculo-volumen-1",
+          "title": "Free textbook: Calculus Volume 1",
+          "url": "https://openstax.org/details/books/calculus-volume-1",
           "detail": "OpenStax, free to read online"
         },
         {
-          "title": "Free textbook: Cálculo volumen 2",
-          "url": "https://openstax.org/details/books/cálculo-volumen-2",
+          "title": "Free textbook: Calculus Volume 2",
+          "url": "https://openstax.org/details/books/calculus-volume-2",
           "detail": "OpenStax, free to read online"
         }
       ]
@@ -4443,7 +4415,7 @@
       "label": "Latest US travel advisories",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: U.S. Department of State",
       "creditUrl": "https://travel.state.gov/",
       "sourceUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html",
@@ -4506,7 +4478,7 @@
       "label": "Travel health notices",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: CDC Travelers' Health",
       "creditUrl": "https://wwwnc.cdc.gov/travel/notices",
       "sourceUrl": "https://wwwnc.cdc.gov/travel/notices",
@@ -4569,7 +4541,7 @@
       "label": "New citizen-science projects anyone can join",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Zooniverse",
       "creditUrl": "https://www.zooniverse.org/",
       "sourceUrl": "https://www.zooniverse.org/projects",
@@ -4632,14 +4604,29 @@
       "label": "Beginner-friendly open-source tasks",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: GitHub",
       "creditUrl": "https://github.com/",
       "sourceUrl": "https://github.com/topics/good-first-issue",
       "items": [
         {
+          "title": "microsoft/apm: The cache-pin warning prints without the [!] status prefix",
+          "url": "https://github.com/microsoft/apm/issues/7452",
+          "detail": "good first issue · opened 21 Dec 2026"
+        },
+        {
+          "title": "microsoft/apm: Make the lifecycle test worlds independent of the umask",
+          "url": "https://github.com/microsoft/apm/issues/7424",
+          "detail": "good first issue · opened 21 Dec 2026"
+        },
+        {
           "title": "apache/opennlp: Detect Japanese sentence boundaries without a following space",
           "url": "https://github.com/apache/opennlp/issues/1785",
+          "detail": "good first issue · opened 20 Dec 2026"
+        },
+        {
+          "title": "microsoft/apm: apm install does not report context links whose target file is missing",
+          "url": "https://github.com/microsoft/apm/issues/7252",
           "detail": "good first issue · opened 20 Dec 2026"
         },
         {
@@ -4671,11 +4658,6 @@
           "title": "google/site-kit-wp: Performance Benchmarking - Traffic Insights: One shared pattern in every test that…",
           "url": "https://github.com/google/site-kit-wp/issues/14430",
           "detail": "good first issue · opened 9 Dec 2026"
-        },
-        {
-          "title": "google/site-kit-wp: Site Goals Insights: `conversionInsightsEndpoint` in every test that mocks the insight…",
-          "url": "https://github.com/google/site-kit-wp/issues/14394",
-          "detail": "good first issue · opened 7 Dec 2026"
         }
       ]
     },
@@ -4685,7 +4667,7 @@
       "label": "New significant US federal rules",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Federal Register (federalregister.gov)",
       "creditUrl": "https://www.federalregister.gov/reader-aids/developer-resources",
       "sourceUrl": "https://www.federalregister.gov/documents/search?conditions%5Bsignificant%5D=1",
@@ -4747,7 +4729,7 @@
       "source": "Safety Gate",
       "label": "EU alerts on dangerous products",
       "scope": "worldwide",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-20T10:12:41.096Z",
       "credit": "Data: European Commission, Safety Gate",
       "creditUrl": "https://commission.europa.eu/legal-notice_en",
@@ -4798,7 +4780,9 @@
           "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120318",
           "detail": "Safety Gate, 18 Dec 2026"
         }
-      ]
+      ],
+      "staleSince": "2026-12-21T11:55:32.471Z",
+      "error": "HTTP 404 for https://ec.europa.eu/safety-gate-alerts/public/api/notification/carousel/?language=en"
     },
     "eu:rasff": {
       "key": "eu:rasff",
@@ -4806,7 +4790,7 @@
       "label": "Serious EU food safety alerts",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: European Commission, RASFF",
       "creditUrl": "https://commission.europa.eu/legal-notice_en",
       "sourceUrl": "https://webgate.ec.europa.eu/rasff-window/screen/search",
@@ -4869,7 +4853,7 @@
       "label": "European disease prevention news (ECDC)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: European Centre for Disease Prevention and Control",
       "creditUrl": "https://www.ecdc.europa.eu/en/copyright",
       "sourceUrl": "https://www.ecdc.europa.eu/en/news-events",
@@ -4932,7 +4916,7 @@
       "label": "New medicines authorised in the EU",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: European Medicines Agency",
       "creditUrl": "https://www.ema.europa.eu/en/about-us/legal-notice",
       "sourceUrl": "https://www.ema.europa.eu/en/medicines",
@@ -4981,11 +4965,6 @@
           "title": "New medicine authorised in the EU: Lynavoy (linerixibat)",
           "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynavoy",
           "detail": "for Liver Cirrhosis · authorised 22 Oct 2026"
-        },
-        {
-          "title": "New medicine authorised in the EU: Nezglyal (leriglitazone)",
-          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nezglyal",
-          "detail": "for Adrenoleukodystrophy · authorised 21 Sept 2026"
         }
       ]
     },
@@ -4995,7 +4974,7 @@
       "label": "Euro-area prices and unemployment",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Eurostat",
       "creditUrl": "https://ec.europa.eu/eurostat/about-us/policies/copyright",
       "sourceUrl": "https://ec.europa.eu/eurostat/",
@@ -5020,7 +4999,7 @@
       "label": "Euro reference rate (US dollar)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: European Central Bank",
       "creditUrl": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html",
       "sourceUrl": "https://data.ecb.europa.eu/",
@@ -5039,7 +5018,7 @@
       "label": "European Space Agency news",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: European Space Agency",
       "creditUrl": "https://www.esa.int/ESA_Multimedia/Copyright_Notice_Images",
       "sourceUrl": "https://www.esa.int/",
@@ -5102,7 +5081,7 @@
       "label": "Trending books on Open Library today",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Open Library (Internet Archive)",
       "creditUrl": "https://openlibrary.org/developers/api",
       "sourceUrl": "https://openlibrary.org/trending/daily",
@@ -5118,24 +5097,24 @@
           "detail": "first published 1998"
         },
         {
-          "title": "Rich Dad, Poor Dad by Robert T. Kiyosaki",
-          "url": "https://openlibrary.org/works/OL2010879W",
-          "detail": "first published 1997"
-        },
-        {
           "title": "Haunting Adeline by H. D. Carlton",
           "url": "https://openlibrary.org/works/OL27310398W",
           "detail": "first published 2021"
         },
         {
-          "title": "Talking With Psychopaths and Savages by Christopher Berry-Dee",
-          "url": "https://openlibrary.org/works/OL21216897W",
-          "detail": "first published 2019"
+          "title": "Rich Dad, Poor Dad by Robert T. Kiyosaki",
+          "url": "https://openlibrary.org/works/OL2010879W",
+          "detail": "first published 1997"
         },
         {
-          "title": "The art of persuasion by Bob Burg",
-          "url": "https://openlibrary.org/works/OL22367098W",
-          "detail": "first published 2011"
+          "title": "How to Win Friends and Influence People by Dale Carnegie",
+          "url": "https://openlibrary.org/works/OL1063267W",
+          "detail": "first published 1936"
+        },
+        {
+          "title": "The Psychology of Money by Morgan Housel",
+          "url": "https://openlibrary.org/works/OL21640039W",
+          "detail": "first published 2020"
         },
         {
           "title": "Harry Potter and the Philosopher's Stone by J. K. Rowling",
@@ -5148,14 +5127,14 @@
           "detail": "first published 2008"
         },
         {
-          "title": "The Psychology of Money by Morgan Housel",
-          "url": "https://openlibrary.org/works/OL21640039W",
-          "detail": "first published 2020"
+          "title": "Think and Grow Rich by Napoleon Hill",
+          "url": "https://openlibrary.org/works/OL527464W",
+          "detail": "first published 1937"
         },
         {
-          "title": "How to Win Friends and Influence People by Dale Carnegie",
-          "url": "https://openlibrary.org/works/OL1063267W",
-          "detail": "first published 1936"
+          "title": "Dune by Frank Herbert",
+          "url": "https://openlibrary.org/works/OL893414W",
+          "detail": "first published 1965"
         }
       ]
     },
@@ -5165,7 +5144,7 @@
       "label": "Most-observed wildlife this week",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: iNaturalist",
       "creditUrl": "https://www.inaturalist.org/pages/api+recommended+practices",
       "sourceUrl": "https://www.inaturalist.org/observations",
@@ -5173,62 +5152,62 @@
         {
           "title": "Mallard (Anas platyrhynchos)",
           "url": "https://www.inaturalist.org/taxa/6930",
-          "detail": "1,716 sightings this week",
-          "value": 1716
+          "detail": "1,823 sightings this week",
+          "value": 1823
         },
         {
           "title": "Rock Pigeon (Columba livia)",
           "url": "https://www.inaturalist.org/taxa/3017",
-          "detail": "1,201 sightings this week",
-          "value": 1201
+          "detail": "1,245 sightings this week",
+          "value": 1245
         },
         {
           "title": "House Sparrow (Passer domesticus)",
           "url": "https://www.inaturalist.org/taxa/13858",
-          "detail": "1,013 sightings this week",
-          "value": 1013
-        },
-        {
-          "title": "Great Tit (Parus major)",
-          "url": "https://www.inaturalist.org/taxa/203153",
-          "detail": "1,011 sightings this week",
-          "value": 1011
-        },
-        {
-          "title": "Red-tailed Hawk (Buteo jamaicensis)",
-          "url": "https://www.inaturalist.org/taxa/5212",
-          "detail": "977 sightings this week",
-          "value": 977
-        },
-        {
-          "title": "Great Egret (Ardea alba)",
-          "url": "https://www.inaturalist.org/taxa/144455",
-          "detail": "965 sightings this week",
-          "value": 965
+          "detail": "1,028 sightings this week",
+          "value": 1028
         },
         {
           "title": "Dark-eyed Junco (Junco hyemalis)",
           "url": "https://www.inaturalist.org/taxa/10094",
-          "detail": "952 sightings this week",
-          "value": 952
+          "detail": "999 sightings this week",
+          "value": 999
         },
         {
           "title": "Eastern Gray Squirrel (Sciurus carolinensis)",
           "url": "https://www.inaturalist.org/taxa/46017",
-          "detail": "928 sightings this week",
-          "value": 928
+          "detail": "994 sightings this week",
+          "value": 994
+        },
+        {
+          "title": "Red-tailed Hawk (Buteo jamaicensis)",
+          "url": "https://www.inaturalist.org/taxa/5212",
+          "detail": "981 sightings this week",
+          "value": 981
+        },
+        {
+          "title": "Great Egret (Ardea alba)",
+          "url": "https://www.inaturalist.org/taxa/144455",
+          "detail": "960 sightings this week",
+          "value": 960
+        },
+        {
+          "title": "Great Tit (Parus major)",
+          "url": "https://www.inaturalist.org/taxa/203153",
+          "detail": "953 sightings this week",
+          "value": 953
         },
         {
           "title": "Great Blue Heron (Ardea herodias)",
           "url": "https://www.inaturalist.org/taxa/4956",
-          "detail": "919 sightings this week",
-          "value": 919
+          "detail": "951 sightings this week",
+          "value": 951
         },
         {
           "title": "Northern Cardinal (Cardinalis cardinalis)",
           "url": "https://www.inaturalist.org/taxa/9083",
-          "detail": "792 sightings this week",
-          "value": 792
+          "detail": "780 sightings this week",
+          "value": 780
         }
       ]
     },
@@ -5238,11 +5217,16 @@
       "label": "WHO disease outbreak news",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: World Health Organization",
       "creditUrl": "https://www.who.int/about/policies/publishing/copyright",
       "sourceUrl": "https://www.who.int/emergencies/disease-outbreak-news",
       "items": [
+        {
+          "title": "Outbreak update: Middle East respiratory syndrome (MERS) - China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+          "detail": "WHO, 20 Dec 2026"
+        },
         {
           "title": "Outbreak update: Nipah virus infection-India",
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
@@ -5287,11 +5271,6 @@
           "title": "Outbreak update: Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
           "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628",
           "detail": "WHO, 23 Nov 2026"
-        },
-        {
-          "title": "Outbreak update: Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria",
-          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
-          "detail": "WHO, 20 Nov 2026"
         }
       ]
     },
@@ -5300,8 +5279,8 @@
       "source": "Stack Overflow",
       "label": "Top programming questions this week",
       "scope": "worldwide",
-      "status": "stale",
-      "fetchedAt": "2026-12-19T10:07:01.789Z",
+      "status": "ok",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Stack Overflow (CC BY-SA)",
       "creditUrl": "https://stackoverflow.com/legal/terms-of-service/public",
       "sourceUrl": "https://stackoverflow.com/questions?tab=Votes",
@@ -5315,25 +5294,13 @@
         {
           "title": "Unable to Extract Text Under <div>",
           "url": "https://stackoverflow.com/questions/80023471/unable-to-extract-text-under-div",
-          "detail": "8 votes · python, html, web-scraping",
-          "value": 8
+          "detail": "6 votes · python, html, web-scraping",
+          "value": 6
         },
         {
-          "title": "After the first element, other elements get put twice in the array (using fgets() and sscanf())",
-          "url": "https://stackoverflow.com/questions/80022702/after-the-first-element-other-elements-get-put-twice-in-the-array-using-fgets",
-          "detail": "7 votes · c, scanf, fgets",
-          "value": 7
-        },
-        {
-          "title": "Libcurl callback compatible with redirections",
-          "url": "https://stackoverflow.com/questions/80022885/libcurl-callback-compatible-with-redirections",
-          "detail": "7 votes · c, libcurl",
-          "value": 7
-        },
-        {
-          "title": "Swap attribute without using temporary variable, where attribute name is dynamic",
-          "url": "https://stackoverflow.com/questions/80022880/swap-attribute-without-using-temporary-variable-where-attribute-name-is-dynamic",
-          "detail": "6 votes · python, attributes",
+          "title": "PostgreSQL COALESCE fails with a type mismatch after migrating Oracle NVL queries",
+          "url": "https://stackoverflow.com/questions/80023487/postgresql-coalesce-fails-with-a-type-mismatch-after-migrating-oracle-nvl-querie",
+          "detail": "6 votes · postgresql, oracle-database, oracle19c",
           "value": 6
         },
         {
@@ -5343,32 +5310,42 @@
           "value": 5
         },
         {
-          "title": "PostgreSQL COALESCE fails with a type mismatch after migrating Oracle NVL queries",
-          "url": "https://stackoverflow.com/questions/80023487/postgresql-coalesce-fails-with-a-type-mismatch-after-migrating-oracle-nvl-querie",
-          "detail": "5 votes · postgresql, oracle-database, oracle19c",
+          "title": "Spring boot application hangs",
+          "url": "https://stackoverflow.com/questions/80023545/spring-boot-application-hangs",
+          "detail": "5 votes · java, spring-boot",
           "value": 5
-        },
-        {
-          "title": "How can I move a CharacterBody3D in the direction that it's facing (including upwards)? (Godot .NET 4.8)",
-          "url": "https://stackoverflow.com/questions/80022882/how-can-i-move-a-characterbody3d-in-the-direction-that-its-facing-including-up",
-          "detail": "4 votes · c#, 3d, godot",
-          "value": 4
-        },
-        {
-          "title": "COUNT_TIME(*) keeps counting a timestamp after its aligned sensor is deleted",
-          "url": "https://stackoverflow.com/questions/80022889/count-time-keeps-counting-a-timestamp-after-its-aligned-sensor-is-deleted",
-          "detail": "4 votes · apache-iotdb, treemodel",
-          "value": 4
         },
         {
           "title": "Why can't I refer in a typealias to a type parameter declared by its containing class or interface?",
           "url": "https://stackoverflow.com/questions/80023249/why-cant-i-refer-in-a-typealias-to-a-type-parameter-declared-by-its-containing",
           "detail": "4 votes · kotlin, generics, type-alias",
           "value": 4
+        },
+        {
+          "title": "Compiling a stand-alone .exe under Cygwin",
+          "url": "https://stackoverflow.com/questions/80023489/compiling-a-stand-alone-exe-under-cygwin",
+          "detail": "4 votes · c, gcc, cygwin",
+          "value": 4
+        },
+        {
+          "title": "Not able to process labelled character variable - Can't combine <labelled> and <character>",
+          "url": "https://stackoverflow.com/questions/80023583/not-able-to-process-labelled-character-variable-cant-combine-labelled-and",
+          "detail": "4 votes · r, gtsummary, hmisc",
+          "value": 4
+        },
+        {
+          "title": "Generic to convert all undefined values in object to null",
+          "url": "https://stackoverflow.com/questions/80023023/generic-to-convert-all-undefined-values-in-object-to-null",
+          "detail": "3 votes · typescript",
+          "value": 3
+        },
+        {
+          "title": "How do I subset my dataframe by groups if two values are present in another column?",
+          "url": "https://stackoverflow.com/questions/80023080/how-do-i-subset-my-dataframe-by-groups-if-two-values-are-present-in-another-colu",
+          "detail": "3 votes · r, dataframe, subset",
+          "value": 3
         }
-      ],
-      "staleSince": "2026-12-20T10:12:41.096Z",
-      "error": "HTTP 400 for https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&site=stackoverflow&pagesize=20&fromdate=1797156761"
+      ]
     },
     "learn:xkcd": {
       "key": "learn:xkcd",
@@ -5376,7 +5353,7 @@
       "label": "Newest xkcd comic (science humour)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "xkcd by Randall Munroe (CC BY-NC 2.5)",
       "creditUrl": "https://xkcd.com/license.html",
       "sourceUrl": "https://xkcd.com/",
@@ -5394,16 +5371,11 @@
       "label": "In the news (Wikipedia main page)",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Wikipedia, In the news (CC BY-SA)",
       "creditUrl": "https://en.wikipedia.org/wiki/Wikipedia:Copyrights",
       "sourceUrl": "https://en.wikipedia.org/wiki/Main_Page",
-      "items": [
-        {
-          "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis.",
-          "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
-        }
-      ]
+      "items": []
     },
     "tv:tvmaze": {
       "key": "tv:tvmaze",
@@ -5411,81 +5383,81 @@
       "label": "New on TV and streaming in the US",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: TVmaze (CC BY-SA)",
       "creditUrl": "https://www.tvmaze.com/api#licensing",
       "sourceUrl": "https://www.tvmaze.com/schedule",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "items": [
         {
-          "title": "Anne Rice's Mayfair Witches: season 3 premiere on AMC+",
-          "url": "https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches",
-          "detail": "2026-12-21 · Drama, Fantasy",
+          "title": "Only Murders in the Building: new episode on Hulu",
+          "url": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
+          "detail": "2026-12-22 · Comedy, Crime",
           "value": 100,
-          "summary": "Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+          "summary": "Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building."
         },
         {
-          "title": "St. Denis Medical: new episode on NBC",
-          "url": "https://www.tvmaze.com/shows/63498/st-denis-medical",
-          "detail": "2026-12-21 · Comedy, Medical",
+          "title": "Moonshiners: new episode on Discovery",
+          "url": "https://www.tvmaze.com/shows/524/moonshiners",
+          "detail": "2026-12-22",
           "value": 99,
-          "summary": "St. Denis Medical is a mockumentary about an underfunded, understaffed Oregon hospital where the dedicated doctors and nurses try their best to treat patients while maintaining their own sanity."
+          "summary": "The secret and illegal world of moonshining stretches all across Appalachia raking in a pretty penny for those who choose to shine. Moonshiners will go to unprecedented extremes in their efforts to hide their still sites and cloak their distribution networks, some can hide in plain sight. With new styles of shine being tested and sold there is a king's ransom waiting for those bold enough to grab it. But those who enforce the law are wise to shiner deceptions and more determined than ever to catch them red handed and in the act of making Moonshine. The day of reckoning may be around the corner, but don't sell the Moonshiners short. Each has a keen understanding of how to stay one step ahead of the law in their region, and in this ongoing cat and mouse game you never know who will end up in the trap."
         },
         {
-          "title": "Below Deck: new episode on Bravo",
-          "url": "https://www.tvmaze.com/shows/2900/below-deck",
-          "detail": "2026-12-21 · Drama, Travel",
+          "title": "The Curse of Oak Island: new episode on History",
+          "url": "https://www.tvmaze.com/shows/1209/the-curse-of-oak-island",
+          "detail": "2026-12-22 · Adventure, Mystery",
           "value": 99,
-          "summary": "The upstairs and downstairs worlds collide when this young and single crew of \"yachties\" live, love and work together on board a luxurious mega yacht while tending to the ever-changing needs of their wealthy, demanding charter guests on Below Deck."
+          "summary": "The Curse of Oak Island documents brothers Rick and Marty Lagina as they pursue their lifelong dream of solving more than a 220-year old Oak Island mystery. For over two centuries, teams of searchers, including Franklin D. Roosevelt, have attempted to crack the code that will unearth the treasure believed to be buried on the small island off the coast of Nova Scotia. Armed with the knowledge of those that came before them, the muscle of heavy machinery and decades of engineering know-how, the Lagina's and their partners may be closer than anyone in history to finding the treasure that has so far claimed the lives of six men."
         },
         {
-          "title": "The Fall and Rise of Reggie Dinkins: new episode on NBC",
-          "url": "https://www.tvmaze.com/shows/84605/the-fall-and-rise-of-reggie-dinkins",
-          "detail": "2026-12-21 · Comedy",
-          "value": 99,
-          "summary": "The Fall and Rise of Reggie Dinkins focuses on a disgraced former football player, who is on a mission to rehabilitate his image."
-        },
-        {
-          "title": "Harlan Coben's Final Twist: new episode on CBS",
-          "url": "https://www.tvmaze.com/shows/87566/harlan-cobens-final-twist",
-          "detail": "2026-12-21 · Crime",
+          "title": "The Real Housewives of New York City: new episode on Bravo",
+          "url": "https://www.tvmaze.com/shows/750/the-real-housewives-of-new-york-city",
+          "detail": "2026-12-22",
           "value": 98,
-          "summary": "HARLAN COBEN'S FINAL TWIST brings the world's best-selling mystery author into the true-crime television genre. Known for his twisting narratives, intricate plots, and misdirects, Harlan has sold over 100 million books globally and seen his work adapted by Netflix. In each one-hour episode, Harlan guides viewers through gripping tales of murder, high-profile crimes and life-altering surprises, each meticulously unraveled to reveal hidden truths, deceptions and lies."
+          "summary": "The Real Housewives of New York City will feature an elite and powerful set of New York socialites as they juggle their careers and home lives with busy calendars packed with charity fund-raising galas, the social whirl of the Hamptons, and interviews for elite private schools. These driven and ambitious women show everyone what it takes to make it in the upper echelon of society, where money and status are an essential way of life."
         },
         {
-          "title": "Days of Our Lives: new episode on Peacock",
-          "url": "https://www.tvmaze.com/shows/812/days-of-our-lives",
-          "detail": "2026-12-21 · Drama, Family",
+          "title": "Frontline: new episode on PBS",
+          "url": "https://www.tvmaze.com/shows/1837/frontline",
+          "detail": "2026-12-22 · Drama",
           "value": 98,
-          "summary": "Days of our Lives is set in the fictitious Midwestern town of Salem. The core families are the Bradys, the Hortons and the DiMeras, and the multi-layered storylines involve elements of romance, adventure, mystery, comedy and drama.Beginning on September 12, 2022, DAYS became exclusive to streaming on Peacock."
+          "summary": "Since it began in 1983, Frontline has been airing public-affairs documentaries that explore a wide scope of the complex human experience. Frontline's goal is to extend the impact of the documentary beyond its initial broadcast by serving as a catalyst for change.."
         },
         {
           "title": "The Young and the Restless: new episode on CBS",
           "url": "https://www.tvmaze.com/shows/4344/the-young-and-the-restless",
-          "detail": "2026-12-21 · Drama, Family",
+          "detail": "2026-12-22 · Drama, Family",
           "value": 97,
           "summary": "The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality."
         },
         {
           "title": "The Bold and the Beautiful: new episode on CBS",
           "url": "https://www.tvmaze.com/shows/806/the-bold-and-the-beautiful",
-          "detail": "2026-12-21 · Drama, Family",
+          "detail": "2026-12-22 · Drama, Family",
           "value": 97,
           "summary": "They created a dynasty where passion rules, they are the Forresters, the first name in Fashion. The Bold and the Beautiful, a world of fashion, glamor and romance. A place where power, money and success are there for the taking in a city where dreams really do come true. Follow the lives and loves of the Forresters on The Bold and the Beautiful..."
         },
         {
           "title": "General Hospital: new episode on ABC",
           "url": "https://www.tvmaze.com/shows/4189/general-hospital",
-          "detail": "2026-12-21 · Drama, Medical",
+          "detail": "2026-12-22 · Drama, Medical",
           "value": 97,
           "summary": "General Hospital, which celebrated its golden anniversary on April 1, 2013, continues its tradition of passion, intrigue and adventure that takes place in the fictional town of Port Charles in upstate New York. The glamour and excitement of those who have come to find their destinies in this familiar seaport town intertwine with the lives, loves and fortunes of beloved, well-known faces. As always, love, danger and mind blowing plot twists continue to abound on General Hospital with contemporary storylines and unforgettable characters."
         },
         {
-          "title": "Holiday Baking Championship: new episode on Food Network",
-          "url": "https://www.tvmaze.com/shows/6407/holiday-baking-championship",
-          "detail": "2026-12-21 · Food",
+          "title": "Days of Our Lives: new episode on Peacock",
+          "url": "https://www.tvmaze.com/shows/812/days-of-our-lives",
+          "detail": "2026-12-22 · Drama, Family",
           "value": 97,
-          "summary": "The search to find the greatest holiday baker begins as eight amateur bakers enter the kitchen, where they show off their family traditions and superb baking skills. To survive the challenges from week to week, they must prove their abilities in front of our tough-love judges: Duff Goldman, Nancy Fuller and Lorraine Pascale. Hosted by Bobby Deen, this baking championship is the sweetest way to celebrate this holiday season."
+          "summary": "Days of our Lives is set in the fictitious Midwestern town of Salem. The core families are the Bradys, the Hortons and the DiMeras, and the multi-layered storylines involve elements of romance, adventure, mystery, comedy and drama.Beginning on September 12, 2022, DAYS became exclusive to streaming on Peacock."
+        },
+        {
+          "title": "Beyond the Gates: new episode on CBS",
+          "url": "https://www.tvmaze.com/shows/75194/beyond-the-gates",
+          "detail": "2026-12-22 · Drama, Family",
+          "value": 96,
+          "summary": "Beyond the Gates is set in a leafy Maryland suburb just outside of Washington D.C., and in one the most affluent African American counties in the United States. Here you'll find a posh gated community with winding tree-lined streets and luxurious mansions to call home. At the center of this community are the Duprees, a powerful and prestigious multi-generational family that is the very definition of Black royalty. But behind these pristine walls and lush, manicured gardens are juicy secrets and scandals waiting to be uncovered. And those that live outside these gates are watching closely. These are the places where our characters live, love, work and play. Those who have \"made it\" and those who haven't are all trying to navigate life … and some with more grace than others."
         }
       ]
     },
@@ -5495,119 +5467,119 @@
       "label": "Show HN: new projects people built",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Hacker News",
       "creditUrl": "https://news.ycombinator.com/",
       "sourceUrl": "https://news.ycombinator.com/show",
       "items": [
         {
-          "title": "107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "url": "https://news.ycombinator.com/item?id=50956530",
-          "detail": "414 points on Show HN",
-          "value": 414,
-          "facts": {
-            "origin": "https://github.com/V3sr/chonk.cpp",
-            "points": "414",
-            "comments": "116"
-          }
-        },
-        {
-          "title": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-          "url": "https://news.ycombinator.com/item?id=50972864",
-          "detail": "87 points on Show HN",
-          "value": 87,
-          "facts": {
-            "origin": "https://github.com/gianklug/esp-dect",
-            "points": "87",
-            "comments": "26"
-          }
-        },
-        {
-          "title": "Assert – A new way to review software",
-          "url": "https://news.ycombinator.com/item?id=50957838",
-          "detail": "32 points on Show HN",
-          "value": 32,
+          "title": "A web browser for going down rabbit holes",
+          "url": "https://news.ycombinator.com/item?id=50975131",
+          "detail": "465 points on Show HN",
+          "value": 465,
           "facts": {
             "origin": "",
-            "points": "32",
-            "comments": "22"
+            "points": "465",
+            "comments": "202"
           }
         },
         {
-          "title": "A live map of what your agents are doing",
-          "url": "https://news.ycombinator.com/item?id=50964416",
-          "detail": "26 points on Show HN",
-          "value": 26,
+          "title": "Tiny Camera with Lidar and SLAM for drones and robots",
+          "url": "https://news.ycombinator.com/item?id=50939404",
+          "detail": "224 points on Show HN",
+          "value": 224,
           "facts": {
-            "origin": "https://github.com/ktataa/patchbay",
-            "points": "26",
-            "comments": "8"
+            "origin": "https://mightycamera.com/pro",
+            "points": "224",
+            "comments": "71"
           }
         },
         {
           "title": "Supergif – Rethinking GIF compression 38 years later",
           "url": "https://news.ycombinator.com/item?id=50950997",
-          "detail": "20 points on Show HN",
-          "value": 20,
+          "detail": "174 points on Show HN",
+          "value": 174,
           "facts": {
             "origin": "https://github.com/jordanful/supergif",
-            "points": "20",
-            "comments": "5"
+            "points": "174",
+            "comments": "45"
           }
         },
         {
-          "title": "Infinite Christmas Tree Zoom",
-          "url": "https://news.ycombinator.com/item?id=50970661",
-          "detail": "15 points on Show HN",
-          "value": 15,
+          "title": "ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "url": "https://news.ycombinator.com/item?id=50972864",
+          "detail": "153 points on Show HN",
+          "value": 153,
           "facts": {
-            "origin": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
-            "points": "15",
-            "comments": "8"
+            "origin": "https://github.com/gianklug/esp-dect",
+            "points": "153",
+            "comments": "52"
           }
         },
         {
-          "title": "Color Matching Game – How accurately can you mix colors by eye?",
-          "url": "https://news.ycombinator.com/item?id=50972852",
-          "detail": "10 points on Show HN",
-          "value": 10,
+          "title": "Open list of 51 direct cancellation links and refund dispute scripts",
+          "url": "https://news.ycombinator.com/item?id=50977377",
+          "detail": "148 points on Show HN",
+          "value": 148,
           "facts": {
-            "origin": "https://colormatchinggame.app/",
-            "points": "10",
-            "comments": "4"
+            "origin": "https://github.com/hitxueliang/cancel-without-pain",
+            "points": "148",
+            "comments": "14"
           }
         },
         {
-          "title": "AI Singularity Dashboard – A two-track CES bottleneck index",
-          "url": "https://news.ycombinator.com/item?id=50973128",
+          "title": "Which way should your coffee lid hole point?",
+          "url": "https://news.ycombinator.com/item?id=50952125",
+          "detail": "74 points on Show HN",
+          "value": 74,
+          "facts": {
+            "origin": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+            "points": "74",
+            "comments": "48"
+          }
+        },
+        {
+          "title": "Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
+          "url": "https://news.ycombinator.com/item?id=50986668",
+          "detail": "6 points on Show HN",
+          "value": 6,
+          "facts": {
+            "origin": "https://github.com/SouKot/HERMES-Studio",
+            "points": "6",
+            "comments": "0"
+          }
+        },
+        {
+          "title": "ForkScript – Algebraic effects and branching in a JavaScript VM",
+          "url": "https://news.ycombinator.com/item?id=50956987",
+          "detail": "5 points on Show HN",
+          "value": 5,
+          "facts": {
+            "origin": "https://forkscript.com/",
+            "points": "5",
+            "comments": "0"
+          }
+        },
+        {
+          "title": "Nanosimulations.com - Public case to accelerate molecular manufacturing",
+          "url": "https://news.ycombinator.com/item?id=50986298",
           "detail": "3 points on Show HN",
           "value": 3,
           "facts": {
-            "origin": "https://dyz.io/en/singularity/",
+            "origin": "https://nanosimulations.com/",
             "points": "3",
             "comments": "0"
           }
         },
         {
-          "title": "A web browser for going down rabbit holes",
-          "url": "https://news.ycombinator.com/item?id=50975131",
+          "title": "Everyone's building agents. I built a daily sanity checkbox",
+          "url": "https://news.ycombinator.com/item?id=50985858",
           "detail": "2 points on Show HN",
           "value": 2,
           "facts": {
-            "origin": "",
+            "origin": "https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99",
             "points": "2",
             "comments": "0"
-          }
-        },
-        {
-          "title": "Harness that makes multi-agent collaboration the default",
-          "url": "https://news.ycombinator.com/item?id=50973206",
-          "detail": "2 points on Show HN",
-          "value": 2,
-          "facts": {
-            "origin": "https://github.com/ringlochid/polyact-cli",
-            "points": "2",
-            "comments": "1"
           }
         }
       ]
@@ -5618,60 +5590,60 @@
       "label": "New tech products on Product Hunt",
       "scope": "worldwide",
       "status": "ok",
-      "fetchedAt": "2026-12-20T10:12:41.096Z",
+      "fetchedAt": "2026-12-21T11:55:32.471Z",
       "credit": "Data: Product Hunt",
       "creditUrl": "https://www.producthunt.com/",
       "sourceUrl": "https://www.producthunt.com/",
       "items": [
         {
-          "title": "Tarry",
-          "url": "https://www.producthunt.com/products/tarry",
-          "summary": "Tarry: A personal assistant that runs the AI on your own PC."
+          "title": "Lomra",
+          "url": "https://www.producthunt.com/products/lomra",
+          "summary": "Lomra: Local-first AI canvas for image, video, and 3D workflows."
         },
         {
-          "title": "Perch",
-          "url": "https://www.producthunt.com/products/perch-15",
-          "summary": "Perch: Your AI coding agents, in the Mac notch."
+          "title": "Pitch MCP",
+          "url": "https://www.producthunt.com/products/pitch",
+          "summary": "Pitch MCP: Pull context from your tools and generate on-brand decks."
         },
         {
-          "title": "NotchOne",
-          "url": "https://www.producthunt.com/products/notchone",
-          "summary": "NotchOne: Your Mac's notch, for coding agents and everyday tools."
+          "title": "WhatsUp",
+          "url": "https://www.producthunt.com/products/whatsup",
+          "summary": "WhatsUp: Find the AI agent making your Mac run hot."
         },
         {
-          "title": "Hue",
-          "url": "https://www.producthunt.com/products/hue-5",
-          "summary": "Hue: Test your AI agent in simulated Gmail, Slack and more."
+          "title": "Suno Spin",
+          "url": "https://www.producthunt.com/products/suno",
+          "summary": "Suno Spin: Slide on any ingredient of your song to reshape it live."
         },
         {
-          "title": "ZizkaDB",
-          "url": "https://www.producthunt.com/products/zizka-ai",
-          "summary": "ZizkaDB: Open-source compliance database for AI agents."
+          "title": "Readwise Books",
+          "url": "https://www.producthunt.com/products/readwise",
+          "summary": "Readwise Books: Buy, read, and track all your books in one beautiful place."
         },
         {
-          "title": "Rebound Mixtape",
-          "url": "https://www.producthunt.com/products/rebound-mixtape",
-          "summary": "Rebound Mixtape: Make a mixtape for someone, or for the whole world."
+          "title": "Descript Expand Frame & Erase",
+          "url": "https://www.producthunt.com/products/descript",
+          "summary": "Descript Expand Frame & Erase: Reframe videos and remove objects without a reshoot."
         },
         {
-          "title": "Helmo",
-          "url": "https://www.producthunt.com/products/helmo",
-          "summary": "Helmo: Your coding agents, in the MacBook notch."
+          "title": "Take Take Take",
+          "url": "https://www.producthunt.com/products/take-take-take",
+          "summary": "Take Take Take: Play chess, improve your game, and share your journey."
         },
         {
-          "title": "Awake",
-          "url": "https://www.producthunt.com/products/awake-6",
-          "summary": "Awake: Keep your Mac awake when you need it."
+          "title": "Gemini Helium",
+          "url": "https://www.producthunt.com/products/google",
+          "summary": "Gemini Helium: Faster AI for everyday tasks and parallel agents."
         },
         {
-          "title": "Fish Audio Realtime1-Mini",
-          "url": "https://www.producthunt.com/products/fish-speech",
-          "summary": "Fish Audio Realtime1-Mini: Open-weight full-duplex voice agent with 77 ms latency."
+          "title": "Cape",
+          "url": "https://www.producthunt.com/products/cape-2",
+          "summary": "Cape: Visual canvas for agents + humans to design together."
         },
         {
-          "title": "Morgen MCP",
-          "url": "https://www.producthunt.com/products/morgen",
-          "summary": "Morgen MCP: Plan your day by asking Claude or ChatGPT."
+          "title": "Elyx",
+          "url": "https://www.producthunt.com/products/elyx-2",
+          "summary": "Elyx: Design in your repo, by hand or with any AI agent."
         }
       ]
     }
