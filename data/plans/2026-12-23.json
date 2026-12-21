@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-23",
+  "createdAt": "2026-12-21T20:53:25.096Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:41",
+    "14:41",
+    "19:03",
+    "21:52"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-21:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 DeepSeek-V4.1-Flash-1214, a new open AI model from deepseek-ai, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n4,501 likes · 134,345 downloads in the last month · released Dec 12\nWhy it matters: anyone can download it, and its MIT licence allows commercial use.\n\nMore today:\n• NemoChonk-Nano-95B-A7B-Preview from mistralai (2,080 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "topics": [
+        "deepseek-ai/deepseek-v4.1-flash-1214"
+      ],
+      "comment": "Source: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-21:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 NemoChonk-Nano-95B-A7B-Preview, a new AI model from mistralai, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n2,173 likes · 24,547 downloads in the last month · released Dec 16\nLicence: other. Check its terms before using it in a product.\n\nAlso trending:\n• DeepSeek-V4.1-Flash-1214 from deepseek-ai (4,417 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "topics": [
+        "mistralai/nemochonk-nano-95b-a7b-preview"
+      ],
+      "comment": "Source: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-21:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ freefall by walidboulanouar got 37,493 stars on GitHub in its first week.\n\nWhat it is: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.\nTopics: ai agent, claude, computer use, desktop agent.\nWritten in Python · Licence: MIT · created Dec 15\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso on the radar:\n• mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for ev… (17,523 stars)\n• NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio beco… (8,601 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/walidboulanouar/freefall",
+      "topics": [
+        "walidboulanouar/freefall"
+      ],
+      "comment": "Source: https://github.com/walidboulanouar/freefall",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-21:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Acronis Backup, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nAcronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-152070 · on CISA's list of actively exploited flaws since Dec 18.\n\nAlso on CISA's list this week:\n• Acronis Backup (CVE-2026-152079)\n• Mitel MiCollab (CVE-2026-146888)\n\nSource: the Acronis security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://security-advisory.acronis.com/advisories/SEC-12765",
+      "topics": [
+        "security alert: acronis backup flaw under active attack (cve-2026-152070)"
+      ],
+      "comment": "Source: https://security-advisory.acronis.com/advisories/SEC-12765\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-21:github:2",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ mitnc by the-shop got 17,523 stars on GitHub in its first week.\n\nWhat it is: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC.\nNo licence stated yet · created Dec 19\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nMore today:\n• freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voi… (37,493 stars)\n• NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio beco… (8,601 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/the-shop/mitnc",
+      "topics": [
+        "the-shop/mitnc"
+      ],
+      "comment": "Source: https://github.com/the-shop/mitnc",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-21:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New project: Tiny Camera with Lidar and SLAM for drones and robots\n\nFrom mightycamera.com: \"1280×800 color global shutter RGB, direct Time-of-Flight LiDAR, 60 Hz onboard VIO, and offline metric depth upscaling up to 1280×800 in one compact board.\"\n200+ points and 71 comments on Hacker News (Show HN, where people share what they built).\n\nAlso on the radar:\n• A web browser for going down rabbit holes (450+ points)\n\nSource: mightycamera.com (link in the first comment)\n\n#TechUpdateDaily #Tech #IndieDev",
+      "link": "https://mightycamera.com/pro",
+      "topics": [
+        "tiny camera with lidar and slam for drones and robots"
+      ],
+      "comment": "Source: https://mightycamera.com/pro\nMore: https://news.ycombinator.com/item?id=50939404",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-21:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Linux Kernel 7.3.10 is out (Dec 19).\n\nFrom the release notes: \"Summary of the changes and new features merged in the Linux kernel during the 7.3 development cycle\"\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nAlso trending:\n• Vue 3.5.48 (Dec 18)\n\nSource: kernelnewbies.org (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://kernelnewbies.org/Linux_7.3",
+      "topics": [
+        "linux kernel 7.3.10 released"
+      ],
+      "comment": "Source: https://kernelnewbies.org/Linux_7.3",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-23-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
