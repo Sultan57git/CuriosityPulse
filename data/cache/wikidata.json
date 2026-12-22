@@ -852,7 +852,7 @@
       "convicted": false
     },
     "enwiki": "2026 Victorian state election",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-22T11:42:03.169Z"
   },
   "Q1778814": {
     "facts": {
@@ -1111,7 +1111,7 @@
       "convicted": false
     },
     "enwiki": "2025–2027 World Test Championship",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-22T11:42:03.169Z"
   },
   "Q846": {
     "facts": {
@@ -1233,7 +1233,7 @@
       "convicted": false
     },
     "enwiki": "Bail",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-22T11:42:03.169Z"
   },
   "Q18589054": {
     "facts": {
@@ -1341,7 +1341,7 @@
       "convicted": false
     },
     "enwiki": "Bribery",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-22T11:42:03.169Z"
   },
   "Q39558": {
     "facts": {
@@ -2061,7 +2061,7 @@
       "convicted": false
     },
     "enwiki": "Petroleum",
-    "checkedAt": "2026-12-14T20:59:56.216Z"
+    "checkedAt": "2026-12-22T11:42:03.169Z"
   },
   "Q7679885": {
     "facts": {
@@ -6806,5 +6806,595 @@
     },
     "enwiki": "Airport",
     "checkedAt": "2026-12-21T11:55:32.471Z"
+  },
+  "Q124350188": {
+    "facts": {
+      "qid": "Q124350188",
+      "p31": [
+        "Q18340514"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2026 in film",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q22075020": {
+    "facts": {
+      "qid": "Q22075020",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XXX: Return of Xander Cage",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q284261": {
+    "facts": {
+      "qid": "Q284261",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bigg Boss (Hindi TV series)",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q687785": {
+    "facts": {
+      "qid": "Q687785",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Four Seasons (band)",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q207932": {
+    "facts": {
+      "qid": "Q207932",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Winter solstice",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q2508152": {
+    "facts": {
+      "qid": "Q2508152",
+      "p31": [
+        "Q124734"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Fredonian Rebellion",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q1637791": {
+    "facts": {
+      "qid": "Q1637791",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Chitty Chitty Bang Bang",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q134895367": {
+    "facts": {
+      "qid": "Q134895367",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Other Bennet Sister",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q309086": {
+    "facts": {
+      "qid": "Q309086",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Licence to Kill",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q136481334": {
+    "facts": {
+      "qid": "Q136481334",
+      "p31": [
+        "Q62391930"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Miss Universe 2026",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q108770923": {
+    "facts": {
+      "qid": "Q108770923",
+      "p31": [
+        "Q355844"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Candidates in the 2022 Philippine presidential election",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q109115575": {
+    "facts": {
+      "qid": "Q109115575",
+      "p31": [
+        "Q8436"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sotto family",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q115516638": {
+    "facts": {
+      "qid": "Q115516638",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Wicked Little Letters",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q57013596": {
+    "facts": {
+      "qid": "Q57013596",
+      "p31": [
+        "Q35127",
+        "Q118140435"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XNXX",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q18129107": {
+    "facts": {
+      "qid": "Q18129107",
+      "p31": [
+        "Q15961987"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pakistani dramas",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q1498": {
+    "facts": {
+      "qid": "Q1498",
+      "p31": [
+        "Q12443800"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Uttar Pradesh",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q7103097": {
+    "facts": {
+      "qid": "Q7103097",
+      "p31": [
+        "Q1774587",
+        "Q18325436",
+        "Q1589009"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Orlando Health",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q1066823": {
+    "facts": {
+      "qid": "Q1066823",
+      "p31": [
+        "Q20857065",
+        "Q1266087"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "National Weather Service",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q127324768": {
+    "facts": {
+      "qid": "Q127324768",
+      "p31": [
+        "Q6881511",
+        "Q891723",
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Six Flags",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q824451": {
+    "facts": {
+      "qid": "Q824451",
+      "p31": [
+        "Q1110794",
+        "Q11032",
+        "Q35127"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Boston Globe",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q920799": {
+    "facts": {
+      "qid": "Q920799",
+      "p31": [
+        "Q15056995"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mooney M20",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q43656": {
+    "facts": {
+      "qid": "Q43656",
+      "p31": [
+        "Q113145171"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cholesterol",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q14524818": {
+    "facts": {
+      "qid": "Q14524818",
+      "p31": [
+        "Q16332653"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "El Niño–Southern Oscillation",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q116698014": {
+    "facts": {
+      "qid": "Q116698014",
+      "p31": [
+        "Q870780",
+        "Q115305900",
+        "Q116961403",
+        "Q133284163"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Google Gemini",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q15281614": {
+    "facts": {
+      "qid": "Q15281614",
+      "p31": [
+        "Q431289"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Xbox",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q200303": {
+    "facts": {
+      "qid": "Q200303",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Inheritance",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q495604": {
+    "facts": {
+      "qid": "Q495604",
+      "p31": [
+        "Q1156831",
+        "Q2300373"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nigeria Labour Congress",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q41487": {
+    "facts": {
+      "qid": "Q41487",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Court",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q1053745": {
+    "facts": {
+      "qid": "Q1053745",
+      "p31": [
+        "Q1221033",
+        "Q12737077"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Senior officer",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q6392690": {
+    "facts": {
+      "qid": "Q6392690",
+      "p31": [
+        "Q327333"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kenya Revenue Authority",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q5445118": {
+    "facts": {
+      "qid": "Q5445118",
+      "p31": [
+        "Q179049"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Fernkloof Nature Reserve",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q3440901": {
+    "facts": {
+      "qid": "Q3440901",
+      "p31": [
+        "Q4164871"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Minister of Home Affairs (India)",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q179049": {
+    "facts": {
+      "qid": "Q179049",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nature reserve",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q99263962": {
+    "facts": {
+      "qid": "Q99263962",
+      "p31": [
+        "Q7278"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "ActionSA",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q130267745": {
+    "facts": {
+      "qid": "Q130267745",
+      "p31": [
+        "Q19723451"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "IPhone 16",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q13629441": {
+    "facts": {
+      "qid": "Q13629441",
+      "p31": [
+        "Q334166"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Electric vehicle",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q42603": {
+    "facts": {
+      "qid": "Q42603",
+      "p31": [
+        "Q4504549"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Priest",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q1277161": {
+    "facts": {
+      "qid": "Q1277161",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Extreme weather",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q46970": {
+    "facts": {
+      "qid": "Q46970",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Airline",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q4120645": {
+    "facts": {
+      "qid": "Q4120645",
+      "p31": [
+        "Q15275719"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Flu season",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q106010": {
+    "facts": {
+      "qid": "Q106010",
+      "p31": [
+        "Q1197685",
+        "Q60075825",
+        "Q717040",
+        "Q568285"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Christmas Eve",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q366": {
+    "facts": {
+      "qid": "Q366",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Corruption",
+    "checkedAt": "2026-12-22T11:42:03.169Z"
   }
 }
