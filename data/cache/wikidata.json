@@ -820,7 +820,7 @@
       "convicted": false
     },
     "enwiki": "You Can See Everything",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q137383251": {
     "facts": {
@@ -1837,7 +1837,7 @@
       "convicted": false
     },
     "enwiki": "Travel visa",
-    "checkedAt": "2026-12-14T09:49:14.317Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q1039245": {
     "facts": {
@@ -2268,7 +2268,7 @@
       "convicted": false
     },
     "enwiki": "TamilRockers",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q5260477": {
     "facts": {
@@ -2297,7 +2297,7 @@
       "convicted": false
     },
     "enwiki": "XXX (2002 film)",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q137189479": {
     "facts": {
@@ -2311,7 +2311,7 @@
       "convicted": false
     },
     "enwiki": "List of Tamil films of 2026",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q16148930": {
     "facts": {
@@ -2328,7 +2328,7 @@
       "convicted": false
     },
     "enwiki": "List of Marvel Cinematic Universe films",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q25396610": {
     "facts": {
@@ -2398,7 +2398,7 @@
       "convicted": false
     },
     "enwiki": "Werwulf",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q16049593": {
     "facts": {
@@ -2412,7 +2412,7 @@
       "convicted": false
     },
     "enwiki": ".xyz",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q130222666": {
     "facts": {
@@ -2426,7 +2426,7 @@
       "convicted": false
     },
     "enwiki": "Opinion polling for the next United Kingdom general election",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   },
   "Q927338": {
     "facts": {
@@ -7396,5 +7396,817 @@
     },
     "enwiki": "Corruption",
     "checkedAt": "2026-12-22T11:42:03.169Z"
+  },
+  "Q411575": {
+    "facts": {
+      "qid": "Q411575",
+      "p31": [
+        "Q113145171"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "PMSF",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q283696": {
+    "facts": {
+      "qid": "Q283696",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XXX: State of the Union",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q2663608": {
+    "facts": {
+      "qid": "Q2663608",
+      "p31": [
+        "Q484692",
+        "Q762917",
+        "Q1194040"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Hanuman Chalisa",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q123367920": {
+    "facts": {
+      "qid": "Q123367920",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Legend of Zelda (film)",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q141657234": {
+    "facts": {
+      "qid": "Q141657234",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Secret Diary of Adrian Mole, Aged 13¾ (2026 TV series)",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q85790963": {
+    "facts": {
+      "qid": "Q85790963",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Operation Mincemeat (film)",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q1130522": {
+    "facts": {
+      "qid": "Q1130522",
+      "p31": [
+        "Q645883",
+        "Q2832578"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Operation Mincemeat",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q204191": {
+    "facts": {
+      "qid": "Q204191",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "It's a Wonderful Life",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q122169131": {
+    "facts": {
+      "qid": "Q122169131",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Parthenope (film)",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q19089": {
+    "facts": {
+      "qid": "Q19089",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "GoldenEye",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q913324": {
+    "facts": {
+      "qid": "Q913324",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Legends of the Fall",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q140661661": {
+    "facts": {
+      "qid": "Q140661661",
+      "p31": [
+        "Q27787439"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2026 Metro Manila Film Festival",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q190588": {
+    "facts": {
+      "qid": "Q190588",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Love Actually",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q16150825": {
+    "facts": {
+      "qid": "Q16150825",
+      "p31": [
+        "Q83790536"
+      ],
+      "p106": [],
+      "p360": [
+        "Q7366"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of songs recorded by the Pogues",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q2634432": {
+    "facts": {
+      "qid": "Q2634432",
+      "p31": [
+        "Q18608583",
+        "Q500834"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q131471"
+      ],
+      "convicted": false
+    },
+    "enwiki": "PDC World Darts Championship",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q1679621": {
+    "facts": {
+      "qid": "Q1679621",
+      "p31": [
+        "Q1190993",
+        "Q14795564"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dongzhi",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q138028870": {
+    "facts": {
+      "qid": "Q138028870",
+      "p31": [
+        "Q1573906"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Arirang World Tour",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q6411994": {
+    "facts": {
+      "qid": "Q6411994",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "King Review",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q2910388": {
+    "facts": {
+      "qid": "Q2910388",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Travel warning",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q7310638": {
+    "facts": {
+      "qid": "Q7310638",
+      "p31": [
+        "Q486972"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Reko Diq",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q128809323": {
+    "facts": {
+      "qid": "Q128809323",
+      "p31": [
+        "Q202866"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Angry Birds Movie 3",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q151900": {
+    "facts": {
+      "qid": "Q151900",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Money laundering",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q7736342": {
+    "facts": {
+      "qid": "Q7736342",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Ghosts of Christmas Eve",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q5459118": {
+    "facts": {
+      "qid": "Q5459118",
+      "p31": [
+        "Q35127",
+        "Q4830453",
+        "Q142413005"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "FlightAware",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q134233": {
+    "facts": {
+      "qid": "Q134233",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Jonas Brothers",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q1454879": {
+    "facts": {
+      "qid": "Q1454879",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Self-deportation",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q7170701": {
+    "facts": {
+      "qid": "Q7170701",
+      "p31": [
+        "Q42138"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Overseas Citizenship of India",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q1247575": {
+    "facts": {
+      "qid": "Q1247575",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Emmerdale",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q134236545": {
+    "facts": {
+      "qid": "Q134236545",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Further Mis-Adventures of Cliff Booth",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q8146": {
+    "facts": {
+      "qid": "Q8146",
+      "p31": [
+        "Q8142"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Japanese yen",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q813": {
+    "facts": {
+      "qid": "Q813",
+      "p31": [
+        "Q3624078",
+        "Q123480",
+        "Q7270",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kyrgyzstan",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q632327": {
+    "facts": {
+      "qid": "Q632327",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Carjacking",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q194172": {
+    "facts": {
+      "qid": "Q194172",
+      "p31": [
+        "Q188451",
+        "Q107487333"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nocturne",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q6821213": {
+    "facts": {
+      "qid": "Q6821213",
+      "p31": [
+        "Q1344851"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Wage",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q8673": {
+    "facts": {
+      "qid": "Q8673",
+      "p31": [
+        "Q515",
+        "Q2264924",
+        "Q1549591",
+        "Q1907114",
+        "Q174844",
+        "Q257391",
+        "Q129268952"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lagos",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q994085": {
+    "facts": {
+      "qid": "Q994085",
+      "p31": [
+        "Q1639634",
+        "Q515"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lokoja",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q186228": {
+    "facts": {
+      "qid": "Q186228",
+      "p31": [
+        "Q6821213"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Minimum wage",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q1197685": {
+    "facts": {
+      "qid": "Q1197685",
+      "p31": [
+        "Q134485872"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Public holiday",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q6676995": {
+    "facts": {
+      "qid": "Q6676995",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Green card",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q131572": {
+    "facts": {
+      "qid": "Q131572",
+      "p31": [
+        "Q12737077"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Refugee",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q97667559": {
+    "facts": {
+      "qid": "Q97667559",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Drunk driving",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q7457851": {
+    "facts": {
+      "qid": "Q7457851",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Severe thunderstorm warning",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q40080": {
+    "facts": {
+      "qid": "Q40080",
+      "p31": [
+        "Q125824188",
+        "Q12046615"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Beach",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q6817918": {
+    "facts": {
+      "qid": "Q6817918",
+      "p31": [
+        "Q4830453",
+        "Q1326624",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Meralco",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q150839": {
+    "facts": {
+      "qid": "Q150839",
+      "p31": [
+        "Q16521"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Salmonella",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q96376552": {
+    "facts": {
+      "qid": "Q96376552",
+      "p31": [
+        "Q1153191"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Donegal Daily",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q211703": {
+    "facts": {
+      "qid": "Q211703",
+      "p31": [
+        "Q3957"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Carlow",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q775594": {
+    "facts": {
+      "qid": "Q775594",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Countdown",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q2034575": {
+    "facts": {
+      "qid": "Q2034575",
+      "p31": [
+        "Q3957"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Rangiora",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q329425": {
+    "facts": {
+      "qid": "Q329425",
+      "p31": [
+        "Q130583773"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Burglary",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q1347762": {
+    "facts": {
+      "qid": "Q1347762",
+      "p31": [
+        "Q46970"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "QantasLink",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q159": {
+    "facts": {
+      "qid": "Q159",
+      "p31": [
+        "Q3624078",
+        "Q859563",
+        "Q6256",
+        "Q1323642",
+        "Q127693126"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Russia",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q656365": {
+    "facts": {
+      "qid": "Q656365",
+      "p31": [
+        "Q853725"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Employment",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q42889": {
+    "facts": {
+      "qid": "Q42889",
+      "p31": [
+        "Q96251598",
+        "Q63981612"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Vehicle",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q27423": {
+    "facts": {
+      "qid": "Q27423",
+      "p31": [
+        "Q786820",
+        "Q4830453",
+        "Q10429667"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "BYD Auto",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q4290": {
+    "facts": {
+      "qid": "Q4290",
+      "p31": [
+        "Q29028649"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Investment",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
+  },
+  "Q146": {
+    "facts": {
+      "qid": "Q146",
+      "p31": [
+        "Q55983715"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cat",
+    "checkedAt": "2026-12-23T11:33:56.839Z"
   }
 }
