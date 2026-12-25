@@ -1,5 +1,600 @@
 [
   {
+    "at": "2026-12-25T11:36:29.447Z",
+    "durationMs": 237149,
+    "sources": [
+      {
+        "key": "wikipedia-country:IN",
+        "status": "ok",
+        "items": 10,
+        "hidden": 27
+      },
+      {
+        "key": "wikipedia-country:PK",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:US",
+        "status": "ok",
+        "items": 8,
+        "hidden": 32
+      },
+      {
+        "key": "wikipedia-country:GB",
+        "status": "ok",
+        "items": 5,
+        "hidden": 35
+      },
+      {
+        "key": "wikipedia-country:CA",
+        "status": "ok",
+        "items": 9,
+        "hidden": 31
+      },
+      {
+        "key": "wikipedia-country:AU",
+        "status": "ok",
+        "items": 6,
+        "hidden": 34
+      },
+      {
+        "key": "wikipedia-country:NG",
+        "status": "ok",
+        "items": 1,
+        "hidden": 3
+      },
+      {
+        "key": "wikipedia-country:KE",
+        "status": "no-data",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "wikipedia-country:ZA",
+        "status": "ok",
+        "items": 0,
+        "hidden": 2
+      },
+      {
+        "key": "wikipedia-country:PH",
+        "status": "ok",
+        "items": 10,
+        "hidden": 21
+      },
+      {
+        "key": "wikipedia-country:IE",
+        "status": "ok",
+        "items": 3,
+        "hidden": 20
+      },
+      {
+        "key": "wikipedia-country:NZ",
+        "status": "ok",
+        "items": 0,
+        "hidden": 5
+      },
+      {
+        "key": "wikipedia-country:SG",
+        "status": "ok",
+        "items": 4,
+        "hidden": 11
+      },
+      {
+        "key": "wikipedia-language:en",
+        "status": "ok",
+        "items": 7,
+        "hidden": 33
+      },
+      {
+        "key": "google-trends:IN",
+        "status": "ok",
+        "items": 2,
+        "hidden": 8
+      },
+      {
+        "key": "google-trends:PK",
+        "status": "ok",
+        "items": 4,
+        "hidden": 6
+      },
+      {
+        "key": "google-trends:US",
+        "status": "ok",
+        "items": 4,
+        "hidden": 6
+      },
+      {
+        "key": "google-trends:GB",
+        "status": "ok",
+        "items": 2,
+        "hidden": 8
+      },
+      {
+        "key": "google-trends:CA",
+        "status": "ok",
+        "items": 4,
+        "hidden": 6
+      },
+      {
+        "key": "google-trends:AU",
+        "status": "ok",
+        "items": 1,
+        "hidden": 9
+      },
+      {
+        "key": "google-trends:NG",
+        "status": "ok",
+        "items": 5,
+        "hidden": 5
+      },
+      {
+        "key": "google-trends:KE",
+        "status": "ok",
+        "items": 4,
+        "hidden": 6
+      },
+      {
+        "key": "google-trends:ZA",
+        "status": "ok",
+        "items": 5,
+        "hidden": 5
+      },
+      {
+        "key": "google-trends:PH",
+        "status": "ok",
+        "items": 2,
+        "hidden": 8
+      },
+      {
+        "key": "google-trends:IE",
+        "status": "ok",
+        "items": 2,
+        "hidden": 8
+      },
+      {
+        "key": "google-trends:NZ",
+        "status": "ok",
+        "items": 3,
+        "hidden": 7
+      },
+      {
+        "key": "google-trends:SG",
+        "status": "ok",
+        "items": 5,
+        "hidden": 5
+      },
+      {
+        "key": "arxiv:cs.AI",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "arxiv:cs.CL",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "arxiv:astro-ph",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "arxiv:q-bio",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "github:rising",
+        "status": "ok",
+        "items": 8,
+        "hidden": 0
+      },
+      {
+        "key": "hackernews:top",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "huggingface:models",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "news:itn",
+        "status": "ok",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "tv:tvmaze",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "tech:showhn",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "space:apod",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "space:asteroids",
+        "status": "ok",
+        "items": 9,
+        "hidden": 0
+      },
+      {
+        "key": "space:exoplanets",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "space:launches",
+        "status": "ok",
+        "items": 9,
+        "hidden": 0
+      },
+      {
+        "key": "space:weather",
+        "status": "ok",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "science:openalex",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "science:hf-papers",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "science:fda",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "tech:security",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "tech:npm",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "tech:pypi",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "books:gutenberg",
+        "status": "unavailable",
+        "items": 0,
+        "hidden": 0,
+        "error": "HTTP 403 for https://gutendex.com/books/?sort=popular&languages=en"
+      },
+      {
+        "key": "earth:quakes",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "earth:events",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "earth:image",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "health:recalls",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "health:medrxiv",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "history:onthisday",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "learn:featured",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:picture",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:art",
+        "status": "ok",
+        "items": 3,
+        "hidden": 0
+      },
+      {
+        "key": "learn:conversation",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "learn:nsf",
+        "status": "ok",
+        "items": 6,
+        "hidden": 0
+      },
+      {
+        "key": "dev:lobsters",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "dev:hf-datasets",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "dev:hf-spaces",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "dev:releases",
+        "status": "ok",
+        "items": 7,
+        "hidden": 0
+      },
+      {
+        "key": "learn:word",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "space:moon",
+        "status": "ok",
+        "items": 4,
+        "hidden": 0
+      },
+      {
+        "key": "space:people",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "climate:co2",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "climate:temperature",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "climate:warnings",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "climate:fema",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "safety:cpsc",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "economy:bls",
+        "status": "ok",
+        "items": 3,
+        "hidden": 0
+      },
+      {
+        "key": "economy:debt",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "climate:drought",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "climate:volcanoes",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "climate:hurricanes",
+        "status": "ok",
+        "items": 0,
+        "hidden": 0
+      },
+      {
+        "key": "health:shortages",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "learn:puzzle",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "learn:textbook",
+        "status": "ok",
+        "items": 3,
+        "hidden": 0
+      },
+      {
+        "key": "travel:advisories",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "travel:health",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "community:zooniverse",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "community:first-issues",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "civic:rules",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "eu:safety-gate",
+        "status": "ok",
+        "items": 9,
+        "hidden": 0
+      },
+      {
+        "key": "eu:rasff",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "eu:ecdc",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "eu:ema",
+        "status": "ok",
+        "items": 9,
+        "hidden": 0
+      },
+      {
+        "key": "eu:eurostat",
+        "status": "ok",
+        "items": 2,
+        "hidden": 0
+      },
+      {
+        "key": "eu:ecb",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "space:esa",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "books:openlibrary",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "earth:species",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "health:who",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "dev:stackoverflow",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      },
+      {
+        "key": "learn:xkcd",
+        "status": "ok",
+        "items": 1,
+        "hidden": 0
+      },
+      {
+        "key": "tech:producthunt",
+        "status": "ok",
+        "items": 10,
+        "hidden": 0
+      }
+    ]
+  },
+  {
     "at": "2026-12-24T11:36:43.307Z",
     "durationMs": 256083,
     "sources": [

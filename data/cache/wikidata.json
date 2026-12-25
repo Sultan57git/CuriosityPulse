@@ -4047,7 +4047,7 @@
       "convicted": false
     },
     "enwiki": "Sydney Kings",
-    "checkedAt": "2026-12-17T11:00:24.713Z"
+    "checkedAt": "2026-12-25T11:36:29.447Z"
   },
   "Q25052365": {
     "facts": {
@@ -4356,7 +4356,7 @@
       "convicted": false
     },
     "enwiki": "Blue Film (2025 film)",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2026-12-25T11:36:29.447Z"
   },
   "Q142116389": {
     "facts": {
@@ -4604,7 +4604,7 @@
       "convicted": false
     },
     "enwiki": "Vice President of the Philippines",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2026-12-25T11:36:29.447Z"
   },
   "Q134786482": {
     "facts": {
@@ -4635,7 +4635,7 @@
       "convicted": false
     },
     "enwiki": "Philippines",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2026-12-25T11:36:29.447Z"
   },
   "Q138573253": {
     "facts": {
@@ -4680,7 +4680,7 @@
       "convicted": false
     },
     "enwiki": "List of vice presidents of the Philippines",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2026-12-25T11:36:29.447Z"
   },
   "Q142706555": {
     "facts": {
@@ -8908,5 +8908,759 @@
     },
     "enwiki": "Megaspeed",
     "checkedAt": "2026-12-24T11:36:43.307Z"
+  },
+  "Q142727743": {
+    "facts": {
+      "qid": "Q142727743",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dada (2026 film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q142323676": {
+    "facts": {
+      "qid": "Q142323676",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Hail Mary (2026 film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q142435951": {
+    "facts": {
+      "qid": "Q142435951",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Athimanoharam",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q5135731": {
+    "facts": {
+      "qid": "Q5135731",
+      "p31": [
+        "Q1183543"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cloudbuster",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q96405668": {
+    "facts": {
+      "qid": "Q96405668",
+      "p31": [
+        "Q16639010"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Signal for Help",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q25271": {
+    "facts": {
+      "qid": "Q25271",
+      "p31": [
+        "Q139444619",
+        "Q1471432",
+        "Q12832168",
+        "Q17334923"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "International Space Station",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q8018003": {
+    "facts": {
+      "qid": "Q8018003",
+      "p31": [
+        "Q483247"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Induced demand",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q105031": {
+    "facts": {
+      "qid": "Q105031",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Home Alone",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q1570133": {
+    "facts": {
+      "qid": "Q1570133",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "White Christmas (film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q862197": {
+    "facts": {
+      "qid": "Q862197",
+      "p31": [
+        "Q202866"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Polar Express (film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q121076570": {
+    "facts": {
+      "qid": "Q121076570",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Paddington in Peru",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q1228404": {
+    "facts": {
+      "qid": "Q1228404",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Calamity Jane (1953 film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q934": {
+    "facts": {
+      "qid": "Q934",
+      "p31": [
+        "Q183273"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "North Pole",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q5696559": {
+    "facts": {
+      "qid": "Q5696559",
+      "p31": [
+        "Q8074"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Hector (cloud)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q131523413": {
+    "facts": {
+      "qid": "Q131523413",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Verity (film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q2807": {
+    "facts": {
+      "qid": "Q2807",
+      "p31": [
+        "Q2074737",
+        "Q5119"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Madrid",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q1421476": {
+    "facts": {
+      "qid": "Q1421476",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "National Lampoon's Christmas Vacation",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q5009864": {
+    "facts": {
+      "qid": "Q5009864",
+      "p31": [
+        "Q2088357"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "CDB (group)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q478748": {
+    "facts": {
+      "qid": "Q478748",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Holiday",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q1461": {
+    "facts": {
+      "qid": "Q1461",
+      "p31": [
+        "Q29946056",
+        "Q108178728",
+        "Q1549591",
+        "Q174844",
+        "Q200250"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Manila",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q18602670": {
+    "facts": {
+      "qid": "Q18602670",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Spectre (2015 film)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q105598": {
+    "facts": {
+      "qid": "Q105598",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Die Hard",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q1368796": {
+    "facts": {
+      "qid": "Q1368796",
+      "p31": [
+        "Q1331793",
+        "Q1616075",
+        "Q14350",
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mediacorp",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q169132": {
+    "facts": {
+      "qid": "Q169132",
+      "p31": [
+        "Q82794",
+        "Q3502482"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Punjab",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q44312": {
+    "facts": {
+      "qid": "Q44312",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bailout",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q3142": {
+    "facts": {
+      "qid": "Q3142",
+      "p31": [
+        "Q376346",
+        "Q166902",
+        "Q56053097",
+        "Q910300",
+        "Q137796868"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Red",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q6142895": {
+    "facts": {
+      "qid": "Q6142895",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Terremoto (drink)",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q142842627": {
+    "facts": {
+      "qid": "Q142842627",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Irandu Vaanam",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q63184502": {
+    "facts": {
+      "qid": "Q63184502",
+      "p31": [
+        "Q10929058"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "PlayStation 5",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q828827": {
+    "facts": {
+      "qid": "Q828827",
+      "p31": [
+        "Q100151658"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Power outage",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q483915": {
+    "facts": {
+      "qid": "Q483915",
+      "p31": [
+        "Q6881511",
+        "Q891723",
+        "Q4830453",
+        "Q431289"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nike, Inc.",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q34366": {
+    "facts": {
+      "qid": "Q34366",
+      "p31": [
+        "Q5852411"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Tasmania",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q27586": {
+    "facts": {
+      "qid": "Q27586",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q786820"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ferrari",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q17109214": {
+    "facts": {
+      "qid": "Q17109214",
+      "p31": [
+        "Q327333"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nigerian Communications Commission",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q796": {
+    "facts": {
+      "qid": "Q796",
+      "p31": [
+        "Q3624078",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Iraq",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q50602": {
+    "facts": {
+      "qid": "Q50602",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Manchester City F.C.",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q315796": {
+    "facts": {
+      "qid": "Q315796",
+      "p31": [
+        "Q113371917",
+        "Q6567237",
+        "Q4271324",
+        "Q4686758",
+        "Q15773347",
+        "Q1114461",
+        "Q15711870",
+        "Q3658341",
+        "Q80447738",
+        "Q15632617",
+        "Q15773317",
+        "Q25810847"
+      ],
+      "p106": [
+        "Q2310380",
+        "Q64153955",
+        "Q1509714"
+      ],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Santa Claus",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q1045": {
+    "facts": {
+      "qid": "Q1045",
+      "p31": [
+        "Q7270",
+        "Q3624078",
+        "Q512187",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Somalia",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q6097": {
+    "facts": {
+      "qid": "Q6097",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Tea",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q12421818": {
+    "facts": {
+      "qid": "Q12421818",
+      "p31": [
+        "Q7189713"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Injury",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q136766457": {
+    "facts": {
+      "qid": "Q136766457",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Jumanji: Open World",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q24234051": {
+    "facts": {
+      "qid": "Q24234051",
+      "p31": [
+        "Q11315"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mall of Africa",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q258": {
+    "facts": {
+      "qid": "Q258",
+      "p31": [
+        "Q3624078",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "South Africa",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q17": {
+    "facts": {
+      "qid": "Q17",
+      "p31": [
+        "Q3624078",
+        "Q112099",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Japan",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q37158": {
+    "facts": {
+      "qid": "Q37158",
+      "p31": [
+        "Q76212517",
+        "Q891723",
+        "Q507619"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Starbucks",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q252060": {
+    "facts": {
+      "qid": "Q252060",
+      "p31": [
+        "Q486972"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ballinagh",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q82650": {
+    "facts": {
+      "qid": "Q82650",
+      "p31": [
+        "Q106839123",
+        "Q124315169"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Taxi",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q179029": {
+    "facts": {
+      "qid": "Q179029",
+      "p31": [
+        "Q15063586"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sabah",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q163712": {
+    "facts": {
+      "qid": "Q163712",
+      "p31": [
+        "Q8142"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Malaysian ringgit",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q183032": {
+    "facts": {
+      "qid": "Q183032",
+      "p31": [
+        "Q15063586"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Johor",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q938509": {
+    "facts": {
+      "qid": "Q938509",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cleaver",
+    "checkedAt": "2026-12-25T11:36:29.447Z"
   }
 }

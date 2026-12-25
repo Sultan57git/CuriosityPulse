@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "drafts": [
     {
-      "id": "2026-12-24:reading",
-      "date": "2026-12-24",
+      "id": "2026-12-25:reading",
+      "date": "2026-12-25",
       "type": "reading",
-      "title": "📖 What the United States is reading on Wikipedia (23 Dec 2026)",
-      "text": "📖 What the United States is reading on Wikipedia (23 Dec 2026)\n\n1. Dina Eastwood (about 94,000 views)\n2. Carmel-by-the-Sea, California (about 75,000 views)\n3. Dina Ruiz (about 60,000 views)\n4. Avengers: Secret Wars (about 40,000 views)\n5. .xyz (about 37,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Dina_Eastwood\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
-      "link": "https://en.wikipedia.org/wiki/Dina_Eastwood",
+      "title": "📖 What the United States is reading on Wikipedia (24 Dec 2026)",
+      "text": "📖 What the United States is reading on Wikipedia (24 Dec 2026)\n\n1. Cloudbuster (about 51,000 views)\n2. Signal for Help (about 47,000 views)\n3. International Space Station (about 46,000 views)\n4. Induced demand (about 41,000 views)\n5. Dina Ruiz (about 37,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Cloudbuster\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
+      "link": "https://en.wikipedia.org/wiki/Cloudbuster",
       "topics": [
-        "Q3707814",
-        "Q625458",
-        "Q3707814",
-        "Q113244842",
-        "Q16049593"
+        "Q5135731",
+        "Q96405668",
+        "Q25271",
+        "Q8018003",
+        "Q3707814"
       ],
       "items": [
         {
-          "title": "Dina Eastwood",
-          "url": "https://en.wikipedia.org/wiki/Dina_Eastwood",
-          "detail": "about 94,000 views",
-          "value": 93500,
-          "qid": "Q3707814",
+          "title": "Cloudbuster",
+          "url": "https://en.wikipedia.org/wiki/Cloudbuster",
+          "detail": "about 51,000 views",
+          "value": 51100,
+          "qid": "Q5135731",
           "sport": false
         },
         {
-          "title": "Carmel-by-the-Sea, California",
-          "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea%2C_California",
-          "detail": "about 75,000 views",
-          "value": 75300,
-          "qid": "Q625458",
+          "title": "Signal for Help",
+          "url": "https://en.wikipedia.org/wiki/Signal_for_Help",
+          "detail": "about 47,000 views",
+          "value": 47400,
+          "qid": "Q96405668",
+          "sport": false
+        },
+        {
+          "title": "International Space Station",
+          "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+          "detail": "about 46,000 views",
+          "value": 46300,
+          "qid": "Q25271",
+          "sport": false
+        },
+        {
+          "title": "Induced demand",
+          "url": "https://en.wikipedia.org/wiki/Induced_demand",
+          "detail": "about 41,000 views",
+          "value": 40700,
+          "qid": "Q8018003",
           "sport": false
         },
         {
           "title": "Dina Ruiz",
           "url": "https://en.wikipedia.org/wiki/Dina_Ruiz",
-          "detail": "about 60,000 views",
-          "value": 60100,
-          "qid": "Q3707814",
-          "sport": false
-        },
-        {
-          "title": "Avengers: Secret Wars",
-          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Secret_Wars",
-          "detail": "about 40,000 views",
-          "value": 39700,
-          "qid": "Q113244842",
-          "sport": false
-        },
-        {
-          "title": ".xyz",
-          "url": "https://en.wikipedia.org/wiki/.xyz",
           "detail": "about 37,000 views",
-          "value": 36500,
-          "qid": "Q16049593",
+          "value": 36700,
+          "qid": "Q3707814",
           "sport": false
         }
       ],
@@ -64,45 +64,45 @@
       ]
     },
     {
-      "id": "2026-12-24:searching",
-      "date": "2026-12-24",
+      "id": "2026-12-25:searching",
+      "date": "2026-12-25",
       "type": "searching",
-      "title": "🔎 What the United States searched on 24 Dec 2026",
-      "text": "🔎 What the United States searched on 24 Dec 2026\n\n1. National Weather Service Chicago (500+ searches)\n2. Joe Montana (100+ searches)\n3. Florida (100+ searches)\n4. Police (100+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
+      "title": "🔎 What the United States searched on 25 Dec 2026",
+      "text": "🔎 What the United States searched on 25 Dec 2026\n\n1. Arianna Roberson (100+ searches)\n2. Red (100+ searches)\n3. Sydney Kings (200+ searches)\n4. Terremoto (drink) (5000+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
       "link": "https://trends.google.com/trending?geo=US",
       "topics": [
-        "Q6979380",
-        "Q348011",
-        "Q812",
-        "Q35535"
+        "Q135338644",
+        "Q3142",
+        "Q1174892",
+        "Q6142895"
       ],
       "items": [
         {
-          "title": "National Weather Service Chicago",
-          "url": "https://trends.google.com/trending?geo=US",
-          "detail": "500+ searches",
-          "qid": "Q6979380",
-          "sport": false
-        },
-        {
-          "title": "Joe Montana",
+          "title": "Arianna Roberson",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "100+ searches",
-          "qid": "Q348011",
+          "qid": "Q135338644",
           "sport": true
         },
         {
-          "title": "Florida",
+          "title": "Red",
           "url": "https://trends.google.com/trending?geo=US",
           "detail": "100+ searches",
-          "qid": "Q812",
+          "qid": "Q3142",
           "sport": false
         },
         {
-          "title": "Police",
+          "title": "Sydney Kings",
           "url": "https://trends.google.com/trending?geo=US",
-          "detail": "100+ searches",
-          "qid": "Q35535",
+          "detail": "200+ searches",
+          "qid": "Q1174892",
+          "sport": true
+        },
+        {
+          "title": "Terremoto (drink)",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "5000+ searches",
+          "qid": "Q6142895",
           "sport": false
         }
       ],
@@ -113,109 +113,108 @@
       ]
     },
     {
-      "id": "2026-12-24:sport",
-      "date": "2026-12-24",
+      "id": "2026-12-25:sport",
+      "date": "2026-12-25",
       "type": "sport",
       "title": "⚽ Trending in sports",
-      "text": "⚽ Trending in sports\n\n1. Scott Fisher (basketball) (about 42,000 views)\n2. John McEntee (political aide) (about 41,000 views)\n3. Tommy DeVito (American football) (about 31,000 views)\n4. Kelly Holmes (about 53,000 views)\n5. 2027 PDC World Darts Championship (about 36,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Scott_Fisher_(basketball)\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Sports #Trending",
-      "link": "https://en.wikipedia.org/wiki/Scott_Fisher_(basketball)",
+      "text": "⚽ Trending in sports\n\n1. Cédric Doumbé (about 36,000 views)\n2. John McEntee (political aide) (about 27,000 views)\n3. 2027 PDC World Darts Championship (about 15,000 views)\n4. Jon Dahl Tomasson (about 13,000 views)\n5. Arsène Wenger (200+ searches)\n\nRead more: https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9\n\nData: Wikimedia (CC0) · Data source: Google Trends\n#TechUpdateDaily #Sports #Trending",
+      "link": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
       "topics": [
-        "Q3476221",
+        "Q24452252",
         "Q28741861",
-        "Q96410125",
-        "Q230758",
-        "Q139379985"
+        "Q139379985",
+        "Q203657",
+        "Q47576"
       ],
       "items": [
         {
-          "title": "Scott Fisher (basketball)",
-          "url": "https://en.wikipedia.org/wiki/Scott_Fisher_(basketball)",
-          "detail": "about 42,000 views",
-          "value": 41700,
-          "qid": "Q3476221",
+          "title": "Cédric Doumbé",
+          "url": "https://en.wikipedia.org/wiki/C%C3%A9dric_Doumb%C3%A9",
+          "detail": "about 36,000 views",
+          "value": 35800,
+          "qid": "Q24452252",
           "sport": true
         },
         {
           "title": "John McEntee (political aide)",
           "url": "https://en.wikipedia.org/wiki/John_McEntee_(political_aide)",
-          "detail": "about 41,000 views",
-          "value": 40700,
+          "detail": "about 27,000 views",
+          "value": 26700,
           "qid": "Q28741861",
-          "sport": true
-        },
-        {
-          "title": "Tommy DeVito (American football)",
-          "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
-          "detail": "about 31,000 views",
-          "value": 31100,
-          "qid": "Q96410125",
-          "sport": true
-        },
-        {
-          "title": "Kelly Holmes",
-          "url": "https://en.wikipedia.org/wiki/Kelly_Holmes",
-          "detail": "about 53,000 views",
-          "value": 52900,
-          "qid": "Q230758",
           "sport": true
         },
         {
           "title": "2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-          "detail": "about 36,000 views",
-          "value": 36000,
+          "detail": "about 15,000 views",
+          "value": 14900,
           "qid": "Q139379985",
+          "sport": true
+        },
+        {
+          "title": "Jon Dahl Tomasson",
+          "url": "https://en.wikipedia.org/wiki/Jon_Dahl_Tomasson",
+          "detail": "about 13,000 views",
+          "value": 12600,
+          "qid": "Q203657",
+          "sport": true
+        },
+        {
+          "title": "Arsène Wenger",
+          "url": "https://trends.google.com/trending?geo=GB",
+          "detail": "200+ searches",
+          "qid": "Q47576",
           "sport": true
         }
       ],
-      "credit": "Data: Wikimedia (CC0)",
+      "credit": "Data: Wikimedia (CC0) · Data source: Google Trends",
       "tags": [
         "#Sports",
         "#Trending"
       ]
     },
     {
-      "id": "2026-12-24:research",
-      "date": "2026-12-24",
+      "id": "2026-12-25:research",
+      "date": "2026-12-25",
       "type": "research",
       "title": "🔬 New in science",
-      "text": "🔬 New in science\n\n1. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (125 upvotes on Hugging Face Papers)\n2. Boltz-1: democratizing biomolecular interaction modeling (905 citations already)\n3. Difference-in-Differences with a Continuous Treatment (738 citations already)\n4. Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work (submitted 2026-12-23)\n5. JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys (submitted 2026-12-23)\n\nRead more: https://arxiv.org/abs/2612.37536\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
-      "link": "https://arxiv.org/abs/2612.37536",
+      "text": "🔬 New in science\n\n1. Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (64 upvotes on Hugging Face Papers)\n2. Boltz-1: democratizing biomolecular interaction modeling (906 citations already)\n3. Difference-in-Differences with a Continuous Treatment (740 citations already)\n4. WorldShop: Training-Free Scene Editing for Interactive World Models (submitted 2026-12-24)\n5. RSIBench: Can AI Agents Improve Their Own Harnesses? (submitted 2026-12-24)\n\nRead more: https://arxiv.org/abs/2612.31967\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
+      "link": "https://arxiv.org/abs/2612.31967",
       "topics": [
-        "learning what to remember: dedicated memory writers for long-term ai agents",
+        "organizational agi: from autonomous agents to self-evolving organizations",
         "boltz-1: democratizing biomolecular interaction modeling",
         "difference-in-differences with a continuous treatment",
-        "busy agents act like humans: embedding psychology experiments in ordinary work",
-        "jwst weak-lensing analysis pipeline (jewels) and its application to seven galaxy clusters imaged for the pearls and uncover surveys"
+        "worldshop: training-free scene editing for interactive world models",
+        "rsibench: can ai agents improve their own harnesses?"
       ],
       "items": [
         {
-          "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-          "url": "https://arxiv.org/abs/2612.37536",
-          "detail": "125 upvotes on Hugging Face Papers",
-          "value": 125
+          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+          "url": "https://arxiv.org/abs/2612.31967",
+          "detail": "64 upvotes on Hugging Face Papers",
+          "value": 64
         },
         {
           "title": "Boltz-1: democratizing biomolecular interaction modeling",
           "url": "https://doi.org/10.1038/s41592-026-03389-z",
-          "detail": "905 citations already",
-          "value": 905
+          "detail": "906 citations already",
+          "value": 906
         },
         {
           "title": "Difference-in-Differences with a Continuous Treatment",
           "url": "https://doi.org/10.1257/aer.20240137",
-          "detail": "738 citations already",
-          "value": 738
+          "detail": "740 citations already",
+          "value": 740
         },
         {
-          "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-          "url": "https://arxiv.org/abs/2612.39769",
-          "detail": "submitted 2026-12-23"
+          "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+          "url": "https://arxiv.org/abs/2612.41455",
+          "detail": "submitted 2026-12-24"
         },
         {
-          "title": "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
-          "url": "https://arxiv.org/abs/2612.39760",
-          "detail": "submitted 2026-12-23"
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "url": "https://arxiv.org/abs/2612.41450",
+          "detail": "submitted 2026-12-24"
         }
       ],
       "credit": "Data: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv",
@@ -225,51 +224,51 @@
       ]
     },
     {
-      "id": "2026-12-24:ai",
-      "date": "2026-12-24",
+      "id": "2026-12-25:ai",
+      "date": "2026-12-25",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Trending in AI\n\n1. mistralai/NemoChonk-Nano-95B-A7B-Preview (2,603 likes)\n2. meta-models/Muse-Glimmer-1.5-30B (1,720 likes)\n3. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (125 upvotes on Hugging Face Papers)\n4. Parallelizing Flows for One-Pass Action Generation (78 upvotes on Hugging Face Papers)\n5. AI app OpenEvals/local-llm-leaderboard (832 likes)\n\nRead more: https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
-      "link": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "text": "🤖 Trending in AI\n\n1. meta-models/Muse-Glimmer-1.5-30B (1,857 likes)\n2. mistralai/NemoChonk-Nano-95B-A7B-Preview (2,722 likes)\n3. Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (64 upvotes on Hugging Face Papers)\n4. ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM (57 upvotes on Hugging Face Papers)\n5. AI app OpenEvals/local-llm-leaderboard (1,010 likes)\n\nRead more: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "topics": [
-        "mistralai/nemochonk-nano-95b-a7b-preview",
         "meta-models/muse-glimmer-1.5-30b",
-        "learning what to remember: dedicated memory writers for long-term ai agents",
-        "parallelizing flows for one-pass action generation",
+        "mistralai/nemochonk-nano-95b-a7b-preview",
+        "organizational agi: from autonomous agents to self-evolving organizations",
+        "resink: why retaining recurrent state breaks attention sinks in hybrid llm",
         "ai app openevals/local-llm-leaderboard"
       ],
       "items": [
         {
-          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-          "detail": "2,603 likes · 34,632 downloads",
-          "value": 2603,
-          "summary": "NemoChonk-Nano-95B-A7B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 2,603 people have liked it."
-        },
-        {
           "title": "meta-models/Muse-Glimmer-1.5-30B",
           "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-          "detail": "1,720 likes · 45,627 downloads",
-          "value": 1720,
-          "summary": "Muse-Glimmer-1.5-30B is an AI model for understanding images and text, published by meta-models on Hugging Face, where 1,720 people have liked it."
+          "detail": "1,857 likes · 54,301 downloads",
+          "value": 1857,
+          "summary": "Muse-Glimmer-1.5-30B is an AI model for understanding images and text, published by meta-models on Hugging Face, where 1,857 people have liked it."
         },
         {
-          "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-          "url": "https://arxiv.org/abs/2612.37536",
-          "detail": "125 upvotes on Hugging Face Papers",
-          "value": 125
+          "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "detail": "2,722 likes · 38,728 downloads",
+          "value": 2722,
+          "summary": "NemoChonk-Nano-95B-A7B-Preview is an AI model for understanding images and text, published by mistralai on Hugging Face, where 2,722 people have liked it."
         },
         {
-          "title": "Parallelizing Flows for One-Pass Action Generation",
-          "url": "https://arxiv.org/abs/2612.37079",
-          "detail": "78 upvotes on Hugging Face Papers",
-          "value": 78
+          "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+          "url": "https://arxiv.org/abs/2612.31967",
+          "detail": "64 upvotes on Hugging Face Papers",
+          "value": 64
+        },
+        {
+          "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+          "url": "https://arxiv.org/abs/2612.32186",
+          "detail": "57 upvotes on Hugging Face Papers",
+          "value": 57
         },
         {
           "title": "AI app OpenEvals/local-llm-leaderboard",
           "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-          "detail": "832 likes",
-          "value": 780
+          "detail": "1,010 likes",
+          "value": 948
         }
       ],
       "credit": "Data: Hugging Face · Hugging Face Papers",
@@ -280,28 +279,28 @@
       ]
     },
     {
-      "id": "2026-12-24:github",
-      "date": "2026-12-24",
+      "id": "2026-12-25:github",
+      "date": "2026-12-25",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ Rising on GitHub this week\n\n1. the-shop/mitnc (23,837 stars)\n2. 21ar/open-ui (3,960 stars)\n3. Bndrwe/bob (3,674 stars)\n4. Taichu-AI/ZDTaichu5.1-4B (2,519 stars)\n5. PycKamil/skyfall (2,381 stars)\n\nRead more: https://github.com/the-shop/mitnc\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
+      "text": "⭐ Rising on GitHub this week\n\n1. the-shop/mitnc (24,494 stars)\n2. 21ar/open-ui (4,431 stars)\n3. yetone/alma (3,450 stars)\n4. PycKamil/skyfall (2,822 stars)\n5. khanhduytran0/3uFPSync (2,171 stars)\n\nRead more: https://github.com/the-shop/mitnc\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
       "link": "https://github.com/the-shop/mitnc",
       "topics": [
         "the-shop/mitnc",
         "21ar/open-ui",
-        "bndrwe/bob",
-        "taichu-ai/zdtaichu5.1-4b",
-        "pyckamil/skyfall"
+        "yetone/alma",
+        "pyckamil/skyfall",
+        "khanhduytran0/3ufpsync"
       ],
       "items": [
         {
           "title": "the-shop/mitnc",
           "url": "https://github.com/the-shop/mitnc",
-          "detail": "23,837 stars · MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-          "value": 23837,
+          "detail": "24,494 stars · MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "value": 24494,
           "summary": "mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC.",
           "facts": {
-            "stars": "23837",
+            "stars": "24494",
             "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
             "language": "",
             "license": "",
@@ -312,11 +311,11 @@
         {
           "title": "21ar/open-ui",
           "url": "https://github.com/21ar/open-ui",
-          "detail": "3,960 stars · A curated collection of real-world UI interactions, motion patterns, and design guides for designers",
-          "value": 3960,
+          "detail": "4,431 stars · A curated collection of real-world UI interactions, motion patterns, and design guides for designers",
+          "value": 4431,
           "summary": "open-ui: A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
           "facts": {
-            "stars": "3960",
+            "stars": "4431",
             "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
             "language": "Python",
             "license": "",
@@ -325,47 +324,47 @@
           }
         },
         {
-          "title": "Bndrwe/bob",
-          "url": "https://github.com/Bndrwe/bob",
-          "detail": "3,674 stars · A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-          "value": 3674,
-          "summary": "bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+          "title": "yetone/alma",
+          "url": "https://github.com/yetone/alma",
+          "detail": "3,450 stars · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "value": 3450,
+          "summary": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
           "facts": {
-            "stars": "3674",
-            "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-            "language": "Python",
+            "stars": "3450",
+            "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+            "language": "Go",
             "license": "MIT",
-            "created": "2026-12-18T20:56:48Z",
-            "topics": "3d,agents,ai-agents,cad,llm-tools,mcp,path-tracing,rattle,render,rendering"
-          }
-        },
-        {
-          "title": "Taichu-AI/ZDTaichu5.1-4B",
-          "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-          "detail": "2,519 stars · ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embo",
-          "value": 2519,
-          "summary": "ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action.",
-          "facts": {
-            "stars": "2519",
-            "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-            "language": "Python",
-            "license": "Apache-2.0",
-            "created": "2026-12-18T15:11:56Z",
+            "created": "2026-12-24T12:09:19Z",
             "topics": ""
           }
         },
         {
           "title": "PycKamil/skyfall",
           "url": "https://github.com/PycKamil/skyfall",
-          "detail": "2,381 stars · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your scree",
-          "value": 2381,
+          "detail": "2,822 stars · A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your scree",
+          "value": 2822,
           "summary": "skyfall: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
           "facts": {
-            "stars": "2381",
+            "stars": "2822",
             "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
             "language": "Swift",
             "license": "MIT",
             "created": "2026-12-19T22:45:06Z",
+            "topics": ""
+          }
+        },
+        {
+          "title": "khanhduytran0/3uFPSync",
+          "url": "https://github.com/khanhduytran0/3uFPSync",
+          "detail": "2,171 stars · Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+          "value": 2171,
+          "summary": "3uFPSync: Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps.",
+          "facts": {
+            "stars": "2171",
+            "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+            "language": "Python",
+            "license": "MIT",
+            "created": "2026-12-19T10:07:18Z",
             "topics": ""
           }
         }
@@ -378,55 +377,55 @@
       ]
     },
     {
-      "id": "2026-12-24:launches",
-      "date": "2026-12-24",
+      "id": "2026-12-25:launches",
+      "date": "2026-12-25",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 New tech launches\n\n1. Railway Express\n2. Stream My Drone\n3. Roblox Build\n4. Tracking HN sentiment on AI labs and their models (450 points on Show HN)\n5. Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB (322 points on Show HN)\n\nRead more: https://www.producthunt.com/products/railway-2\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/railway-2",
+      "text": "🚀 New tech launches\n\n1. Comilla\n2. Pushary\n3. Apps in ElevenCreative\n4. Tracking HN sentiment on AI labs and their models (488 points on Show HN)\n5. Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB (336 points on Show HN)\n\nRead more: https://www.producthunt.com/products/comilla\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/comilla",
       "topics": [
-        "railway express",
-        "stream my drone",
-        "roblox build",
+        "comilla",
+        "pushary",
+        "apps in elevencreative",
         "tracking hn sentiment on ai labs and their models",
         "inferrax – rust and metal 4.1 llm engine running 95b moe in 23 gib"
       ],
       "items": [
         {
-          "title": "Railway Express",
-          "url": "https://www.producthunt.com/products/railway-2",
-          "summary": "Railway Express: Give every coding agent its own copy of your cloud stack."
+          "title": "Comilla",
+          "url": "https://www.producthunt.com/products/comilla",
+          "summary": "Comilla: Type on your Mac by moving your lips, no microphone."
         },
         {
-          "title": "Stream My Drone",
-          "url": "https://www.producthunt.com/products/dji-live-bridge",
-          "summary": "Stream My Drone: Live stream your DJI drone from your phone, no computer."
+          "title": "Pushary",
+          "url": "https://www.producthunt.com/products/pushary",
+          "summary": "Pushary: Bring users back when your AI agent needs their OK."
         },
         {
-          "title": "Roblox Build",
-          "url": "https://www.producthunt.com/products/roblox",
-          "summary": "Roblox Build: Describe a game and Roblox builds it, right on your phone."
+          "title": "Apps in ElevenCreative",
+          "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+          "summary": "Apps in ElevenCreative: Turn the creative work you repeat into a one-click tool."
         },
         {
           "title": "Tracking HN sentiment on AI labs and their models",
           "url": "https://news.ycombinator.com/item?id=51026332",
-          "detail": "450 points on Show HN",
-          "value": 450,
+          "detail": "488 points on Show HN",
+          "value": 488,
           "facts": {
             "origin": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-            "points": "450",
-            "comments": "205"
+            "points": "488",
+            "comments": "241"
           }
         },
         {
           "title": "Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
           "url": "https://news.ycombinator.com/item?id=51022963",
-          "detail": "322 points on Show HN",
-          "value": 322,
+          "detail": "336 points on Show HN",
+          "value": 336,
           "facts": {
             "origin": "https://github.com/erfanzar/inferrex",
-            "points": "322",
-            "comments": "97"
+            "points": "336",
+            "comments": "108"
           }
         }
       ],
@@ -438,64 +437,64 @@
       ]
     },
     {
-      "id": "2026-12-24:hn",
-      "date": "2026-12-24",
+      "id": "2026-12-25:hn",
+      "date": "2026-12-25",
       "type": "hn",
       "title": "🔥 What the tech world is talking about",
-      "text": "🔥 What the tech world is talking about\n\n1. Neutrino-2: Frontier 26B Reasoning in 4.8 GB (399 points)\n2. Samsung moves SmartThings API access behind paywall (77 points)\n3. Shellvetica (1,163 points)\n4. What the hell happened to SkyMall's IP addresses? (70 points)\n5. The Shellvetica Font Operating System (83 points)\n\nRead more: https://news.ycombinator.com/item?id=51033885\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
-      "link": "https://news.ycombinator.com/item?id=51033885",
+      "text": "🔥 What the tech world is talking about\n\n1. Open-source AI backers are organizing for a Washington fight (1,635 points)\n2. Opus had silently removed full protein sequences from our mutation SFT data (756 points)\n3. Getting Started with Open Models (1,144 points)\n4. backdoor in upstream anacron since Dec 2025 (128 points)\n5. Happy Holidays to you and all of your folks (158 points)\n\nRead more: https://news.ycombinator.com/item?id=51027595\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
+      "link": "https://news.ycombinator.com/item?id=51027595",
       "topics": [
-        "neutrino-2: frontier 26b reasoning in 4.8 gb",
-        "samsung moves smartthings api access behind paywall",
-        "shellvetica",
-        "what the hell happened to skymall's ip addresses?",
-        "the shellvetica font operating system"
+        "open-source ai backers are organizing for a washington fight",
+        "opus had silently removed full protein sequences from our mutation sft data",
+        "getting started with open models",
+        "backdoor in upstream anacron since dec 2025",
+        "happy holidays to you and all of your folks"
       ],
       "items": [
         {
-          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-          "url": "https://news.ycombinator.com/item?id=51033885",
-          "detail": "399 points",
-          "value": 399,
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://news.ycombinator.com/item?id=51027595",
+          "detail": "1,635 points",
+          "value": 1635,
           "facts": {
-            "origin": "https://www.fermionresearch.com/research/neutrino-2/",
-            "points": "399",
-            "comments": "192"
+            "origin": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+            "points": "1635",
+            "comments": "576"
           }
         },
         {
-          "title": "Samsung moves SmartThings API access behind paywall",
-          "url": "https://news.ycombinator.com/item?id=51034783",
-          "detail": "77 points",
-          "value": 77,
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "url": "https://news.ycombinator.com/item?id=51046440",
+          "detail": "756 points",
+          "value": 756,
           "facts": {
-            "origin": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-            "points": "77",
-            "comments": "20"
+            "origin": "https://twitter.com/wufang40615703/status/2136311263143874671",
+            "points": "756",
+            "comments": "254"
           }
         },
         {
-          "title": "Shellvetica",
-          "url": "https://news.ycombinator.com/item?id=51025885",
-          "detail": "1,163 points",
-          "value": 1163,
+          "title": "Getting Started with Open Models",
+          "url": "https://news.ycombinator.com/item?id=50991550",
+          "detail": "1,144 points",
+          "value": 1144,
           "facts": {
-            "origin": "https://eieio.games/shellvetica/",
-            "points": "1163",
-            "comments": "153"
+            "origin": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+            "points": "1144",
+            "comments": "156"
           }
         },
         {
-          "title": "What the hell happened to SkyMall's IP addresses?",
-          "url": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
-          "detail": "70 points · networking",
-          "value": 70
+          "title": "backdoor in upstream anacron since Dec 2025",
+          "url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+          "detail": "128 points · security",
+          "value": 128
         },
         {
-          "title": "The Shellvetica Font Operating System",
-          "url": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
-          "detail": "83 points · programming",
-          "value": 83
+          "title": "Happy Holidays to you and all of your folks",
+          "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+          "detail": "158 points · ask",
+          "value": 158
         }
       ],
       "credit": "Data: Hacker News · Lobsters",
@@ -506,8 +505,8 @@
       ]
     },
     {
-      "id": "2026-12-24:security",
-      "date": "2026-12-24",
+      "id": "2026-12-25:security",
+      "date": "2026-12-25",
       "type": "security",
       "title": "🔐 Security alert: update now",
       "text": "🔐 Security alert: update now\n\n1. Security alert: Quantum CatDV flaw under active attack (CVE-2026-156442) (added 23 Dec 2026)\n2. Security alert: Six Apart Movable Type flaw under active attack (CVE-2026-125615) (added 23 Dec 2026)\n\nRead more: https://www.quantum.com/en/service-support/downloads-and-firmware/catdv\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
@@ -552,11 +551,11 @@
       ]
     },
     {
-      "id": "2026-12-24:packages",
-      "date": "2026-12-24",
+      "id": "2026-12-25:packages",
+      "date": "2026-12-25",
       "type": "packages",
       "title": "📦 Fastest-growing developer tools",
-      "text": "📦 Fastest-growing developer tools\n\n1. three (+7% downloads this week)\n2. astro (+5% downloads this week)\n3. uv (+11% vs a usual week)\n4. mcp (+8% vs a usual week)\n\nRead more: https://www.npmjs.com/package/three\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
+      "text": "📦 Fastest-growing developer tools\n\n1. three (+7% downloads this week)\n2. astro (+5% downloads this week)\n3. uv (+13% vs a usual week)\n4. mcp (+8% vs a usual week)\n\nRead more: https://www.npmjs.com/package/three\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
       "link": "https://www.npmjs.com/package/three",
       "topics": [
         "three",
@@ -569,25 +568,25 @@
           "title": "three",
           "url": "https://www.npmjs.com/package/three",
           "detail": "+7% downloads this week",
-          "value": 0.06769998896606455
+          "value": 0.07429673608655607
         },
         {
           "title": "astro",
           "url": "https://www.npmjs.com/package/astro",
           "detail": "+5% downloads this week",
-          "value": 0.04914632591895729
+          "value": 0.050518654914820216
         },
         {
           "title": "uv",
           "url": "https://pypi.org/project/uv/",
-          "detail": "+11% vs a usual week",
-          "value": 0.1140983390271364
+          "detail": "+13% vs a usual week",
+          "value": 0.13492583770166888
         },
         {
           "title": "mcp",
           "url": "https://pypi.org/project/mcp/",
           "detail": "+8% vs a usual week",
-          "value": 0.0768952081433576
+          "value": 0.07507555168659041
         }
       ],
       "credit": "Data: npm · pypistats.org",
@@ -598,46 +597,46 @@
       ]
     },
     {
-      "id": "2026-12-24:tv",
-      "date": "2026-12-24",
+      "id": "2026-12-25:tv",
+      "date": "2026-12-25",
       "type": "tv",
       "title": "📺 New on TV and streaming",
-      "text": "📺 New on TV and streaming\n\n1. Disney Parks Magical Christmas Day Parade: season 2026 premiere on ABC (2026-12-25)\n2. Knight Rider: Declassified: series premiere on WheelHouse TV (2026-12-25)\n3. P-Valley: new episode on STARZ (2026-12-25)\n4. It's Florida, Man: new episode on HBO (2026-12-25)\n\nRead more: https://www.tvmaze.com/shows/10782/disney-parks-magical-christmas-day-parade\n\nData: TVmaze (CC BY-SA)\n#TechUpdateDaily #TV #Streaming",
-      "link": "https://www.tvmaze.com/shows/10782/disney-parks-magical-christmas-day-parade",
+      "text": "📺 New on TV and streaming\n\n1. Bad Girls Club: Unfinished Business: series premiere on Fandango (2026-12-26)\n2. Family Film And TV Awards: season 2026 premiere on CBS (2026-12-26)\n3. Ainsley MacGregor Mysteries: new episode on Great American Pure Flix (2026-12-26)\n4. America's Test Kitchen: new episode on PBS (2026-12-26)\n\nRead more: https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business\n\nData: TVmaze (CC BY-SA)\n#TechUpdateDaily #TV #Streaming",
+      "link": "https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business",
       "topics": [
-        "disney parks magical christmas day parade: season 2026 premiere on abc",
-        "knight rider: declassified: series premiere on wheelhouse tv",
-        "p-valley: new episode on starz",
-        "it's florida, man: new episode on hbo"
+        "bad girls club: unfinished business: series premiere on fandango",
+        "family film and tv awards: season 2026 premiere on cbs",
+        "ainsley macgregor mysteries: new episode on great american pure flix",
+        "america's test kitchen: new episode on pbs"
       ],
       "items": [
         {
-          "title": "Disney Parks Magical Christmas Day Parade: season 2026 premiere on ABC",
-          "url": "https://www.tvmaze.com/shows/10782/disney-parks-magical-christmas-day-parade",
-          "detail": "2026-12-25 · Children, Music",
-          "value": 94,
-          "summary": "Disney Parks Unforgettable Christmas Celebration is an annual special that airs on Christmas day each year on ABC. Not surprisingly, the talent pool for Disney's 27th annual Christmas bash skews young, with slated performers Debby Ryan (Suite Life on Deck); 10-year-old soprano Jackie Evancho; Amber Riley (Glee); Selena Gomez (Wizards of Waverly Place); American Idol Lee DeWyze; and R&B star Sean Kingston. The 2015 Christmas Celebration is the 32nd annual presentation of this event live from Disney World."
+          "title": "Bad Girls Club: Unfinished Business: series premiere on Fandango",
+          "url": "https://www.tvmaze.com/shows/95070/bad-girls-club-unfinished-business",
+          "detail": "2026-12-26",
+          "value": 65,
+          "summary": "Bad Girls Club: Unfinished Business is a two-episode unscripted special event hosted by Bad Girls Club icon Tanisha Thomas. The special event reunites six unforgettable personalities from Season 7 of the iconic Bad Girls Club franchise, Fandango's most-watched season: Angie Castillo, Judi Jackson, Priscilla Mennella, Shelly Hickman, Stasi Townsend, and Tiara Hodge. Nearly a decade after the original series last aired, the Bad Girls are back, to finish what they started."
         },
         {
-          "title": "Knight Rider: Declassified: series premiere on WheelHouse TV",
-          "url": "https://www.tvmaze.com/shows/92081/knight-rider-declassified",
-          "detail": "2026-12-25",
-          "value": 92,
-          "summary": "A 5-part, 5-hour documentary premiere event featuring new, never-before-seen interviews with the cast, creators, and crew who brought the iconic series to life. From the creation of KITT to the untold realities behind the scenes and the legacy that followed, this is the most comprehensive look ever produced at one of television's most enduring legends."
+          "title": "Family Film And TV Awards: season 2026 premiere on CBS",
+          "url": "https://www.tvmaze.com/shows/80373/family-film-and-tv-awards",
+          "detail": "2026-12-26",
+          "value": 64,
+          "summary": "At Family Film And TV Awards, we honor the timeless stories that remind us of the importance of family, no matter what form it takes. From classic TV series to our current favorites, these programs celebrate the bonds that unite us."
         },
         {
-          "title": "P-Valley: new episode on STARZ",
-          "url": "https://www.tvmaze.com/shows/19678/p-valley",
-          "detail": "2026-12-25 · Drama, Crime",
-          "value": 99,
-          "summary": "P-Valley is a scripted one-hour drama that takes an unflinching and unapologetic look at the lives of pole dancers working down in the Dirty Delta. Set in an infamous Mississippi \"shake junt\" called The Pynk, P-Valley is an intimate window to the unexplored southern strip club world, where the desires of pro-ballers and politicians collide with the dreams of five brave women. For these women, the line between performance and reality becomes blurred, as the drama of their outside lives threaten their onstage personas. On the quest for money, power, and respect, each woman must make a choice. For some it's a step down, for others a step up, as The Pynk stage constantly shape-shifts between a platform for freedom and a gilded cage."
+          "title": "Ainsley MacGregor Mysteries: new episode on Great American Pure Flix",
+          "url": "https://www.tvmaze.com/shows/75058/ainsley-macgregor-mysteries",
+          "detail": "2026-12-26 · Crime, Mystery",
+          "value": 97,
+          "summary": "Ainsley McGregor a former Chicago criminologist returns to her hometown of Sweet River, Texas. She has chosen to trade full-time crime work to open Bless Your Arts, a market for artisans to sell crafts and wares. But Ainsley cannot deny her first love is crime solving and accepts a position teaching a criminology class at the local community college. Her skills quickly become a major asset to the quaint town, when a murder occurs - Ainsley McGregor is back on the case."
         },
         {
-          "title": "It's Florida, Man: new episode on HBO",
-          "url": "https://www.tvmaze.com/shows/80035/its-florida-man",
-          "detail": "2026-12-25 · Comedy",
-          "value": 98,
-          "summary": "This irreverent late-night comedy series brings to life unbelievable ripped-from-the-headlines tales of the Sunshine State - straight from the people who live there. Featuring interviews from everyday Floridians and playful recreations starring a rotating cast of actors and comedians, including Anna Faris, Jake Johnson, Randall Park, Juliette Lewis, Sam Richardson, Ego Nwodim and more, this hilarious and outrageous series sheds light on the viral, wacky and weird. Covering diverse topics - from mermaids to witches, extreme fantasies and feral bunnies with equal parts humor and heart, IT'S FLORIDA, MAN is a love letter to the beaches, backwaters, and especially the people of a misunderstood yet magical state."
+          "title": "America's Test Kitchen: new episode on PBS",
+          "url": "https://www.tvmaze.com/shows/5599/americas-test-kitchen",
+          "detail": "2026-12-26 · Food",
+          "value": 96,
+          "summary": "America's Test Kitchen is filmed in a real, working test kitchen located just outside of Boston. It is the home of Cook's Illustrated magazine and the Monday-to-Friday destination for more than three dozen test cooks, editors, food scientists, tasters, and cookware specialists."
         }
       ],
       "credit": "Data: TVmaze (CC BY-SA)",
@@ -647,23 +646,23 @@
       ]
     },
     {
-      "id": "2026-12-24:space",
-      "date": "2026-12-24",
+      "id": "2026-12-25:space",
+      "date": "2026-12-25",
       "type": "space",
       "title": "🛰️ Space this week",
-      "text": "🛰️ Space this week\n\n1. A Christmas Tree Star Cluster in X-Rays (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 YP passes Earth (1.4 times the Moon's distance)\n3. Long March 2C: Unknown Payload (24 Dec 2026 14:25 UTC)\n4. New planet HD 120056 b (Astrometry)\n5. Hera’s asteroids spotlit in sunlight (published 2026-12-23)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "text": "🛰️ Space this week\n\n1. Star Forming Region S106: The Celestial Snow Angel (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 YP passes Earth (1.4 times the Moon's distance)\n3. Long March 4B: Unknown Payload (26 Dec 2026 11:40 UTC)\n4. New planet HD 120056 b (Astrometry)\n5. Hera’s asteroids spotlit in sunlight (published 2026-12-23)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
       "topics": [
-        "a christmas tree star cluster in x-rays",
+        "star forming region s106: the celestial snow angel",
         "asteroid 2026 yp passes earth",
-        "long march 2c: unknown payload",
+        "long march 4b: unknown payload",
         "new planet hd 120056 b",
         "hera’s asteroids spotlit in sunlight"
       ],
       "items": [
         {
-          "title": "A Christmas Tree Star Cluster in X-Rays",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "title": "Star Forming Region S106: The Celestial Snow Angel",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
           "detail": "NASA Astronomy Picture of the Day"
         },
         {
@@ -673,9 +672,9 @@
           "value": 1.4131971122165696
         },
         {
-          "title": "Long March 2C: Unknown Payload",
-          "url": "https://spacelaunchnow.app/launch/long-march-2c-unknown-payload/",
-          "detail": "24 Dec 2026 14:25 UTC · Go"
+          "title": "Long March 4B: Unknown Payload",
+          "url": "https://spacelaunchnow.app/launch/long-march-4b-unknown-payload/",
+          "detail": "26 Dec 2026 11:40 UTC · Go"
         },
         {
           "title": "New planet HD 120056 b",
@@ -695,8 +694,8 @@
       ]
     },
     {
-      "id": "2026-12-24:health",
-      "date": "2026-12-24",
+      "id": "2026-12-25:health",
+      "date": "2026-12-25",
       "type": "health",
       "title": "🩺 Health watch",
       "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Glemway (semaglutide, cagrilintide) (approved 17 Dec 2026)\n2. Outbreak update: Middle East respiratory syndrome (MERS) - China (WHO, 20 Dec 2026)\n3. Medicine in short supply in the US: Dextroamphetamine Transdermal System (Psychiatry)\n4. Serious US food recall: Item # 010851 (Breakfast Sandwiches were produced using recalled biscuits from biscuits…)\n5. Serious US food recall: Item # 010852 (Breakfast Sandwiches were produced using recalled biscuits from biscuits…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220573\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#TechUpdateDaily #Health #PublicHealth",
@@ -742,11 +741,11 @@
       ]
     },
     {
-      "id": "2026-12-24:earth",
-      "date": "2026-12-24",
+      "id": "2026-12-25:earth",
+      "date": "2026-12-25",
       "type": "earth",
       "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth & nature this week\n\n1. Earth from space: NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel (published 2026-12-21)\n2. Earthquake M7.1 - East of Hokkaido, Japan (18 Dec 2026)\n3. Tropical Cyclone 08P (Severe Storms)\n4. Mallard (Anas platyrhynchos) (2,186 sightings this week)\n\nRead more: https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel (published 2026-12-21)\n2. Earthquake M7.1 - East of Hokkaido, Japan (18 Dec 2026)\n3. Tropical Cyclone 08P (Severe Storms)\n4. Mallard (Anas platyrhynchos) (2,179 sightings this week)\n\nRead more: https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
       "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
       "topics": [
         "earth from space: nasa learned how to fly spacecraft for decades on single tank of fuel",
@@ -769,13 +768,13 @@
         {
           "title": "Tropical Cyclone 08P",
           "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376",
-          "detail": "Severe Storms · 23 Dec 2026"
+          "detail": "Severe Storms · 24 Dec 2026"
         },
         {
           "title": "Mallard (Anas platyrhynchos)",
           "url": "https://www.inaturalist.org/taxa/6930",
-          "detail": "2,186 sightings this week",
-          "value": 2186
+          "detail": "2,179 sightings this week",
+          "value": 2179
         }
       ],
       "credit": "Data: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist",
@@ -785,44 +784,44 @@
       ]
     },
     {
-      "id": "2026-12-24:history",
-      "date": "2026-12-24",
+      "id": "2026-12-25:history",
+      "date": "2026-12-25",
       "type": "history",
-      "title": "📜 On this day, 25 Dec",
-      "text": "📜 On this day, 25 Dec\n\n1. 2009: Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.\n2. 2009: A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.\n3. 2000: Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed…\n4. 1991: In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.\n5. 1990: British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.\n\nRead more: https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253\n\nData: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay",
-      "link": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
+      "title": "📜 On this day, 26 Dec",
+      "text": "📜 On this day, 26 Dec\n\n1. 2025: Israel recognises Somaliland as an independent state, becoming the first country to do so.\n2. 2006: Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.\n3. 1996: Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.\n4. 1996: The Federation of Korean Trade Unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in South Korean history.\n5. 1919: American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long \"Curse of the Bambino\".\n\nRead more: https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations\n\nData: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay",
+      "link": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
       "topics": [
-        "2009: aboard northwest airlines flight 253, umar farouk abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
-        "2009: a fire destroyed longford's 19th-century st mel's cathedral, considered the \"flagship cathedral\" of the irish midlands.",
-        "2000: russian president vladimir putin signed into law a bill officially adopting a new national anthem, with music by alexander vasilyevich alexandrov originally composed…",
-        "1991: in a nationally televised speech, mikhail gorbachev resigned as president of the soviet union.",
-        "1990: british computer programmer tim berners-lee introduced worldwideweb, the world's first web browser and wysiwyg html editor."
+        "2025: israel recognises somaliland as an independent state, becoming the first country to do so.",
+        "2006: two earthquakes off the southwest coast of taiwan damaged submarine communications cables, disrupting internet services in asia and affecting financial transactions.",
+        "1996: six-year-old american beauty queen jonbenét ramsey was found beaten and strangled in the basement of her family's home in boulder, colorado.",
+        "1996: the federation of korean trade unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in south korean history.",
+        "1919: american baseball player babe ruth (pictured) was sold by the boston red sox to their rivals, the new york yankees, beginning the 84-year-long \"curse of the bambino\"."
       ],
       "items": [
         {
-          "title": "2009: Aboard Northwest Airlines Flight 253, Umar Farouk Abdulmutallab attempted to detonate plastic explosives hidden in his underwear.",
-          "url": "https://en.wikipedia.org/wiki/Northwest_Airlines_Flight_253",
-          "value": 2009
+          "title": "2025: Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+          "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+          "value": 2025
         },
         {
-          "title": "2009: A fire destroyed Longford's 19th-century St Mel's Cathedral, considered the \"flagship cathedral\" of the Irish midlands.",
-          "url": "https://en.wikipedia.org/wiki/Longford",
-          "value": 2009
+          "title": "2006: Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
+          "url": "https://en.wikipedia.org/wiki/2006_Hengchun_earthquakes",
+          "value": 2006
         },
         {
-          "title": "2000: Russian president Vladimir Putin signed into law a bill officially adopting a new national anthem, with music by Alexander Vasilyevich Alexandrov originally composed…",
-          "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-          "value": 2000
+          "title": "1996: Six-year-old American beauty queen JonBenét Ramsey was found beaten and strangled in the basement of her family's home in Boulder, Colorado.",
+          "url": "https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey",
+          "value": 1996
         },
         {
-          "title": "1991: In a nationally televised speech, Mikhail Gorbachev resigned as President of the Soviet Union.",
-          "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
-          "value": 1991
+          "title": "1996: The Federation of Korean Trade Unions called on its 1.2 million members to refuse to work, beginning the largest organized strike in South Korean history.",
+          "url": "https://en.wikipedia.org/wiki/Federation_of_Korean_Trade_Unions",
+          "value": 1996
         },
         {
-          "title": "1990: British computer programmer Tim Berners-Lee introduced WorldWideWeb, the world's first web browser and WYSIWYG HTML editor.",
-          "url": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
-          "value": 1990
+          "title": "1919: American baseball player Babe Ruth (pictured) was sold by the Boston Red Sox to their rivals, the New York Yankees, beginning the 84-year-long \"Curse of the Bambino\".",
+          "url": "https://en.wikipedia.org/wiki/Babe_Ruth",
+          "value": 1919
         }
       ],
       "credit": "Data: Wikipedia (CC BY-SA)",
@@ -832,39 +831,39 @@
       ]
     },
     {
-      "id": "2026-12-24:learn",
-      "date": "2026-12-24",
+      "id": "2026-12-25:learn",
+      "date": "2026-12-25",
       "type": "learn",
       "title": "🎓 Learn something new",
-      "text": "🎓 Learn something new\n\n1. Word to know: convivial, Of or relating to, or befitting, a banquet or feast; festive. (Wiktionary)\n2. Art of the day: Marble stele (grave marker) of a woman (mid-4th century BCE)\n3. Featured Wikipedia article: Nativity (Christus) (Oil on wood panel painting by Petrus Christus)\n4. The next private US Moon mission will study lunar dust and bring a historical archive to the Moon (published 2026-12-21)\n5. Free textbook: College Physics 2e (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/convivial\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
-      "link": "https://en.wiktionary.org/wiki/convivial",
+      "text": "🎓 Learn something new\n\n1. Word to know: Christmas beetle, (Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around… (Wiktionary)\n2. Art of the day: Pair of gold armbands (ca. 200 BCE)\n3. Featured Wikipedia article: Unser Mund sei voll Lachens, BWV 110 (Church cantata by Johann Sebastian Bach)\n4. The next private US Moon mission will study lunar dust and bring a historical archive to the Moon (published 2026-12-21)\n5. Free textbook: College Success Concise (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/Christmas_beetle\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
+      "link": "https://en.wiktionary.org/wiki/Christmas_beetle",
       "topics": [
-        "word to know: convivial, of or relating to, or befitting, a banquet or feast; festive.",
-        "art of the day: marble stele (grave marker) of a woman",
-        "featured wikipedia article: nativity (christus)",
+        "word to know: christmas beetle, (australia, south africa) any of the scarab beetles of the genus anoplognathus, which are abundant in december and january around…",
+        "art of the day: pair of gold armbands",
+        "featured wikipedia article: unser mund sei voll lachens, bwv 110",
         "the next private us moon mission will study lunar dust and bring a historical archive to the moon",
-        "free textbook: college physics 2e"
+        "free textbook: college success concise"
       ],
       "items": [
         {
-          "title": "Word to know: convivial, Of or relating to, or befitting, a banquet or feast; festive.",
-          "url": "https://en.wiktionary.org/wiki/convivial",
+          "title": "Word to know: Christmas beetle, (Australia, South Africa) Any of the scarab beetles of the genus Anoplognathus, which are abundant in December and January around…",
+          "url": "https://en.wiktionary.org/wiki/Christmas_beetle",
           "detail": "Wiktionary"
         },
         {
-          "title": "Art of the day: Marble stele (grave marker) of a woman",
-          "url": "https://www.metmuseum.org/art/collection/search/254597",
-          "detail": "mid-4th century BCE · The Met, public domain",
+          "title": "Art of the day: Pair of gold armbands",
+          "url": "https://www.metmuseum.org/art/collection/search/254842",
+          "detail": "ca. 200 BCE · The Met, public domain",
           "photo": {
-            "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DT11995.jpg",
+            "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DT5060.jpg",
             "credit": "Image: The Metropolitan Museum of Art, public domain (CC0)",
-            "page": "https://www.metmuseum.org/art/collection/search/254597"
+            "page": "https://www.metmuseum.org/art/collection/search/254842"
           }
         },
         {
-          "title": "Featured Wikipedia article: Nativity (Christus)",
-          "url": "https://en.wikipedia.org/wiki/Nativity_(Christus)",
-          "detail": "Oil on wood panel painting by Petrus Christus"
+          "title": "Featured Wikipedia article: Unser Mund sei voll Lachens, BWV 110",
+          "url": "https://en.wikipedia.org/wiki/Unser_Mund_sei_voll_Lachens%2C_BWV_110",
+          "detail": "Church cantata by Johann Sebastian Bach"
         },
         {
           "title": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
@@ -872,8 +871,8 @@
           "detail": "published 2026-12-21"
         },
         {
-          "title": "Free textbook: College Physics 2e",
-          "url": "https://openstax.org/details/books/college-physics-2e",
+          "title": "Free textbook: College Success Concise",
+          "url": "https://openstax.org/details/books/college-success-concise",
           "detail": "OpenStax, free to read online"
         }
       ],
@@ -884,17 +883,17 @@
       ]
     },
     {
-      "id": "2026-12-24:dev",
-      "date": "2026-12-24",
+      "id": "2026-12-25:dev",
+      "date": "2026-12-25",
       "type": "dev",
       "title": "💻 For developers",
-      "text": "💻 For developers\n\n1. Linux Kernel 7.3.11 released (2026-12-23)\n2. Laravel 13.49.0 released (2026-12-22)\n3. What the hell happened to SkyMall's IP addresses? (70 points)\n4. The Shellvetica Font Operating System (83 points)\n5. Why is signed integer overflow optimization not happening? (11 votes)\n\nRead more: https://kernelnewbies.org/Linux_7.3\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
+      "text": "💻 For developers\n\n1. Linux Kernel 7.3.11 released (2026-12-23)\n2. Laravel 13.49.0 released (2026-12-22)\n3. backdoor in upstream anacron since Dec 2025 (128 points)\n4. Happy Holidays to you and all of your folks (158 points)\n5. Why is signed integer overflow optimization not happening? (13 votes)\n\nRead more: https://kernelnewbies.org/Linux_7.3\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
       "link": "https://kernelnewbies.org/Linux_7.3",
       "topics": [
         "linux kernel 7.3.11 released",
         "laravel 13.49.0 released",
-        "what the hell happened to skymall's ip addresses?",
-        "the shellvetica font operating system",
+        "backdoor in upstream anacron since dec 2025",
+        "happy holidays to you and all of your folks",
         "why is signed integer overflow optimization not happening?"
       ],
       "items": [
@@ -909,22 +908,22 @@
           "detail": "2026-12-22 · 2 release lines updated"
         },
         {
-          "title": "What the hell happened to SkyMall's IP addresses?",
-          "url": "https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses",
-          "detail": "70 points · networking",
-          "value": 70
+          "title": "backdoor in upstream anacron since Dec 2025",
+          "url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+          "detail": "128 points · security",
+          "value": 128
         },
         {
-          "title": "The Shellvetica Font Operating System",
-          "url": "https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system",
-          "detail": "83 points · programming",
-          "value": 83
+          "title": "Happy Holidays to you and all of your folks",
+          "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+          "detail": "158 points · ask",
+          "value": 158
         },
         {
           "title": "Why is signed integer overflow optimization not happening?",
           "url": "https://stackoverflow.com/questions/80024351/why-is-signed-integer-overflow-optimization-not-happening",
-          "detail": "11 votes · c, gcc, compiler-optimization",
-          "value": 11
+          "detail": "13 votes · c, gcc, compiler-optimization",
+          "value": 13
         }
       ],
       "credit": "Data: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)",
@@ -934,16 +933,16 @@
       ]
     },
     {
-      "id": "2026-12-24:climate",
-      "date": "2026-12-24",
+      "id": "2026-12-25:climate",
+      "date": "2026-12-25",
       "type": "climate",
       "title": "🌡️ Climate & weather",
-      "text": "🌡️ Climate & weather\n\n1. CO₂ in the air at Mauna Loa: 430.6 ppm (+3.4 ppm in a year) (week starting 13 Dec 2026)\n2. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n3. 32.7% of the lower 48 US states is in drought (34.1% a week before) (US Drought Monitor, 15 Dec 2026)\n4. Volcano Ahyi (United States): continuing eruptive activity (Smithsonian / USGS weekly report)\n5. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n\nRead more: https://gml.noaa.gov/ccgg/trends/weekly.html\n\nData: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)\n#TechUpdateDaily #Climate #Weather",
+      "text": "🌡️ Climate & weather\n\n1. CO₂ in the air at Mauna Loa: 430.6 ppm (+3.4 ppm in a year) (week starting 13 Dec 2026)\n2. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n3. 32.4% of the lower 48 US states is in drought (32.7% a week before) (US Drought Monitor, 22 Dec 2026)\n4. Volcano Ahyi (United States): continuing eruptive activity (Smithsonian / USGS weekly report)\n5. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n\nRead more: https://gml.noaa.gov/ccgg/trends/weekly.html\n\nData: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)\n#TechUpdateDaily #Climate #Weather",
       "link": "https://gml.noaa.gov/ccgg/trends/weekly.html",
       "topics": [
         "co₂ in the air at mauna loa: 430.6 ppm (+3.4 ppm in a year)",
         "global temperature in november 2026: +1.63 °c above the 20th-century average",
-        "32.7% of the lower 48 us states is in drought (34.1% a week before)",
+        "32.4% of the lower 48 us states is in drought (32.7% a week before)",
         "volcano ahyi (united states): continuing eruptive activity",
         "major disaster declared in new jersey: severe storms"
       ],
@@ -961,10 +960,10 @@
           "value": 1.63
         },
         {
-          "title": "32.7% of the lower 48 US states is in drought (34.1% a week before)",
+          "title": "32.4% of the lower 48 US states is in drought (32.7% a week before)",
           "url": "https://droughtmonitor.unl.edu/",
-          "detail": "US Drought Monitor, 15 Dec 2026",
-          "value": 32.67
+          "detail": "US Drought Monitor, 22 Dec 2026",
+          "value": 32.44
         },
         {
           "title": "Volcano Ahyi (United States): continuing eruptive activity",
@@ -984,8 +983,8 @@
       ]
     },
     {
-      "id": "2026-12-24:safety",
-      "date": "2026-12-24",
+      "id": "2026-12-25:safety",
+      "date": "2026-12-25",
       "type": "safety",
       "title": "🛡️ Safety recalls in the US",
       "text": "🛡️ Safety recalls in the US\n\n1. Propain recalls Spindrift 5 AL Mountain Bicycles (risk of serious injury or death from fall hazard)\n2. Right Way Light recalls Funride Youth All-Terrain Vehicles (ATVs) (risk of serious injury or death from crash hazard)\n3. Black & Decker recalls Over One Million of Certain DEWALT 10” Circular Saw Blades (risk of serious injury from puncture and laceration hazards)\n4. ZZZTLI recalls IMSGVIFO Roll-Up Bamboo Blinds (risk of serious injury or death from strangulation and entanglement hazards)\n5. Serious US food recall: Item #010854 (Breakfast Sandwiches were produced using recalled biscuits from biscuits…)\n\nRead more: https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF\n\nData: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.\n#TechUpdateDaily #Safety #Recall",
@@ -1031,17 +1030,17 @@
       ]
     },
     {
-      "id": "2026-12-24:economy",
-      "date": "2026-12-24",
+      "id": "2026-12-25:economy",
+      "date": "2026-12-25",
       "type": "economy",
       "title": "📊 The US economy in numbers",
-      "text": "📊 The US economy in numbers\n\n1. US prices rose 3.7% over the past year (November 2026) (Consumer Price Index, all items)\n2. US unemployment rate: 4.0% in November 2026 (4.1% the month before) (seasonally adjusted)\n3. US employers cut 6,000 jobs in November 2026 (nonfarm payrolls, seasonally adjusted)\n4. US national debt: $40.87 trillion (as of 22 Dec 2026)\n\nRead more: https://www.bls.gov/cpi/\n\nData: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.\n#TechUpdateDaily #Economy #Data",
+      "text": "📊 The US economy in numbers\n\n1. US prices rose 3.7% over the past year (November 2026) (Consumer Price Index, all items)\n2. US unemployment rate: 4.0% in November 2026 (4.1% the month before) (seasonally adjusted)\n3. US employers cut 6,000 jobs in November 2026 (nonfarm payrolls, seasonally adjusted)\n4. US national debt: $40.83 trillion (as of 23 Dec 2026)\n\nRead more: https://www.bls.gov/cpi/\n\nData: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.\n#TechUpdateDaily #Economy #Data",
       "link": "https://www.bls.gov/cpi/",
       "topics": [
         "us prices rose 3.7% over the past year (november 2026)",
         "us unemployment rate: 4.0% in november 2026 (4.1% the month before)",
         "us employers cut 6,000 jobs in november 2026",
-        "us national debt: $40.87 trillion"
+        "us national debt: $40.83 trillion"
       ],
       "items": [
         {
@@ -1063,10 +1062,10 @@
           "value": -6000
         },
         {
-          "title": "US national debt: $40.87 trillion",
+          "title": "US national debt: $40.83 trillion",
           "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
-          "detail": "as of 22 Dec 2026",
-          "value": 40865066749677.99
+          "detail": "as of 23 Dec 2026",
+          "value": 40833934536082.87
         }
       ],
       "credit": "Data: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.",
@@ -1076,8 +1075,8 @@
       ]
     },
     {
-      "id": "2026-12-24:travel",
-      "date": "2026-12-24",
+      "id": "2026-12-25:travel",
+      "date": "2026-12-25",
       "type": "travel",
       "title": "✈️ Travel safety updates",
       "text": "✈️ Travel safety updates\n\n1. US travel advisory: United Arab Emirates - Level 3: Reconsider Travel (updated 21 Dec 2026)\n2. US travel advisory: Trinidad and Tobago - Level 2: Exercise Increased Caution (updated 18 Dec 2026)\n3. US travel advisory: Oman - Level 3: Reconsider Travel (updated 11 Dec 2026)\n4. Travel health notice: Level 1 - Nipah Virus in India (CDC, 16 Dec 2026)\n5. Travel health notice: Level 1 - Global Dengue (CDC, 16 Dec 2026)\n\nRead more: https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html\n\nData: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.\n#TechUpdateDaily #Travel #TravelSafety",
@@ -1123,18 +1122,18 @@
       ]
     },
     {
-      "id": "2026-12-24:community",
-      "date": "2026-12-24",
+      "id": "2026-12-25:community",
+      "date": "2026-12-25",
       "type": "community",
       "title": "🤝 Ways to help science and open source",
-      "text": "🤝 Ways to help science and open source\n\n1. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n2. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n3. Help science online: Galaxy Zoo: What the Shell? (Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter!)\n4. apache/gravitino: [Bug report] Dropping a schema without cascade silently deletes its functions and… (good first issue)\n5. apache/luovell: [Word] Spaces are not shown in final result. (good first issue)\n\nRead more: https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
+      "text": "🤝 Ways to help science and open source\n\n1. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n2. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n3. Help science online: Galaxy Zoo: What the Shell? (Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter!)\n4. microsoft/windows-drivers-rs: `cargo wdk build` fails to package drivers with a custom lib name (good first issue)\n5. apache/hudi-rs: Tests leave their fixture copies in the temp folder, about 225 MB per hudi-core run (good first issue)\n\nRead more: https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
       "link": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
       "topics": [
         "help science online: wet or dry? oklahoma stream watch",
         "help science online: the lessons of stories",
         "help science online: galaxy zoo: what the shell?",
-        "apache/gravitino: [bug report] dropping a schema without cascade silently deletes its functions and…",
-        "apache/luovell: [word] spaces are not shown in final result."
+        "microsoft/windows-drivers-rs: `cargo wdk build` fails to package drivers with a custom lib name",
+        "apache/hudi-rs: tests leave their fixture copies in the temp folder, about 225 mb per hudi-core run"
       ],
       "items": [
         {
@@ -1153,14 +1152,14 @@
           "detail": "Identify shell galaxies and trace debris from ancient mergers. Help us investigate the structure of dark matter! · launched 27 Oct 2026"
         },
         {
-          "title": "apache/gravitino: [Bug report] Dropping a schema without cascade silently deletes its functions and…",
-          "url": "https://github.com/apache/gravitino/issues/15960",
-          "detail": "good first issue · opened 22 Dec 2026"
+          "title": "microsoft/windows-drivers-rs: `cargo wdk build` fails to package drivers with a custom lib name",
+          "url": "https://github.com/microsoft/windows-drivers-rs/issues/791",
+          "detail": "good first issue · opened 25 Dec 2026"
         },
         {
-          "title": "apache/luovell: [Word] Spaces are not shown in final result.",
-          "url": "https://github.com/apache/luovell/issues/1455",
-          "detail": "good first issue · opened 20 Dec 2026"
+          "title": "apache/hudi-rs: Tests leave their fixture copies in the temp folder, about 225 MB per hudi-core run",
+          "url": "https://github.com/apache/hudi-rs/issues/1516",
+          "detail": "good first issue · opened 25 Dec 2026"
         }
       ],
       "credit": "Data: Zooniverse · GitHub",
@@ -1170,8 +1169,8 @@
       ]
     },
     {
-      "id": "2026-12-24:civic",
-      "date": "2026-12-24",
+      "id": "2026-12-25:civic",
+      "date": "2026-12-25",
       "type": "civic",
       "title": "🏛️ New US federal rules",
       "text": "🏛️ New US federal rules\n\n1. New federal rule (Securities and Exchange Commission): The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (published 23 Dec 2026)\n2. New federal rule (Environmental Protection Agency): Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA) (published 23 Dec 2026)\n3. New federal rule (Interior Department): Risk Management and Financial Assurance for OCS Lease and Grant Obligations (published 23 Dec 2026)\n4. New federal rule (Energy Department): Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance (published 22 Dec 2026)\n\nRead more: https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms\n\nData: Federal Register (federalregister.gov)\n#TechUpdateDaily #USGov #FederalRegister",
@@ -1211,17 +1210,17 @@
       ]
     },
     {
-      "id": "2026-12-24:eu",
-      "date": "2026-12-24",
+      "id": "2026-12-25:eu",
+      "date": "2026-12-25",
       "type": "eu",
       "title": "🇪🇺 Europe this week",
-      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Risk to general population remains low following Shamonda virus antibody detections in blood donations (published 2026-12-16)\n3. EU safety alert: Electric bicycle (Eskuta), injuries risk (Safety Gate, 23 Dec 2026)\n4. EU food alert: Delta-9-THC and CBD in gummy candies from the Czech Republic (reported by Germany)\n5. Euro-area prices rose 3.7% over the past year (November 2026) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
+      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Risk to general population remains low following Shamonda virus antibody detections in blood donations (published 2026-12-16)\n3. EU safety alert: Electric bicycle (Eskuta), injuries risk (Safety Gate, 23 Dec 2026)\n4. EU food alert: Salmonella enteritidis in turkey meat from France (reported by Belgium)\n5. Euro-area prices rose 3.7% over the past year (November 2026) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
       "link": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
       "topics": [
         "new medicine authorised in the eu: gevalka (ensartinib)",
         "risk to general population remains low following shamonda virus antibody detections in blood donations",
         "eu safety alert: electric bicycle (eskuta), injuries risk",
-        "eu food alert: delta-9-thc and cbd in gummy candies from the czech republic",
+        "eu food alert: salmonella enteritidis in turkey meat from france",
         "euro-area prices rose 3.7% over the past year (november 2026)"
       ],
       "items": [
@@ -1241,9 +1240,9 @@
           "detail": "Safety Gate, 23 Dec 2026"
         },
         {
-          "title": "EU food alert: Delta-9-THC and CBD in gummy candies from the Czech Republic",
-          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895537",
-          "detail": "reported by Germany · 23 Dec 2026"
+          "title": "EU food alert: Salmonella enteritidis in turkey meat from France",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895774",
+          "detail": "reported by Belgium · 24 Dec 2026"
         },
         {
           "title": "Euro-area prices rose 3.7% over the past year (November 2026)",
