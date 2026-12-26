@@ -562,7 +562,7 @@
       "convicted": false
     },
     "enwiki": "Vrushakarma",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q131939402": {
     "facts": {
@@ -2810,7 +2810,7 @@
       "convicted": false
     },
     "enwiki": "International Criminal Court",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q928629": {
     "facts": {
@@ -2868,7 +2868,7 @@
       "convicted": false
     },
     "enwiki": "Artificial intelligence",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q18656": {
     "facts": {
@@ -3087,7 +3087,7 @@
       "convicted": false
     },
     "enwiki": "Dune: Part Two",
-    "checkedAt": "2026-12-16T15:26:56.038Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q5242947": {
     "facts": {
@@ -3972,7 +3972,7 @@
       "convicted": false
     },
     "enwiki": "Cuba",
-    "checkedAt": "2026-12-17T11:00:24.713Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q7952054": {
     "facts": {
@@ -4546,7 +4546,7 @@
       "convicted": false
     },
     "enwiki": "Harry Potter (TV series)",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q104863992": {
     "facts": {
@@ -5296,7 +5296,7 @@
       "convicted": false
     },
     "enwiki": "List of highest-grossing films",
-    "checkedAt": "2026-12-19T10:07:01.789Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q6974841": {
     "facts": {
@@ -5311,7 +5311,7 @@
       "convicted": false
     },
     "enwiki": "National Payments Corporation of India",
-    "checkedAt": "2026-12-19T10:07:01.789Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q7894536": {
     "facts": {
@@ -5368,7 +5368,7 @@
       "convicted": false
     },
     "enwiki": "Ray Gunn",
-    "checkedAt": "2026-12-19T10:07:01.789Z"
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   },
   "Q124848369": {
     "facts": {
@@ -9662,5 +9662,971 @@
     },
     "enwiki": "Cleaver",
     "checkedAt": "2026-12-25T11:36:29.447Z"
+  },
+  "Q130629662": {
+    "facts": {
+      "qid": "Q130629662",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Aakasamlo Oka Tara",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q7426759": {
+    "facts": {
+      "qid": "Q7426759",
+      "p31": [
+        "Q124078422"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Saturday night special",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q556933": {
+    "facts": {
+      "qid": "Q556933",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "A Christmas Story",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q5034670": {
+    "facts": {
+      "qid": "Q5034670",
+      "p31": [
+        "Q18691599"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cape Cod Space Force Station",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q685150": {
+    "facts": {
+      "qid": "Q685150",
+      "p31": [
+        "Q105543609"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "That's Not Me (The Beach Boys song)",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q60": {
+    "facts": {
+      "qid": "Q60",
+      "p31": [
+        "Q208511",
+        "Q2264924",
+        "Q1093829",
+        "Q1549591",
+        "Q51929311",
+        "Q15063611",
+        "Q200250",
+        "Q174844",
+        "Q515"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "New York City",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1187041": {
+    "facts": {
+      "qid": "Q1187041",
+      "p31": [
+        "Q5888666",
+        "Q27702623",
+        "Q777120"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "State College, Pennsylvania",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q61": {
+    "facts": {
+      "qid": "Q61",
+      "p31": [
+        "Q1093829",
+        "Q1549591",
+        "Q486972",
+        "Q15840617",
+        "Q114496982",
+        "Q257391"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Washington, D.C.",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q49233": {
+    "facts": {
+      "qid": "Q49233",
+      "p31": [
+        "Q1093829",
+        "Q1549591"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Orlando, Florida",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q5995851": {
+    "facts": {
+      "qid": "Q5995851",
+      "p31": [
+        "Q23442"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ikeq Island",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q923727": {
+    "facts": {
+      "qid": "Q923727",
+      "p31": [
+        "Q2133344",
+        "Q27665152"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Space Tracking and Surveillance System",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q6346": {
+    "facts": {
+      "qid": "Q6346",
+      "p31": [
+        "Q62049",
+        "Q1093829",
+        "Q1074523",
+        "Q1549591",
+        "Q3301053"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Indianapolis",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q30985": {
+    "facts": {
+      "qid": "Q30985",
+      "p31": [
+        "Q515",
+        "Q17134625"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Hamilton, Bermuda",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1364097": {
+    "facts": {
+      "qid": "Q1364097",
+      "p31": [
+        "Q136532437",
+        "Q137259222"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "People's Liberation Army Rocket Force",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q84": {
+    "facts": {
+      "qid": "Q84",
+      "p31": [
+        "Q200250",
+        "Q1066984",
+        "Q515",
+        "Q208511",
+        "Q174844",
+        "Q51929311",
+        "Q108178728",
+        "Q1048835"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "London",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q23413": {
+    "facts": {
+      "qid": "Q23413",
+      "p31": [
+        "Q811102"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Castle",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1051032": {
+    "facts": {
+      "qid": "Q1051032",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Italian Job",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q6601144": {
+    "facts": {
+      "qid": "Q6601144",
+      "p31": [
+        "Q98645843"
+      ],
+      "p106": [],
+      "p360": [
+        "Q1849096"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of UK singles chart Christmas number ones",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q172": {
+    "facts": {
+      "qid": "Q172",
+      "p31": [
+        "Q515",
+        "Q21507383",
+        "Q14762300",
+        "Q1549591",
+        "Q51929311",
+        "Q1066984",
+        "Q18810091"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Toronto",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q2141": {
+    "facts": {
+      "qid": "Q2141",
+      "p31": [
+        "Q1388464",
+        "Q1907114"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Halifax, Nova Scotia",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q25456": {
+    "facts": {
+      "qid": "Q25456",
+      "p31": [
+        "Q61883",
+        "Q63101990",
+        "Q63090850"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Royal Canadian Air Force",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1930": {
+    "facts": {
+      "qid": "Q1930",
+      "p31": [
+        "Q18810091",
+        "Q17457753",
+        "Q14762300",
+        "Q1549591",
+        "Q15840617",
+        "Q257391"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ottawa",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q34116": {
+    "facts": {
+      "qid": "Q34116",
+      "p31": [
+        "Q515",
+        "Q14762300",
+        "Q1549591"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Thunder Bay",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q457334": {
+    "facts": {
+      "qid": "Q457334",
+      "p31": [
+        "Q130628050",
+        "Q515"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Moncton",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q991310": {
+    "facts": {
+      "qid": "Q991310",
+      "p31": [
+        "Q515",
+        "Q14762300"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Timmins",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q340": {
+    "facts": {
+      "qid": "Q340",
+      "p31": [
+        "Q27676416",
+        "Q200250",
+        "Q104782082",
+        "Q1187811",
+        "Q27676414"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Montreal",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q34221": {
+    "facts": {
+      "qid": "Q34221",
+      "p31": [
+        "Q34038",
+        "Q2270442"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Niagara Falls",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q501744": {
+    "facts": {
+      "qid": "Q501744",
+      "p31": [
+        "Q486972",
+        "Q195339",
+        "Q190107"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Alert, Nunavut",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1019496": {
+    "facts": {
+      "qid": "Q1019496",
+      "p31": [
+        "Q130627673"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Moose Jaw",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q2674298": {
+    "facts": {
+      "qid": "Q2674298",
+      "p31": [
+        "Q44529188"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Deer Lake, Newfoundland and Labrador",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1266964": {
+    "facts": {
+      "qid": "Q1266964",
+      "p31": [
+        "Q44529188"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Happy Valley-Goose Bay",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q956699": {
+    "facts": {
+      "qid": "Q956699",
+      "p31": [
+        "Q1197685",
+        "Q717040",
+        "Q43516519",
+        "Q277436"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Boxing Day",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q142377261": {
+    "facts": {
+      "qid": "Q142377261",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Greatest Showdown",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q142122992": {
+    "facts": {
+      "qid": "Q142122992",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Haunted Carnival",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q142858277": {
+    "facts": {
+      "qid": "Q142858277",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Amir (film)",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q142133286": {
+    "facts": {
+      "qid": "Q142133286",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2nd Miracle in Cell No. 7 (2026 film)",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q142122990": {
+    "facts": {
+      "qid": "Q142122990",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Los Salvajes Bravos",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1761": {
+    "facts": {
+      "qid": "Q1761",
+      "p31": [
+        "Q1549591",
+        "Q51929311",
+        "Q2264924",
+        "Q15284",
+        "Q5119"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dublin",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q36647": {
+    "facts": {
+      "qid": "Q36647",
+      "p31": [
+        "Q515",
+        "Q13455645",
+        "Q1549591"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cork (city)",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q115789958": {
+    "facts": {
+      "qid": "Q115789958",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Gladiator II",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q221202": {
+    "facts": {
+      "qid": "Q221202",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Home Alone 2: Lost in New York",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q201215": {
+    "facts": {
+      "qid": "Q201215",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "My Fair Lady (film)",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q40821": {
+    "facts": {
+      "qid": "Q40821",
+      "p31": [
+        "Q930752",
+        "Q11862829"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Surgery",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1400881": {
+    "facts": {
+      "qid": "Q1400881",
+      "p31": [
+        "Q4897819"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Property",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q4201895": {
+    "facts": {
+      "qid": "Q4201895",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Investment fund",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q650840": {
+    "facts": {
+      "qid": "Q650840",
+      "p31": [
+        "Q13027888"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5369"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Philadelphia Phillies",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q848103": {
+    "facts": {
+      "qid": "Q848103",
+      "p31": [
+        "Q13027888"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5369"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Milwaukee Brewers",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q2006869": {
+    "facts": {
+      "qid": "Q2006869",
+      "p31": [
+        "Q24856"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "X-Men (film series)",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q212372": {
+    "facts": {
+      "qid": "Q212372",
+      "p31": [
+        "Q1673189",
+        "Q17127659",
+        "Q23037160"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Boko Haram",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1202117": {
+    "facts": {
+      "qid": "Q1202117",
+      "p31": [
+        "Q15221215"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q10962",
+        "Q5849"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Leeds Rhinos",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q610190": {
+    "facts": {
+      "qid": "Q610190",
+      "p31": [
+        "Q1110794",
+        "Q1002697"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Daily Express",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q4648854": {
+    "facts": {
+      "qid": "Q4648854",
+      "p31": [
+        "Q18019452"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "A127 road",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1135366": {
+    "facts": {
+      "qid": "Q1135366",
+      "p31": [
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Vans",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q104860401": {
+    "facts": {
+      "qid": "Q104860401",
+      "p31": [
+        "Q13393265"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5372"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Tasmania JackJumpers",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q689095": {
+    "facts": {
+      "qid": "Q689095",
+      "p31": [
+        "Q2628882"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Permanent residency",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1627120": {
+    "facts": {
+      "qid": "Q1627120",
+      "p31": [
+        "Q66344"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Central Bank of Nigeria",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q39235": {
+    "facts": {
+      "qid": "Q39235",
+      "p31": [
+        "Q38672",
+        "Q135106507"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Police dog",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q125054": {
+    "facts": {
+      "qid": "Q125054",
+      "p31": [
+        "Q2519914",
+        "Q18043413"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Aldi",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q42138": {
+    "facts": {
+      "qid": "Q42138",
+      "p31": [
+        "Q930933",
+        "Q33104069",
+        "Q178706",
+        "Q189970"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Citizenship",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q11436": {
+    "facts": {
+      "qid": "Q11436",
+      "p31": [
+        "Q334166",
+        "Q140424465"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Aircraft",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q945030": {
+    "facts": {
+      "qid": "Q945030",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Coronation Street",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q6919390": {
+    "facts": {
+      "qid": "Q6919390",
+      "p31": [
+        "Q16917",
+        "Q163740"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mount Alvernia Hospital",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q1668154": {
+    "facts": {
+      "qid": "Q1668154",
+      "p31": [
+        "Q7278"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "UMNO",
+    "checkedAt": "2026-12-26T11:01:43.228Z"
   }
 }
