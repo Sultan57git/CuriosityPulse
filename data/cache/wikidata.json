@@ -1527,7 +1527,7 @@
       "convicted": false
     },
     "enwiki": "Lawsuit",
-    "checkedAt": "2026-12-14T09:49:14.317Z"
+    "checkedAt": "2026-12-27T11:12:43.538Z"
   },
   "Q3267414": {
     "facts": {
@@ -6351,7 +6351,7 @@
       "convicted": false
     },
     "enwiki": "Homelessness",
-    "checkedAt": "2026-12-20T10:12:41.096Z"
+    "checkedAt": "2026-12-27T11:12:43.538Z"
   },
   "Q847": {
     "facts": {
@@ -6398,7 +6398,7 @@
       "convicted": false
     },
     "enwiki": "Airstrike",
-    "checkedAt": "2026-12-20T10:12:41.096Z"
+    "checkedAt": "2026-12-27T11:12:43.538Z"
   },
   "Q580750": {
     "facts": {
@@ -10628,5 +10628,612 @@
     },
     "enwiki": "UMNO",
     "checkedAt": "2026-12-26T11:01:43.228Z"
+  },
+  "Q110127919": {
+    "facts": {
+      "qid": "Q110127919",
+      "p31": [
+        "Q40231"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2021 Chandigarh Municipal Corporation election",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q24943868": {
+    "facts": {
+      "qid": "Q24943868",
+      "p31": [
+        "Q6936225"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Chandigarh Municipal Corporation",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q30597778": {
+    "facts": {
+      "qid": "Q30597778",
+      "p31": [
+        "Q11446"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "USS Hershel \"Woody\" Williams",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q746851": {
+    "facts": {
+      "qid": "Q746851",
+      "p31": [
+        "Q1445650"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kwanzaa",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q134272423": {
+    "facts": {
+      "qid": "Q134272423",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mr. Irrelevant (film)",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q60072": {
+    "facts": {
+      "qid": "Q60072",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Sound of Music (film)",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q140363185": {
+    "facts": {
+      "qid": "Q140363185",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Call the Midwife: Sisters in Arms",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q1754117": {
+    "facts": {
+      "qid": "Q1754117",
+      "p31": [
+        "Q18325242"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41466"
+      ],
+      "convicted": false
+    },
+    "enwiki": "IIHF World Junior Championship",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q101142528": {
+    "facts": {
+      "qid": "Q101142528",
+      "p31": [
+        "Q18325242",
+        "Q114609228"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41466"
+      ],
+      "convicted": false
+    },
+    "enwiki": "2027 World Junior Ice Hockey Championships",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q1890261": {
+    "facts": {
+      "qid": "Q1890261",
+      "p31": [
+        "Q13406554",
+        "Q126701"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q14085739"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Sydney to Hobart Yacht Race",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q180098": {
+    "facts": {
+      "qid": "Q180098",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ben-Hur (1959 film)",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q1558616": {
+    "facts": {
+      "qid": "Q1558616",
+      "p31": [
+        "Q1445650",
+        "Q115449479"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Wren Day",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q1366863": {
+    "facts": {
+      "qid": "Q1366863",
+      "p31": [
+        "Q1445650",
+        "Q1197685",
+        "Q20900468",
+        "Q16540254"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Saint Stephen's Day",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q112114745": {
+    "facts": {
+      "qid": "Q112114745",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Holdovers",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q24797403": {
+    "facts": {
+      "qid": "Q24797403",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Wicked (2024 film)",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q27942936": {
+    "facts": {
+      "qid": "Q27942936",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Greatest Showman",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q208263": {
+    "facts": {
+      "qid": "Q208263",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Green Mile (film)",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q7423261": {
+    "facts": {
+      "qid": "Q7423261",
+      "p31": [
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Saraswat Co-operative Bank",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q156223": {
+    "facts": {
+      "qid": "Q156223",
+      "p31": [
+        "Q15809678"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pension",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q7660147": {
+    "facts": {
+      "qid": "Q7660147",
+      "p31": [
+        "Q17376093"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Sydney Sixers",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q35622": {
+    "facts": {
+      "qid": "Q35622",
+      "p31": [
+        "Q5398426",
+        "Q35769"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "WWE SmackDown",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q41053": {
+    "facts": {
+      "qid": "Q41053",
+      "p31": [
+        "Q7278",
+        "Q17149090",
+        "Q17127659",
+        "Q7049045",
+        "Q138796"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Hezbollah",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q43193": {
+    "facts": {
+      "qid": "Q43193",
+      "p31": [
+        "Q140424465"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Truck",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q3328467": {
+    "facts": {
+      "qid": "Q3328467",
+      "p31": [
+        "Q18608583"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41323"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Music City Bowl",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q173799": {
+    "facts": {
+      "qid": "Q173799",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Entertainment",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q75079023": {
+    "facts": {
+      "qid": "Q75079023",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Winter storm",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q16241295": {
+    "facts": {
+      "qid": "Q16241295",
+      "p31": [
+        "Q2406150",
+        "Q176006"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Credit card debt",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q183287": {
+    "facts": {
+      "qid": "Q183287",
+      "p31": [
+        "Q1788992",
+        "Q12737077"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Yakuza",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q17581": {
+    "facts": {
+      "qid": "Q17581",
+      "p31": [
+        "Q644371",
+        "Q1248784",
+        "Q94993988"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Sydney Airport",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q6980694": {
+    "facts": {
+      "qid": "Q6980694",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Natural gas prices",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q2096": {
+    "facts": {
+      "qid": "Q2096",
+      "p31": [
+        "Q21507383",
+        "Q515",
+        "Q55440238",
+        "Q1549591"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Edmonton",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q43361": {
+    "facts": {
+      "qid": "Q43361",
+      "p31": [
+        "Q7725634"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Harry Potter and the Philosopher's Stone",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q505922": {
+    "facts": {
+      "qid": "Q505922",
+      "p31": [
+        "Q4830453",
+        "Q6881511"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Electrolux",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q5172392": {
+    "facts": {
+      "qid": "Q5172392",
+      "p31": [
+        "Q327333"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Corporate Affairs Commission",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q3409199": {
+    "facts": {
+      "qid": "Q3409199",
+      "p31": [
+        "Q4164871",
+        "Q294414"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "President of the Democratic Republic of the Congo",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q83279": {
+    "facts": {
+      "qid": "Q83279",
+      "p31": [
+        "Q117467246"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "SpongeBob SquarePants",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q354059": {
+    "facts": {
+      "qid": "Q354059",
+      "p31": [
+        "Q476028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Adelaide United FC",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q334": {
+    "facts": {
+      "qid": "Q334",
+      "p31": [
+        "Q3624078",
+        "Q133442",
+        "Q112099",
+        "Q2264924",
+        "Q1549591",
+        "Q902814",
+        "Q6256",
+        "Q208511",
+        "Q108178728"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Singapore",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q289": {
+    "facts": {
+      "qid": "Q289",
+      "p31": [
+        "Q121132955"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Television",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q1893186": {
+    "facts": {
+      "qid": "Q1893186",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Eviction",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
+  },
+  "Q389735": {
+    "facts": {
+      "qid": "Q389735",
+      "p31": [
+        "Q11862829",
+        "Q112193867"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cardiovascular disease",
+    "checkedAt": "2026-12-27T11:12:43.538Z"
   }
 }
