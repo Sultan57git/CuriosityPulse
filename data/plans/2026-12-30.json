@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-30",
+  "createdAt": "2026-12-28T22:06:02.312Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:39",
+    "14:30",
+    "19:13",
+    "21:14"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-28:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 GLM-5.4, a new AI model from zai-org, is one of the most popular on Hugging Face right now.\n\nWhat it does: it writes text and chats.\n1,184 likes · 16,497 downloads in the last month · released Dec 1\nLicence: other. Check its terms before using it in a product.\n\nAlso trending:\n• Muse-Glimmer-1.5-30B from meta-models (2,237 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/zai-org/GLM-5.4",
+      "topics": [
+        "zai-org/glm-5.4"
+      ],
+      "comment": "Source: https://huggingface.co/zai-org/GLM-5.4",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-30-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-28:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 Muse-Glimmer-1.5-30B, a new open AI model from meta-models, is one of the most popular on Hugging Face right now.\n\nWhat it does: it understands images and text.\n2,273 likes · 90,848 downloads in the last month · released Dec 10\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nAlso on the radar:\n• GLM-5.4 from zai-org (1,133 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "topics": [
+        "meta-models/muse-glimmer-1.5-30b"
+      ],
+      "comment": "Source: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-30-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-28:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ smooth by fursonek got 10,008 stars on GitHub in its first week.\n\nWhat it is: A bar, home panel, Start and window switcher for Windows 11, written in Rust.\nWritten in Rust · Licence: GPL 3.0 · created Dec 24\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nMore today:\n• alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux… (7,516 stars)\n• bloodshot: A code-first film studio written in Blood (5,220 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/fursonek/smooth",
+      "topics": [
+        "fursonek/smooth"
+      ],
+      "comment": "Source: https://github.com/fursonek/smooth",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-30-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-28:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Quantum CatDV, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nQuantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-156442 · on CISA's list of actively exploited flaws since Dec 23.\n\nAlso on CISA's list this week:\n• Six Apart Movable Type (CVE-2026-125615)\n\nSource: the Quantum security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv",
+      "topics": [
+        "security alert: quantum catdv flaw under active attack (cve-2026-156442)"
+      ],
+      "comment": "Source: https://www.quantum.com/en/service-support/downloads-and-firmware/catdv\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-30-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-28:github:2",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ alma by yetone got 7,516 stars on GitHub in its first week.\n\nWhat it is: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.\nWritten in Go · Licence: MIT · created Dec 24\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso trending:\n• smooth: A bar, home panel, Start and window switcher for Windows 11, written i… (10,008 stars)\n• bloodshot: A code-first film studio written in Blood (5,220 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/yetone/alma",
+      "topics": [
+        "yetone/alma"
+      ],
+      "comment": "Source: https://github.com/yetone/alma",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-30-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-28:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Linux Kernel 7.3.11 is out (Dec 23).\n\nFrom the release notes: \"Summary of the changes and new features merged in the Linux kernel during the 7.3 development cycle\"\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nAlso on the radar:\n• Laravel 13.49.0 (Dec 22)\n\nSource: kernelnewbies.org (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://kernelnewbies.org/Linux_7.3",
+      "topics": [
+        "linux kernel 7.3.11 released"
+      ],
+      "comment": "Source: https://kernelnewbies.org/Linux_7.3",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2026-12-30-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
