@@ -1329,7 +1329,7 @@
       "convicted": false
     },
     "enwiki": "Clima",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   },
   "Q187436": {
     "facts": {
@@ -1341,7 +1341,7 @@
       "convicted": false
     },
     "enwiki": "Bribery",
-    "checkedAt": "2026-12-22T11:42:03.169Z"
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   },
   "Q39558": {
     "facts": {
@@ -3946,7 +3946,8 @@
     "facts": {
       "qid": "Q4071928",
       "p31": [
-        "Q130583773"
+        "Q130583773",
+        "Q108382343"
       ],
       "p106": [],
       "p360": [],
@@ -3954,7 +3955,7 @@
       "convicted": false
     },
     "enwiki": "Cyberattack",
-    "checkedAt": "2026-12-17T11:00:24.713Z"
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   },
   "Q241": {
     "facts": {
@@ -6150,7 +6151,7 @@
       "convicted": false
     },
     "enwiki": "Bank",
-    "checkedAt": "2026-12-20T10:12:41.096Z"
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   },
   "Q5887360": {
     "facts": {
@@ -6833,7 +6834,7 @@
       "convicted": false
     },
     "enwiki": "XXX: Return of Xander Cage",
-    "checkedAt": "2026-12-22T11:42:03.169Z"
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   },
   "Q284261": {
     "facts": {
@@ -7000,7 +7001,7 @@
       "convicted": false
     },
     "enwiki": "XNXX",
-    "checkedAt": "2026-12-22T11:42:03.169Z"
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   },
   "Q18129107": {
     "facts": {
@@ -11859,5 +11860,328 @@
     },
     "enwiki": "Cabinet reshuffle",
     "checkedAt": "2026-12-28T13:16:07.549Z"
+  },
+  "Q28179710": {
+    "facts": {
+      "qid": "Q28179710",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ratsasan",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q143123955": {
+    "facts": {
+      "qid": "Q143123955",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Reality (2026 film)",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q143198398": {
+    "facts": {
+      "qid": "Q143198398",
+      "p31": [
+        "Q645883",
+        "Q2380335"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2026 United States attack on Cuba",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q191721": {
+    "facts": {
+      "qid": "Q191721",
+      "p31": [
+        "Q646740",
+        "Q348120"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Bay of Pigs Invasion",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q228186": {
+    "facts": {
+      "qid": "Q228186",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lawrence of Arabia (film)",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q133273688": {
+    "facts": {
+      "qid": "Q133273688",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Primetime (film)",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q4941": {
+    "facts": {
+      "qid": "Q4941",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Skyfall",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q126390739": {
+    "facts": {
+      "qid": "Q126390739",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Hunger Games: Sunrise on the Reaping",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q5147885": {
+    "facts": {
+      "qid": "Q5147885",
+      "p31": [
+        "Q16334295"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Colombia Three",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q34812": {
+    "facts": {
+      "qid": "Q34812",
+      "p31": [
+        "Q1197685",
+        "Q205892"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "New Year",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q206021": {
+    "facts": {
+      "qid": "Q206021",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Flight",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q7981949": {
+    "facts": {
+      "qid": "Q7981949",
+      "p31": [
+        "Q3001412"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Welsh Grand National",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q808": {
+    "facts": {
+      "qid": "Q808",
+      "p31": [
+        "Q16521"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Virus",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q29261": {
+    "facts": {
+      "qid": "Q29261",
+      "p31": [
+        "Q15056993"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lockheed Martin F-35 Lightning II",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q275186": {
+    "facts": {
+      "qid": "Q275186",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Gang",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q117425241": {
+    "facts": {
+      "qid": "Q117425241",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Diplomat (American TV series)",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q11424": {
+    "facts": {
+      "qid": "Q11424",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Film",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q18754": {
+    "facts": {
+      "qid": "Q18754",
+      "p31": [
+        "Q5398426",
+        "Q35769"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "WWE Raw",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q2023724": {
+    "facts": {
+      "qid": "Q2023724",
+      "p31": [
+        "Q15275719",
+        "Q15229207"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Globe Soccer Awards",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q133315": {
+    "facts": {
+      "qid": "Q133315",
+      "p31": [
+        "Q515",
+        "Q13455645"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Limerick",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q11269": {
+    "facts": {
+      "qid": "Q11269",
+      "p31": [
+        "Q1445650",
+        "Q1238731"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "New Year's Eve",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q137722359": {
+    "facts": {
+      "qid": "Q137722359",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Elsinore (film)",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q1320916": {
+    "facts": {
+      "qid": "Q1320916",
+      "p31": [
+        "Q16917"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mount Elizabeth Hospital",
+    "checkedAt": "2026-12-29T12:41:25.979Z"
   }
 }
