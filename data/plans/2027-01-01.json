@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-01",
+  "createdAt": "2026-12-30T19:10:12.370Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:38",
+    "14:38",
+    "19:10",
+    "21:06"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-30:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 TinyASR, a new open AI model from TelegramMessenger, is one of the most popular on Hugging Face right now.\n\nWhat it does: it turns speech into text.\n2,866 likes · released Dec 17\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nMore today:\n• GLM-5.4 from zai-org (1,378 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "topics": [
+        "telegrammessenger/tinyasr"
+      ],
+      "comment": "Source: https://huggingface.co/TelegramMessenger/TinyASR",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-30:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 GLM-5.4, a new AI model from zai-org, is one of the most popular on Hugging Face right now.\n\nWhat it does: it writes text and chats.\n1,392 likes · 23,342 downloads in the last month · released Dec 1\nLicence: other. Check its terms before using it in a product.\n\nAlso trending:\n• TinyASR from TelegramMessenger (2,455 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/zai-org/GLM-5.4",
+      "topics": [
+        "zai-org/glm-5.4"
+      ],
+      "comment": "Source: https://huggingface.co/zai-org/GLM-5.4",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-30:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ smooth by fursonek got 12,732 stars on GitHub in its first week.\n\nWhat it is: A bar, home panel, Start and window switcher for Windows 11, written in Rust.\nWritten in Rust · Licence: GPL 3.0 · created Dec 24\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nAlso on the radar:\n• alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux… (8,195 stars)\n• bloodshot: A code-first film studio written in Blood (7,300 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/fursonek/smooth",
+      "topics": [
+        "fursonek/smooth"
+      ],
+      "comment": "Source: https://github.com/fursonek/smooth",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-30:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Validator Nu.Validator, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nValidator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker…\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-161211 · on CISA's list of actively exploited flaws since Dec 29.\n\nAlso on CISA's list this week:\n• pluginsGLPI GenericObject (CVE-2026-52728)\n• GLPI Project / Teclib GLPI (CVE-2020-15175)\n\nSource: the Validator security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://github.com/validator/validator/releases/tag/26.12.22",
+      "topics": [
+        "security alert: validator nu.validator flaw under active attack (cve-2026-161211)"
+      ],
+      "comment": "Source: https://github.com/validator/validator/releases/tag/26.12.22\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-30:hn",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 Top story among developers today: A 26-year-old glibc bug that gives you root without a password\n\nFrom wakefield.co: \"Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026.\"\n1,100+ points and 500+ comments on Hacker News.\n\nAlso trending:\n• Ask HN: Is requiring Full Disk Access for a coding test normal now? (350+ points)\n\nSource: wakefield.co (link in the first comment)\n\n#TechUpdateDaily #Tech #Programming",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "topics": [
+        "a 26-year-old glibc bug that gives you root without a password"
+      ],
+      "comment": "Source: https://wakefield.co/research/glibc-local-privilege-escalation\nMore: https://news.ycombinator.com/item?id=51109070",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-30:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New project: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model\n\nFrom kantiai.com: \"Neural text to speech for small chips. Type a sentence and hear Kanti Tiny say it in your browser: 254 KB, engine included, free under Apache-2.0. Then compare it with KittenTTS and eSpeak NG on the same sentence.\"\n200+ points and 80 comments on Hacker News (Show HN, where people share what they built).\n\nMore today:\n• Windows 3.1 ported to WebAssembly, no emulator or VM (200+ points)\n\nSource: kantiai.com (link in the first comment)\n\n#TechUpdateDaily #Tech #IndieDev",
+      "link": "https://kantiai.com/",
+      "topics": [
+        "kanti tts – 254kb cpu-only, open-source neural tts model"
+      ],
+      "comment": "Source: https://kantiai.com/\nMore: https://news.ycombinator.com/item?id=51104266",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-30:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Ruby 4.1.0 is out (Dec 25).\n\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nAlso trending:\n• Linux Kernel 7.3.11 (Dec 23)\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://github.com/ruby/ruby/releases/tag/v4.1.0",
+      "topics": [
+        "ruby 4.1.0 released"
+      ],
+      "comment": "Source: https://github.com/ruby/ruby/releases/tag/v4.1.0",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-01-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
