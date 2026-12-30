@@ -605,7 +605,7 @@
       "convicted": false
     },
     "enwiki": "1337x",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q866": {
     "facts": {
@@ -1421,7 +1421,7 @@
       "convicted": false
     },
     "enwiki": "Eyrewell Forest",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q11743331": {
     "facts": {
@@ -2268,7 +2268,7 @@
       "convicted": false
     },
     "enwiki": "TamilRockers",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q5260477": {
     "facts": {
@@ -2297,7 +2297,7 @@
       "convicted": false
     },
     "enwiki": "XXX (2002 film)",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q137189479": {
     "facts": {
@@ -2311,7 +2311,7 @@
       "convicted": false
     },
     "enwiki": "List of Tamil films of 2026",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q16148930": {
     "facts": {
@@ -2398,7 +2398,7 @@
       "convicted": false
     },
     "enwiki": "Werwulf",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q16049593": {
     "facts": {
@@ -2412,7 +2412,7 @@
       "convicted": false
     },
     "enwiki": ".xyz",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q130222666": {
     "facts": {
@@ -2852,7 +2852,7 @@
       "convicted": false
     },
     "enwiki": "New Zealand national rugby union team",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q11660": {
     "facts": {
@@ -6098,7 +6098,7 @@
       "convicted": false
     },
     "enwiki": "Spider-Man: Brand New Day",
-    "checkedAt": "2026-12-20T10:12:41.096Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q11317814": {
     "facts": {
@@ -6491,7 +6491,7 @@
       "convicted": false
     },
     "enwiki": "Fraud",
-    "checkedAt": "2026-12-21T11:55:32.471Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q16654806": {
     "facts": {
@@ -7424,7 +7424,7 @@
       "convicted": false
     },
     "enwiki": "XXX: State of the Union",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q2663608": {
     "facts": {
@@ -7567,7 +7567,7 @@
       "convicted": false
     },
     "enwiki": "2026 Metro Manila Film Festival",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q190588": {
     "facts": {
@@ -7614,7 +7614,7 @@
       "convicted": false
     },
     "enwiki": "PDC World Darts Championship",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q1679621": {
     "facts": {
@@ -7805,7 +7805,7 @@
       "convicted": false
     },
     "enwiki": "The Further Mis-Adventures of Cliff Booth",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q8146": {
     "facts": {
@@ -7836,7 +7836,7 @@
       "convicted": false
     },
     "enwiki": "Kyrgyzstan",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   },
   "Q632327": {
     "facts": {
@@ -12183,5 +12183,258 @@
     },
     "enwiki": "Mount Elizabeth Hospital",
     "checkedAt": "2026-12-29T12:41:25.979Z"
+  },
+  "Q1132765": {
+    "facts": {
+      "qid": "Q1132765",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mazzy Star",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q171669": {
+    "facts": {
+      "qid": "Q171669",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "One Flew Over the Cuckoo's Nest (film)",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q140647020": {
+    "facts": {
+      "qid": "Q140647020",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Onwards and Sideways",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q117255424": {
+    "facts": {
+      "qid": "Q117255424",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Small Things like These (film)",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q223139": {
+    "facts": {
+      "qid": "Q223139",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "North by Northwest",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q100026": {
+    "facts": {
+      "qid": "Q100026",
+      "p31": [
+        "Q15056993"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "General Dynamics F-16 Fighting Falcon",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q106910077": {
+    "facts": {
+      "qid": "Q106910077",
+      "p31": [
+        "Q270791",
+        "Q64728694"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Great British Railways",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q3076474": {
+    "facts": {
+      "qid": "Q3076474",
+      "p31": [
+        "Q35127"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Football365",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q188518": {
+    "facts": {
+      "qid": "Q188518",
+      "p31": [
+        "Q959962"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Horoscope",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q1368": {
+    "facts": {
+      "qid": "Q1368",
+      "p31": [
+        "Q931483",
+        "Q11105360"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Money",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q2861384": {
+    "facts": {
+      "qid": "Q2861384",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Tax return",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q115": {
+    "facts": {
+      "qid": "Q115",
+      "p31": [
+        "Q3624078",
+        "Q6256",
+        "Q123480"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ethiopia",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q214485": {
+    "facts": {
+      "qid": "Q214485",
+      "p31": [
+        "Q515",
+        "Q1549591"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kisumu",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q127933": {
+    "facts": {
+      "qid": "Q127933",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Fireworks",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q628716": {
+    "facts": {
+      "qid": "Q628716",
+      "p31": [
+        "Q216851",
+        "Q312461",
+        "Q15239622"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Scarborough Shoal",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q898712": {
+    "facts": {
+      "qid": "Q898712",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Aircraft hijacking",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q187916": {
+    "facts": {
+      "qid": "Q187916",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Horse racing",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q6973020": {
+    "facts": {
+      "qid": "Q6973020",
+      "p31": [
+        "Q4287745"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "NHG Health",
+    "checkedAt": "2026-12-30T11:56:50.676Z"
   }
 }

@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "drafts": [
     {
-      "id": "2026-12-29:reading",
-      "date": "2026-12-29",
+      "id": "2026-12-30:reading",
+      "date": "2026-12-30",
       "type": "reading",
-      "title": "📖 What the United States is reading on Wikipedia (28 Dec 2026)",
-      "text": "📖 What the United States is reading on Wikipedia (28 Dec 2026)\n\n1. 2026 United States attack on Cuba (about 110,000 views)\n2. Cuba (about 110,000 views)\n3. Marco Rubio (about 67,000 views)\n4. Miguel Díaz-Canel (about 66,000 views)\n5. Raúl Castro (about 46,000 views)\n\nRead more: https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
+      "title": "📖 What the United States is reading on Wikipedia (29 Dec 2026)",
+      "text": "📖 What the United States is reading on Wikipedia (29 Dec 2026)\n\n1. 2026 United States attack on Cuba (about 70,000 views)\n2. Cuba (about 69,000 views)\n3. Kendra Scott (about 57,000 views)\n4. Raúl Castro (about 47,000 views)\n5. Miguel Díaz-Canel (about 44,000 views)\n\nRead more: https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Wikipedia #Trending",
       "link": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
       "topics": [
         "Q143198398",
         "Q241",
-        "Q324546",
-        "Q1932603",
-        "Q46809"
+        "Q13560797",
+        "Q46809",
+        "Q1932603"
       ],
       "items": [
         {
           "title": "2026 United States attack on Cuba",
           "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-          "detail": "about 110,000 views",
-          "value": 110300,
+          "detail": "about 70,000 views",
+          "value": 70400,
           "qid": "Q143198398",
           "sport": false
         },
         {
           "title": "Cuba",
           "url": "https://en.wikipedia.org/wiki/Cuba",
-          "detail": "about 110,000 views",
-          "value": 107900,
+          "detail": "about 69,000 views",
+          "value": 68600,
           "qid": "Q241",
           "sport": false
         },
         {
-          "title": "Marco Rubio",
-          "url": "https://en.wikipedia.org/wiki/Marco_Rubio",
-          "detail": "about 67,000 views",
-          "value": 67300,
-          "qid": "Q324546",
-          "sport": false
-        },
-        {
-          "title": "Miguel Díaz-Canel",
-          "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
-          "detail": "about 66,000 views",
-          "value": 65700,
-          "qid": "Q1932603",
+          "title": "Kendra Scott",
+          "url": "https://en.wikipedia.org/wiki/Kendra_Scott",
+          "detail": "about 57,000 views",
+          "value": 57300,
+          "qid": "Q13560797",
           "sport": false
         },
         {
           "title": "Raúl Castro",
           "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Castro",
-          "detail": "about 46,000 views",
-          "value": 46300,
+          "detail": "about 47,000 views",
+          "value": 47100,
           "qid": "Q46809",
+          "sport": false
+        },
+        {
+          "title": "Miguel Díaz-Canel",
+          "url": "https://en.wikipedia.org/wiki/Miguel_D%C3%ADaz-Canel",
+          "detail": "about 44,000 views",
+          "value": 43700,
+          "qid": "Q1932603",
           "sport": false
         }
       ],
@@ -64,37 +64,45 @@
       ]
     },
     {
-      "id": "2026-12-29:searching",
-      "date": "2026-12-29",
+      "id": "2026-12-30:searching",
+      "date": "2026-12-30",
       "type": "searching",
-      "title": "🔎 What the United Kingdom searched on 29 Dec 2026",
-      "text": "🔎 What the United Kingdom searched on 29 Dec 2026\n\n1. Welsh Grand National (2000+ searches)\n2. Virus (100+ searches)\n3. Ibrahima Konaté (200+ searches)\n\nRead more: https://trends.google.com/trending?geo=GB\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
-      "link": "https://trends.google.com/trending?geo=GB",
+      "title": "🔎 What the United States searched on 30 Dec 2026",
+      "text": "🔎 What the United States searched on 30 Dec 2026\n\n1. Amy Robach (200+ searches)\n2. Kick (500+ searches)\n3. Dominique Wilkins (100+ searches)\n4. Anthony Hill Jr. (100+ searches)\n\nRead more: https://trends.google.com/trending?geo=US\n\nData source: Google Trends (trends.google.com)\n#TechUpdateDaily #GoogleTrends #Trending",
+      "link": "https://trends.google.com/trending?geo=US",
       "topics": [
-        "Q7981949",
-        "Q808",
-        "Q30301454"
+        "Q4395066",
+        "Q206864",
+        "Q311533",
+        "Q121330704"
       ],
       "items": [
         {
-          "title": "Welsh Grand National",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "2000+ searches",
-          "qid": "Q7981949",
-          "sport": false
-        },
-        {
-          "title": "Virus",
-          "url": "https://trends.google.com/trending?geo=GB",
-          "detail": "100+ searches",
-          "qid": "Q808",
-          "sport": false
-        },
-        {
-          "title": "Ibrahima Konaté",
-          "url": "https://trends.google.com/trending?geo=GB",
+          "title": "Amy Robach",
+          "url": "https://trends.google.com/trending?geo=US",
           "detail": "200+ searches",
-          "qid": "Q30301454",
+          "qid": "Q4395066",
+          "sport": false
+        },
+        {
+          "title": "Kick",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "500+ searches",
+          "qid": "Q206864",
+          "sport": false
+        },
+        {
+          "title": "Dominique Wilkins",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "100+ searches",
+          "qid": "Q311533",
+          "sport": true
+        },
+        {
+          "title": "Anthony Hill Jr.",
+          "url": "https://trends.google.com/trending?geo=US",
+          "detail": "100+ searches",
+          "qid": "Q121330704",
           "sport": true
         }
       ],
@@ -105,92 +113,93 @@
       ]
     },
     {
-      "id": "2026-12-29:sport",
-      "date": "2026-12-29",
+      "id": "2026-12-30:sport",
+      "date": "2026-12-30",
       "type": "sport",
       "title": "⚽ Trending in sports",
-      "text": "⚽ Trending in sports\n\n1. Trevor Lawrence (about 33,000 views)\n2. Jerry Jones (about 26,000 views)\n3. Steve Gleason (100+ searches)\n4. 2027 PDC World Darts Championship (about 45,000 views)\n5. Beau Greaves (about 44,000 views)\n\nRead more: https://en.wikipedia.org/wiki/Trevor_Lawrence\n\nData: Wikimedia (CC0) · Data source: Google Trends\n#TechUpdateDaily #Sports #Trending",
-      "link": "https://en.wikipedia.org/wiki/Trevor_Lawrence",
+      "text": "⚽ Trending in sports\n\n1. J. J. McCarthy (about 40,000 views)\n2. Jahmyr Gibbs (about 36,000 views)\n3. Draymond Green (about 35,000 views)\n4. 2027 PDC World Darts Championship (about 49,000 views)\n5. Beau Greaves (about 45,000 views)\n\nRead more: https://en.wikipedia.org/wiki/J._J._McCarthy\n\nData: Wikimedia (CC0)\n#TechUpdateDaily #Sports #Trending",
+      "link": "https://en.wikipedia.org/wiki/J._J._McCarthy",
       "topics": [
-        "Q42225228",
-        "Q1280022",
-        "Q7612664",
+        "Q108913383",
+        "Q100193610",
+        "Q2614593",
         "Q139379985",
         "Q69754002"
       ],
       "items": [
         {
-          "title": "Trevor Lawrence",
-          "url": "https://en.wikipedia.org/wiki/Trevor_Lawrence",
-          "detail": "about 33,000 views",
-          "value": 32600,
-          "qid": "Q42225228",
+          "title": "J. J. McCarthy",
+          "url": "https://en.wikipedia.org/wiki/J._J._McCarthy",
+          "detail": "about 40,000 views",
+          "value": 39600,
+          "qid": "Q108913383",
           "sport": true
         },
         {
-          "title": "Jerry Jones",
-          "url": "https://en.wikipedia.org/wiki/Jerry_Jones",
-          "detail": "about 26,000 views",
-          "value": 25900,
-          "qid": "Q1280022",
+          "title": "Jahmyr Gibbs",
+          "url": "https://en.wikipedia.org/wiki/Jahmyr_Gibbs",
+          "detail": "about 36,000 views",
+          "value": 36000,
+          "qid": "Q100193610",
           "sport": true
         },
         {
-          "title": "Steve Gleason",
-          "url": "https://trends.google.com/trending?geo=US",
-          "detail": "100+ searches",
-          "qid": "Q7612664",
+          "title": "Draymond Green",
+          "url": "https://en.wikipedia.org/wiki/Draymond_Green",
+          "detail": "about 35,000 views",
+          "value": 34900,
+          "qid": "Q2614593",
           "sport": true
         },
         {
           "title": "2027 PDC World Darts Championship",
           "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-          "detail": "about 45,000 views",
-          "value": 45000,
+          "detail": "about 49,000 views",
+          "value": 49400,
           "qid": "Q139379985",
           "sport": true
         },
         {
           "title": "Beau Greaves",
           "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
-          "detail": "about 44,000 views",
-          "value": 43600,
+          "detail": "about 45,000 views",
+          "value": 44500,
           "qid": "Q69754002",
           "sport": true
         }
       ],
-      "credit": "Data: Wikimedia (CC0) · Data source: Google Trends",
+      "credit": "Data: Wikimedia (CC0)",
       "tags": [
         "#Sports",
         "#Trending"
       ]
     },
     {
-      "id": "2026-12-29:research",
-      "date": "2026-12-29",
+      "id": "2026-12-30:research",
+      "date": "2026-12-30",
       "type": "research",
       "title": "🔬 New in science",
-      "text": "🔬 New in science\n\n1. RSIBench: Can AI Agents Improve Their Own Harnesses? (197 upvotes on Hugging Face Papers)\n2. Boltz-1: democratizing biomolecular interaction modeling (907 citations already)\n3. Difference-in-Differences with a Continuous Treatment (740 citations already)\n4. Reelvolve: Recursively Self-Evolving Code-Video Agents (submitted 2026-12-28)\n5. LexA: Scaling Language Model Adaptation Beyond GPU Memory (submitted 2026-12-28)\n\nRead more: https://arxiv.org/abs/2612.41450\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
-      "link": "https://arxiv.org/abs/2612.41450",
+      "text": "🔬 New in science\n\n1. When Agents Can Rewrite Model Weights (71 upvotes on Hugging Face Papers)\n2. Boltz-1: democratizing biomolecular interaction modeling (911 citations already)\n3. Difference-in-Differences with a Continuous Treatment (740 citations already)\n4. Bridging Perceptual and Analytic Dynamics via Function Alignment (submitted 2026-12-29)\n5. Grounding Video Understanding in 4D Motion Evidence (submitted 2026-12-29)\n\nRead more: https://arxiv.org/abs/2612.44245\n\nData: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv\n#TechUpdateDaily #Science #Research",
+      "link": "https://arxiv.org/abs/2612.44245",
       "topics": [
-        "rsibench: can ai agents improve their own harnesses?",
+        "when agents can rewrite model weights",
         "boltz-1: democratizing biomolecular interaction modeling",
         "difference-in-differences with a continuous treatment",
-        "reelvolve: recursively self-evolving code-video agents",
-        "lexa: scaling language model adaptation beyond gpu memory"
+        "bridging perceptual and analytic dynamics via function alignment",
+        "grounding video understanding in 4d motion evidence"
       ],
       "items": [
         {
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "url": "https://arxiv.org/abs/2612.41450",
-          "detail": "197 upvotes on Hugging Face Papers",
-          "value": 197
+          "title": "When Agents Can Rewrite Model Weights",
+          "url": "https://arxiv.org/abs/2612.44245",
+          "detail": "71 upvotes on Hugging Face Papers",
+          "value": 71
         },
         {
           "title": "Boltz-1: democratizing biomolecular interaction modeling",
           "url": "https://doi.org/10.1038/s41592-026-03389-z",
-          "detail": "907 citations already",
-          "value": 907
+          "detail": "911 citations already",
+          "value": 911
         },
         {
           "title": "Difference-in-Differences with a Continuous Treatment",
@@ -199,14 +208,14 @@
           "value": 740
         },
         {
-          "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-          "url": "https://arxiv.org/abs/2612.45391",
-          "detail": "submitted 2026-12-28"
+          "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+          "url": "https://arxiv.org/abs/2612.47187",
+          "detail": "submitted 2026-12-29"
         },
         {
-          "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-          "url": "https://arxiv.org/abs/2612.45385",
-          "detail": "submitted 2026-12-28"
+          "title": "Grounding Video Understanding in 4D Motion Evidence",
+          "url": "https://arxiv.org/abs/2612.47136",
+          "detail": "submitted 2026-12-29"
         }
       ],
       "credit": "Data: Hugging Face Papers · OpenAlex (CC0) · arXiv metadata (CC0), not endorsed by arXiv",
@@ -216,51 +225,51 @@
       ]
     },
     {
-      "id": "2026-12-29:ai",
-      "date": "2026-12-29",
+      "id": "2026-12-30:ai",
+      "date": "2026-12-30",
       "type": "ai",
       "title": "🤖 Trending in AI",
-      "text": "🤖 Trending in AI\n\n1. TelegramMessenger/TinyASR (1,401 likes)\n2. zai-org/GLM-5.4 (1,270 likes)\n3. RSIBench: Can AI Agents Improve Their Own Harnesses? (197 upvotes on Hugging Face Papers)\n4. One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (95 upvotes on Hugging Face Papers)\n5. AI app OpenEvals/local-llm-leaderboard (1,532 likes)\n\nRead more: https://huggingface.co/TelegramMessenger/TinyASR\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
+      "text": "🤖 Trending in AI\n\n1. TelegramMessenger/TinyASR (2,455 likes)\n2. zai-org/GLM-5.4 (1,378 likes)\n3. When Agents Can Rewrite Model Weights (71 upvotes on Hugging Face Papers)\n4. GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction (64 upvotes on Hugging Face Papers)\n5. AI app OpenEvals/local-llm-leaderboard (1,625 likes)\n\nRead more: https://huggingface.co/TelegramMessenger/TinyASR\n\nData: Hugging Face · Hugging Face Papers\n#TechUpdateDaily #Tech #AI #MachineLearning",
       "link": "https://huggingface.co/TelegramMessenger/TinyASR",
       "topics": [
         "telegrammessenger/tinyasr",
         "zai-org/glm-5.4",
-        "rsibench: can ai agents improve their own harnesses?",
-        "one native mllm to unify streaming spatial reasoning and reconstruction",
+        "when agents can rewrite model weights",
+        "gwm-elysium-v1: towards agent-driven world models for real-time omni streaming interaction",
         "ai app openevals/local-llm-leaderboard"
       ],
       "items": [
         {
           "title": "TelegramMessenger/TinyASR",
           "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-          "detail": "1,401 likes · 0 downloads",
-          "value": 1401,
-          "summary": "TinyASR is an AI model for turning speech into text, published by TelegramMessenger on Hugging Face, where 1,401 people have liked it."
+          "detail": "2,455 likes · 0 downloads",
+          "value": 2455,
+          "summary": "TinyASR is an AI model for turning speech into text, published by TelegramMessenger on Hugging Face, where 2,455 people have liked it."
         },
         {
           "title": "zai-org/GLM-5.4",
           "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "detail": "1,270 likes · 16,497 downloads",
-          "value": 1270,
-          "summary": "GLM-5.4 is an AI model for writing and chatting, published by zai-org on Hugging Face, where 1,270 people have liked it."
+          "detail": "1,378 likes · 19,682 downloads",
+          "value": 1378,
+          "summary": "GLM-5.4 is an AI model for writing and chatting, published by zai-org on Hugging Face, where 1,378 people have liked it."
         },
         {
-          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-          "url": "https://arxiv.org/abs/2612.41450",
-          "detail": "197 upvotes on Hugging Face Papers",
-          "value": 197
+          "title": "When Agents Can Rewrite Model Weights",
+          "url": "https://arxiv.org/abs/2612.44245",
+          "detail": "71 upvotes on Hugging Face Papers",
+          "value": 71
         },
         {
-          "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-          "url": "https://arxiv.org/abs/2612.41456",
-          "detail": "95 upvotes on Hugging Face Papers",
-          "value": 95
+          "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+          "url": "https://arxiv.org/abs/2612.45408",
+          "detail": "64 upvotes on Hugging Face Papers",
+          "value": 64
         },
         {
           "title": "AI app OpenEvals/local-llm-leaderboard",
           "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-          "detail": "1,532 likes",
-          "value": 1415
+          "detail": "1,625 likes",
+          "value": 1049
         }
       ],
       "credit": "Data: Hugging Face · Hugging Face Papers",
@@ -271,28 +280,28 @@
       ]
     },
     {
-      "id": "2026-12-29:github",
-      "date": "2026-12-29",
+      "id": "2026-12-30:github",
+      "date": "2026-12-30",
       "type": "github",
       "title": "⭐ Rising on GitHub this week",
-      "text": "⭐ Rising on GitHub this week\n\n1. fursonek/smooth (11,474 stars)\n2. yetone/alma (7,947 stars)\n3. anomalyco/bloodshot (6,445 stars)\n4. context-dot-dev/blood-browser (4,630 stars)\n5. LiteLoaderCC/LiteloaderCC (2,916 stars)\n\nRead more: https://github.com/fursonek/smooth\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
+      "text": "⭐ Rising on GitHub this week\n\n1. fursonek/smooth (12,732 stars)\n2. yetone/alma (8,195 stars)\n3. anomalyco/bloodshot (7,300 stars)\n4. context-dot-dev/blood-browser (5,214 stars)\n5. zhinea/tinydroid (3,108 stars)\n\nRead more: https://github.com/fursonek/smooth\n\nData: GitHub\n#TechUpdateDaily #Tech #GitHub #OpenSource",
       "link": "https://github.com/fursonek/smooth",
       "topics": [
         "fursonek/smooth",
         "yetone/alma",
         "anomalyco/bloodshot",
         "context-dot-dev/blood-browser",
-        "liteloadercc/liteloadercc"
+        "zhinea/tinydroid"
       ],
       "items": [
         {
           "title": "fursonek/smooth",
           "url": "https://github.com/fursonek/smooth",
-          "detail": "11,474 stars · A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-          "value": 11474,
+          "detail": "12,732 stars · A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "value": 12732,
           "summary": "smooth: A bar, home panel, Start and window switcher for Windows 11, written in Rust.",
           "facts": {
-            "stars": "11474",
+            "stars": "12732",
             "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
             "language": "Rust",
             "license": "GPL-3.0",
@@ -303,11 +312,11 @@
         {
           "title": "yetone/alma",
           "url": "https://github.com/yetone/alma",
-          "detail": "7,947 stars · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-          "value": 7947,
+          "detail": "8,195 stars · AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "value": 8195,
           "summary": "alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android.",
           "facts": {
-            "stars": "7947",
+            "stars": "8195",
             "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
             "language": "Go",
             "license": "MIT",
@@ -318,11 +327,11 @@
         {
           "title": "anomalyco/bloodshot",
           "url": "https://github.com/anomalyco/bloodshot",
-          "detail": "6,445 stars · A code-first film studio written in Blood",
-          "value": 6445,
+          "detail": "7,300 stars · A code-first film studio written in Blood",
+          "value": 7300,
           "summary": "bloodshot: A code-first film studio written in Blood.",
           "facts": {
-            "stars": "6445",
+            "stars": "7300",
             "description": "A code-first film studio written in Blood",
             "language": "C",
             "license": "MIT",
@@ -333,11 +342,11 @@
         {
           "title": "context-dot-dev/blood-browser",
           "url": "https://github.com/context-dot-dev/blood-browser",
-          "detail": "4,630 stars · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer",
-          "value": 4630,
+          "detail": "5,214 stars · A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer",
+          "value": 5214,
           "summary": "blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file.",
           "facts": {
-            "stars": "4630",
+            "stars": "5214",
             "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
             "language": "JavaScript",
             "license": "MIT",
@@ -346,18 +355,18 @@
           }
         },
         {
-          "title": "LiteLoaderCC/LiteloaderCC",
-          "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-          "detail": "2,916 stars · 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-          "value": 2916,
-          "summary": "LiteloaderCC: 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯.",
+          "title": "zhinea/tinydroid",
+          "url": "https://github.com/zhinea/tinydroid",
+          "detail": "3,108 stars · An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual m",
+          "value": 3108,
+          "summary": "tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
           "facts": {
-            "stars": "2916",
-            "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-            "language": "JavaScript",
+            "stars": "3108",
+            "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+            "language": "C",
             "license": "",
-            "created": "2026-12-23T04:35:10Z",
-            "topics": "anthropic,anthropic-claude,claude,claude-code,network,network-analysis,network-security,reverse-enginnering"
+            "created": "2026-12-28T04:20:34Z",
+            "topics": "adb,android,android-emulator,arm64,emulator,jit,lightweight,low-memory,rust,webassembly"
           }
         }
       ],
@@ -369,55 +378,55 @@
       ]
     },
     {
-      "id": "2026-12-29:launches",
-      "date": "2026-12-29",
+      "id": "2026-12-30:launches",
+      "date": "2026-12-30",
       "type": "launches",
       "title": "🚀 New tech launches",
-      "text": "🚀 New tech launches\n\n1. Step Code\n2. TinyASR by Telegram\n3. Roque\n4. Stem Fission, a new music source separation model (130 points on Show HN)\n5. gpucc – An experimental fully GPU-based C compiler (79 points on Show HN)\n\nRead more: https://www.producthunt.com/products/step-3-5-flash\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
-      "link": "https://www.producthunt.com/products/step-3-5-flash",
+      "text": "🚀 New tech launches\n\n1. Magic Middle Click\n2. AI USB Hub\n3. Tesser\n4. Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model (232 points on Show HN)\n5. Windows 3.1 ported to WebAssembly, no emulator or VM (202 points on Show HN)\n\nRead more: https://www.producthunt.com/products/magic-middle-click\n\nData: Product Hunt · Hacker News\n#TechUpdateDaily #Tech #ProductHunt #Startups",
+      "link": "https://www.producthunt.com/products/magic-middle-click",
       "topics": [
-        "step code",
-        "tinyasr by telegram",
-        "roque",
-        "stem fission, a new music source separation model",
-        "gpucc – an experimental fully gpu-based c compiler"
+        "magic middle click",
+        "ai usb hub",
+        "tesser",
+        "kanti tts – 254kb cpu-only, open-source neural tts model",
+        "windows 3.1 ported to webassembly, no emulator or vm"
       ],
       "items": [
         {
-          "title": "Step Code",
-          "url": "https://www.producthunt.com/products/step-3-5-flash",
-          "summary": "Step Code: StepFun’s coding agent for long-running tasks."
+          "title": "Magic Middle Click",
+          "url": "https://www.producthunt.com/products/magic-middle-click",
+          "summary": "Magic Middle Click: Middle click for the Apple Magic Mouse."
         },
         {
-          "title": "TinyASR by Telegram",
-          "url": "https://www.producthunt.com/products/telegram-messenger",
-          "summary": "TinyASR by Telegram: Offline speech to text in 75 languages, about 35 MB a model."
+          "title": "AI USB Hub",
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "summary": "AI USB Hub: Let your AI agent reboot one USB device at a time."
         },
         {
-          "title": "Roque",
-          "url": "https://www.producthunt.com/products/roque",
-          "summary": "Roque: One workspace and shared memory for all your AI agents."
+          "title": "Tesser",
+          "url": "https://www.producthunt.com/products/tesser-2",
+          "summary": "Tesser: A cloud machine for every coding agent and worktree."
         },
         {
-          "title": "Stem Fission, a new music source separation model",
-          "url": "https://news.ycombinator.com/item?id=51094636",
-          "detail": "130 points on Show HN",
-          "value": 130,
+          "title": "Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+          "url": "https://news.ycombinator.com/item?id=51104266",
+          "detail": "232 points on Show HN",
+          "value": 232,
           "facts": {
-            "origin": "https://github.com/facebookresearch/stem-fission",
-            "points": "130",
-            "comments": "34"
+            "origin": "https://kantiai.com/",
+            "points": "232",
+            "comments": "80"
           }
         },
         {
-          "title": "gpucc – An experimental fully GPU-based C compiler",
-          "url": "https://news.ycombinator.com/item?id=51079151",
-          "detail": "79 points on Show HN",
-          "value": 79,
+          "title": "Windows 3.1 ported to WebAssembly, no emulator or VM",
+          "url": "https://news.ycombinator.com/item?id=51104864",
+          "detail": "202 points on Show HN",
+          "value": 202,
           "facts": {
-            "origin": "https://github.com/kklemon/gpucc",
-            "points": "79",
-            "comments": "33"
+            "origin": "https://john-leitch.github.io/win31.html",
+            "points": "202",
+            "comments": "94"
           }
         }
       ],
@@ -429,64 +438,64 @@
       ]
     },
     {
-      "id": "2026-12-29:hn",
-      "date": "2026-12-29",
+      "id": "2026-12-30:hn",
+      "date": "2026-12-30",
       "type": "hn",
       "title": "🔥 What the tech world is talking about",
-      "text": "🔥 What the tech world is talking about\n\n1. Sony updates PlayStation privacy policy with AI rules users can't opt out of (125 points)\n2. Those times the US military tried to shoot down the planet Venus (72 points)\n3. Removing a fraud prevention test from Claude (795 points)\n4. Linux man-pages are no longer maintained due to lack of funding (86 points)\n5. Why you can't just run a newer OS on your phone (or: Device trees considered harmful) (55 points)\n\nRead more: https://news.ycombinator.com/item?id=51102198\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
-      "link": "https://news.ycombinator.com/item?id=51102198",
+      "text": "🔥 What the tech world is talking about\n\n1. Ask HN: Is requiring Full Disk Access for a coding test normal now? (369 points)\n2. Show HN: Websites that closed for the holidays for security reasons (56 points)\n3. A 26-year-old glibc bug that gives you root without a password (1,174 points)\n4. glibc local privilege escalation bug (36 points)\n5. Why is everyone excited to be unemployed? (84 points)\n\nRead more: https://news.ycombinator.com/item?id=51090202\n\nData: Hacker News · Lobsters\n#TechUpdateDaily #Tech #HackerNews #TechNews",
+      "link": "https://news.ycombinator.com/item?id=51090202",
       "topics": [
-        "sony updates playstation privacy policy with ai rules users can't opt out of",
-        "those times the us military tried to shoot down the planet venus",
-        "removing a fraud prevention test from claude",
-        "linux man-pages are no longer maintained due to lack of funding",
-        "why you can't just run a newer os on your phone (or: device trees considered harmful)"
+        "ask hn: is requiring full disk access for a coding test normal now?",
+        "show hn: websites that closed for the holidays for security reasons",
+        "a 26-year-old glibc bug that gives you root without a password",
+        "glibc local privilege escalation bug",
+        "why is everyone excited to be unemployed?"
       ],
       "items": [
         {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "url": "https://news.ycombinator.com/item?id=51102198",
-          "detail": "125 points",
-          "value": 125,
+          "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+          "url": "https://news.ycombinator.com/item?id=51090202",
+          "detail": "369 points",
+          "value": 369,
           "facts": {
-            "origin": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-            "points": "125",
-            "comments": "68"
+            "origin": "",
+            "points": "369",
+            "comments": "253"
           }
         },
         {
-          "title": "Those times the US military tried to shoot down the planet Venus",
-          "url": "https://news.ycombinator.com/item?id=51101836",
-          "detail": "72 points",
-          "value": 72,
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "url": "https://news.ycombinator.com/item?id=51117176",
+          "detail": "56 points",
+          "value": 56,
           "facts": {
-            "origin": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-            "points": "72",
-            "comments": "10"
+            "origin": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+            "points": "56",
+            "comments": "23"
           }
         },
         {
-          "title": "Removing a fraud prevention test from Claude",
-          "url": "https://news.ycombinator.com/item?id=51097445",
-          "detail": "795 points",
-          "value": 795,
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://news.ycombinator.com/item?id=51109070",
+          "detail": "1,174 points",
+          "value": 1174,
           "facts": {
-            "origin": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-            "points": "795",
-            "comments": "578"
+            "origin": "https://wakefield.co/research/glibc-local-privilege-escalation",
+            "points": "1174",
+            "comments": "500"
           }
         },
         {
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
-          "detail": "86 points · linux",
-          "value": 86
+          "title": "glibc local privilege escalation bug",
+          "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
+          "detail": "36 points · linux, security",
+          "value": 36
         },
         {
-          "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
-          "url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone",
-          "detail": "55 points · hardware, osdev",
-          "value": 55
+          "title": "Why is everyone excited to be unemployed?",
+          "url": "https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed",
+          "detail": "84 points · programming",
+          "value": 84
         }
       ],
       "credit": "Data: Hacker News · Lobsters",
@@ -497,56 +506,56 @@
       ]
     },
     {
-      "id": "2026-12-29:security",
-      "date": "2026-12-29",
+      "id": "2026-12-30:security",
+      "date": "2026-12-30",
       "type": "security",
       "title": "🔐 Security alert: update now",
-      "text": "🔐 Security alert: update now\n\n1. Security alert: SonicWall SMA1000 Appliances flaw under active attack (CVE-2026-152654) (added 28 Dec 2026)\n2. Security alert: Six Apart Movable Type flaw under active attack (CVE-2026-139968) (added 28 Dec 2026)\n3. Security alert: Rocket Software Rocket Terminal Emulator flaw under active attack (CVE-2026-155261) (added 28 Dec 2026)\n\nRead more: https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
-      "link": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+      "text": "🔐 Security alert: update now\n\n1. Security alert: Validator Nu.Validator flaw under active attack (CVE-2026-161211) (added 29 Dec 2026)\n2. Security alert: pluginsGLPI GenericObject flaw under active attack (CVE-2026-52728) (added 29 Dec 2026)\n3. Security alert: GLPI Project / Teclib GLPI flaw under active attack (CVE-2020-15175) (added 29 Dec 2026)\n\nRead more: https://github.com/validator/validator/releases/tag/26.12.22\n\nData: CISA Known Exploited Vulnerabilities (CC0)\n#TechUpdateDaily #Tech #CyberSecurity #InfoSec",
+      "link": "https://github.com/validator/validator/releases/tag/26.12.22",
       "topics": [
-        "security alert: sonicwall sma1000 appliances flaw under active attack (cve-2026-152654)",
-        "security alert: six apart movable type flaw under active attack (cve-2026-139968)",
-        "security alert: rocket software rocket terminal emulator flaw under active attack (cve-2026-155261)"
+        "security alert: validator nu.validator flaw under active attack (cve-2026-161211)",
+        "security alert: pluginsglpi genericobject flaw under active attack (cve-2026-52728)",
+        "security alert: glpi project / teclib glpi flaw under active attack (cve-2020-15175)"
       ],
       "items": [
         {
-          "title": "Security alert: SonicWall SMA1000 Appliances flaw under active attack (CVE-2026-152654)",
-          "url": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+          "title": "Security alert: Validator Nu.Validator flaw under active attack (CVE-2026-161211)",
+          "url": "https://github.com/validator/validator/releases/tag/26.12.22",
           "facts": {
-            "product": "SonicWall SMA1000 Appliances",
-            "cve": "CVE-2026-152654",
-            "added": "2026-12-28",
+            "product": "Validator Nu.Validator",
+            "cve": "CVE-2026-161211",
+            "added": "2026-12-29",
             "ransomware": "no",
-            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654"
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211"
           },
-          "detail": "added 28 Dec 2026",
-          "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+          "detail": "added 29 Dec 2026",
+          "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
-          "title": "Security alert: Six Apart Movable Type flaw under active attack (CVE-2026-139968)",
-          "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+          "title": "Security alert: pluginsGLPI GenericObject flaw under active attack (CVE-2026-52728)",
+          "url": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5",
           "facts": {
-            "product": "Six Apart Movable Type",
-            "cve": "CVE-2026-139968",
-            "added": "2026-12-28",
+            "product": "pluginsGLPI GenericObject",
+            "cve": "CVE-2026-52728",
+            "added": "2026-12-29",
             "ransomware": "no",
-            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968"
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728"
           },
-          "detail": "added 28 Dec 2026",
-          "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+          "detail": "added 29 Dec 2026",
+          "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         },
         {
-          "title": "Security alert: Rocket Software Rocket Terminal Emulator flaw under active attack (CVE-2026-155261)",
-          "url": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+          "title": "Security alert: GLPI Project / Teclib GLPI flaw under active attack (CVE-2020-15175)",
+          "url": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp",
           "facts": {
-            "product": "Rocket Software Rocket Terminal Emulator",
-            "cve": "CVE-2026-155261",
-            "added": "2026-12-28",
+            "product": "GLPI Project / Teclib GLPI",
+            "cve": "CVE-2020-15175",
+            "added": "2026-12-29",
             "ransomware": "no",
-            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261"
+            "cisa": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175"
           },
-          "detail": "added 28 Dec 2026",
-          "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+          "detail": "added 29 Dec 2026",
+          "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. What to do: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
         }
       ],
       "credit": "Data: CISA Known Exploited Vulnerabilities (CC0)",
@@ -557,11 +566,11 @@
       ]
     },
     {
-      "id": "2026-12-29:packages",
-      "date": "2026-12-29",
+      "id": "2026-12-30:packages",
+      "date": "2026-12-30",
       "type": "packages",
       "title": "📦 Fastest-growing developer tools",
-      "text": "📦 Fastest-growing developer tools\n\n1. three (+16% downloads this week)\n2. astro (+8% downloads this week)\n3. uv (+25% vs a usual week)\n4. mcp (+9% vs a usual week)\n\nRead more: https://www.npmjs.com/package/three\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
+      "text": "📦 Fastest-growing developer tools\n\n1. three (+11% downloads this week)\n2. astro (+2% downloads this week)\n3. uv (+24% vs a usual week)\n4. mcp (+7% vs a usual week)\n\nRead more: https://www.npmjs.com/package/three\n\nData: npm · pypistats.org\n#TechUpdateDaily #Tech #JavaScript #Python",
       "link": "https://www.npmjs.com/package/three",
       "topics": [
         "three",
@@ -573,26 +582,26 @@
         {
           "title": "three",
           "url": "https://www.npmjs.com/package/three",
-          "detail": "+16% downloads this week",
-          "value": 0.15692239116662332
+          "detail": "+11% downloads this week",
+          "value": 0.10876912872771838
         },
         {
           "title": "astro",
           "url": "https://www.npmjs.com/package/astro",
-          "detail": "+8% downloads this week",
-          "value": 0.08081643293439522
+          "detail": "+2% downloads this week",
+          "value": 0.019553841878971134
         },
         {
           "title": "uv",
           "url": "https://pypi.org/project/uv/",
-          "detail": "+25% vs a usual week",
-          "value": 0.24941644715098787
+          "detail": "+24% vs a usual week",
+          "value": 0.23782594412260383
         },
         {
           "title": "mcp",
           "url": "https://pypi.org/project/mcp/",
-          "detail": "+9% vs a usual week",
-          "value": 0.08925874526773314
+          "detail": "+7% vs a usual week",
+          "value": 0.07050053746120488
         }
       ],
       "credit": "Data: npm · pypistats.org",
@@ -603,8 +612,8 @@
       ]
     },
     {
-      "id": "2026-12-29:news",
-      "date": "2026-12-29",
+      "id": "2026-12-30:news",
+      "date": "2026-12-30",
       "type": "news",
       "title": "📰 In the news",
       "text": "📰 In the news\n\n1. The United States launches airstrikes against targets in Havana, Cuba.\n2. Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council.\n3. Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot.\n\nRead more: https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba\n\nData: Wikipedia, In the news (CC BY-SA)\n#TechUpdateDaily #News",
@@ -635,46 +644,46 @@
       ]
     },
     {
-      "id": "2026-12-29:tv",
-      "date": "2026-12-29",
+      "id": "2026-12-30:tv",
+      "date": "2026-12-30",
       "type": "tv",
       "title": "📺 New on TV and streaming",
-      "text": "📺 New on TV and streaming\n\n1. Expedition Unknown: season 18 premiere on Discovery (2026-12-30)\n2. Wife Swap: The Real Housewives Edition: season 2 premiere on Bravo (2026-12-30)\n3. Days of Our Lives: new episode on Peacock (2026-12-30)\n4. The Young and the Restless: new episode on CBS (2026-12-30)\n\nRead more: https://www.tvmaze.com/shows/612/expedition-unknown\n\nData: TVmaze (CC BY-SA)\n#TechUpdateDaily #TV #Streaming",
-      "link": "https://www.tvmaze.com/shows/612/expedition-unknown",
+      "text": "📺 New on TV and streaming\n\n1. Dick Clark's New Year's Rockin' Eve with Ryan Seacrest: season 2026 premiere on ABC (2026-12-31)\n2. Abilene: series premiere on Great American Pure Flix (2026-12-31)\n3. New Year's Eve Live with Anderson Cooper and Andy Cohen: season 2026 premiere on CNN (2026-12-31)\n4. New Year's Eve Live: Nashville's Big Bash: season 2026 premiere on CBS (2026-12-31)\n\nRead more: https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest\n\nData: TVmaze (CC BY-SA)\n#TechUpdateDaily #TV #Streaming",
+      "link": "https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest",
       "topics": [
-        "expedition unknown: season 18 premiere on discovery",
-        "wife swap: the real housewives edition: season 2 premiere on bravo",
-        "days of our lives: new episode on peacock",
-        "the young and the restless: new episode on cbs"
+        "dick clark's new year's rockin' eve with ryan seacrest: season 2026 premiere on abc",
+        "abilene: series premiere on great american pure flix",
+        "new year's eve live with anderson cooper and andy cohen: season 2026 premiere on cnn",
+        "new year's eve live: nashville's big bash: season 2026 premiere on cbs"
       ],
       "items": [
         {
-          "title": "Expedition Unknown: season 18 premiere on Discovery",
-          "url": "https://www.tvmaze.com/shows/612/expedition-unknown",
-          "detail": "2026-12-30 · Adventure, Mystery",
-          "value": 99,
-          "summary": "In the hit series Expedition Unknown, Travel Channel's witty explorer Josh Gates seeks answers to some of the world's most captivating unsolved stories and legends. Gates is on a mission to find the truth behind each iconic legend, digging through years of historical evidence, facts and myths. Leaving no stone unturned, his adventures take him around the globe as he immerses himself in the core locales linked to each tale. From excavating ruins in search of the real Robin Hood to sailing the high seas investigating Christopher Columbus and exploring Nepal's \"sky caves\" for Shangri La, Gates' archaeological background and ubiquitous sense of humor generate a new take on age-old stories."
-        },
-        {
-          "title": "Wife Swap: The Real Housewives Edition: season 2 premiere on Bravo",
-          "url": "https://www.tvmaze.com/shows/87186/wife-swap-the-real-housewives-edition",
-          "detail": "2026-12-30",
+          "title": "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest: season 2026 premiere on ABC",
+          "url": "https://www.tvmaze.com/shows/10026/dick-clarks-new-years-rockin-eve-with-ryan-seacrest",
+          "detail": "2026-12-31",
           "value": 94,
-          "summary": "Based on the hit global format, each standalone episode follows a different Real Housewife and real wife as they navigate swapping their everyday comforts and luxuries to fully immerse themselves in a vastly different familial experience. Through unexpected conflicts, eye-opening moments and emotional breakthroughs, the journey challenges everything they thought they knew about themselves and the world around them. Through this process, the Real Housewives will question if they can appreciate the lives they left behind and conversely, the real wives will question whether the aspirational lives showcased on reality TV are truly as glamorous as they appear."
+          "summary": "Dick Clark's New Year's Rockin' Eve with Ryan Seacrest is an annual television special that airs every New Year's Eve on ABC. The special broadcasts from New York City's Times Square, and prominently features coverage of its annual ball drop event, along with live and pre-recorded musical performances by popular musicians from Times Square and Hollywood, respectively. Its creator and namesake was the entertainer Dick Clark, who conceived New Year's Rockin' Eve as a younger-skewing competitor to Guy Lombardo's popular and long-running New Year's Eve big band broadcasts on CBS. The first two editions, which were hosted by Three Dog Night and George Carlin, respectively, and featured Dick Clark assuming the role of Times Square reporter, were broadcast by NBC for 1973 and 1974, respectively. In 1974-75, the program moved to its current home of ABC, and Clark assumed the role of host.Following the death of Guy Lombardo and the decline of the Royal Canadians' special, New Year's Rockin' Eve grew in popularity, and became ingrained in pop culture—even prompting Clark himself to make appearances on other programs in parody of his role. To this day, New Year's Rockin' Eve has remained the highest-rated New Year's Eve special broadcast by the United States' major television networks; its 2012 edition peaked at 22.6 million home viewers—not including viewers watching from public locations which are not measured by Nielsen."
         },
         {
-          "title": "Days of Our Lives: new episode on Peacock",
-          "url": "https://www.tvmaze.com/shows/812/days-of-our-lives",
-          "detail": "2026-12-30 · Drama, Family",
-          "value": 98,
-          "summary": "Days of our Lives is set in the fictitious Midwestern town of Salem. The core families are the Bradys, the Hortons and the DiMeras, and the multi-layered storylines involve elements of romance, adventure, mystery, comedy and drama.Beginning on September 12, 2022, DAYS became exclusive to streaming on Peacock."
+          "title": "Abilene: series premiere on Great American Pure Flix",
+          "url": "https://www.tvmaze.com/shows/96757/abilene",
+          "detail": "2026-12-31 · Drama",
+          "value": 94,
+          "summary": "Abilene follows Abby Morgan, a young woman looking to start over who finds herself stranded in the quiet, weathered town of Fair Haven, Ohio. What begins as a temporary stop becomes something more when Abby is offered work — and a place to stay — at a family-owned cider mill. As Abby forms unexpected bonds with the Wagner family — each navigating their own lives — she is confronted by realities of her talent and past. Through music, hard work, and the quiet grace of a community that believes in second chances, Abby begins a journey worth exploring."
         },
         {
-          "title": "The Young and the Restless: new episode on CBS",
-          "url": "https://www.tvmaze.com/shows/4344/the-young-and-the-restless",
-          "detail": "2026-12-30 · Drama, Family",
-          "value": 97,
-          "summary": "The Young and the Restless revolves around the rivalries, romances, hopes and fears of the residents of the fictional Midwestern metropolis, Genoa City. The lives and loves of a wide variety of characters mingle through the generations, dominated by the Newman, Abbott, Chancellor, Baldwin and Winters families. ­ When The Young and the Restless premiered in 1973, it revolutionized the daytime drama. It continues to set the standard with strong characters, socially conscious storylines, romance and sensuality."
+          "title": "New Year's Eve Live with Anderson Cooper and Andy Cohen: season 2026 premiere on CNN",
+          "url": "https://www.tvmaze.com/shows/11017/new-years-eve-live-with-anderson-cooper-and-andy-cohen",
+          "detail": "2026-12-31",
+          "value": 92,
+          "summary": "New Year's Eve Live with Anderson Cooper and Andy Cohen is an annual program broadcast on CNN. It originates live from Times Square in New York City. It covers the traditional ball drop live, but also reports on other New Year's Eve celebrations across the country and around the world. It is a competing program to similar shows such as New Year's Rockin' Eve, All American New Year and New Year's Eve with Carson Daly in the United States. Overseas, the program is simulcast on CNN International and available around the world. The program has drawn controversy and attention, largely with respect to Kathy Griffin's antics, comments, and double entendres."
+        },
+        {
+          "title": "New Year's Eve Live: Nashville's Big Bash: season 2026 premiere on CBS",
+          "url": "https://www.tvmaze.com/shows/63875/new-years-eve-live-nashvilles-big-bash",
+          "detail": "2026-12-31 · Music",
+          "value": 87,
+          "summary": "Originating from downtown Nashville across multiple locations, the star-studded special will be packed with high-energy performances celebrating the excitement and anticipation of a new year.Music City has built an outstanding reputation for throwing the most musical New Year's celebration and country's biggest party. The five-hour celebration features nearly 50 performances from locations across the city, including the mainstage in Nashville's Bicentennial Capitol Mall State Park. The broadcast will cross multiple time zones, with the traditional countdown at midnight ET, culminating with the renowned Nashville Music Note Drop and fireworks at midnight CT."
         }
       ],
       "credit": "Data: TVmaze (CC BY-SA)",
@@ -684,35 +693,35 @@
       ]
     },
     {
-      "id": "2026-12-29:space",
-      "date": "2026-12-29",
+      "id": "2026-12-30:space",
+      "date": "2026-12-30",
       "type": "space",
       "title": "🛰️ Space this week",
-      "text": "🛰️ Space this week\n\n1. The Rings and Moons of Uranus (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 YP2 passes Earth (1.1 times the Moon's distance)\n3. Falcon 9 Block 5: USSF-494 (30 Dec 2026 01:28 UTC)\n4. New planet HD 120056 b (Astrometry)\n5. Six radar satellites join Italy’s IRIDE (published 2026-12-28)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "text": "🛰️ Space this week\n\n1. Geminids Above the Road to a New Year (NASA Astronomy Picture of the Day)\n2. Asteroid 2026 YA3 passes Earth (1.8 times the Moon's distance)\n3. Falcon 9 Block 5: USSF-494 (4 Jan 2027 00:11 UTC)\n4. New planet HD 120056 b (Astrometry)\n5. Six radar satellites join Italy’s IRIDE (published 2026-12-28)\n\nRead more: https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/\n\nData: NASA · NASA/JPL · The Space Devs (Launch Library 2) · NASA Exoplanet Archive (Caltech/IPAC) · European Space Agency\n#TechUpdateDaily #Space #Astronomy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
       "topics": [
-        "the rings and moons of uranus",
-        "asteroid 2026 yp2 passes earth",
+        "geminids above the road to a new year",
+        "asteroid 2026 ya3 passes earth",
         "falcon 9 block 5: ussf-494",
         "new planet hd 120056 b",
         "six radar satellites join italy’s iride"
       ],
       "items": [
         {
-          "title": "The Rings and Moons of Uranus",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "title": "Geminids Above the Road to a New Year",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
           "detail": "NASA Astronomy Picture of the Day"
         },
         {
-          "title": "Asteroid 2026 YP2 passes Earth",
-          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YP2",
-          "detail": "1.1 times the Moon's distance · 2026-Dec-29",
-          "value": 1.0791239604093477
+          "title": "Asteroid 2026 YA3 passes Earth",
+          "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2026%20YA3",
+          "detail": "1.8 times the Moon's distance · 2026-Dec-30",
+          "value": 1.763672854967219
         },
         {
           "title": "Falcon 9 Block 5: USSF-494",
           "url": "https://spacelaunchnow.app/launch/falcon-9-block-5-ussf-494/",
-          "detail": "30 Dec 2026 01:28 UTC · Go"
+          "detail": "4 Jan 2027 00:11 UTC · Go"
         },
         {
           "title": "New planet HD 120056 b",
@@ -732,8 +741,8 @@
       ]
     },
     {
-      "id": "2026-12-29:health",
-      "date": "2026-12-29",
+      "id": "2026-12-30:health",
+      "date": "2026-12-30",
       "type": "health",
       "title": "🩺 Health watch",
       "text": "🩺 Health watch\n\n1. New medicine approved by the FDA: Lohypto (lorundrostat) (approved 18 Dec 2026)\n2. Outbreak update: Middle East respiratory syndrome (MERS) - China (WHO, 20 Dec 2026)\n3. Medicine in short supply in the US: Dextroamphetamine Transdermal System (Psychiatry)\n4. Serious US food recall: Item # 010851 (Breakfast Sandwiches were produced using recalled biscuits from biscuits…)\n5. Serious US food recall: Item # 010852 (Breakfast Sandwiches were produced using recalled biscuits from biscuits…)\n\nRead more: https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221027\n\nData: U.S. Food and Drug Administration · World Health Organization\nInformation only, not medical advice.\n#TechUpdateDaily #Health #PublicHealth",
@@ -779,23 +788,23 @@
       ]
     },
     {
-      "id": "2026-12-29:earth",
-      "date": "2026-12-29",
+      "id": "2026-12-30:earth",
+      "date": "2026-12-30",
       "type": "earth",
       "title": "🌍 Earth & nature this week",
-      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Counting Down to 2027: Three (published 2026-12-29)\n2. Earthquake M5.8 - 216 km SE of Lorengau, Papua New Guinea (27 Dec 2026)\n3. Tropical Cyclone 08P (Severe Storms)\n4. Mallard (Anas platyrhynchos) (2,284 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "text": "🌍 Earth & nature this week\n\n1. Earth from space: Counting Down to 2027: Two (published 2026-12-30)\n2. Earthquake M5.8 - 216 km SE of Lorengau, Papua New Guinea (27 Dec 2026)\n3. Tropical Cyclone 08P (Severe Storms)\n4. Mallard (Anas platyrhynchos) (2,346 sightings this week)\n\nRead more: https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/\n\nData: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist\n#TechUpdateDaily #Earth #Nature",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
       "topics": [
-        "earth from space: counting down to 2027: three",
+        "earth from space: counting down to 2027: two",
         "earthquake m5.8 - 216 km se of lorengau, papua new guinea",
         "tropical cyclone 08p",
         "mallard (anas platyrhynchos)"
       ],
       "items": [
         {
-          "title": "Earth from space: Counting Down to 2027: Three",
-          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-          "detail": "published 2026-12-29"
+          "title": "Earth from space: Counting Down to 2027: Two",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+          "detail": "published 2026-12-30"
         },
         {
           "title": "Earthquake M5.8 - 216 km SE of Lorengau, Papua New Guinea",
@@ -811,8 +820,8 @@
         {
           "title": "Mallard (Anas platyrhynchos)",
           "url": "https://www.inaturalist.org/taxa/6930",
-          "detail": "2,284 sightings this week",
-          "value": 2284
+          "detail": "2,346 sightings this week",
+          "value": 2346
         }
       ],
       "credit": "Data: NASA Earth Observatory · U.S. Geological Survey · NASA EONET · iNaturalist",
@@ -822,44 +831,44 @@
       ]
     },
     {
-      "id": "2026-12-29:history",
-      "date": "2026-12-29",
+      "id": "2026-12-30:history",
+      "date": "2026-12-30",
       "type": "history",
-      "title": "📜 On this day, 30 Dec",
-      "text": "📜 On this day, 30 Dec\n\n1. 2005: Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most…\n2. 1958: The Guatemalan Air Force fired on Mexican fishing boats that had strayed into Guatemalan territory, triggering an eight-month conflict.\n3. 1954: The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.\n4. 1940: The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.\n5. 1902: The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.\n\nRead more: https://en.wikipedia.org/wiki/Tropical_Storm_Zeta\n\nData: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay",
-      "link": "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta",
+      "title": "📜 On this day, 31 Dec",
+      "text": "📜 On this day, 31 Dec\n\n1. 1999: Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.\n2. 1998: The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.\n3. 1983: Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.\n4. 1981: Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.\n5. 1960: The farthing (example pictured), a British coin first minted in England in the 13th century, ceased to be legal tender.\n\nRead more: https://en.wikipedia.org/wiki/Vladimir_Putin\n\nData: Wikipedia (CC BY-SA)\n#TechUpdateDaily #History #OnThisDay",
+      "link": "https://en.wikipedia.org/wiki/Vladimir_Putin",
       "topics": [
-        "2005: tropical storm zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 atlantic hurricane season, the most…",
-        "1958: the guatemalan air force fired on mexican fishing boats that had strayed into guatemalan territory, triggering an eight-month conflict.",
-        "1954: the finnish national bureau of investigation was established to consolidate criminal investigation and intelligence into a single agency.",
-        "1940: the arroyo seco parkway, one of the first freeways built in the u.s., connecting downtown los angeles with pasadena, california, was officially dedicated.",
-        "1902: the discovery expedition under robert falcon scott attained a new farthest south point in antarctica."
+        "1999: russian prime minister vladimir putin became acting president upon president boris yeltsin's unexpected resignation.",
+        "1998: the european exchange rate mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
+        "1983: two australian biologists published an article titled \"a synopsis of the class reptilia in australia\", initiating the wells and wellington affair.",
+        "1981: ghanaian president hilla limann and his government were overthrown and replaced by a military junta led by flight lieutenant jerry rawlings.",
+        "1960: the farthing (example pictured), a british coin first minted in england in the 13th century, ceased to be legal tender."
       ],
       "items": [
         {
-          "title": "2005: Tropical Storm Zeta (pictured) became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most…",
-          "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta",
-          "value": 2005
+          "title": "1999: Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Putin",
+          "value": 1999
         },
         {
-          "title": "1958: The Guatemalan Air Force fired on Mexican fishing boats that had strayed into Guatemalan territory, triggering an eight-month conflict.",
-          "url": "https://en.wikipedia.org/wiki/Guatemalan_Air_Force",
-          "value": 1958
+          "title": "1998: The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
+          "url": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
+          "value": 1998
         },
         {
-          "title": "1954: The Finnish National Bureau of Investigation was established to consolidate criminal investigation and intelligence into a single agency.",
-          "url": "https://en.wikipedia.org/wiki/National_Bureau_of_Investigation_(Finland)",
-          "value": 1954
+          "title": "1983: Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
+          "url": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair",
+          "value": 1983
         },
         {
-          "title": "1940: The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
-          "url": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway",
-          "value": 1940
+          "title": "1981: Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.",
+          "url": "https://en.wikipedia.org/wiki/Hilla_Limann",
+          "value": 1981
         },
         {
-          "title": "1902: The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
-          "url": "https://en.wikipedia.org/wiki/Discovery_Expedition",
-          "value": 1902
+          "title": "1960: The farthing (example pictured), a British coin first minted in England in the 13th century, ceased to be legal tender.",
+          "url": "https://en.wikipedia.org/wiki/History_of_the_British_farthing",
+          "value": 1960
         }
       ],
       "credit": "Data: Wikipedia (CC BY-SA)",
@@ -869,34 +878,34 @@
       ]
     },
     {
-      "id": "2026-12-29:learn",
-      "date": "2026-12-29",
+      "id": "2026-12-30:learn",
+      "date": "2026-12-30",
       "type": "learn",
       "title": "🎓 Learn something new",
-      "text": "🎓 Learn something new\n\n1. Word to know: firecracker, A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce… (Wiktionary)\n2. Art of the day: 11:00 A.M. Monday, May 9th, 1910. Newsies at Skeeter's Branch, Jefferson near Franklin. They were all smoking. Location: St. Louis, Missouri., by Lewis Hine (May 9, 1910)\n3. Featured Wikipedia article: The Hand That Signed the Paper (1994 novel and literary hoax)\n4. In 2027, space agencies are preparing for space exploration that prioritizes people (published 2026-12-28)\n5. Free textbook: Introducción a la estadística empresarial (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/firecracker\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
-      "link": "https://en.wiktionary.org/wiki/firecracker",
+      "text": "🎓 Learn something new\n\n1. Word to know: Macca's, (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants. (Wiktionary)\n2. Art of the day: Criss-Crossed Conveyors, River Rouge Plant, Ford Motor Company, by Charles Sheeler (1927)\n3. Featured Wikipedia article: Love, Inc. (TV series) (American television sitcom (2005–2006))\n4. In 2027, space agencies are preparing for space exploration that prioritizes people (published 2026-12-28)\n5. Free textbook: Introduction to Business 2e (OpenStax, free to read online)\n\nRead more: https://en.wiktionary.org/wiki/Macca's\n\nData: Wiktionary (CC BY-SA) · The Metropolitan Museum of Art (Open Access, CC0) · Wikipedia (CC BY-SA) · The Conversation (CC BY-ND) · OpenStax, Rice University\n#TechUpdateDaily #Learning #Knowledge",
+      "link": "https://en.wiktionary.org/wiki/Macca's",
       "topics": [
-        "word to know: firecracker, a small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce…",
-        "art of the day: 11:00 a.m. monday, may 9th, 1910. newsies at skeeter's branch, jefferson near franklin. they were all smoking. location: st. louis, missouri., by lewis hine",
-        "featured wikipedia article: the hand that signed the paper",
+        "word to know: macca's, (australia, fiji, new zealand, slang) the mcdonald's chain of fast food restaurants; also, one of these restaurants.",
+        "art of the day: criss-crossed conveyors, river rouge plant, ford motor company, by charles sheeler",
+        "featured wikipedia article: love, inc. (tv series)",
         "in 2027, space agencies are preparing for space exploration that prioritizes people",
-        "free textbook: introducción a la estadística empresarial"
+        "free textbook: introduction to business 2e"
       ],
       "items": [
         {
-          "title": "Word to know: firecracker, A small explosive device, typically containing a small amount of gunpowder in a tightly-wound roll of paper which is ignited to produce…",
-          "url": "https://en.wiktionary.org/wiki/firecracker",
+          "title": "Word to know: Macca's, (Australia, Fiji, New Zealand, slang) The McDonald's chain of fast food restaurants; also, one of these restaurants.",
+          "url": "https://en.wiktionary.org/wiki/Macca's",
           "detail": "Wiktionary"
         },
         {
-          "title": "Art of the day: 11:00 A.M. Monday, May 9th, 1910. Newsies at Skeeter's Branch, Jefferson near Franklin. They were all smoking. Location: St. Louis, Missouri., by Lewis Hine",
-          "url": "https://www.metmuseum.org/art/collection/search/259797",
-          "detail": "May 9, 1910 · The Met, public domain"
+          "title": "Art of the day: Criss-Crossed Conveyors, River Rouge Plant, Ford Motor Company, by Charles Sheeler",
+          "url": "https://www.metmuseum.org/art/collection/search/265132",
+          "detail": "1927 · The Met, public domain"
         },
         {
-          "title": "Featured Wikipedia article: The Hand That Signed the Paper",
-          "url": "https://en.wikipedia.org/wiki/The_Hand_That_Signed_the_Paper",
-          "detail": "1994 novel and literary hoax"
+          "title": "Featured Wikipedia article: Love, Inc. (TV series)",
+          "url": "https://en.wikipedia.org/wiki/Love%2C_Inc._(TV_series)",
+          "detail": "American television sitcom (2005–2006)"
         },
         {
           "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
@@ -904,8 +913,8 @@
           "detail": "published 2026-12-28"
         },
         {
-          "title": "Free textbook: Introducción a la estadística empresarial",
-          "url": "https://openstax.org/details/books/introducción-estadística-empresarial",
+          "title": "Free textbook: Introduction to Business 2e",
+          "url": "https://openstax.org/details/books/introduction-business-2e",
           "detail": "OpenStax, free to read online"
         }
       ],
@@ -916,47 +925,47 @@
       ]
     },
     {
-      "id": "2026-12-29:dev",
-      "date": "2026-12-29",
+      "id": "2026-12-30:dev",
+      "date": "2026-12-30",
       "type": "dev",
       "title": "💻 For developers",
-      "text": "💻 For developers\n\n1. Linux Kernel 7.3.11 released (2026-12-23)\n2. Laravel 13.49.0 released (2026-12-22)\n3. Linux man-pages are no longer maintained due to lack of funding (86 points)\n4. Why you can't just run a newer OS on your phone (or: Device trees considered harmful) (55 points)\n5. Why is signed integer overflow optimization not happening? (14 votes)\n\nRead more: https://kernelnewbies.org/Linux_7.3\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
-      "link": "https://kernelnewbies.org/Linux_7.3",
+      "text": "💻 For developers\n\n1. Ruby 4.1.0 released (2026-12-25)\n2. Linux Kernel 7.3.11 released (2026-12-23)\n3. glibc local privilege escalation bug (36 points)\n4. Why is everyone excited to be unemployed? (84 points)\n5. Why does strncpy break inside a for-loop? (12 votes)\n\nRead more: https://github.com/ruby/ruby/releases/tag/v4.1.0\n\nData: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)\n#TechUpdateDaily #Programming #Developers",
+      "link": "https://github.com/ruby/ruby/releases/tag/v4.1.0",
       "topics": [
+        "ruby 4.1.0 released",
         "linux kernel 7.3.11 released",
-        "laravel 13.49.0 released",
-        "linux man-pages are no longer maintained due to lack of funding",
-        "why you can't just run a newer os on your phone (or: device trees considered harmful)",
-        "why is signed integer overflow optimization not happening?"
+        "glibc local privilege escalation bug",
+        "why is everyone excited to be unemployed?",
+        "why does strncpy break inside a for-loop?"
       ],
       "items": [
+        {
+          "title": "Ruby 4.1.0 released",
+          "url": "https://github.com/ruby/ruby/releases/tag/v4.1.0",
+          "detail": "2026-12-25"
+        },
         {
           "title": "Linux Kernel 7.3.11 released",
           "url": "https://kernelnewbies.org/Linux_7.3",
           "detail": "2026-12-23 · 2 release lines updated"
         },
         {
-          "title": "Laravel 13.49.0 released",
-          "url": "https://laravel.com/framework/docs/13.x/releases",
-          "detail": "2026-12-22 · 2 release lines updated"
+          "title": "glibc local privilege escalation bug",
+          "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug",
+          "detail": "36 points · linux, security",
+          "value": 36
         },
         {
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
-          "detail": "86 points · linux",
-          "value": 86
+          "title": "Why is everyone excited to be unemployed?",
+          "url": "https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed",
+          "detail": "84 points · programming",
+          "value": 84
         },
         {
-          "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
-          "url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone",
-          "detail": "55 points · hardware, osdev",
-          "value": 55
-        },
-        {
-          "title": "Why is signed integer overflow optimization not happening?",
-          "url": "https://stackoverflow.com/questions/80024351/why-is-signed-integer-overflow-optimization-not-happening",
-          "detail": "14 votes · c, gcc, compiler-optimization",
-          "value": 14
+          "title": "Why does strncpy break inside a for-loop?",
+          "url": "https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop",
+          "detail": "12 votes · c, printf, c-strings",
+          "value": 12
         }
       ],
       "credit": "Data: endoflife.date (MIT) · Lobsters · Stack Overflow (CC BY-SA)",
@@ -966,8 +975,8 @@
       ]
     },
     {
-      "id": "2026-12-29:climate",
-      "date": "2026-12-29",
+      "id": "2026-12-30:climate",
+      "date": "2026-12-30",
       "type": "climate",
       "title": "🌡️ Climate & weather",
       "text": "🌡️ Climate & weather\n\n1. CO₂ in the air at Mauna Loa: 431.0 ppm (+3.4 ppm in a year) (week starting 20 Dec 2026)\n2. Global temperature in November 2026: +1.63 °C above the 20th-century average (warmest November since 1850)\n3. 32.4% of the lower 48 US states is in drought (32.7% a week before) (US Drought Monitor, 22 Dec 2026)\n4. Volcano Ahyi (United States): continuing eruptive activity (Smithsonian / USGS weekly report)\n5. Major disaster declared in New Jersey: Severe storms (Coastal Storm)\n\nRead more: https://gml.noaa.gov/ccgg/trends/weekly.html\n\nData: NOAA Global Monitoring Laboratory · NOAA National Centers for Environmental Information · U.S. Drought Monitor (NDMC, USDA, NOAA) · Smithsonian Global Volcanism Program / USGS · FEMA (OpenFEMA)\n#TechUpdateDaily #Climate #Weather",
@@ -1016,8 +1025,8 @@
       ]
     },
     {
-      "id": "2026-12-29:safety",
-      "date": "2026-12-29",
+      "id": "2026-12-30:safety",
+      "date": "2026-12-30",
       "type": "safety",
       "title": "🛡️ Safety recalls in the US",
       "text": "🛡️ Safety recalls in the US\n\n1. Propain recalls Spindrift 5 AL Mountain Bicycles (risk of serious injury or death from fall hazard)\n2. Right Way Light recalls Funride Youth All-Terrain Vehicles (ATVs) (risk of serious injury or death from crash hazard)\n3. Black & Decker recalls Over One Million of Certain DEWALT 10” Circular Saw Blades (risk of serious injury from puncture and laceration hazards)\n4. ZZZTLI recalls IMSGVIFO Roll-Up Bamboo Blinds (risk of serious injury or death from strangulation and entanglement hazards)\n5. Serious US food recall: Item #010854 (Breakfast Sandwiches were produced using recalled biscuits from biscuits…)\n\nRead more: https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF\n\nData: U.S. Consumer Product Safety Commission · U.S. Food and Drug Administration\nCheck the link for model numbers and what to do.\n#TechUpdateDaily #Safety #Recall",
@@ -1063,17 +1072,17 @@
       ]
     },
     {
-      "id": "2026-12-29:economy",
-      "date": "2026-12-29",
+      "id": "2026-12-30:economy",
+      "date": "2026-12-30",
       "type": "economy",
       "title": "📊 The US economy in numbers",
-      "text": "📊 The US economy in numbers\n\n1. US prices rose 3.7% over the past year (November 2026) (Consumer Price Index, all items)\n2. US unemployment rate: 4.0% in November 2026 (4.1% the month before) (seasonally adjusted)\n3. US employers cut 6,000 jobs in November 2026 (nonfarm payrolls, seasonally adjusted)\n4. US national debt: $40.87 trillion (as of 24 Dec 2026)\n\nRead more: https://www.bls.gov/cpi/\n\nData: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.\n#TechUpdateDaily #Economy #Data",
+      "text": "📊 The US economy in numbers\n\n1. US prices rose 3.7% over the past year (November 2026) (Consumer Price Index, all items)\n2. US unemployment rate: 4.0% in November 2026 (4.1% the month before) (seasonally adjusted)\n3. US employers cut 6,000 jobs in November 2026 (nonfarm payrolls, seasonally adjusted)\n4. US national debt: $40.91 trillion (as of 28 Dec 2026)\n\nRead more: https://www.bls.gov/cpi/\n\nData: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.\n#TechUpdateDaily #Economy #Data",
       "link": "https://www.bls.gov/cpi/",
       "topics": [
         "us prices rose 3.7% over the past year (november 2026)",
         "us unemployment rate: 4.0% in november 2026 (4.1% the month before)",
         "us employers cut 6,000 jobs in november 2026",
-        "us national debt: $40.87 trillion"
+        "us national debt: $40.91 trillion"
       ],
       "items": [
         {
@@ -1095,10 +1104,10 @@
           "value": -6000
         },
         {
-          "title": "US national debt: $40.87 trillion",
+          "title": "US national debt: $40.91 trillion",
           "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
-          "detail": "as of 24 Dec 2026",
-          "value": 40867328461903.86
+          "detail": "as of 28 Dec 2026",
+          "value": 40913914962918.97
         }
       ],
       "credit": "Data: U.S. Bureau of Labor Statistics · U.S. Treasury, Fiscal Data\nOfficial statistics, not financial advice.",
@@ -1108,8 +1117,8 @@
       ]
     },
     {
-      "id": "2026-12-29:travel",
-      "date": "2026-12-29",
+      "id": "2026-12-30:travel",
+      "date": "2026-12-30",
       "type": "travel",
       "title": "✈️ Travel safety updates",
       "text": "✈️ Travel safety updates\n\n1. US travel advisory: Cuba - Level 3: Reconsider Travel (updated 28 Dec 2026)\n2. US travel advisory: United Arab Emirates - Level 3: Reconsider Travel (updated 21 Dec 2026)\n3. US travel advisory: Trinidad and Tobago - Level 2: Exercise Increased Caution (updated 18 Dec 2026)\n4. Travel health notice: Level 1 - Nipah Virus in India (CDC, 16 Dec 2026)\n5. Travel health notice: Level 1 - Global Dengue (CDC, 16 Dec 2026)\n\nRead more: https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html\n\nData: U.S. Department of State · CDC Travelers' Health\nAlways check the official page before you travel.\n#TechUpdateDaily #Travel #TravelSafety",
@@ -1155,20 +1164,25 @@
       ]
     },
     {
-      "id": "2026-12-29:community",
-      "date": "2026-12-29",
+      "id": "2026-12-30:community",
+      "date": "2026-12-30",
       "type": "community",
       "title": "🤝 Ways to help science and open source",
-      "text": "🤝 Ways to help science and open source\n\n1. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n2. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n3. Help science online: Planet Hunters CHEOPS (Explore ultra-precise transit light curves and help discover new worlds!)\n4. apache/seatunnel: [Bug][Transform-V2] Split and RegexExtract silently overwrite values when… (good first issue)\n5. microsoft/PyRIT: FIX: Match `NemotronSafetyGuardScorer` harm names in any letter case, and stop scoring… (good first issue)\n\nRead more: https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
-      "link": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
+      "text": "🤝 Ways to help science and open source\n\n1. Help science online: Quokkas and Co (Classify wildlife caught on camera and help shape conservation management on Wadjemup / Rottnest Island)\n2. Help science online: Wet or dry? Oklahoma Stream Watch (Help us study the drying patterns of streams across beautiful southeastern Oklahoma!)\n3. Help science online: The Lessons of Stories (Help us study the moral choices of characters in books, movies, and beyond)\n4. apache/fluss: [server] Dropping a table right after creating it blocks all other drops (good first issue)\n5. apache/fluss: [rust] Writes are no longer batched after a cancelled flush (good first issue)\n\nRead more: https://www.zooniverse.org/projects/hkilian/quokkas-and-co\n\nData: Zooniverse · GitHub\n#TechUpdateDaily #CitizenScience #OpenSource",
+      "link": "https://www.zooniverse.org/projects/hkilian/quokkas-and-co",
       "topics": [
+        "help science online: quokkas and co",
         "help science online: wet or dry? oklahoma stream watch",
         "help science online: the lessons of stories",
-        "help science online: planet hunters cheops",
-        "apache/seatunnel: [bug][transform-v2] split and regexextract silently overwrite values when…",
-        "microsoft/pyrit: fix: match `nemotronsafetyguardscorer` harm names in any letter case, and stop scoring…"
+        "apache/fluss: [server] dropping a table right after creating it blocks all other drops",
+        "apache/fluss: [rust] writes are no longer batched after a cancelled flush"
       ],
       "items": [
+        {
+          "title": "Help science online: Quokkas and Co",
+          "url": "https://www.zooniverse.org/projects/hkilian/quokkas-and-co",
+          "detail": "Classify wildlife caught on camera and help shape conservation management on Wadjemup / Rottnest Island · launched 29 Dec 2026"
+        },
         {
           "title": "Help science online: Wet or dry? Oklahoma Stream Watch",
           "url": "https://www.zooniverse.org/projects/mhbennett43/wet-or-dry-oklahoma-stream-watch",
@@ -1180,19 +1194,14 @@
           "detail": "Help us study the moral choices of characters in books, movies, and beyond · launched 3 Nov 2026"
         },
         {
-          "title": "Help science online: Planet Hunters CHEOPS",
-          "url": "https://www.zooniverse.org/projects/bmerin/planet-hunters-cheops",
-          "detail": "Explore ultra-precise transit light curves and help discover new worlds! · launched 13 Oct 2026"
+          "title": "apache/fluss: [server] Dropping a table right after creating it blocks all other drops",
+          "url": "https://github.com/apache/fluss/issues/5942",
+          "detail": "good first issue · opened 30 Dec 2026"
         },
         {
-          "title": "apache/seatunnel: [Bug][Transform-V2] Split and RegexExtract silently overwrite values when…",
-          "url": "https://github.com/apache/seatunnel/issues/14441",
-          "detail": "good first issue · opened 29 Dec 2026"
-        },
-        {
-          "title": "microsoft/PyRIT: FIX: Match `NemotronSafetyGuardScorer` harm names in any letter case, and stop scoring…",
-          "url": "https://github.com/microsoft/PyRIT/issues/5755",
-          "detail": "good first issue · opened 29 Dec 2026"
+          "title": "apache/fluss: [rust] Writes are no longer batched after a cancelled flush",
+          "url": "https://github.com/apache/fluss/issues/5935",
+          "detail": "good first issue · opened 30 Dec 2026"
         }
       ],
       "credit": "Data: Zooniverse · GitHub",
@@ -1202,19 +1211,29 @@
       ]
     },
     {
-      "id": "2026-12-29:civic",
-      "date": "2026-12-29",
+      "id": "2026-12-30:civic",
+      "date": "2026-12-30",
       "type": "civic",
       "title": "🏛️ New US federal rules",
-      "text": "🏛️ New US federal rules\n\n1. New federal rule (Securities and Exchange Commission): The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (published 23 Dec 2026)\n2. New federal rule (Environmental Protection Agency): Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA) (published 23 Dec 2026)\n3. New federal rule (Interior Department): Risk Management and Financial Assurance for OCS Lease and Grant Obligations (published 23 Dec 2026)\n4. New federal rule (Energy Department): Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance (published 22 Dec 2026)\n\nRead more: https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms\n\nData: Federal Register (federalregister.gov)\n#TechUpdateDaily #USGov #FederalRegister",
-      "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
+      "text": "🏛️ New US federal rules\n\n1. New federal rule (Committee for Purchase From People Who Are Blind or Severely Disabled): Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting… (published 29 Dec 2026)\n2. New federal rule (Labor Department): Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal… (published 29 Dec 2026)\n3. New federal rule (Securities and Exchange Commission): The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (published 23 Dec 2026)\n4. New federal rule (Environmental Protection Agency): Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA) (published 23 Dec 2026)\n\nRead more: https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of\n\nData: Federal Register (federalregister.gov)\n#TechUpdateDaily #USGov #FederalRegister",
+      "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
       "topics": [
+        "new federal rule (committee for purchase from people who are blind or severely disabled): revising central nonprofit agencies' requirements to charge fees and clarifying the permissibility of subcontracting…",
+        "new federal rule (labor department): joint employer status under the fair labor standards act, family and medical leave act, and migrant and seasonal…",
         "new federal rule (securities and exchange commission): the trade-through rule and locked and crossed markets provisions of regulation nms",
-        "new federal rule (environmental protection agency): procedures for chemical risk evaluation under the toxic substances control act (tsca)",
-        "new federal rule (interior department): risk management and financial assurance for ocs lease and grant obligations",
-        "new federal rule (energy department): rescinding regulations for loans for minority business enterprises seeking doe contracts and assistance"
+        "new federal rule (environmental protection agency): procedures for chemical risk evaluation under the toxic substances control act (tsca)"
       ],
       "items": [
+        {
+          "title": "New federal rule (Committee for Purchase From People Who Are Blind or Severely Disabled): Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting…",
+          "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
+          "detail": "published 29 Dec 2026"
+        },
+        {
+          "title": "New federal rule (Labor Department): Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal…",
+          "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
+          "detail": "published 29 Dec 2026"
+        },
         {
           "title": "New federal rule (Securities and Exchange Commission): The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
           "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
@@ -1224,16 +1243,6 @@
           "title": "New federal rule (Environmental Protection Agency): Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
           "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca",
           "detail": "published 23 Dec 2026"
-        },
-        {
-          "title": "New federal rule (Interior Department): Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
-          "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations",
-          "detail": "published 23 Dec 2026"
-        },
-        {
-          "title": "New federal rule (Energy Department): Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
-          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
-          "detail": "published 22 Dec 2026"
         }
       ],
       "credit": "Data: Federal Register (federalregister.gov)",
@@ -1243,17 +1252,17 @@
       ]
     },
     {
-      "id": "2026-12-29:eu",
-      "date": "2026-12-29",
+      "id": "2026-12-30:eu",
+      "date": "2026-12-30",
       "type": "eu",
       "title": "🇪🇺 Europe this week",
-      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Risk to general population remains low following Shamonda virus antibody detections in blood donations (published 2026-12-16)\n3. EU safety alert: Necklace (Not specified), chemical risk (Safety Gate, 28 Dec 2026)\n4. EU food alert: Detection of Salmonella in live hard clams from the United Kingdom (reported by France)\n5. Euro-area prices rose 3.7% over the past year (November 2026) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
+      "text": "🇪🇺 Europe this week\n\n1. New medicine authorised in the EU: Gevalka (ensartinib) (for Carcinoma)\n2. Risk to general population remains low following Shamonda virus antibody detections in blood donations (published 2026-12-16)\n3. EU safety alert: LED flashing shoes (Kids shoes LED), chemical, environment risk (Safety Gate, 30 Dec 2026)\n4. EU food alert: Soy allergen in frozen beans from Belgium (reported by Belgium)\n5. Euro-area prices rose 3.7% over the past year (November 2026) (4.0% the month before)\n\nRead more: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka\n\nData: European Medicines Agency · European Centre for Disease Prevention and Control · European Commission, Safety Gate · European Commission, RASFF · Eurostat\nInformation only, not medical or financial advice.\n#TechUpdateDaily #EU #Europe",
       "link": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
       "topics": [
         "new medicine authorised in the eu: gevalka (ensartinib)",
         "risk to general population remains low following shamonda virus antibody detections in blood donations",
-        "eu safety alert: necklace (not specified), chemical risk",
-        "eu food alert: detection of salmonella in live hard clams from the united kingdom",
+        "eu safety alert: led flashing shoes (kids shoes led), chemical, environment risk",
+        "eu food alert: soy allergen in frozen beans from belgium",
         "euro-area prices rose 3.7% over the past year (november 2026)"
       ],
       "items": [
@@ -1268,14 +1277,14 @@
           "detail": "published 2026-12-16"
         },
         {
-          "title": "EU safety alert: Necklace (Not specified), chemical risk",
-          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120245",
-          "detail": "Safety Gate, 28 Dec 2026"
+          "title": "EU safety alert: LED flashing shoes (Kids shoes LED), chemical, environment risk",
+          "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120491",
+          "detail": "Safety Gate, 30 Dec 2026"
         },
         {
-          "title": "EU food alert: Detection of Salmonella in live hard clams from the United Kingdom",
-          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896015",
-          "detail": "reported by France · 24 Dec 2026"
+          "title": "EU food alert: Soy allergen in frozen beans from Belgium",
+          "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896336",
+          "detail": "reported by Belgium · 29 Dec 2026"
         },
         {
           "title": "Euro-area prices rose 3.7% over the past year (November 2026)",
