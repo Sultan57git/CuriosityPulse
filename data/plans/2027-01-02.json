@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-02",
+  "createdAt": "2026-12-31T19:37:32.152Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:41",
+    "14:40",
+    "19:19",
+    "21:13"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2026-12-31:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 TinyASR, a new open AI model from TelegramMessenger, is one of the most popular on Hugging Face right now.\n\nWhat it does: it turns speech into text.\n3,661 likes · released Dec 17\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nAlso trending:\n• MiniCPM-o-5_5 from openbmb (887 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "topics": [
+        "telegrammessenger/tinyasr"
+      ],
+      "comment": "Source: https://huggingface.co/TelegramMessenger/TinyASR",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2026-12-31:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 MiniCPM-o-5_5, a new open AI model from openbmb, is one of the most popular on Hugging Face right now.\n\nWhat it does: it works with text, images and audio.\n931 likes · 702 downloads in the last month · released Dec 28\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nAlso on the radar:\n• TinyASR from TelegramMessenger (3,478 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "topics": [
+        "openbmb/minicpm-o-5_5"
+      ],
+      "comment": "Source: https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2026-12-31:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ bloodshot by anomalyco got 8,085 stars on GitHub in its first week.\n\nWhat it is: A code-first film studio written in Blood.\nWritten in C · Licence: MIT · created Dec 25\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nMore today:\n• blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, scre… (5,725 stars)\n• tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in on… (4,107 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/anomalyco/bloodshot",
+      "topics": [
+        "anomalyco/bloodshot"
+      ],
+      "comment": "Source: https://github.com/anomalyco/bloodshot",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2026-12-31:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Trellix HX Console, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nTrellix HX Console contains an authentication bypass using an alternate path or channel vulnerability.\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-107105 · on CISA's list of actively exploited flaws since Dec 30.\n\nAlso on CISA's list this week:\n• Broadcom VMware vCenter (CVE-2026-149566)\n• Trellix HX Console (CVE-2026-13403)\n\nSource: the Trellix security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://www.trellix.com/trust/information-security/security-advisory/",
+      "topics": [
+        "security alert: trellix hx console flaw under active attack (cve-2026-107105)"
+      ],
+      "comment": "Source: https://www.trellix.com/trust/information-security/security-advisory/\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2026-12-31:hn",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 Top story among developers today: Claude Sift Beacon Evidence\n\nFrom github.com: \"Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.\"\n450+ points and 150+ comments on Hacker News.\n\nAlso on the radar:\n• Tell HN: Happy New Year (150+ points)\n• Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate (200+ points)\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Tech #Programming",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "topics": [
+        "claude sift beacon evidence"
+      ],
+      "comment": "Source: https://github.com/DavidBellamy/claude-sift-beacon-evidence\nMore: https://news.ycombinator.com/item?id=51130170",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2026-12-31:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New project: Trapman – Endless honeypot maze for AI attack agents like ARTEX\n\nFrom github.com: \"Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.\"\n150+ points and 54 comments on Hacker News (Show HN, where people share what they built).\n\nMore today:\n• Melbourne in 3D, with its real trams, trains and buses moving live (100+ points)\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Tech #IndieDev",
+      "link": "https://github.com/colombo-77/trapman",
+      "topics": [
+        "trapman – endless honeypot maze for ai attack agents like artex"
+      ],
+      "comment": "Source: https://github.com/colombo-77/trapman\nMore: https://news.ycombinator.com/item?id=51102137",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "G",
+      "draftId": "2026-12-31:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Linux Kernel 6.12.124 is out (Dec 30).\n\nFrom the release notes: \"Summary of the changes and new features merged in the Linux kernel during the 6.12 development cycle\"\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nAlso on the radar:\n• Electron 45.8.3 (Dec 30)\n\nSource: kernelnewbies.org (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://kernelnewbies.org/Linux_6.12",
+      "topics": [
+        "linux kernel 6.12.124 released"
+      ],
+      "comment": "Source: https://kernelnewbies.org/Linux_6.12",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-02-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
