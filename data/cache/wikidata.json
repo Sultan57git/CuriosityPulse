@@ -534,7 +534,7 @@
       "convicted": false
     },
     "enwiki": "List of Hindi films of 2026",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q131178539": {
     "facts": {
@@ -576,7 +576,7 @@
       "convicted": false
     },
     "enwiki": "2027 Uttar Pradesh Legislative Assembly election",
-    "checkedAt": "2026-12-21T11:55:32.471Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q142414401": {
     "facts": {
@@ -820,7 +820,7 @@
       "convicted": false
     },
     "enwiki": "You Can See Everything",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q137383251": {
     "facts": {
@@ -1111,7 +1111,7 @@
       "convicted": false
     },
     "enwiki": "2025–2027 World Test Championship",
-    "checkedAt": "2026-12-22T11:42:03.169Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q846": {
     "facts": {
@@ -2328,7 +2328,7 @@
       "convicted": false
     },
     "enwiki": "List of Marvel Cinematic Universe films",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q25396610": {
     "facts": {
@@ -2930,7 +2930,7 @@
       "convicted": false
     },
     "enwiki": "Aadhaar",
-    "checkedAt": "2026-12-24T11:36:43.307Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q142577342": {
     "facts": {
@@ -3031,7 +3031,7 @@
       "convicted": false
     },
     "enwiki": "Avengers: Secret Wars",
-    "checkedAt": "2026-12-24T11:36:43.307Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q140816719": {
     "facts": {
@@ -3073,7 +3073,7 @@
       "convicted": false
     },
     "enwiki": "Dune (2021 film)",
-    "checkedAt": "2026-12-24T11:36:43.307Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q109228991": {
     "facts": {
@@ -3301,7 +3301,7 @@
       "convicted": false
     },
     "enwiki": "Big Bash League",
-    "checkedAt": "2026-12-16T15:26:56.038Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q607939": {
     "facts": {
@@ -3545,7 +3545,7 @@
       "convicted": false
     },
     "enwiki": "XXXXX (album)",
-    "checkedAt": "2026-12-24T11:36:43.307Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q27480769": {
     "facts": {
@@ -5696,7 +5696,7 @@
       "convicted": false
     },
     "enwiki": "Road safety",
-    "checkedAt": "2026-12-19T10:07:01.789Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q7250572": {
     "facts": {
@@ -6563,7 +6563,7 @@
       "convicted": false
     },
     "enwiki": "Fire",
-    "checkedAt": "2026-12-21T11:55:32.471Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q4189762": {
     "facts": {
@@ -7863,7 +7863,7 @@
       "convicted": false
     },
     "enwiki": "Nocturne",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q6821213": {
     "facts": {
@@ -7926,7 +7926,7 @@
       "convicted": false
     },
     "enwiki": "Minimum wage",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q1197685": {
     "facts": {
@@ -8697,7 +8697,7 @@
       "convicted": false
     },
     "enwiki": "Treasury",
-    "checkedAt": "2026-12-24T11:36:43.307Z"
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   },
   "Q180420": {
     "facts": {
@@ -12436,5 +12436,478 @@
     },
     "enwiki": "NHG Health",
     "checkedAt": "2026-12-30T11:56:50.676Z"
+  },
+  "Q3133": {
+    "facts": {
+      "qid": "Q3133",
+      "p31": [
+        "Q166902",
+        "Q56053097",
+        "Q910300",
+        "Q376346"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Green",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q19057481": {
+    "facts": {
+      "qid": "Q19057481",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Witch (2015 film)",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q143184447": {
+    "facts": {
+      "qid": "Q143184447",
+      "p31": [
+        "Q21089304"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2027 New Year Honours",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q114589148": {
+    "facts": {
+      "qid": "Q114589148",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "A Haunting in Venice",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q138603480": {
+    "facts": {
+      "qid": "Q138603480",
+      "p31": [
+        "Q1663557",
+        "Q43229"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Shield of the Americas",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q21534241": {
+    "facts": {
+      "qid": "Q21534241",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "No Time to Die",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q494717": {
+    "facts": {
+      "qid": "Q494717",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Exo",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q37909408": {
+    "facts": {
+      "qid": "Q37909408",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mary Queen of Scots (2018 film)",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q22097989": {
+    "facts": {
+      "qid": "Q22097989",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Munster Rugby players",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q3381163": {
+    "facts": {
+      "qid": "Q3381163",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Philomena (film)",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q3769339": {
+    "facts": {
+      "qid": "Q3769339",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Field (1990 film)",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q2613343": {
+    "facts": {
+      "qid": "Q2613343",
+      "p31": [
+        "Q22704163"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "FN FNP",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q1284042": {
+    "facts": {
+      "qid": "Q1284042",
+      "p31": [
+        "Q25499317"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Irish passport",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q132730": {
+    "facts": {
+      "qid": "Q132730",
+      "p31": [
+        "Q7058673"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Grand Theft Auto",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q783": {
+    "facts": {
+      "qid": "Q783",
+      "p31": [
+        "Q3624078",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Honduras",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q780442": {
+    "facts": {
+      "qid": "Q780442",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q59859818",
+        "Q7397",
+        "Q891723",
+        "Q110029326",
+        "Q1668023",
+        "Q10932402",
+        "Q65295049",
+        "Q27973",
+        "Q43229"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Uber",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q37226": {
+    "facts": {
+      "qid": "Q37226",
+      "p31": [
+        "Q28640",
+        "Q12737077",
+        "Q4164871"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Teacher",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q15": {
+    "facts": {
+      "qid": "Q15",
+      "p31": [
+        "Q5107",
+        "Q82794",
+        "Q2221906"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Africa",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q182832": {
+    "facts": {
+      "qid": "Q182832",
+      "p31": [
+        "Q108586636",
+        "Q483394"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Concert",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q15036526": {
+    "facts": {
+      "qid": "Q15036526",
+      "p31": [
+        "Q820477"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mrima Hill mine",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q25426131": {
+    "facts": {
+      "qid": "Q25426131",
+      "p31": [
+        "Q2625781"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q2736"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Fantasy Premier League",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q14083": {
+    "facts": {
+      "qid": "Q14083",
+      "p31": [
+        "Q64513524"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Dollar",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q645968": {
+    "facts": {
+      "qid": "Q645968",
+      "p31": [
+        "Q2006518",
+        "Q8436",
+        "Q16334295",
+        "Q43229"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "British royal family",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q351609": {
+    "facts": {
+      "qid": "Q351609",
+      "p31": [
+        "Q119892838"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Liquefied petroleum gas",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q15328": {
+    "facts": {
+      "qid": "Q15328",
+      "p31": [
+        "Q140424281"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Camera",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q131772": {
+    "facts": {
+      "qid": "Q131772",
+      "p31": [
+        "Q11483816",
+        "Q1445650"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Chinese New Year",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q607514": {
+    "facts": {
+      "qid": "Q607514",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "EastEnders",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q7937": {
+    "facts": {
+      "qid": "Q7937",
+      "p31": [
+        "Q43619",
+        "Q115949945"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Climate",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q7988160": {
+    "facts": {
+      "qid": "Q7988160",
+      "p31": [
+        "Q11032"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Western People",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q3354958": {
+    "facts": {
+      "qid": "Q3354958",
+      "p31": [
+        "Q1914636"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Peacekeeping",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q1420425": {
+    "facts": {
+      "qid": "Q1420425",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Fish kill",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q14983569": {
+    "facts": {
+      "qid": "Q14983569",
+      "p31": [
+        "Q482994"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Countdown to Extinction: Live",
+    "checkedAt": "2026-12-31T12:25:29.855Z"
   }
 }
