@@ -389,7 +389,7 @@
       "convicted": false
     },
     "enwiki": "XXX (film series)",
-    "checkedAt": "2026-12-21T11:55:32.471Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q142153439": {
     "facts": {
@@ -2542,7 +2542,7 @@
       "convicted": false
     },
     "enwiki": "24 Oras",
-    "checkedAt": "2026-12-16T00:27:38.588Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q115564437": {
     "facts": {
@@ -5207,7 +5207,7 @@
       "convicted": false
     },
     "enwiki": "Fuel",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q2652980": {
     "facts": {
@@ -5250,7 +5250,7 @@
       "convicted": false
     },
     "enwiki": "Car chase",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q3510521": {
     "facts": {
@@ -8164,7 +8164,7 @@
       "convicted": false
     },
     "enwiki": "Vehicle",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q27423": {
     "facts": {
@@ -8180,7 +8180,7 @@
       "convicted": false
     },
     "enwiki": "BYD Auto",
-    "checkedAt": "2026-12-23T11:33:56.839Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q4290": {
     "facts": {
@@ -8793,7 +8793,7 @@
       "convicted": false
     },
     "enwiki": "Ireland",
-    "checkedAt": "2026-12-24T11:36:43.307Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q3196867": {
     "facts": {
@@ -8936,7 +8936,7 @@
       "convicted": false
     },
     "enwiki": "Hail Mary (2026 film)",
-    "checkedAt": "2026-12-25T11:36:29.447Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q142435951": {
     "facts": {
@@ -8950,7 +8950,7 @@
       "convicted": false
     },
     "enwiki": "Athimanoharam",
-    "checkedAt": "2026-12-25T11:36:29.447Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q5135731": {
     "facts": {
@@ -9121,7 +9121,7 @@
       "convicted": false
     },
     "enwiki": "Verity (film)",
-    "checkedAt": "2026-12-25T11:36:29.447Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q2807": {
     "facts": {
@@ -9312,7 +9312,7 @@
       "convicted": false
     },
     "enwiki": "Irandu Vaanam",
-    "checkedAt": "2026-12-25T11:36:29.447Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q63184502": {
     "facts": {
@@ -9518,7 +9518,7 @@
       "convicted": false
     },
     "enwiki": "Jumanji: Open World",
-    "checkedAt": "2026-12-25T11:36:29.447Z"
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   },
   "Q24234051": {
     "facts": {
@@ -12909,5 +12909,558 @@
     },
     "enwiki": "Countdown to Extinction: Live",
     "checkedAt": "2026-12-31T12:25:29.855Z"
+  },
+  "Q142323637": {
+    "facts": {
+      "qid": "Q142323637",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Alias Rukmini",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q211939": {
+    "facts": {
+      "qid": "Q211939",
+      "p31": [
+        "Q105543609"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Auld Lang Syne",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q372959": {
+    "facts": {
+      "qid": "Q372959",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Towering Inferno",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q7902498": {
+    "facts": {
+      "qid": "Q7902498",
+      "p31": [
+        "Q17156793",
+        "Q18558301"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41323"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Utah Utes football",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1457831": {
+    "facts": {
+      "qid": "Q1457831",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Steps (pop group)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q32825": {
+    "facts": {
+      "qid": "Q32825",
+      "p31": [
+        "Q215380",
+        "Q43229"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Blue (English group)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q916484": {
+    "facts": {
+      "qid": "Q916484",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Texas (band)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q980257": {
+    "facts": {
+      "qid": "Q980257",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Evil Under the Sun (1982 film)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q3293380": {
+    "facts": {
+      "qid": "Q3293380",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Twelve Grapes",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q617671": {
+    "facts": {
+      "qid": "Q617671",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Icehouse (band)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q61746779": {
+    "facts": {
+      "qid": "Q61746779",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lime Cordiale",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q134722314": {
+    "facts": {
+      "qid": "Q134722314",
+      "p31": [
+        "Q215380",
+        "Q281643"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Blusher (band)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1755578": {
+    "facts": {
+      "qid": "Q1755578",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Can't Stop the Music",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q5196285": {
+    "facts": {
+      "qid": "Q5196285",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Custard (Australian band)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q12814": {
+    "facts": {
+      "qid": "Q12814",
+      "p31": [
+        "Q3186692",
+        "Q235680",
+        "Q56389217"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "2027",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q196627": {
+    "facts": {
+      "qid": "Q196627",
+      "p31": [
+        "Q1197685",
+        "Q1980736",
+        "Q2558684",
+        "Q143376818"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "New Year's Day",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q503037": {
+    "facts": {
+      "qid": "Q503037",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "EMF (band)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q6183572": {
+    "facts": {
+      "qid": "Q6183572",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Jerry Fish & The Mudbug Club",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q2364743": {
+    "facts": {
+      "qid": "Q2364743",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "War of the Buttons (1994 film)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1346439": {
+    "facts": {
+      "qid": "Q1346439",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Strictly Ballroom",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q42418": {
+    "facts": {
+      "qid": "Q42418",
+      "p31": [
+        "Q17127659",
+        "Q2738074",
+        "Q15627509",
+        "Q1530022",
+        "Q7210356"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Taliban",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q105105219": {
+    "facts": {
+      "qid": "Q105105219",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Fantastic Four: First Steps",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1109034": {
+    "facts": {
+      "qid": "Q1109034",
+      "p31": [
+        "Q15416"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q41323"
+      ],
+      "convicted": false
+    },
+    "enwiki": "College GameDay (football TV program)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q175106": {
+    "facts": {
+      "qid": "Q175106",
+      "p31": [
+        "Q4830453",
+        "Q18534542",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Tim Hortons",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q604525": {
+    "facts": {
+      "qid": "Q604525",
+      "p31": [
+        "Q1110794",
+        "Q1416653"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Globe and Mail",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q34216": {
+    "facts": {
+      "qid": "Q34216",
+      "p31": [
+        "Q47913"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mossad",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q219730": {
+    "facts": {
+      "qid": "Q219730",
+      "p31": [
+        "Q15836568",
+        "Q37071"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Network News Transfer Protocol",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1813361": {
+    "facts": {
+      "qid": "Q1813361",
+      "p31": [
+        "Q4830453",
+        "Q6881511",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "MTN Group",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1033": {
+    "facts": {
+      "qid": "Q1033",
+      "p31": [
+        "Q3624078",
+        "Q512187",
+        "Q6256"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Nigeria",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q2510227": {
+    "facts": {
+      "qid": "Q2510227",
+      "p31": [
+        "Q66344"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Central Bank of Kenya",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q55602686": {
+    "facts": {
+      "qid": "Q55602686",
+      "p31": [
+        "Q106043413"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5849"
+      ],
+      "convicted": false
+    },
+    "enwiki": "2027 Rugby World Cup",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q2596417": {
+    "facts": {
+      "qid": "Q2596417",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Beneficiary",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q1155790": {
+    "facts": {
+      "qid": "Q1155790",
+      "p31": [
+        "Q4830453"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "DStv",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q6302935": {
+    "facts": {
+      "qid": "Q6302935",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Judicial reform",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q8454": {
+    "facts": {
+      "qid": "Q8454",
+      "p31": [
+        "Q2438541"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Capital punishment",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q2811": {
+    "facts": {
+      "qid": "Q2811",
+      "p31": [
+        "Q121289744"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Submarine",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q140324214": {
+    "facts": {
+      "qid": "Q140324214",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Steps (film)",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q4167907": {
+    "facts": {
+      "qid": "Q4167907",
+      "p31": [
+        "Q4830453",
+        "Q270791"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Singapore Pools",
+    "checkedAt": "2027-01-01T12:54:11.727Z"
   }
 }
