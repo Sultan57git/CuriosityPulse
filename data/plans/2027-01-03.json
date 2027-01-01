@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-03",
+  "createdAt": "2027-01-01T19:33:51.568Z",
+  "postsPerDay": 4,
+  "minPhotoPosts": 2,
+  "times": [
+    "04:35",
+    "14:32",
+    "19:23",
+    "21:04"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "draftId": "2027-01-01:ai",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 TinyASR, a new open AI model from TelegramMessenger, is one of the most popular on Hugging Face right now.\n\nWhat it does: it turns speech into text.\n4,109 likes · 284,439 downloads in the last month · released Dec 17\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nAlso trending:\n• MiniCPM-o-5_5 from openbmb (997 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "topics": [
+        "telegrammessenger/tinyasr"
+      ],
+      "comment": "Source: https://huggingface.co/TelegramMessenger/TinyASR",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-A.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "B",
+      "draftId": "2027-01-01:ai:2",
+      "type": "ai",
+      "title": "🤖 Trending in AI",
+      "text": "🤖 MiniCPM-o-5_5, a new open AI model from openbmb, is one of the most popular on Hugging Face right now.\n\nWhat it does: it works with text, images and audio.\n1,038 likes · 6,204 downloads in the last month · released Dec 28\nWhy it matters: anyone can download it, and its Apache 2.0 licence allows commercial use.\n\nAlso on the radar:\n• TinyASR from TelegramMessenger (3,937 likes)\n\nSource: Hugging Face (link in the first comment)\n\n#TechUpdateDaily #AI #OpenSource",
+      "link": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "topics": [
+        "openbmb/minicpm-o-5_5"
+      ],
+      "comment": "Source: https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-B.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "C",
+      "draftId": "2027-01-01:github",
+      "type": "github",
+      "title": "⭐ Rising on GitHub this week",
+      "text": "⭐ tinydroid by zhinea got 4,883 stars on GitHub in its first week.\n\nWhat it is: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.\nTopics: adb, android, android emulator, arm64.\nWritten in Rust · No licence stated yet · created Dec 28\nStars are how developers bookmark projects on GitHub. Check the repository before you rely on it.\n\nMore today:\n• PocketNT: Run Windows programs on Android without a virtual machine: ARM64 nativ… (4,860 stars)\n• wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python… (4,667 stars)\n\nSource: GitHub (link in the first comment)\n\n#TechUpdateDaily #GitHub #OpenSource",
+      "link": "https://github.com/zhinea/tinydroid",
+      "topics": [
+        "zhinea/tinydroid"
+      ],
+      "comment": "Source: https://github.com/zhinea/tinydroid",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-C.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "D",
+      "draftId": "2027-01-01:security",
+      "type": "security",
+      "title": "🔐 Security alert: update now",
+      "text": "🔐 If you use Halo Service Solutions HaloPSA, update it now: attackers are already exploiting a security flaw, says the US cyber agency CISA.\n\nHalo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA…\nWhat to do: install the vendor's fix or follow its advice in the advisory. If no fix exists yet, stop using the affected product until one does.\nCVE-2026-160777 · on CISA's list of actively exploited flaws since Dec 31.\n\nAlso on CISA's list this week:\n• Trellix HX Console (CVE-2026-107105)\n• Broadcom VMware vCenter (CVE-2026-149566)\n\nSource: the Halo security advisory and CISA (link in the first comment)\n\n#TechUpdateDaily #CyberSecurity #Security",
+      "link": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+      "topics": [
+        "security alert: halo service solutions halopsa flaw under active attack (cve-2026-160777)"
+      ],
+      "comment": "Source: https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306\nMore: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160777",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-D.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "E",
+      "draftId": "2027-01-01:hn",
+      "type": "hn",
+      "title": "🔥 What the tech world is talking about",
+      "text": "🔥 Developers are talking about this: Codex Desktop sends raw Git diffs to analytics with analytics disabled\n\nFrom github.com: \"I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verif...\"\n550+ points and 100+ comments on Hacker News.\n\nAlso trending:\n• The Last Shelf – A Project to Decentralize Anna's Archive (650+ points)\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Tech #Programming",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "topics": [
+        "codex desktop sends raw git diffs to analytics with analytics disabled"
+      ],
+      "comment": "Source: https://github.com/openai/codex/issues/71902\nMore: https://news.ycombinator.com/item?id=51143884",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-E.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "F",
+      "draftId": "2027-01-01:launches",
+      "type": "launches",
+      "title": "🚀 New tech launches",
+      "text": "🚀 New project: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP\n\nFrom github.com: \"Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents. - sunmodza/picgrep\"\n200+ points and 42 comments on Hacker News (Show HN, where people share what they built).\n\nSource: github.com (link in the first comment)\n\n#TechUpdateDaily #Tech #IndieDev",
+      "link": "https://github.com/sunmodza/picgrep",
+      "topics": [
+        "picgrep – ripgrep for images: cat{2} on sofa -dog, ocr, clip"
+      ],
+      "comment": "Source: https://github.com/sunmodza/picgrep\nMore: https://news.ycombinator.com/item?id=51129845",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-F.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    },
+    {
+      "id": "G",
+      "draftId": "2027-01-01:dev",
+      "type": "dev",
+      "title": "💻 For developers",
+      "text": "🆕 Linux Kernel 6.12.124 is out (Dec 30).\n\nFrom the release notes: \"Summary of the changes and new features merged in the Linux kernel during the 6.12 development cycle\"\nCheck the release notes before you update, especially for security fixes and breaking changes.\n\nAlso on the radar:\n• Electron 45.8.3 (Dec 30)\n\nSource: kernelnewbies.org (link in the first comment)\n\n#TechUpdateDaily #Software #DevOps",
+      "link": "https://kernelnewbies.org/Linux_6.12",
+      "topics": [
+        "linux kernel 6.12.124 released"
+      ],
+      "comment": "Source: https://kernelnewbies.org/Linux_6.12",
+      "photo": {
+        "url": "https://raw.githubusercontent.com/Sultan57git/CuriosityPulse/cards/2027-01-03-G.png",
+        "credit": "Image: TechUpdate Daily",
+        "card": true,
+        "width": 1080,
+        "height": 1350
+      }
+    }
+  ]
+}
