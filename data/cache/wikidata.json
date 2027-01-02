@@ -717,7 +717,7 @@
       "convicted": false
     },
     "enwiki": "Journey (band)",
-    "checkedAt": "2026-12-14T04:56:57.693Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q211525": {
     "facts": {
@@ -4547,7 +4547,7 @@
       "convicted": false
     },
     "enwiki": "Harry Potter (TV series)",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q104863992": {
     "facts": {
@@ -5176,7 +5176,7 @@
       "convicted": false
     },
     "enwiki": "Road",
-    "checkedAt": "2026-12-18T10:37:20.848Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q1420": {
     "facts": {
@@ -5297,7 +5297,7 @@
       "convicted": false
     },
     "enwiki": "List of highest-grossing films",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q6974841": {
     "facts": {
@@ -5312,7 +5312,7 @@
       "convicted": false
     },
     "enwiki": "National Payments Corporation of India",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q7894536": {
     "facts": {
@@ -9676,7 +9676,7 @@
       "convicted": false
     },
     "enwiki": "Aakasamlo Oka Tara",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q7426759": {
     "facts": {
@@ -10184,7 +10184,7 @@
       "convicted": false
     },
     "enwiki": "The Greatest Showdown",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q142122992": {
     "facts": {
@@ -10212,7 +10212,7 @@
       "convicted": false
     },
     "enwiki": "Amir (film)",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q142133286": {
     "facts": {
@@ -10240,7 +10240,7 @@
       "convicted": false
     },
     "enwiki": "Los Salvajes Bravos",
-    "checkedAt": "2026-12-26T11:01:43.228Z"
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   },
   "Q1761": {
     "facts": {
@@ -13462,5 +13462,658 @@
     },
     "enwiki": "Singapore Pools",
     "checkedAt": "2027-01-01T12:54:11.727Z"
+  },
+  "Q142296824": {
+    "facts": {
+      "qid": "Q142296824",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Mayan: Chapter 1 – Beyond the Shadows",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q137857540": {
+    "facts": {
+      "qid": "Q137857540",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q11424"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Hindi films of 2027",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q28974": {
+    "facts": {
+      "qid": "Q28974",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Earth, Wind & Fire",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q651231": {
+    "facts": {
+      "qid": "Q651231",
+      "p31": [
+        "Q120544"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Boyz II Men",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q282531": {
+    "facts": {
+      "qid": "Q282531",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Train (band)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q184217": {
+    "facts": {
+      "qid": "Q184217",
+      "p31": [
+        "Q5741069"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Smashing Pumpkins",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q16988855": {
+    "facts": {
+      "qid": "Q16988855",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Doctor Foster (TV series)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q141359": {
+    "facts": {
+      "qid": "Q141359",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Oliver! (film)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q202548": {
+    "facts": {
+      "qid": "Q202548",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Vertigo (film)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1529764": {
+    "facts": {
+      "qid": "Q1529764",
+      "p31": [
+        "Q5741069"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Glass Tiger",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q47703": {
+    "facts": {
+      "qid": "Q47703",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Godfather",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q638544": {
+    "facts": {
+      "qid": "Q638544",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Oblivion (2013 film)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q131547207": {
+    "facts": {
+      "qid": "Q131547207",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Odyssey (2026 film)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q136163067": {
+    "facts": {
+      "qid": "Q136163067",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Obsession (2025 film)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q37313433": {
+    "facts": {
+      "qid": "Q37313433",
+      "p31": [
+        "Q101352"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Loonie (musician)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q644065": {
+    "facts": {
+      "qid": "Q644065",
+      "p31": [
+        "Q11424"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Commitments (film)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q134479385": {
+    "facts": {
+      "qid": "Q134479385",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Kingfishr",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1757677": {
+    "facts": {
+      "qid": "Q1757677",
+      "p31": [
+        "Q215380"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Beautiful South",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q125979164": {
+    "facts": {
+      "qid": "Q125979164",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Twin (TV series)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q114089249": {
+    "facts": {
+      "qid": "Q114089249",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Colin Farrell performances",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q16617922": {
+    "facts": {
+      "qid": "Q16617922",
+      "p31": [
+        "Q1194970",
+        "Q110643339",
+        "Q90404711",
+        "Q30941437"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "XHamster",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1254704": {
+    "facts": {
+      "qid": "Q1254704",
+      "p31": [
+        "Q86255944"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Zimbabwe national cricket team",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1342": {
+    "facts": {
+      "qid": "Q1342",
+      "p31": [
+        "Q21010817",
+        "Q62049",
+        "Q1549591",
+        "Q5888666"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Pittsburgh",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q584549": {
+    "facts": {
+      "qid": "Q584549",
+      "p31": [
+        "Q13406463"
+      ],
+      "p106": [],
+      "p360": [
+        "Q7889"
+      ],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "List of Xbox games",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q238053": {
+    "facts": {
+      "qid": "Q238053",
+      "p31": [
+        "Q123345464"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Collision",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1242795": {
+    "facts": {
+      "qid": "Q1242795",
+      "p31": [
+        "Q3957",
+        "Q1115575"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cinderford",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q184775": {
+    "facts": {
+      "qid": "Q184775",
+      "p31": [
+        "Q1357964",
+        "Q1115575"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Ipswich",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q169844": {
+    "facts": {
+      "qid": "Q169844",
+      "p31": [
+        "Q15416"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "RuPaul's Drag Race",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q22857": {
+    "facts": {
+      "qid": "Q22857",
+      "p31": [
+        "Q31629",
+        "Q47728"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Climbing",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q23444": {
+    "facts": {
+      "qid": "Q23444",
+      "p31": [
+        "Q1075",
+        "Q56053097"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "White",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q106830311": {
+    "facts": {
+      "qid": "Q106830311",
+      "p31": [
+        "Q5398426"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Yellowjackets (TV series)",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q142555": {
+    "facts": {
+      "qid": "Q142555",
+      "p31": [
+        "Q86255944"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [
+        "Q5375"
+      ],
+      "convicted": false
+    },
+    "enwiki": "Australia national cricket team",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q41263": {
+    "facts": {
+      "qid": "Q41263",
+      "p31": [
+        "Q1047113",
+        "Q2267705"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Budget",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q8434": {
+    "facts": {
+      "qid": "Q8434",
+      "p31": [
+        "Q2465832",
+        "Q26256810",
+        "Q130303173",
+        "Q11862829"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Education",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q31374404": {
+    "facts": {
+      "qid": "Q31374404",
+      "p31": [],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Shopping mall",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q37660": {
+    "facts": {
+      "qid": "Q37660",
+      "p31": [
+        "Q165"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "South China Sea",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q109512224": {
+    "facts": {
+      "qid": "Q109512224",
+      "p31": [
+        "Q104213567"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q45585": {
+    "facts": {
+      "qid": "Q45585",
+      "p31": [
+        "Q3305213"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Starry Night",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1304122": {
+    "facts": {
+      "qid": "Q1304122",
+      "p31": [
+        "Q11028"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Breaking news",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1134208": {
+    "facts": {
+      "qid": "Q1134208",
+      "p31": [
+        "Q1110794",
+        "Q11032"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "The Irish Times",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q1015681": {
+    "facts": {
+      "qid": "Q1015681",
+      "p31": [
+        "Q515"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Lower Hutt",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q2778220": {
+    "facts": {
+      "qid": "Q2778220",
+      "p31": [
+        "Q7058673"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Super Smash Bros.",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q32141": {
+    "facts": {
+      "qid": "Q32141",
+      "p31": [
+        "Q46970",
+        "Q891723"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Cathay Pacific",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q7204": {
+    "facts": {
+      "qid": "Q7204",
+      "p31": [
+        "Q137186904",
+        "Q3502482"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Middle East",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
+  },
+  "Q200538": {
+    "facts": {
+      "qid": "Q200538",
+      "p31": [
+        "Q108586636"
+      ],
+      "p106": [],
+      "p360": [],
+      "p641": [],
+      "convicted": false
+    },
+    "enwiki": "Party",
+    "checkedAt": "2027-01-02T11:33:40.661Z"
   }
 }
